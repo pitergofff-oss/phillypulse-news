@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-12T00:58:08.540Z",
+ "updated": "2026-12-12T14:44:34.339Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
+   "s": "Каждый год в течение сезона студенческого футбола, пока вы смотрите игры, мы каждую неделю указываем пять игроков, за которыми стоит понаблюдать, и которые логично подходят для «Филадельфия Иглз» на драфте НФЛ следующего года.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-brady-small-dante-moore-trevor-goosby-dj-mckinney-brendan-sorsby/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-09-05T213030Z_1436635099_MT1USATODAY29750098_RTRMADP_3_OREGON-QUARTER.JPG",
+   "ts": 1797082257000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Уилмингтоне началось строительство нового крытого легкоатлетического манежа в штате Делавэр, что избавит учащихся от необходимости ездить в другие штаты",
+   "s": "Мэр Уилмингтона Джон Карни заявил,, что объект поможет учащимся четырех городских средних школ с действующими программами по легкой атлетике.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/wilmington-delaware-indoor-track-facility/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/delaware-indoor-track.jpg",
+   "ts": 1797073236000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В библиотеке Джермантауна подростки из Филадельфии находят свой голос, песню за песней",
+   "s": "Музыкант помогает учащимся преодолеть страх перед сценой, проводя еженедельные занятия в Северо-Западной региональной библиотеке им. Джозефа Э. Коулмана.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/germantown-library-philly-singing-music-therapy/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/11-23-2026-K-Paynter-creativity-series-karaoke-in-germantown-3.jpg",
+   "ts": 1797069641000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» — «Колтс»: прогнозы экспертов, коэффициенты ставок и многое другое для двух команд, которые начинают всё с чистого листа",
+   "s": "С «Колтс» всё кончено. «Иглз» тоже, после провала на прошлой неделе. Но им еще предстоит доиграть сезон.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-colts-week-14-picks-predictions-odds-joe-milton-saquon-barkley-anthony-richardson-jonathan-taylor/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T214549Z_1132412295_MT1USATODAY30545258_RTRMADP_3_NFL-PHILADELPH.JPG",
+   "ts": 1797069600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Телемедицина — это благо для пожилых пациентов, но не лишат ли их этой возможности?",
+   "s": "Телемедицина оказалась популярной среди пожилых людей, которые ценят ее удобство и сообщают об удовлетворенности своими визитами. Но пробелы в страховом покрытии и нерешенные вопросы, связанные с разрешением Конгресса, правилами программы Medicare и требованиями штатов к лицензированию…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/telemedicine-older-patients-congress-virtual-care/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121126_Telemedicine_Older_Adults.jpg",
+   "ts": 1797069600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Налоговые льготы для центров обработки данных в Пенсильвании и других штатах могут быть отменены, поскольку законодатели ссылаются на недовольство избирателей",
+   "s": "Налоговые льготы для центров обработки данных в Пенсильвании и других штатах могут быть отменены, поскольку законодатели ссылаются на недовольство избирателей",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/data-center-tax-breaks-pennsylvania-repeal-voter-anger/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-11T104457Z_79088205_MT1USATODAY30563742_RTRMADP_3_CONSTRUCTION-CON.JPG",
+   "ts": 1797069600000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Университет штата Пенсильвания одобрил продажу трех закрывающихся кампусов по 1 доллару за каждый",
    "s": "В пятницу Совет попечителей Университета штата Пенсильвания одобрил продажу филиалов в Файетте, Монт-Альто и Нью-Кенсингтоне. Каждый объект был продан за 1 доллар.",
@@ -113,26 +173,6 @@
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2023/06/citizensbankpark-phillies-skyline-scaled.jpg?fit=1024%2C802&ssl=1"
   },
   {
-   "t": "Прогноз состава «Филлис» на 2027 год (слишком рано, версия 1.0)",
-   "s": "Хотя нет никакой гарантии, что сезон 2027 года начнется вовремя (или вообще состоится), мы не можем не поразмышлять о том, как могут выглядеть «Филлис», когда они наконец выйдут на поле.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/phillies-2027-way-too-early-26-man-roster-prediction-bullpen-outfield-news-rumors-free-agency-lockout/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "ts": 1797012538000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://media.phillyvoice.com/media/original_images/2026-03-06T170459Z_1731315933_MT1USATODAY28415954_RTRMADP_3_MLB-SPRING-TRA.JPG"
-  },
-  {
-   "t": "В праздничные дни после наступления темноты в Magic Gardens будут подсвечиваться мозаики на Саут-стрит.",
-   "s": "Полюбуйтесь Волшебными садами Филадельфии, освещенными после наступления темноты, 18, 19 и 26 декабря, а также 2 января, примите участие в квесте и посетите редко открываемый для публики подвал с мозаикой.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-magic-gardens-after-dark-south-street-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "ts": 1797010481000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://media.phillyvoice.com/media/original_images/Magic_Gardens_December.png"
-  },
-  {
    "t": "AT&T отзывает предложение о строительстве 27-метровой вышки сотовой связи рядом с паромом Кейп-Мей — Льюис после протеста со стороны местного сообщества",
    "s": "AT&T рассматривает альтернативы для вышки сотовой связи, которая, по словам компании, необходима для пассажиров парома.",
    "src": "WHYY",
@@ -153,16 +193,6 @@
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/police-crime-scene-6abc-121126.png"
   },
   {
-   "t": "Историческая комиссия проголосовала за сохранение бывшей церкви Святого Франциска Ассизского в Джермантауне",
-   "s": "Историческая комиссия Филадельфии единогласно проголосовала за включение бывшей церкви Святого Франциска Ассизского в городской Реестр исторических мест. Владельцы здания в Джермантауне, Independence Mission Schools, хотели снести его, чтобы построить спортивную площадку.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/st-francis-assisi-church-germantown-historic-preservation-vote/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "ts": 1797008961000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://media.phillyvoice.com/media/original_images/121126_st_francis_preservation_vote.JPG"
-  },
-  {
    "t": "Меньше телефонов, больше удовольствия: понимание наших отношений с устройствами",
    "s": "Писательница Кэтрин Прайс рассказывает о том, как получать больше радости от жизни, проводя меньше времени перед экранами.",
    "src": "WHYY",
@@ -171,16 +201,6 @@
    "ru": true,
    "sumDone": true,
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/robin-worrall-FPt10LXK0cg-unsplash-scaled.jpg"
-  },
-  {
-   "t": "Девушка, пропавшая без вести много лет назад, найдена мертвой в складском помещении U-Haul в Честере",
-   "s": "По словам представителя городской администрации, в четверг вечером в складском помещении U-Haul в Честере было обнаружено тело девочки, пропавшей без вести несколько лет назад. Мать ребенка была задержана, но ей не было предъявлено обвинение.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/missing-girl-u-haul-unit-chester/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "ts": 1797000025000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://media.phillyvoice.com/media/original_images/chester_child.png"
   },
   {
    "t": "Пространство для скорби: акция памяти Джеки Лян, призванная оказать поддержку и наладить взаимопонимание",
@@ -281,29 +301,80 @@
    "ru": true,
    "sumDone": true,
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/casey-toomey.jpg"
-  },
-  {
-   "t": "Стадион клуба «Филадельфия Юнион» выбран местом проведения Золотого кубка КОНКАКАФ 2027 года",
-   "s": "В следующем году международный футбол вернется в Филадельфию. «Субару-парк» в Честере […] Публикация «Стадион клуба «Филадельфия Юнион» выбран местом проведения Золотого кубка КОНКАКАФ 2027 года» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/10/subaru-park-concacaf-2027-gold-cup-soccer-venue-philadelphia-union/",
-   "ts": 1796938905000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/11/AP100627048695-scaled.jpg?fit=1024%2C681&ssl=1"
-  },
-  {
-   "t": "Филадельфия делает шаг навстречу будущему с меньшим количеством мусора",
-   "s": "Сторонники утверждают, что более длительные контракты на утилизацию отходов могут стимулировать инвестиции в предприятия по компостированию и переработке, а также снизить зависимость Филадельфии от свалок и мусоросжигательных заводов.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-trash-disposal-reduction-legislation/",
-   "ts": 1796937789000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/philadelphia_city_council_hearings_121026_02.jpg"
   }
  ],
  "us": [
+  {
+   "t": "Каталонский сепаратист Пучдемон возвращается в Испанию после 9 лет добровольного изгнания",
+   "s": "63-летний Пучдемон до недавнего времени скрывался от испанского правосудия. В 2017 году он бежал в Ватерлоо, Бельгия, после того как референдум о независимости Каталонии был признан неконституционным.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg",
+   "ts": 1797084315000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Перспектива: Пусть женщина съест свой салат из омаров!",
+   "s": "Дизайнер моды и светская львица Ники Хилтон Ротшильд пожаловалась, что бывшая няня ее дочери однажды заказала в ресторане дорогой салат с омаром, и социальные сети отреагировали на это.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2484+0+0/resize/3500x2484!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F49%2Fbf4768b3460fb6a2f46c105e37aa%2Fap26337195765008.jpg",
+   "ts": 1797080400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Стрельба в мечети Милуоки была спланированным нападением; по словам полиции, подозреваемый был убит на месте происшествия",
+   "s": "По данным полиции, стрельба в мечети в Милуоки, штат Висконсин, произошедшая в пятницу, была спланированным нападением. По данным полиции, предполагаемый стрелок был убит кем-то на месте происшествия.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+   "img": "",
+   "ts": 1797079244000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Дата-центры — это уродливые сооружения. Улучшенный дизайн может помочь не только в плане внешнего вида",
+   "s": "От ярко-синих стен в Вирджинии до сайдинга в стиле амбара в Огайо — застройщики пытаются сделать огромные центры обработки данных более привлекательными. Однако, по мнению экспертов и местных жителей, хороший дизайн должен выходить за рамки внешнего вида.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x6144+0+0/resize/8192x6144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2F31%2F3bc53afb48988cccefb1b91bdae2%2Fdji-20250707112616-0343-d.jpg",
+   "ts": 1797076800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Когда люди с расстройствами пищевого поведения обращаются к чат-ботам с ИИ, они могут делать «нездоровый выбор»",
+   "s": "Все больше людей обращаются на горячую линию Национального альянса по борьбе с расстройствами пищевого поведения, заявляя, что чат-боты усугубили их проблемы с питанием.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2625+0+0/resize/3500x2625!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg",
+   "ts": 1797069600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Женщинам-водителям нравятся эти авторикши. Как и премия принца Уильяма Earthshot Prize",
+   "s": "Создатели этого электрического рикши стали одними из лауреатов премии Earthshot Prize 2026 года. Она не загрязняет окружающую среду, как версия с бензиновым двигателем. Водителям нравится экономить на топливе. В профессии, где доминируют мужчины, женщины стали одними из первых, кто начал использовать это транспортное средство.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1366+0+0/resize/2048x1366!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg",
+   "ts": 1797069600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По меньшей мере 7 человек погибли и более 1300 получили ранения в результате взрывов на сербском заводе по производству взрывчатых веществ",
+   "s": "Мощный взрыв на заводе по производству взрывчатых веществ недалеко от столицы Сербии привел к гибели людей, ранению более 1300 человек, повреждению домов и вынужденной эвакуации.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg",
+   "ts": 1797067081000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Музей Гуггенхайма в Абу-Даби открывает свои двери после почти двадцатилетнего ожидания",
    "s": "В пятницу, спустя 20 лет после первого объявления о проекте, музей Гуггенхайма в Абу-Даби наконец открыл свои двери для публики.",
@@ -425,6 +496,17 @@
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_50_27-pm-2026-12-11-1024x576.jpg"
   },
   {
+   "t": "Что мы знаем о стрельбе в Исламском центре Милуоки",
+   "s": "По данным местных правоохранительных органов, по меньшей мере два человека, включая предполагаемого стрелка, погибли в результате стрельбы в Исламском центре даавата в Милуоки, штат Висконсин.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "img": "",
+   "ts": 1797029903000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
    "t": "В течение девяти дней миллионы американцев не имели доступа к своим пенсионным счетам",
    "s": "Principal Financial Group не раскрыла подробности сбоя, что вызвало определенную критику.",
    "src": "NPR",
@@ -443,88 +525,6 @@
    "ru": true,
    "sumDone": true,
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg"
-  },
-  {
-   "t": "По словам властей, мечеть в Милуоки стала мишенью для стрельбы, которую устроил 19-летний стрелок.",
-   "s": "Начальник полиции Милуоки Джеффри Норман сообщил, что на месте происшествия правоохранительные органы обнаружили несколько винтовок, магазинов и «бронежилет со свастикой», принадлежавшие подозреваемому.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-   "ts": 1797022270000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2c%2F3a262a34474c879e52557f7cc139%2Fgettyimages-2308850019.jpg"
-  },
-  {
-   "t": "Спортивная романтика сейчас на пике популярности, и реальные команды пытаются на этом заработать",
-   "s": "Забудьте о бесплатных фигурка с качающимися головами и футболках! Команды в мужских видах спорта обращаются к художественной литературе — в основном к романам и фэнтези — в надежде привлечь новых болельщиков и увеличить доходы.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-   "ts": 1797015745000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6048x4024+0+0/resize/6048x4024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2F72%2F0cd87cdc40fe9d2bdfe693bf6c03%2Fsyracuse-crunch-3.jpg"
-  },
-  {
-   "t": "Открытие музея Гуггенхайма в Абу-Даби: в центре внимания — мировое поп-арт-искусство",
-   "s": "Музей Гуггенхайма в Абу-Даби открывается для публики спустя 20 лет после начала строительства. Посетители смогут увидеть архитектурное чудо, в котором представлены произведения региональных художников наряду с работами великих мастеров современного искусства.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-   "ts": 1797013612000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg"
-  },
-  {
-   "t": "Public Square: как история о выборах стала сериалом о сообществе",
-   "s": "Когда в связи с президентскими выборами внимание всей страны было приковано к Висконсину, фотожурналист Джо Тиммерман заметил другую историю — о чувстве принадлежности и незаметной работе по созданию сообщества.",
-   "src": "NPR",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-   "ts": 1797011720000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2953+0+0/resize/3000x2953!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2Fdc%2Fc9ff4d65498388544c2f8f6e0362%2Fnpr-public-square-grid-timmerman-square-lede.jpg"
-  },
-  {
-   "t": "Индонезия избирает нового вице-президента, пока власти расследуют предполагаемый заговор",
-   "s": "Этот шаг является частью более масштабной реорганизации, поскольку Прабово стремится укрепить свою власть. Несколько высокопоставленных союзников Видодо находятся под следствием по обвинению в прослушивании телефонных разговоров Прабово.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-   "ts": 1796997339000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x5075+0+0/resize/7612x5075!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg"
-  },
-  {
-   "t": "Айзенкот становится новым премьер-министром Израиля. И почему Дайан Рем хочет умереть с помощью врача",
-   "s": "Израиль утвердил новое правительство, но Нетаньяху пообещал его свергнуть. Кроме того, Дайан Рем объясняет свое решение после постановки диагноза неизлечимого рака и рассказывает, как она хочет прожить оставшееся время.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-   "ts": 1796991270000,
-   "ru": true,
-   "sumDone": true,
-   "img": "",
-   "imgTried": true
-  },
-  {
-   "t": "Поможет ли этот закон снизить ваши счета за электроэнергию?",
-   "s": "Впервые за последние десятилетия США применят новый подход к запуску некоторых инфраструктурных проектов. Но действительно ли это позволит вам сэкономить деньги?",
-   "src": "NPR",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-   "ts": 1796990400000,
-   "ru": true,
-   "sumDone": true,
-   "img": "",
-   "imgTried": true
-  },
-  {
-   "t": "Дон Маклин, автор и исполнитель песни «American Pie», скончался в возрасте 81 года",
-   "s": "Карьера Маклина длилась пять десятилетий и включала 20 сольных альбомов. Но его наследие всегда будет определяться его хвалебной песней 1971 года, посвященной американской наивности, — «American Pie».",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-   "ts": 1796989180000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg"
   }
  ]
 }
