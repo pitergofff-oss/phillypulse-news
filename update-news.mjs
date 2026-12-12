@@ -28,6 +28,27 @@ const clean = s => ent(ent(s || '')).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' 
 const tag = (x, t) => { const m = x.match(new RegExp('<' + t + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + t + '>', 'i')); return m ? m[1] : ''; };
 const cut = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n) > n * 0.6 ? s.lastIndexOf(' ', n) : n).replace(/[,;:.\s]+$/, '') + '…';
 
+// Picture for a news item: from the RSS item itself, otherwise later from the article's og:image.
+const okImg = u => /^https:\/\/[^\s"'<>]+$/i.test(u || '') && !/\.(svg|gif)(\?|$)|pixel|tracking|feedburner|gravatar|1x1/i.test(u) ? u : '';
+const attr = (x, re) => { const m = x.match(re); return m ? ent(m[1]) : ''; };
+function pickImg(x) {
+  return okImg(attr(x, /<media:content[^>]*url=["']([^"']+)["'][^>]*>/i))
+    || okImg(attr(x, /<media:thumbnail[^>]*url=["']([^"']+)["']/i))
+    || okImg(attr(x, /<enclosure[^>]*url=["']([^"']+\.(?:jpe?g|png|webp)[^"']*)["']/i))
+    || okImg(attr(x, /<enclosure[^>]*type=["']image[^"']*["'][^>]*url=["']([^"']+)["']/i))
+    || okImg(attr(ent(tag(x, 'content:encoded') + tag(x, 'description')), /<img[^>]*src=["']([^"']+)["']/i));
+}
+async function ogImage(link) {
+  try {
+    const ac = new AbortController(); const tm = setTimeout(() => ac.abort(), 8000);
+    const r = await fetch(link, { signal: ac.signal, headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PhillyPulseNewsBot/1.0; +https://phillypulse.app)' } });
+    clearTimeout(tm); if (!r.ok) return '';
+    const h = (await r.text()).slice(0, 300000);
+    return okImg(attr(h, /<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*content=["']([^"']+)["']/i)
+      || attr(h, /<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["'](?:og:image|twitter:image)["']/i));
+  } catch { return ''; }
+}
+
 async function feed(src, url) {
   try {
     const r = await fetch(url, { headers: { 'User-Agent': 'PhillyPulseNewsBot/1.0 (+https://phillypulse.app)' } });
@@ -37,8 +58,8 @@ async function feed(src, url) {
       const title = clean(tag(x, 'title'));
       const link = clean(tag(x, 'link')) || clean(tag(x, 'guid'));
       const ts = Date.parse(clean(tag(x, 'pubDate')) || clean(tag(x, 'dc:date'))) || 0;
-      const sum = cut(clean(tag(x, 'description')), 260);
-      return { src, title, link, ts, sum };
+      const sum = cut(clean(tag(x, 'description')).replace(/💌[^]*?newsletter[^.!]*[.!]\s*/i, '').replace(/(Sign up for|Subscribe to)[^.!]*newsletter[^.!]*[.!]\s*/gi, '').trim(), 260);
+      return { src, title, link, ts, sum, img: pickImg(x) };
     }).filter(i => i.title && /^https:\/\//.test(i.link) && !SKIP.test(i.title) && Date.now() - i.ts < MAX_AGE)
       .slice(0, PER_SOURCE);
   } catch (e) { console.log('feed failed', src, e.message); return []; }
@@ -69,7 +90,7 @@ for (const k of ['philly', 'us']) {
   const all = (await Promise.all(FEEDS[k].map(([s, u]) => feed(s, u)))).flat();
   const seen = new Set();
   sections[k] = all.sort((a, b) => b.ts - a.ts).filter(i => !seen.has(i.title) && seen.add(i.title)).slice(0, KEEP[k])
-    .map(i => { const c = cache.get(i.link); return c ? { ...c, sumDone: c.sumDone ?? (!!c.s || !i.sum), ts: i.ts, _en: i.sum } : { t: i.title, s: i.sum, src: i.src, link: i.link, ts: i.ts, ru: false, _en: i.sum, _title: i.title }; });
+    .map(i => { const c = cache.get(i.link); return c ? { ...c, img: c.img || i.img || '', sumDone: c.sumDone ?? (!!c.s || !i.sum), ts: i.ts, _en: i.sum } : { t: i.title, s: i.sum, src: i.src, link: i.link, img: i.img || '', ts: i.ts, ru: false, _en: i.sum, _title: i.title }; });
 }
 // Pass 1: titles, alternating US / Philly so both sections get translated.
 const queue = [];
@@ -92,7 +113,11 @@ for (const it of need) {
   budget -= it._en.length; sums++;
   it.s = s; it.sumDone = true;
 }
+// Pictures: items without one get the article's og:image (once per item, a few in parallel).
+const noImg = [...sections.us, ...sections.philly].filter(it => !it.img && !it.imgTried).slice(0, 40);
+let pics = 0;
+for (let n = 0; n < noImg.length; n += 5) await Promise.all(noImg.slice(n, n + 5).map(async it => { it.img = await ogImage(it.link); it.imgTried = true; if (it.img) pics++; }));
 for (const k of ['philly', 'us']) out[k] = sections[k].map(({ _en, _title, ...rest }) => rest);
 await writeFile('news.json', JSON.stringify(out, null, 1));
 const cnt = k => out[k].filter(i => i.ru).length + '/' + out[k].length;
-console.log('translated philly', cnt('philly'), 'us', cnt('us'), '| this run: titles', titles, 'summaries', sums, '| chars', used);
+console.log('translated philly', cnt('philly'), 'us', cnt('us'), '| this run: titles', titles, 'summaries', sums, '| chars', used, '| pictures', [...sections.us, ...sections.philly].filter(i => i.img).length, '(new', pics + ')');
