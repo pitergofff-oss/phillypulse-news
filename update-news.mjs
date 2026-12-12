@@ -16,7 +16,6 @@ const FEEDS = {
 const KEEP = { philly: 30, us: 25 };      // items per section
 const PER_SOURCE = 12;                     // max items per source
 const MAX_AGE = 4 * 24 * 3600e3;           // 4 days
-const MAX_NEW = 14;                        // new translations per run (free quota)
 const SKIP = /newscast for|^watch live|^live:|podcast/i;
 const EMAIL = process.env.MYMEMORY_EMAIL || '';
 
@@ -61,25 +60,39 @@ const old = await readFile('news.json', 'utf8').then(JSON.parse).catch(() => ({}
 const cache = new Map();
 for (const k of ['philly', 'us']) for (const i of old[k] || []) if (i.ru) cache.set(i.link, i);
 
+// Free MyMemory quota: ~50,000 chars/day with an email (MYMEMORY_EMAIL), ~5,000 without.
+// The robot runs 8 times a day, so each run spends a share of it.
+let budget = EMAIL ? 6000 : 600;
 const out = { updated: new Date().toISOString(), note: 'Auto-translated headlines and short summaries; full articles at the original links.' };
-let fresh = 0;
+const sections = {};
 for (const k of ['philly', 'us']) {
   const all = (await Promise.all(FEEDS[k].map(([s, u]) => feed(s, u)))).flat();
   const seen = new Set();
-  const items = all.sort((a, b) => b.ts - a.ts).filter(i => !seen.has(i.title) && seen.add(i.title)).slice(0, KEEP[k]);
-  out[k] = [];
-  for (const i of items) {
-    const c = cache.get(i.link);
-    if (c) { out[k].push({ ...c, ts: i.ts }); continue; }
-    let t = null, s = '';
-    if (fresh < MAX_NEW) {
-      t = await tr(i.title);
-      if (t !== null && i.sum) s = (await tr(i.sum)) ?? '';
-      fresh++;
-    }
-    out[k].push(t ? { t, s: s || '', src: i.src, link: i.link, ts: i.ts, ru: true }
-                   : { t: i.title, s: i.sum, src: i.src, link: i.link, ts: i.ts, ru: false });
-  }
+  sections[k] = all.sort((a, b) => b.ts - a.ts).filter(i => !seen.has(i.title) && seen.add(i.title)).slice(0, KEEP[k])
+    .map(i => { const c = cache.get(i.link); return c ? { ...c, sumDone: c.sumDone ?? (!!c.s || !i.sum), ts: i.ts, _en: i.sum } : { t: i.title, s: i.sum, src: i.src, link: i.link, ts: i.ts, ru: false, _en: i.sum, _title: i.title }; });
 }
+// Pass 1: titles, alternating US / Philly so both sections get translated.
+const queue = [];
+const L = Math.max(sections.us.length, sections.philly.length);
+for (let n = 0; n < L; n++) for (const k of ['us', 'philly']) { const it = sections[k][n]; if (it && !it.ru) queue.push(it); }
+let titles = 0, sums = 0;
+for (const it of queue) {
+  if (budget < it._title.length) break;
+  const t = await tr(it._title);
+  if (t === null) break;               // quota exhausted or service down: try again next run
+  budget -= it._title.length; titles++;
+  Object.assign(it, { t, s: '', ru: true, sumDone: false });
+}
+// Pass 2: short summaries for translated items that don't have one yet (newest first).
+const need = [...sections.us, ...sections.philly].filter(it => it.ru && !it.sumDone && it._en).sort((a, b) => b.ts - a.ts);
+for (const it of need) {
+  if (budget < it._en.length) continue;
+  const s = await tr(it._en);
+  if (s === null) break;
+  budget -= it._en.length; sums++;
+  it.s = s; it.sumDone = true;
+}
+for (const k of ['philly', 'us']) out[k] = sections[k].map(({ _en, _title, ...rest }) => rest);
 await writeFile('news.json', JSON.stringify(out, null, 1));
-console.log('philly', out.philly.length, 'us', out.us.length, 'new translations', fresh, 'chars', used);
+const cnt = k => out[k].filter(i => i.ru).length + '/' + out[k].length;
+console.log('translated philly', cnt('philly'), 'us', cnt('us'), '| this run: titles', titles, 'summaries', sums, '| chars', used);
