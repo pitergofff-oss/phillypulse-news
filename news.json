@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:56:10.032Z",
+ "updated": "2026-12-12T00:32:10.366Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -8,7 +8,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/penn-state-sells-3-closing-satellite-campuses-dollar-each/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797028366000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Когда здание становится слишком высоким? Жители Филадельфии обсуждают проект многоквартирного дома.",
@@ -16,7 +17,8 @@
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/fitler-square-2400-walnut-apartment-tower-opposition/",
    "ts": 1797028243000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Отчет о травмах игроков «Иглз» и «Колтс» на 14-й неделе с анализом",
@@ -24,7 +26,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-colts-week-14-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797027836000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Полные отчеты о травмах игроков «Сиксерс» и «Мэджик» на субботу",
@@ -32,7 +35,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-vs-magic-injury-report-status-jaylen-brown-update-dean-wade-nick-nurse-paolo-banchero-nba-scores/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797027737000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Самый интенсивный метеорный поток года достигнет пика в эти выходные. Как увидеть его недалеко от Филадельфии",
@@ -40,7 +44,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/geminid-meteor-shower-2026-philadelphia-south-jersey-december/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797026324000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Штат Нью-Джерси договорился о том, чтобы отель Atlantic City Convention Center оставался открытым до апреля",
@@ -48,7 +53,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/atlantic-city-convention-center-sheraton-not-closing/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797023988000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Ребенок обвиняется в инцидентах со сваттингом, включая локдаун в средней школе Рэднора",
@@ -56,7 +62,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/child-charged-swatting-radnor-high-school/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797022550000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Парки Филадельфии будут закрываться на ночь до конца марта для регулирования популяции оленей. Раньше для этого вызывали снайперов.",
@@ -64,7 +71,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/philadelphia-parks-close-overnight-deer-cull/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797022237000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Католическая церковь в Джермантауне включена в реестр исторических памятников Филадельфии на фоне борьбы за ее сохранение",
@@ -72,7 +80,8 @@
    "src": "WHYY",
    "link": "https://whyy.org/articles/st-francis-assisi-catholic-church-germantown-philadelphia-historic-register-vote/",
    "ts": 1797021563000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Автомат с Diet 7UP скрывает подпольный бар в районе Нортерн-Либертис",
@@ -80,7 +89,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/north-pole-speakeasy-newsroom-philly-northern-liberties-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797016515000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Kalshi предлагает рынки прогнозов компаниям Филадельфии на фоне локаута в MLB",
@@ -88,7 +98,8 @@
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/kalshi-philadelphia-businesses-mlb-lockout/",
    "ts": 1797015250000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Прогноз состава «Филлис» на 2027 год (слишком рано, версия 1.0)",
@@ -96,7 +107,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/phillies-2027-way-too-early-26-man-roster-prediction-bullpen-outfield-news-rumors-free-agency-lockout/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797012538000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "В праздничные дни после наступления темноты в Magic Gardens будут подсвечиваться мозаики на Саут-стрит.",
@@ -104,7 +116,8 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/philadelphia-magic-gardens-after-dark-south-street-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797010481000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "AT&T отзывает предложение о строительстве 27-метровой вышки сотовой связи рядом с паромом Кейп-Мей — Льюис после протеста со стороны местного сообщества",
@@ -112,313 +125,352 @@
    "src": "WHYY",
    "link": "https://whyy.org/articles/delaware-att-cell-tower-lewes-ferry-proposal-withdrawn/",
    "ts": 1797010234000,
-   "ru": true
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Remains found in Chester storage unit believed to be missing 15-year-old girl",
-   "s": "Delaware County District Attorney Tanner Rouse said Friday that Emoni had not been seen or heard from in an official capacity since she was withdrawn from school in 2021.",
+   "t": "Останки, найденные в складском помещении в Честере, предположительно принадлежат пропавшей 15-летней девочке",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/chester-pa-missing-child-body-found-mother-custody/",
    "ts": 1797009616000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Historical commission votes to preserve former St. Francis of Assisi church in Germantown",
-   "s": "The Philadelphia Historical Commission voted unanimously to add the former St. Francis of Assisi church to the city's Register of Historic Places. The Germantown building's owners, Independence Mission Schools, wanted to demolish it for an athletic field.",
+   "t": "Историческая комиссия проголосовала за сохранение бывшей церкви Святого Франциска Ассизского в Джермантауне",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/st-francis-assisi-church-germantown-historic-preservation-vote/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797008961000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Less phones, more fun: understanding our relationship with our devices",
-   "s": "Author Catherine Price on how to find more joy in our life by spending less time with our screens.",
+   "t": "Меньше телефонов, больше удовольствия: понимание наших отношений с устройствами",
+   "s": "Писательница Кэтрин Прайс рассказывает о том, как получать больше радости от жизни, проводя меньше времени перед экранами.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/less-phones-more-fun-understanding-our-relationship-with-our-devices/",
    "ts": 1797008402000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Girl who had been missing for years found dead in U-Haul storage unit in Chester",
-   "s": "The body of a girl who had been missing for several years was found in a U-Haul storage unit in Chester on Thursday night, a city spokesperson said. The child’s mother has been taken into custody, but has not been charged.",
+   "t": "Девушка, пропавшая без вести много лет назад, найдена мертвой в складском помещении U-Haul в Честере",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/missing-girl-u-haul-unit-chester/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "ts": 1797000025000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "A space for grief: Community vigil for Jacky Liang aims to offer support, build bridges",
-   "s": "💌 Love Philly? So do we. Let’s be friends. Sign up for the Billy Penn newsletter today. Outrage, fear and grief over the brutal and senseless murder of Jie Cai “Jacky” […] The post A space for grief: Community vigil for Jacky Liang aims to offer support…",
+   "t": "Пространство для скорби: акция памяти Джеки Лян, призванная оказать поддержку и наладить взаимопонимание",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/jacky-liang-vigil-rally-philadelphia-chinatown/",
    "ts": 1796997600000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Council votes on trash bill; Philly’s first computer; Shapiro’s Amazon deal | Morning Roundup",
-   "s": "#BILLYPENNGRAM OF THE DAY Colorful cruciferous bounty(Photo by @leslie.sllvn) Could Philly cut its trash by 60%? City Council unanimously passed a bill Thursday that calls for a plan to cut […] The post Council votes on trash bill; Philly’s first computer…",
+   "t": "Голосование в Совете по законопроекту об утилизации мусора; первый компьютер Филадельфии; сделка Шапиро с Amazon | Утренний обзор",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/philadelphia-trash-bill-council-vote-first-computer-historiy-penn-shapiro-amazon-morning-roundup/",
    "ts": 1796992200000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "What Pa.’s Democratic trifecta means for clean energy, data centers and your electric bills",
-   "s": "For the first time since 1993, Democrats control the state Senate. But it’s a slim two-seat majority.",
+   "t": "Что означает тройная победа демократов в Пенсильвании для чистой энергии, центров обработки данных и ваших счетов за электроэнергию",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/pennsylvania-democratic-trifecta-clean-energy-data-centers-electric-bills/",
    "ts": 1796988651000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "The Fight Against Chronic Disease: Rethinking How We Deliver Healthcare",
-   "s": "On this episode, we explore the challenges of managing chronic disease, and innovative solutions to not only improve patient care, but prevent the conditions they suffer from in the first place. We hear about the rise of value-based care, why exercise isn’t…",
+   "t": "Борьба с хроническими заболеваниями: переосмысление способов оказания медицинской помощи",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/why-america-is-failing-at-preventing-chronic-disease/",
    "ts": 1796986848000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Rowan University’s Black alumni network withholds endorsement of reimagined Martin Luther King Jr. commemoration",
-   "s": "The university’s Black Alumni Network says it was left out of planning the revived MLK breakfast. Rowan says the breakfast and Day of Service will go forward.",
+   "t": "Сеть чернокожих выпускников Университета Роуэна отказывается поддерживать обновленное мероприятие в память о Мартине Лютере Кинге-младшем",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/rowan-black-alumni-network-withholds-endorsement-martin-luther-king-breakfast/",
    "ts": 1796986811000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "This immersive light show is in Philly for one more month",
-   "s": "💌 Love Philly? So do we. Let’s be friends. Sign up for the Billy Penn newsletter today. When Executive Producer Clayton Ferguson describes the Luminiscence light show to attendees, he […] The post This immersive light show is in Philly for one more month…",
+   "t": "Это захватывающее световое шоу будет проходить в Филадельфии еще месяц",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/luminiscence-philadelphia-cathedral-basilica-saint-peter-paul-light-show/",
    "ts": 1796986800000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "The death of Malayshia Allford is reigniting the push for a permanent state youth advocate in Pennsylvania",
-   "s": "Gov. Josh Shapiro has not replaced the last state youth advocate since she left nearly two years ago. Some say it’s time to create a permanent position.",
+   "t": "Смерть Малайши Аллфорд вновь подстегнула стремление к созданию постоянной должности уполномоченного по делам молодежи в Пенсильвании.",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/pennsylvania-youth-advocate-malayshia-allford-death/",
    "ts": 1796985032000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Accusations of dishonesty fuel heated impasse over ‘destruction’ of Wilmington library for Biden’s presidential center",
-   "s": "The library board objects to what it calls heavy-handed tactics, but the mayor and foundation leaders say they have been fair and forthright.",
+   "t": "Обвинения в нечестности подливают масла в огонь споров о «разрушении» библиотеки в Уилмингтоне ради президентского центра Байдена",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/biden-presidential-library-dishonesty-accusations-wilmington/",
    "ts": 1796983227000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Alternative ways to celebrate the holidays in Philadelphia",
-   "s": "💌 Love Philly? So do we. Let’s be friends. Sign up for the Billy Penn newsletter today. It’s the most wonderful time of the year again, but wonderful doesn’t have […] The post Alternative ways to celebrate the holidays in Philadelphia appeared first on Billy…",
+   "t": "Альтернативные способы отпраздновать праздники в Филадельфии",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/11/alternative-christmas-celebrations-holidays-philadelphia/",
    "ts": 1796983200000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Former Sens. Casey, Toomey to be honored at this year’s Pennsylvania Society soiree in New York City",
-   "s": "The annual gala has gotten criticism over the years but the new president says the organization is about connecting people from all over the commonwealth.",
+   "t": "Бывшие сенаторы Кейси и Туми будут удостоены чести на ежегодном вечере Пенсильванского общества в Нью-Йорке",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/former-sens-casey-toomey-to-be-honored-at-this-years-pennsylvania-society-soiree-in-new-york-city/",
    "ts": 1796981410000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Philadelphia’s Union’s stadium selected as 2027 Concacaf Gold Cup venue",
-   "s": "💌 Love Philly? So do we. Let’s be friends. Sign up for the Billy Penn newsletter today. International soccer is returning to the Philly area next year. Chester’s Subaru Park […] The post Philadelphia’s Union’s stadium selected as 2027 Concacaf Gold Cup venue…",
+   "t": "Стадион клуба «Филадельфия Юнион» выбран местом проведения Золотого кубка КОНКАКАФ 2027 года",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/10/subaru-park-concacaf-2027-gold-cup-soccer-venue-philadelphia-union/",
    "ts": 1796938905000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Philly takes a step toward a future with less trash",
-   "s": "Proponents say longer waste disposal contracts could spur investment in composting and recycling facilities and reduce Philly’s reliance on landfills and incinerators.",
+   "t": "Филадельфия делает шаг навстречу будущему с меньшим количеством мусора",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/philadelphia-trash-disposal-reduction-legislation/",
    "ts": 1796937789000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   }
  ],
  "us": [
   {
-   "t": "What's at stake for the world's major economies at the G20 summit",
-   "s": "President Trump is preparing to welcome world leaders to the G20 summit, a gathering that comes at a moment of deep divisions over trade, global security and America's role in the world. The two-day summit begins Monday at the president's own golf resort near…",
+   "t": "Эксперты делятся советами по экологичному празднованию: от выбора елки до упаковки подарков",
+   "s": "Что лучше: настоящая или искусственная елка? Что делать с елкой по окончании праздников? И какая оберточная бумага лучше всего подходит для окружающей среды? Эксперты дают советы о том, как сделать праздники немного экологичнее.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/from-picking-a-tree-to-wrapping-gifts-sustainably-experts-share-tips-for-greener-holidays",
+   "ts": 1797034607000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Демократы делали ставку на доступность. Сколько они могут сделать, чтобы реально снизить расходы?",
+   "s": "Демократы возвращаются к власти в Конгрессе после кампании, в ходе которой они пообещали решить проблему доступности. Но они могут столкнуться с той же проблемой, что и Джо Байден и Дональд Трамп: возможности федерального правительства по снижению цен ограничены, а проблем — множество…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
+   "ts": 1797033620000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Вооруженный мужчина открыл огонь по мечети в Милуоки в ходе «целенаправленного нападения»",
+   "s": "Власти Милуоки расследуют смертельную стрельбу в мечети. По данным полиции, один человек погиб, а второй получил ранения после того, как вооруженный мужчина попытался войти в здание с целью совершения спланированного нападения. Стрелявший был застрелен прохожим. У подозреваемого было несколько…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack",
+   "ts": 1797033445000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: Сенат продвигает законопроект, призванный предотвратить приостановку работы правительства",
+   "s": "В нашей сводке новостей за пятницу сообщается, что Сенат продвинулся вперед в рассмотрении законопроекта о расходах, чтобы избежать приостановки работы правительства. Федеральный апелляционный суд оставил в силе постановление, согласно которому Пентагон не может наказать сенатора от штата Аризона Марка Келли за участие в видеоролике, призывающем военнослужащих отказаться…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown",
+   "ts": 1797033314000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Безопасность должна идти в ногу со временем»: президент Microsoft призывает принять меры в связи с рисками, связанными с ИИ",
+   "s": "Президент Microsoft Брэд Смит предупредил, что искусственный интеллект «выходит из-под нашего контроля». Смит призвал Конгресс принять радикальные меры по регулированию ИИ, прежде чем он станет представлять еще большую угрозу для общественной безопасности. Его предупреждение прозвучало на фоне…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks",
+   "ts": 1797033054000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Что поставлено на карту для крупнейших экономик мира на саммите G20",
+   "s": "Президент Трамп готовится приветствовать мировых лидеров на саммите «Большой двадцатки» — встрече, которая проходит в период глубоких разногласий по вопросам торговли, глобальной безопасности и роли Америки в мире. Двухдневный саммит начинается в понедельник на собственном гольф-курорте президента недалеко от…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
    "ts": 1797032750000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Climate change and U.S. aid cuts push Somalia deeper into crisis",
-   "s": "The powerful El Niño in the Pacific is being felt thousands of miles away. In Somalia, communities already struggling to survive years of drought now face the threat of devastating floods. The extremes are compounding a crisis in one of the world's most…",
+   "t": "Изменение климата и сокращение помощи со стороны США усугубляют кризис в Сомали",
+   "s": "Мощное явление Эль-Ниньо в Тихом океане ощущается за тысячи километров. В Сомали сообщества, которые и так изо всех сил пытаются выжить после нескольких лет засухи, теперь сталкиваются с угрозой разрушительных наводнений. Экстремальные явления усугубляют кризис в одном из самых…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/climate-change-and-u-s-aid-cuts-push-somalia-deeper-into-crisis",
    "ts": 1797032433000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Why Zelenskyy says he's 'worried' about France's presidential election",
-   "s": "Whereas President Emmanuel Macron has steadfastly backed Ukraine against the full-scale Russian invasion about to enter a sixth year, leading candidates to replace him are signaling sharp shifts in French policy if they win.",
+   "t": "Брукс и Аткинс-Стор о смене поколений в политике",
+   "s": "Обозреватель New York Times Дэвид Брукс и Кимберли Аткинс Штор из Boston Globe присоединяются к Джеффу Беннетту, чтобы обсудить политические события недели, в том числе заявление лидера демократов в Сенате Чака Шумера о том, что он уйдет в отставку в конце своего срока, смену поколений в…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-atkins-stohr-on-the-generational-shift-in-politics",
+   "ts": 1797032103000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Студент-медик рассказывает о борьбе за выживание во время попытки угона самолета Flydubai",
+   "s": "В сентябре студент-медик Адар Хают и Михаль Адам отправились в поездку, которая должна была стать незабываемой. Но именно на борту рейса Flydubai 1073 их сказочный отпуск начал рушиться. В кабине пилотов один пилот ударил ножом другого, очевидно, пытаясь угнать самолет и…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/medical-student-recounts-fight-for-survival-during-attempted-flydubai-hijacking",
+   "ts": 1797031805000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Натаниэль Филбрик и Джефф Беннетт обсуждают наследие золотой лихорадки в подкасте «Settle In»",
+   "s": "В своей книге «Золотая лихорадка» лауреат Национальной книжной премии Натаниэль Филбрик прослеживает, как открытие золота в Калифорнии изменило страну и подтолкнуло ее к Гражданской войне. Джефф Беннетт поговорил с Филбриком о наследии золотой лихорадки…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/nathaniel-philbrick-and-geoff-bennett-discuss-the-gold-rushs-legacy-on-settle-in",
+   "ts": 1797031505000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему Зеленский говорит, что «обеспокоен» президентскими выборами во Франции",
+   "s": "В то время как президент Эммануэль Макрон неуклонно поддерживает Украину в условиях полномасштабного российского вторжения, которому вот-вот исполнится шесть лет, ведущие кандидаты, которые могут прийти ему на смену, сигнализируют о резких изменениях во французской политике в случае своей победы.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/why-zelenskyy-says-hes-worried-about-frances-presidential-election",
    "ts": 1797031272000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "s": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "t": "В течение девяти дней миллионы американцев не имели доступа к своим пенсионным счетам",
+   "s": "Principal Financial Group не раскрыла подробности сбоя, что вызвало определенную критику.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
    "ts": 1797029894000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Florida's dengue outbreak is waning, but experts worry whether it's become endemic there",
-   "s": "Investigators see worrying signs that it may be transforming from an occasional imported threat to a native virus.",
+   "t": "Вспышка лихорадки денге во Флориде идет на спад, но эксперты опасаются, что заболевание стало эндемическим в этом штате",
+   "s": "Исследователи видят тревожные признаки того, что он может превратиться из эпизодической завозной угрозы в местный вирус.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there",
    "ts": 1797027213000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
-   "s": "The Supreme Court said Friday it will consider how far the Trump administration can go to keep the president's choices for top federal prosecutor jobs in charge without Senate confirmation, a push that's led to showdowns with courts.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
-   "ts": 1797027018000,
-   "ru": false
-  },
-  {
-   "t": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-   "s": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+   "t": "Ничья сборной США привела к решающему матчу со Швецией на чемпионате мира по футболу среди женщин 2027 года",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
    "ts": 1797026731000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-   "s": "Maryland's unemployment insurance portal was taken down in response to the attacks, which are believed to have been assisted by artificial intelligence tools.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
-   "ts": 1797024865000,
-   "ru": false
-  },
-  {
-   "t": "Why Lebanon's government and Hezbollah are in an intensifying power struggle",
-   "s": "The rising pressure to disarm Hezbollah, including pressure the United States is applying on officials in Beirut, comes as Lebanon's economy is in tatters.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/why-lebanons-government-and-hezbollah-are-in-an-intensifying-power-struggle",
-   "ts": 1797024083000,
-   "ru": false
-  },
-  {
-   "t": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
-   "s": "A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a \"targeted attack\" on the Muslim community Friday, police said.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims",
-   "ts": 1797022633000,
-   "ru": false
-  },
-  {
-   "t": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-   "s": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
+   "t": "По словам властей, мечеть в Милуоки стала мишенью для стрельбы, которую устроил 19-летний стрелок.",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
    "ts": 1797022270000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Live Results: Louisiana runoff election for U.S. House seats",
-   "s": "While midterm elections have come and gone across most of the country, Louisiana Republicans hope to flip an additional seat in the U.S. House of Representatives this weekend after they redrew the state's congressional districts to favor their party.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/live-results-louisiana-runoff-election-for-u-s-house-seats",
-   "ts": 1797019926000,
-   "ru": false
-  },
-  {
-   "t": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
-   "s": "Sens. Patty Murray of Washington, Jack Reed of Rhode Island, Jeff Merkley of Oregon and Chris Van Hollen of Maryland sent letters to Cabinet secretaries and the tech giant Friday.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects",
-   "ts": 1797019007000,
-   "ru": false
-  },
-  {
-   "t": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
-   "s": "Artificial intelligence is supercharging cyberattacks to the point that even large, private corporations can struggle to keep their systems secure. State and local governments, meantime, are just as appealing as targets but often struggle with bureaucracy…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security",
-   "ts": 1797016694000,
-   "ru": false
-  },
-  {
-   "t": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
-   "s": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue.",
+   "t": "Спортивная романтика сейчас на пике популярности, и реальные команды пытаются на этом заработать",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
    "ts": 1797015745000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter",
-   "s": "The White House announced a \"committee of inquiry\" in October that would consider whether Lisa Cook should be removed because of allegations of mortgage fraud first raised in August 2025. Cook has denied the allegations. No charges have been filed.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend",
-   "ts": 1797015641000,
-   "ru": false
-  },
-  {
-   "t": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-   "s": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+   "t": "Открытие музея Гуггенхайма в Абу-Даби: в центре внимания — мировое поп-арт-искусство",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
    "ts": 1797013612000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Public Square: How a story about an election became a series about community",
-   "s": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+   "t": "Public Square: как история о выборах стала сериалом о сообществе",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
    "ts": 1797011720000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Indonesia elects new vice president as authorities probe alleged plot",
-   "s": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+   "t": "Индонезия избирает нового вице-президента, пока власти расследуют предполагаемый заговор",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
    "ts": 1796997339000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-   "s": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+   "t": "Айзенкот становится новым премьер-министром Израиля. И почему Дайан Рем хочет умереть с помощью врача",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
    "ts": 1796991270000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Will this law lower your electricity bill?",
-   "s": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+   "t": "Поможет ли этот закон снизить ваши счета за электроэнергию?",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
    "ts": 1796990400000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-   "s": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\"",
+   "t": "Дон Маклин, автор и исполнитель песни «American Pie», скончался в возрасте 81 года",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
    "ts": 1796989180000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   }
  ]
 }
