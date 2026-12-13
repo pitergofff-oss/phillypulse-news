@@ -1,0 +1,102 @@
+{
+ "updated": "2026-12-13T21:27:26.504Z",
+ "weather": [],
+ "septa": [
+  {
+   "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "1",
+   "ru": "В Рождество действует расписание воскресного дня В Рождество все автобусные маршруты работают по расписанию воскресного дня. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-30 09:36 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_14:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "14",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-27 12:30 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_18:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
+   "route": "18",
+   "ru": "Изменение расписания автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов на некоторых автобусных маршрутах с ноября 2026 года по февраль 2027 года будет действовать измененное расписание. В Рождество действует расписание воскресных рейсов В Рождество все автобусы…",
+   "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027. Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus…",
+   "updated": "2023-06-01 08:11 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_19:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "19",
+   "ru": "В Рождество действует расписание воскресного дня В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 09:18 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_19:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "19",
+   "ru": "В Рождество действует расписание воскресного дня В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 09:18 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_19:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "19",
+   "ru": "В Рождество действует расписание воскресного дня В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 09:18 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_19:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "19",
+   "ru": "В Рождество действует расписание воскресного дня В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 09:18 am",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_20:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "20",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, на которых не предусмотрено движение по воскресным расписаниям, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-28 01:18 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_24:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "24",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 07:34 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_24:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "24",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 07:34 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_26:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
+   "route": "26",
+   "ru": "Изменение расписания движения автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов на некоторых автобусных маршрутах с ноября 2026 года по февраль 2027 года будет действовать измененное расписание. В Рождество действует расписание воскресных рейсов В Рождество все автобусы…",
+   "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027. Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus…",
+   "updated": "2023-05-28 09:08 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_28:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "28",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-12 09:00 am",
+   "link": "https://www.septa.org/service-alerts/"
+  }
+ ]
+}
