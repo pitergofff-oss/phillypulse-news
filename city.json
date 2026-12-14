@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T21:27:26.504Z",
- "weather": [],
+ "updated": "2026-12-14T13:59:10.358Z",
+ "weather": [
+  {
+   "key": "nws:urn:oid:2.49.0.1.840.0.10c0becf5087b82faeb3521839cc27589de67072.003.1",
+   "event": "Wind Advisory",
+   "title": "Сильный ветер",
+   "ru": "Предупреждение о сильном ветре выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 14 декабря в 01:44 EST и действует до 14 декабря 22:00 EST",
+   "en": "Wind Advisory issued December 14 at 1:44AM EST until December 14 at 10:00PM EST by NWS Mount Holly NJ",
+   "severity": "Moderate",
+   "starts": "2026-12-14T17:00:00-05:00",
+   "ends": "2026-12-14T22:00:00-05:00",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
+  }
+ ],
  "septa": [
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
