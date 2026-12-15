@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-14T13:59:10.358Z",
- "weather": [
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.10c0becf5087b82faeb3521839cc27589de67072.003.1",
-   "event": "Wind Advisory",
-   "title": "Сильный ветер",
-   "ru": "Предупреждение о сильном ветре выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 14 декабря в 01:44 EST и действует до 14 декабря 22:00 EST",
-   "en": "Wind Advisory issued December 14 at 1:44AM EST until December 14 at 10:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
-   "starts": "2026-12-14T17:00:00-05:00",
-   "ends": "2026-12-14T22:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  }
- ],
+ "updated": "2026-12-15T12:01:19.810Z",
+ "weather": [],
  "septa": [
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
@@ -103,11 +91,11 @@
    "link": "https://www.septa.org/service-alerts/"
   },
   {
-   "key": "septa:bus_route_28:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
-   "route": "28",
-   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
-   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
-   "updated": "2023-05-12 09:00 am",
+   "key": "septa:bus_route_26:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
+   "route": "26",
+   "ru": "Изменение расписания движения автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов на некоторых автобусных маршрутах с ноября 2026 года по февраль 2027 года будет действовать измененное расписание. В Рождество действует расписание воскресных рейсов В Рождество все автобусы…",
+   "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027. Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus…",
+   "updated": "2023-05-28 09:08 pm",
    "link": "https://www.septa.org/service-alerts/"
   }
  ]
