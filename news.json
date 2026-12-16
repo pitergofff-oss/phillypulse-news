@@ -1,154 +1,204 @@
 {
- "updated": "2026-12-15T11:59:41.895Z",
+ "updated": "2026-12-16T02:22:12.921Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Подробности лихорадочных поисков в Делавэре пропавшей техасской девочки-подростка и мужчины, который якобы сводничал, получая за нее 5000 долларов в день",
-   "s": "Полиция сообщает, что в ходе поисков 15-летней девочки использовались системы отслеживания данных с мобильных телефонов, устройства считывания номерных знаков и была направлена повестка в отель, сотрудники которого отказывались сотрудничать.",
+   "t": "Отчет о травмах игроков «Иглз» и «Сихокс» на 15-й неделе с анализом",
+   "s": "«Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах, опубликованный во вторник, перед матчем с «Сиэтл Сихокс», который состоится вечером в субботу. Это меньше, чем 26 игроков на прошлой неделе, хотя они внесли Джаликса Ханта и Джонатана Гринарда в список травмированных…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-11-22T180558Z_1183857558_MT1USATODAY30424571_RTRMADP_3_NFL-PITTSBUR_mUdBbX6.JPG",
+   "ts": 1797384654000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Мэр Паркер раскрывает подробности о новой арене для команд «Сиксерс» и «Флайерс» в ежегодном обращении «О положении дел в городе»",
+   "s": "",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/mayor-parker-state-of-the-city-sixers-flyers-arena/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/04/philadelphia-cherelle-parker-city-hall-el-031226-14.jpeg",
+   "ts": 1797376416000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Губернатор Шапиро включает Пенсильванию в федеральную программу налоговых льгот за выбор школы, против которой выступают другие демократы",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/pennsylvania-school-choice-shapiro-fstc-trump-tax-credit/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526_Shapiro_Education.JPG",
+   "ts": 1797374901000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Защитники «Иглз» Джаликс Хант и Джонатан Гринард выбыли до конца сезона",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-edge-defenders-jalyx-hunt-and-jonathan-greenard-are-done-season/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T220834Z_1808313008_MT1USATODAY30547074_RTRMADP_3_NFL-PHILADELPH.JPG",
+   "ts": 1797374161000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Согласно отчету, за последние 10 лет число учащихся в государственных школах Филадельфии сократилось на 14 %.",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/enrollment-philly-public-schools-declined-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/SDP_enrollment_.jpg",
+   "ts": 1797371982000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Раскройте тайну убийства, участвуя в квесте в Филадельфийском художественном музее",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-museum-of-art-murder-mystery-scavenger-hunt/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/15895311099_fe2f210ac9_k.jpg",
+   "ts": 1797370425000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Магазины Old Navy и Gap в Филадельфии закроются в начале 2027 года",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/gap-close-old-navy-stores-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Old_Navy_CC.jpeg",
+   "ts": 1797370270000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "По словам мэра Паркер, город «близок» к заключению соглашения о строительстве новой арены для команд «Сиксерс» и «Флайерз»",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-76ers-flyers-arena-philly-mayor-parker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526New_Sixers_Flyers_Arena.jpg",
+   "ts": 1797368912000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "В ответ на закон штата Делавэр о доступном жилье город Льюис вводит мораторий на заявки на строительство крупных жилых комплексов",
+   "s": "",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/lewes-moratorium-large-housing-development-applications/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/lewes-city-hall-file-sg-scaled.jpg",
+   "ts": 1797367926000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Снуки проведет встречу в своем бутике в Нью-Джерси",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/snooki-meet-and-greet-snooki-shop-madison-nj-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/snooki1.originalshopping.png",
+   "ts": 1797364381000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Исследование показало, что некоторые пациентки с метастатическим раком молочной железы могут прекратить длительный прием лекарственных препаратов",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/metastatic-breast-cancer-treatment-her2-drugs-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526BreastCancerResearch.jpg",
+   "ts": 1797363011000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Штат Нью-Джерси подает в суд на администрацию Трампа за отмену проекта ветроэнергетики в прибрежной зоне и перенаправление средств на ископаемые виды топлива",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/nj-offshore-wind-project-canceled-lawsuit-trump/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526_wind_power_lawsuit.JPG",
+   "ts": 1797362099000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Посмотрите победителей конкурса праздничного оформления домов в Оушен-Сити в 2026 году",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/ocean-city-nj-christmas-lights-holiday-house-contest-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/oc_christmas.png",
+   "ts": 1797359823000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Мост в округе Бакс над Пенсильванским Платная дорога будет закрыта на год",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/bucks-county-bridge-closure-pa-turnpike-buck-road-detour/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526_Roads_Bucks_Closed.jpg",
+   "ts": 1797356334000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Как судебные иски и бюрократическая волокита сдерживали рост американской экономики",
+   "s": "",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/how-lawsuits-and-regulatory-red-tape-stunted-american-growth/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/MixCollage-15-Dec-2026-01-43-PM-5916.jpg",
+   "ts": 1797354010000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Вышел Гид Мишлен 2026. Вот как выступила Филадельфия",
+   "s": "",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/15/philadelphia-michelin-guide-2026-results/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/11/DSC08156-ed-scaled.jpg?fit=1024%2C584&ssl=1",
+   "ts": 1797352323000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Неожиданная удача для Филадельфии от Национального комитета Демократической партии; «Иглз» поддерживают Сирианни; задержка с результатами школьных тестов продолжается | Утренний обзор",
+   "s": "",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/15/dnc-windfall-philly-eagles-support-sirianni-school-test-score-delay-pennsylvania-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-9.12.27-PM.png?fit=762%2C1024&ssl=1",
+   "ts": 1797337800000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Как полиция Делавэра спасла пропавшего подростка из Техаса и задержала подозреваемого в торговле людьми в целях сексуальной эксплуатации",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/missing-texas-teen-delaware-search/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/sonata-es-suites-delaware.jpg",
    "ts": 1797332449000,
    "ru": true,
-   "sumDone": true
+   "sumDone": false
   },
   {
    "t": "Из-за отсутствия результатов тестов некоторые восьмиклассники Филадельфии не уверены в своих перспективах поступления в старшую школу",
-   "s": "До подачи заявлений в средние школы, отбор в которые осуществляется на основе критериев, остались считанные дни, и, похоже, для тех, у кого нет результатов PSSA за 2026 год или ранее, плана нет.",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/missing-test-scores-high-school-applications-philadelphia/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/08/AFHEATPHOTO.jpg",
    "ts": 1797330633000,
    "ru": true,
-   "sumDone": true
+   "sumDone": false
   },
   {
-   "t": "«Смелые, преобразующие»: член Палаты представителей США от штата Делавэр Сара Макбрайд излагает приоритеты предстоящего Конгресса, контролируемого демократами",
-   "s": "Республиканцы Палаты представителей запретили конгрессвумен пользоваться женскими туалетами. Теперь она занимает одну из высших руководящих должностей в следующем составе Конгресса.",
+   "t": "«Смелые, преобразующие»: член Палаты представителей США от штата Делавэр Сара Макбрайд излагает приоритеты для предстоящего Конгресса, контролируемого демократами",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/sarah-mcbride-delaware-congress-representative/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/04/sarah-mcbride-2024-11-21-ap.jpg",
    "ts": 1797328833000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рожаете в Филадельфии? Согласно исследованию, если вы чернокожая, вероятность того, что вас проверят на употребление наркотиков, выше.",
-   "s": "Трехлетнее исследование, проведенное врачами и юристами из Пенсильванского университета, показало, что в больницах Филадельфии во время родов у чернокожих пациенток чаще, чем у белых, брали анализы на наркотики. Кроме того, семьи вряд ли могли рассчитывать на получение медицинской помощи…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/drug-testing-black-mothers-births-philly-hospitals/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121426_Drug_Testing_Racial_Disparities_Philly_Hospitals_Mothers.jpg",
-   "ts": 1797328800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Поскольку трансферный рынок НБА неофициально открыт, «Сиксерс» могут рассматривать этих игроков как подходящих для себя.",
-   "s": "15 декабря — это неофициальное начало сезона обменов в НБА каждый год. Два игрока, которые только что получили право на обмен, выглядят потенциально подходящими для «Сиксерс».",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-rules-december-15-jaxson-hayes-moussa-cisse-roster-depth-chart/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2024-11-27T201039Z_1313444584_MT1USATODAY24863193_RTRMADP_3_NBA-LOS-ANGELE.JPG",
-   "ts": 1797328800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Теперь каждый игрок «Сиксерс» сезона 2026–2027 гг. может быть обменян.",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-rules-december-15-ariel-hukporti-anfernee-simons-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-6025.jpg",
-   "ts": 1797310860000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Матвей Мичков: «Флайерз» сыграли жестко против «Флориды» и одержали победу",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/flyers-panthers-matvei-michkov-brad-marchand-fued-trevor-zegras-goal-highlights-nhl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T003443Z_285922536_MT1USATODAY30590952_RTRMADP_3_NHL-FLORIDA-PAN.JPG",
-   "ts": 1797307849000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Ни один новый ресторан Филадельфии не получил звезду Мишлен, но три заведения сохранили свой статус с прошлого года.",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-restaurants-michelin-guide-ceremony-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/FriSatSun.png",
-   "ts": 1797304131000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "«Сиксерс» демонстрируют позорную игру в защите и проигрывают четвертый матч подряд",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-vs-magic-76ers-news-analysis-nick-nurse-lebron-james-tyrese-maxey-joel-embiid-nba-rumors-scores/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T004126Z_1169963260_MT1USATODAY30591222_RTRMADP_3_NBA-PHILADELPH.JPG",
-   "ts": 1797301610000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Проект расширения волнолома в Кейп-Мей стоимостью 24,6 млн долларов США начнется этой зимой и продлится 18 месяцев",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/construction-cape-may-seawall-expansion-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Cape_May_Seawall_concept.png",
-   "ts": 1797293768000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Сообщение: Главный врач «Иглз» Арш Дханота уходит из команды",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/arsh-dhanota-personal-leave-eagles-report-jalen-hurts-blood-clot-investigation-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T210853Z_1420417299_MT1USATODAY30545343_RTRMADP_3_NFL-PHILADELPH.JPG",
-   "ts": 1797292340000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "В Филадельфии установят исторические памятные знаки в честь Джо Фрейзера и повара-раба Геркулеса Поузи, служившего у Джорджа Вашингтона",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-historical-markers-hercules-posey-joe-frazier/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121426_hercules_posey_historical_marker.jpg",
-   "ts": 1797286976000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Мост Бена Франклина получил международную награду за модернизированное освещение",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/ben-franklin-bridge-wins-international-award-upgraded-lighting/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121426_Ben_Franklin_Bridge.jpg",
-   "ts": 1797286798000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Бренд одежды Free People планирует перенести свой магазин Rittenhouse на один квартал вверх по Уолнат-стрит",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/free-people-rittenhouse-store-walnut-street/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/URBN__TC.jpg",
-   "ts": 1797283720000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Этой зимой в океанариуме Adventure Aquarium можно будет переночевать",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/adventure-aquarium-sleepover-camden-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Adventure_Aquarium_Etd63zt.jpg",
-   "ts": 1797283055000,
    "ru": true,
    "sumDone": false
   },
@@ -163,7 +213,7 @@
    "sumDone": false
   },
   {
-   "t": "Bridging Blocks | Искусственный интеллект: благо или крах общества?",
+   "t": "Bridging Blocks | Искусственный интеллект: благо для общества или его гибель?",
    "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/calendar/bridging-blocks-artificial-intelligence-a-benefit-for-or-the-downfall-of-society-4/",
@@ -173,57 +223,7 @@
    "sumDone": false
   },
   {
-   "t": "Bridging Blocks | Действительно ли свобода слова свободна?",
-   "s": "",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/bridging-blocks-is-free-speech-truly-free/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/03/247x164_BBThumbnail.jpg",
-   "ts": 1797281268000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Bridging Blocks | Можно ли достойно встретить старость в округе Честер?",
-   "s": "",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/bridging-blocks-can-one-age-gracefully-in-chester-county/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/03/247x164_BBThumbnail.jpg",
-   "ts": 1797281149000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Федеральные чиновники посетили открытие завода по производству электроники в округе Бакс, воспользовавшись опасениями по поводу технологий, произведенных в Китае",
-   "s": "",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/bucks-county-electronics-factory-opening-federal-officials-visit/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/telit-cinterion-file.jpg",
-   "ts": 1797281046000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Мосты взаимопонимания | Вера в разделенном мире: как мы ценим различия друг друга?",
-   "s": "",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/bridging-blocks-faith-in-a-divided-world-how-do-we-value-each-others-differences/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/03/247x164_BBThumbnail.jpg",
-   "ts": 1797280952000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Перемычки | Центры обработки данных: какова цена прогресса?",
-   "s": "",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/bridging-blocks-data-centers-what-is-the-price-of-progress/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/03/247x164_BBThumbnail.jpg",
-   "ts": 1797280838000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Philadelphia: The Jawn Game уже сегодня в магазинах — и это может быть тот самый праздничный подарок, который вы искали",
+   "t": "Philadelphia: The Jawn Game уже сегодня в магазинах — и это может быть тот самый подарок к праздникам, который вы искали",
    "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/14/philadelphia-the-jawn-game-review-interview/",
@@ -233,7 +233,7 @@
    "sumDone": false
   },
   {
-   "t": "Сирианни говорит, что «Иглз» «переживают бурю». Будет ли он всё еще с ними, когда они выйдут из нее?",
+   "t": "Сирианни говорит, что «Иглз» «переживают бурю». Будет ли он по-прежнему с ними, когда они выйдут из нее?",
    "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/14/eagles-colts-shutout-loss-losing-season-nick-sirianni-future-roseman-mailata/",
@@ -243,7 +243,7 @@
    "sumDone": false
   },
   {
-   "t": "FestiBus для всех нас: конкурс праздничных автобусов SEPTA, вдохновленный классическими фильмами и не только",
+   "t": "FestiBus для всех нас: конкурс праздничных автобусов SEPTA вдохновлен классическими фильмами и не только",
    "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/14/septa-festibus-2026-holiday-buses-love-park/",
@@ -281,247 +281,227 @@
    "ts": 1797112251000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Когда здание становится слишком высоким? Жители Филадельфии обсуждают проект многоквартирного дома.",
-   "s": "💌 Любите Филадельфию? Мы тоже. Давайте дружить. Подпишитесь на рассылку Billy Penn уже сегодня. В четверг в церкви Тринити Мемориал на Фитлер-сквер были расставлены деревянные стулья […] Публикация «Какая высота — слишком большая? Жители Филадельфии обсуждают проект строительства жилого дома…",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/11/fitler-square-2400-walnut-apartment-tower-opposition/",
-   "ts": 1797028243000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8703-scaled.jpg?fit=1024%2C683&ssl=1"
-  },
-  {
-   "t": "Kalshi предлагает рынки прогнозов компаниям Филадельфии на фоне локаута в MLB",
-   "s": "💌 Любите Филадельфию? Мы тоже. Давайте дружить. Подпишитесь на рассылку Billy Penn уже сегодня. Поскольку сезон Главной лиги бейсбола 2027 года находится под вопросом, рынок прогнозов […] Публикация «Kalshi предлагает рынки прогнозов компаниям Филадельфии на фоне локаута в Главной лиге бейсбола…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/11/kalshi-philadelphia-businesses-mlb-lockout/",
-   "ts": 1797015250000,
-   "ru": true,
-   "sumDone": true,
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2023/06/citizensbankpark-phillies-skyline-scaled.jpg?fit=1024%2C802&ssl=1"
   }
  ],
  "us": [
   {
-   "t": "Что делает предпринимателя успешным? Ранний опыт работы может иметь большее значение, чем стартовый капитал",
-   "s": "Масштабное исследование, в котором приняли участие почти 10 миллионов американских основателей компаний, показало, что опыт на ранних этапах карьеры может иметь большее значение, чем финансирование, когда речь идет о том, кто создаст успешный бизнес.",
+   "t": "Верховный суд отклонил ходатайство подростка из Вашингтона о запрете участия трансгендерных спортсменов в школьных спортивных соревнованиях",
+   "s": "На протяжении почти 20 лет законодательство штата Вашингтон позволяло трансгендерным спортсменам участвовать в спортивных соревнованиях в государственных школах в соответствии с их гендерной идентичностью.",
    "src": "NPR",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6251x4168+0+0/resize/6251x4168!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fad%2F93b6ff644feb8f8710300c8697fd%2Fgettyimages-1312281262.jpg",
-   "ts": 1797334200000,
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6b%2Fa0%2F3343770c48138d851c965adcce0c%2Fgettyimages-2299615542.jpg",
+   "ts": 1797386620000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Партнер Nvidia компания Super Micro активизирует лоббирование на фоне расследования контрабанды чипов",
-   "s": "Пока Вашингтон в этом году пристально следил за потоком передовых чипов для ИИ от Nvidia, производитель серверов Super Micro значительно активизировал свою лоббистскую деятельность в Вашингтоне, наняв ведущие фирмы для оказания влияния на экспортный контроль.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg",
-   "ts": 1797333060000,
+   "t": "СМОТРИТЕ: Рубио говорит, что его беседа с министром иностранных дел России Лавровым была «в основном непринужденной и светской»",
+   "s": "Госсекретарь Марко Рубио заявил во вторник, что его беседа с министром иностранных дел России Сергеем Лавровым за ужином на саммите «Большой двадцатки» была «в основном непринужденной и светской», после того как в официальных российских аккаунтах в социальных сетях саркастически предположили, что это было свидетельством попыток…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T205913Z_638057023_RC2W7PAHHIIG_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+   "ts": 1797383318000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Путин в видеообращении к участникам саммита G20 заявил, что Россия открыта к миру с Украиной",
-   "s": "Редкое видеообращение Путина на саммите «Группы двадцати» и протест европейских лидеров подчеркнули игнорирование российским лидером международного давления с целью прекращения боевых действий в Украине.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
-   "ts": 1797329780000,
+   "t": "Верховный суд не будет вмешиваться в судебный процесс по поводу правил для трансгендерных спортсменов в штате Вашингтон",
+   "s": "Судьи отклонили экстренную апелляцию борца из средней школы, оспаривавшего правила, позволяющие трансгендерным спортсменам выступать в женских командах, несмотря на несогласие судей Сэмюэля Алито и Кларенса Томаса.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/newswrap-1024x683.jpg",
+   "ts": 1797382737000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Как предприятиям штата Индиана удалось убедить республиканцев и демократов заняться вопросом цен на больничные услуги",
-   "s": "Под давлением руководителей компаний, испытывающих трудности с расходами на здравоохранение, в Индиане был принят закон, который ставит под угрозу статус освобождения от налогов крупных больничных систем, не соблюдающих установленные штатом ценовые ограничения.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F09%2F6895c2014639a8cd639fa30cc828%2Fiu.jpg",
-   "ts": 1797328800000,
+   "t": "По словам прокурора, большое жюри отказалось предъявить Коми обвинение по делу об утечке секретной информации",
+   "s": "На прошлой неделе федеральное большое жюри отказалось предъявить обвинительное заключение бывшему директору ФБР Джеймсу Коми, сообщил судье во вторник прокурор. Это стало еще одной неудачей в неустанной борьбе президента Дональда Трампа с его давним противником.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/11/QuestionsofJustice-2-1024x673.jpg",
+   "ts": 1797381510000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "«Очень неожиданно»: компания Трампа Truth Social объединяется с компанией, занимающейся ядерным синтезом",
-   "s": "Компания Trump Media, управляющая платформой Truth Social, объединяется с компанией по ядерному синтезу под названием TAE Technologies. Это сделка, которую, похоже, мало кто понимает — ни на Уолл-стрит, ни в сфере ядерного синтеза.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1764+0+0/resize/3000x1764!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F25%2F8cbf2b7b4490a320527281cc6846%2Fgettyimages-2252063606.jpg",
-   "ts": 1797328800000,
+   "t": "ВИДЕО: «Я не коррумпированный человек», — говорит Трамп после того, как не дал журналистке закончить вопрос",
+   "s": "Во вторник на своей заключительной пресс-конференции на саммите G20 президент Дональд Трамп заявил, что он «не коррумпированный человек».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T230434Z_30757982_RC2G8PASETY2_RTRMADP_3_G20-SUMMIT-1024x684.jpg",
+   "ts": 1797379675000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Кибератака привела к опустению полок и приостановке онлайн-покупок в австралийских продуктовых магазинах Woolworths",
-   "s": "Покупатели в Австралии сталкиваются с пустыми полками в некоторых магазинах Woolworths после того, как кибератаки привели к утечке данных клиентов и нарушили логистику. Чтобы сдержать утечку данных, компании пришлось приостановить онлайн-покупки и нарушить процесс распределения…",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x5105+0+0/resize/7657x5105!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg",
-   "ts": 1797327015000,
+   "t": "Саммит «Группы двадцати» завершился на фоне явных разногласий по поводу войны между Россией и Украиной",
+   "s": "Мировые лидеры «Группы двадцати» завершили свой последний день во Флориде, опубликовав совместную декларацию по вопросам, в которых они пришли к согласию, но не упомянув серьезные проблемы, такие как регулирование ИИ или война России в Украине, которая вновь оказалась в центре внимания. Хотя саммит завершился, ужин…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapeg20summit-1024x713.jpg",
+   "ts": 1797378924000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Утренний обзор новостей",
+   "t": "Что отношение Трампа к России на саммите G20 говорит миру",
+   "s": "По настоянию президента Трампа России была отведена видная роль на саммите G20, в то время как президент Украины Зеленский не был приглашен и вновь подвергся критике со стороны Трампа. Что это говорит о позиции США в отношении войны России в Украине…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/what-trumps-treatment-of-russia-at-g20-signals-to-the-world",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20russia-1024x683.jpg",
+   "ts": 1797378645000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: сотруднику иммиграционной службы предъявлено обвинение в связи со смертью Алекса Претти",
+   "s": "В нашем новостном обзоре за вторник: федеральному офицеру предъявлены обвинения по двум пунктам в убийстве второй степени в связи со смертью Алекса Претти; Федеральное авиационное управление США расследует столкновение в международном аэропорту имени Джона Кеннеди в Нью-Йорке; Управление по санитарному надзору за качеством пищевых продуктов и медикаментов США одобрило анализ крови, предназначенный для выявления…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti-1024x652.jpg",
+   "ts": 1797378302000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джина Раймондо заявляет, что Лютник «отменил» меры предосторожности в отношении экспорта чипов для ИИ в Китай",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-06-04T110106Z_612536557_MT1SIPA000ZB7HNW_RTRMADP_3_SIPA-USA-1024x683.jpg",
+   "ts": 1797378049000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Молодежь Афганистана несет на себе физические и эмоциональные шрамы десятилетий войны",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/afghanistans-youth-bear-physical-and-emotional-scars-from-decades-of-war",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/FS-afghanistan-wounds-of-war-child-amputee-prosthetic-1024x576.jpg",
+   "ts": 1797377707000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "ВИДЕО: Трамп говорит, что обсудит «защитные меры» в области ИИ с Си Цзиньпином после саммита G20",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223835Z_72420845_RC2L8PAP0295_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+   "ts": 1797377589000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "В подкасте «Settle In» Эшли Паркер и Амна Наваз обсуждают, почему каждому «нужна жена»",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/on-settle-in-ashley-parker-and-amna-nawaz-discuss-why-everyone-needs-a-wife",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_39_24-pm-2026-12-15-1-1024x576.jpg",
+   "ts": 1797377455000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Дайан Рем о том, как и когда выбирать смерть: «Умирание — это часть жизни»",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/diane-rehm-on-choosing-how-and-when-to-die-dying-is-part-of-living",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_42_43-pm-2026-12-15-1024x576.jpg",
+   "ts": 1797377103000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Юристы BBC допросят Трампа под присягой в следующем месяце по делу о клевете",
    "s": "",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4867x3000+0+0/resize/4867x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2F4f%2F3709d86a4ee095d7a8eea1338a90%2Fgettyimages-1230452000.jpg",
+   "ts": 1797374237000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Уставшие от мер по спасению и тарифных потерь фермеры хотят принять закон о фермерских хозяйствах, который обеспечит долгосрочную стабильность.",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg",
+   "ts": 1797372416000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Следователь, допрашивавший Саддама Хусейна, раскрывает интимные подробности о свергнутом диктаторе",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+130/resize/2500x1406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F6c%2F870ef171411b812ffe4f34b0661b%2Fgettyimages-1801849818.jpg",
+   "ts": 1797361820000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Итоги саммита «Большой двадцатки», организованного Трампом",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+   "ts": 1797354060000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Политик заявил, что семью Иисуса арестует Иммиграционная и таможенная полиция США. Разразилась ожесточенная дискуссия",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2F70%2F86d514224276b82e5184113790a2%2Fap25350008513729.jpg",
+   "ts": 1797353604000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Спасатели в Индии спешат добраться до десятков людей, оказавшихся под землей после взрыва в шахте",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg",
+   "ts": 1797343096000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Саммит G20 начинается с заметных отсутствий. И еще: подростку будет предъявлено обвинение как взрослому в убийстве Ляна",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
    "img": "",
-   "ts": 1797325715000,
+   "ts": 1797337861000,
    "ru": true,
    "sumDone": false,
    "imgTried": true
   },
   {
-   "t": "Судья прекратил дело о разглашении секретной информации против бывшего директора ФБР Джеймса Коми",
+   "t": "Партнер Nvidia компания Super Micro активизирует лоббирование на фоне расследования контрабанды чипов",
    "s": "",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4448x2965+0+0/resize/4448x2965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2F69%2F562211c246dcb963058627af3b99%2Fap26348751683450.jpg",
-   "ts": 1797323881000,
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg",
+   "ts": 1797333060000,
    "ru": true,
    "sumDone": false
   },
   {
-   "t": "Поддельное предложение о работе привело пару в мир мошеннических центров Юго-Восточной Азии",
+   "t": "Путин в видеообращении к участникам саммита G20 заявил, что Россия открыта к миру с Украиной",
    "s": "",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F89%2F6d%2F8cf04df44e49aba008e7727677e2%2Fimg-0494-1.JPG",
-   "ts": 1797322889000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "На гольф-курорте Трампа открылся саммит G20, в повестке дня которого — ИИ, энергетика и торговля",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20pic2-1024x683.jpg",
-   "ts": 1797292516000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Обзор новостей: Верховный суд разрешил штатам требовать размещения Десяти заповедей в классах",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2U74i6y-asset-mezzanine-16x9-2nWKOvU-1024x683.jpeg",
-   "ts": 1797292257000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Израиль начинает расследование событий 7 октября после многолетнего сопротивления Нетаньяху",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg",
-   "ts": 1797291928000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Нападение в Милуоки подчеркивает опасность антимусульманской риторики и экстремизма",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/usashootingmilwakee-1024x683.jpg",
-   "ts": 1797291630000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Столетняя борьба Намибии за справедливость после геноцида, совершенного Германией",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/namibias-long-fight-for-justice-over-germanys-genocide",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/namibia-swakopmund-genocide-unmarked-graves-1024x576.jpg",
-   "ts": 1797291345000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Как устаревшие карты затопления FEMA подвергают домовладельцев скрытым рискам",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/how-femas-outdated-flood-maps-leave-homeowners-exposed-to-hidden-risks",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/FS-flooded-neighborhood-fema-1024x576.jpg",
-   "ts": 1797291022000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Тамара Кит и Эми Уолтер о том, чего добился Конгресс под руководством республиканцев",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_51_02-pm-2026-12-14-1024x576.jpg",
-   "ts": 1797290736000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Что нужно знать о недавно созданной в Израиле комиссии по расследованию нападения 7 октября",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348516675400-1024x683.jpg",
-   "ts": 1797290643000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "ВИДЕО: США и Индия подписали торговое соглашение на саммите G20, но подробностей мало",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T212512Z_1935285915_RC2X7PAY61WV_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-   "ts": 1797289421000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Число случаев заболевания корью в Косово достигло рекордного уровня, и официальные лица обвиняют дезинформацию в отказе от вакцинации",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/measles-cases-in-kosovo-hit-record-high-as-officials-blame-misinformation-for-vaccine-hesitancy",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348454088934-1024x683.jpg",
-   "ts": 1797288869000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Сахарные трости и эгг-ног получают кошерную сертификацию, поскольку потребители доверяют еврейским диетическим правилам",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/candy-canes-and-eggnog-get-kosher-certified-as-consumers-put-faith-in-jewish-dietary-rules",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26342503569964-1024x683.jpg",
-   "ts": 1797287428000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "В округе Уэйн штата Огайо зарегистрирован первый за последние десятилетия смертельный случай от кори",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/ohio-reports-first-measles-death-in-decades-in-wayne-county",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343506269303-1024x683.jpg",
-   "ts": 1797285977000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Верховный суд оставляет в силе законы, требующие размещения Десяти заповедей в государственных школах",
-   "s": "",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg",
-   "ts": 1797285683000,
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+   "ts": 1797329780000,
    "ru": true,
    "sumDone": false
   }
