@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:29:19.032Z",
+ "updated": "2026-12-16T17:41:55.395Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "Трамп находится в разгаре длительного отпуска во Флориде. Белый дом заявляет, что это не отпуск",
+   "s": "Это самый длительный период, который Трамп проведет за пределами Вашингтона за весь срок своего президентства, и у него будет много времени для игры в гольф, как это было в воскресенье.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T020901Z_1424567309_RC218PAZ6J34_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+   "ts": 1797441596000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Макрон упрекнул Трампа за его высказывания об Украине, в то время как Зеленский обратился за помощью в области противоракетной обороны к Парижу",
    "s": "Визит состоялся после того, как президент Украины Владимир Зеленский не был приглашен на саммит «Группы двадцати» в Майами, штат Флорида, организованный Трампом, который сблизился с российским лидером Владимиром Путиным. Трамп заявил, что, по его мнению, Путин, которого он называет «другом», хочет положить конец…",
    "src": "PBS NewsHour",
@@ -516,16 +526,6 @@
    "link": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T230434Z_30757982_RC2G8PASETY2_RTRMADP_3_G20-SUMMIT-1024x684.jpg",
    "ts": 1797379675000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Саммит «Группы двадцати» завершился на фоне явных разногласий по поводу войны между Россией и Украиной",
-   "s": "Мировые лидеры «Группы двадцати» завершили свой последний день во Флориде, опубликовав совместную декларацию по вопросам, в которых они пришли к согласию, но не упомянув серьезные проблемы, такие как регулирование ИИ или война России в Украине, которая вновь оказалась в центре внимания. Хотя саммит завершился, ужин…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapeg20summit-1024x713.jpg",
-   "ts": 1797378924000,
    "ru": true,
    "sumDone": true
   }
