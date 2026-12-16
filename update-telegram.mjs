@@ -72,8 +72,9 @@ for (const d of await list('deals')) {
   });
 }
 for (const u of await list('userPosts')) {
-  for (const pid in u) {
-    const p = u[pid];
+  const P = (u.posts && typeof u.posts === 'object') ? u.posts : u; // posts live in the "posts" map of each user's document
+  for (const pid in P) {
+    const p = P[pid];
     if (!p || typeof p !== 'object' || typeof p.text !== 'string' || !CAT[p.cat] || !p.ts) continue;
     items.push({
       id: 'post:' + u.id + '~' + pid, ts: +p.ts,
