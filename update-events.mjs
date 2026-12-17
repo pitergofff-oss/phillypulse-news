@@ -128,10 +128,15 @@ const EC_LISTS = ['/events/all-categories/philadelphia/all-dates', '/events/conc
 const MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, sept: 9, oct: 10, nov: 11, dec: 12 };
 const pad = n => String(n).padStart(2, '0');
 const unHtml = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+let ecLog = [];
 async function getText(u) {
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (PhillyPulse events robot; https://phillypulse.app)', 'Accept': 'text/html' } }); if (r.status === 429) { await sleep(2000); continue } if (!r.ok) return ''; return await r.text(); }
-    catch { await sleep(800) }
+    try {
+      const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept': 'text/html,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9,ru;q=0.8' } });
+      if (r.status === 429) { await sleep(2000); continue }
+      const t = await r.text(); ecLog.push(r.status + ' ' + t.length + 'b ' + u.replace(EC, ''));
+      return r.ok ? t : '';
+    } catch (e) { ecLog.push('ERR ' + e.message + ' ' + u.replace(EC, '')); await sleep(800) }
   }
   return '';
 }
@@ -181,20 +186,31 @@ export function ecParse(html, path) {
   }
   return e;
 }
+// Philadelphia events listed in the site map (newest event numbers first).
+export function ecFromSitemap(xml) {
+  const out = [];
+  for (const m of String(xml).matchAll(/<loc>\s*https:\/\/eventcartel\.com(\/events\/[a-z-]+\/[^<\s]*?(?:philadelphia|glenside|bensalem|huntingdon-valley|jenkintown|cherry-hill)[^<\s]*?-tickets-(\d+))\s*<\/loc>/gi)) out.push([m[1], +m[2]]);
+  return [...new Map(out).entries()].sort((a, b) => b[1] - a[1]).map(x => x[0]);
+}
 async function eventcartel() {
   const links = new Set();
   for (const l of EC_LISTS) { for (const x of ecLinks(await getText(EC + l))) links.add(x); await sleep(400); }
-  let n = 0, ok = 0;
-  for (const path of [...links].slice(0, 60)) {
-    const html = await getText(EC + path); await sleep(400); n++;
+  const fromList = links.size;
+  for (const x of ecFromSitemap(await getText(EC + '/sitemap.xml')).slice(0, 40)) links.add(x);
+  let n = 0, ok = 0, past = 0;
+  const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+  for (const path of [...links].slice(0, 80)) {
+    const html = await getText(EC + path); await sleep(350); n++;
     if (!html) continue;
     const e = ecParse(html, path);
     if (!e.title || !e.date) { console.log('Event Cartel: could not read', path); continue; }
+    if (e.date < today) { past++; continue; }
     const st = /,\s*NJ\b/.test(e.place) || /^08/.test(e.zip) ? 'NJ' : 'PA';
     add({ title: e.title, date: e.date, time: e.time, place: e.place, link: EC + path, src: 'Event Cartel', hood: hood(/philadelphia/i.test(e.place + path) ? 'philadelphia' : '', e.zip, st), why: 'афиша Event Cartel' });
     ok++;
   }
-  console.log('Event Cartel: links', links.size, '· pages', n, '· read', ok);
+  console.log('Event Cartel: links from list', fromList, '· all links', links.size, '· pages', n, '· upcoming', ok, '· past', past);
+  if (!ok) console.log('Event Cartel answers:\n  ' + ecLog.slice(0, 8).join('\n  '));
 }
 
 if (!TM && !SG) console.log('No TM_API_KEY or SEATGEEK_CLIENT_ID secret yet — keeping the old list.');
