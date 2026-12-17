@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-17T05:45:14.910Z",
+ "updated": "2026-12-17T12:55:42.171Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Основные деловые события года в Филадельфии; эволюция карточной игры Dutch Blitz; новый стандарт в отношении кори в Пенсильвании | Утренний обзор",
+   "s": "#BILLYPENNGRAM ДНЯ Идут ремонтные работы на поле для гольфа Cobbs Creek (фото: @wmdkenner) Бизнес-лидеры Филадельфии делятся своими выводами по итогам 2026 года 2026 год стал знаковым для Филадельфии — от […] Публикация «Выводы бизнес-лидеров Филадельфии по итогам года; голландский…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/17/philadelphia-business-year-end-takeaways-dutch-blitz-card-game-app-measles-pennsylvania-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.31.07-PM.png?fit=994%2C1024&ssl=1",
+   "ts": 1797510600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "После закрытия больницы Crozer в округе Делавэр осталась всего 1 родильная палата. Беременные пациентки ощущают напряжение",
+   "s": "Закрытие Crozer Health привело к кризису в сфере охраны материнского здоровья в Нижнем Делко, где жительницы сталкиваются с задержками при стимуляции родов и вынуждены совершать длительные поездки для получения стандартной медицинской помощи.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-county-hospital-maternity-care-crozer-pregnancy/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-15-2026-K-Paynter-declo-maternal-health-crisis.jpg",
+   "ts": 1797507004000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Новые законы штата вступят в силу в Пенсильвании в 2027 году. Что нужно знать",
+   "s": "От новых ограничений на использование мобильных телефонов в школах до изменений в системе медицинского страхования и законах о защите детей — вот чего могут ожидать жители Пенсильвании в новом году.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/new-pennsylvania-laws-2027/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/06/pennsylvania-capitol.jpg",
+   "ts": 1797505238000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "После нескольких лет закрытия больниц и сокращения услуг банкротство Redeemer Health вызывает новые опасения у пациентов в районе Филадельфии",
+   "s": "Больница Святого Искупителя в городке Абингтон, одна из последних независимых больниц в регионе Филадельфии, стала последней системой здравоохранения, которая не выдержала давления со стороны отрасли.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/redeemer-health-bankruptcy-hospital-abington-twp/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-16-2026-K-Paynter-holy-redeemer-hospital-file-art-5.jpg",
+   "ts": 1797503417000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Северной Филадельфии молодые люди, достигшие возраста выхода из системы патронатного воспитания, находят дом без ограничений по времени проживания",
+   "s": "По оценкам, 20% молодых людей, воспитывающихся в приемных семьях, становятся бездомными, когда им исполняется 18 лет. В резиденции Глории Касарес, организованной в рамках проекта HOME, молодые люди получают поддержку, необходимую для создания стабильной жизни.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/north-philadelphia-foster-care-project-home/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/roshanda-price-markese-williams-2-am-121626.jpg",
+   "ts": 1797501626000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сериал «Позолоченный век» рассказывает о Нью-Йорке 1880-х годов, но в нем постоянно упоминается Филадельфия.",
+   "s": "В сериале «Позолоченный век» часто упоминается Филадельфия, хотя действие происходит в Манхэттене 1880-х годов. Сериал HBO снимался в Академии музыки и включал реальных исторических деятелей города. Финальная серия 4-го сезона выходит в эфир в воскресенье.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/gilded-age-hbo-philadelphia-history/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121626_gilded_age_philly_connections.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Выбор шеф-повара: Мелисса МакГрат из ресторана Field Day говорит, что ее вдохновляют «люди, выращивающие нашу еду»",
+   "s": "В интервью для серии PhillyVoice «Выбор шеф-повара» Мелисса МакГрат, шеф-повар ресторанов Field Day и Sweet Amalia, рассказала, что ее вдохновляют местные продукты, мясо и морепродукты.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/chefs-pick-melissa-mcgrath-field-day/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Melissa_McGrath_chefs_Pick.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Кафе с хот-догами в ИКЕА закрылось. Комедиантка Бетси Кенни организует его похороны",
+   "s": "В прошлом месяце Филадельфия лишилась настоящего кулинарного символа — шведского бистро в […] Публикация «Кафе с хот-догами IKEA закрылось. Комедиантка Бетси Кенни проводит его похороны» впервые появилась на сайте Billy Penn на WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/17/ikea-hot-dog-cafe-philadelphia-funeral-comedian-betsy-kenney/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Hot-Dog-e1797456612147.jpg?fit=1024%2C832&ssl=1",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Чем заняться в Филадельфии: праздничные концерты, комик Тиг Нотаро, «Операция «Мясной фарш» в театре Форрест и многое другое",
+   "s": "17–20 декабря: два больших вечера стендапа в театре The Playhouse в Уилмингтоне, а также концерт Филадельфийского оркестра «Великолепные звуки Рождества».",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/things-to-do-december-2026-weekend-3/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/tig-notaro-2026-02-15-ap-scaled.jpg",
+   "ts": 1797499800000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Руководители компаний из Филадельфии делятся выводами, которые они сделали в 2026 году",
    "s": "2026 год стал знаковым для Филадельфии: от чемпионата мира по футболу и […] Публикация «Руководители предприятий Филадельфии делятся своими выводами по итогам 2026 года» впервые появилась на сайте Billy Penn at WHYY.",
@@ -203,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "В новой демо-коллекции Фиби Бриджерс представлен дуэт «Lost Boys» с Алексом Джи",
-   "s": "Фиби Бриджерс выпустила сборник из 47 демозаписей со своего знаменитого альбома «Lost Weekend», включая версию главного сингла «Lost Boys» в дуэте с коллегой по туру Алексом Г. Уроженец Хавертауна указан в качестве соавтора песни.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/phoebe-bridgers-lost-demos-alex-g-lost-weekend/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121626_Phoebe_Bridgers.JPG",
-   "ts": 1797441571000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Большое исправление: рецепт хорошей жизни",
    "s": "Что нужно, чтобы жить наилучшей жизнью? Что нужно для самореализации и счастья?",
    "src": "WHYY",
@@ -221,89 +301,101 @@
    "ts": 1797440401000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Обзор матча «Иглз» — «Сихокс»: 5 вещей, на которые стоит обратить внимание",
-   "s": "«Филадельфия Иглз» (4–9) и «Сиэтл Сихокс» (8–5) сыграют в воскресенье в футбольный матч, который очень важен для «Сихокс» и почти ничего не значит для «Иглз», которые в случае поражения математически потеряют шансы на выход в плей-офф. «Сихокс» — это…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-seahawks-preview-5-things-watch-jaxon-smith-njigba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T201207Z_1249539740_MT1USATODAY30584749_RTRMADP_3_NFL-NEW-YORK-G.JPG",
-   "ts": 1797439727000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Речь Паркер о положении дел в городе; Филадельфия получила звезды Мишлен; Еженедельный обзор вооруженного насилия | Утренний дайджест",
-   "s": "#ФОТОГРАФИЯ_ДНЯ_ОТ_BILLY_PENN Вдоль трассы SRT по новому разводному мосту в сад Бартрама.(Фото: @paulkleimanphoto) Мэр Паркер рассказала о деталях новой арены для команд «Сиксерс» и «Флайерз» в ежегодном докладе о положении дел в […] Публикация «Речь Паркера о положении дел в городе; мишленовский […] в Филадельфии…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/16/mayor-cherelle-parker-state-of-the-city-speech-2026-philly-michelin-restaurants-weekly-gun-violence-brief-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-9.28.49-PM.png?fit=700%2C1024&ssl=1",
-   "ts": 1797424200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Впервые за полвека театр Седжвика в Маунт- Эйри озаряет ночь",
-   "s": "Театральная компания Quintessence установила шатер на 98-летнем здании театра в рамках реставрации исторического сооружения.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/sedgwick-theater-mt-airy-new-marquee/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-14-e-lee-philadelphia-mount-airy-sedgwick-theater-unveiling-marquee.jpeg",
-   "ts": 1797418835000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Магазины в районах Филадельфии рассчитывают на рождественский ажиотаж после сезона покупок с переменным успехом",
-   "s": "Несмотря на увеличение числа транзакций, объем продаж у мелких розничных продавцов в ноябре снизился по сравнению с прошлым годом.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-holiday-shopping-christmas-rush-small-business/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/nice-things-handmade-mr-121526-01.jpg",
-   "ts": 1797417912000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "История семейной любви: пара из Южного Джерси открывает свой дом и сердца для приемных детей",
-   "s": "Семья преодолевает препятствия, превращая травму в триумф и меняя траекторию жизни молодых людей.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/south-jersey-couple-foster-care-kids/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/South_jersey_foster_family_DM_121026-03.jpg",
-   "ts": 1797417000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мэр Паркер раскрывает подробности о новой арене для команд «Сиксерс» и «Флайерс» в ежегодном обращении «О положении дел в городе»",
-   "s": "Мэр заявила, что надеется к концу года достичь соглашения по планам строительства новой арены для команд «Сиксерс» и «Флайерс» в Южной Филадельфии.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/mayor-parker-state-of-the-city-sixers-flyers-arena/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/04/philadelphia-cherelle-parker-city-hall-el-031226-14.jpeg",
-   "ts": 1797376416000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Вышел Гид Мишлен 2026. Вот как выступила Филадельфия",
-   "s": "Вышел Гид Мишлен — 2026 для городов Северо-Востока, и уже второй год […] Публикация «Гид Мишлен — 2026 уже здесь. Вот как Филадельфия выступила. Впервые опубликовано на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/15/philadelphia-michelin-guide-2026-results/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/11/DSC08156-ed-scaled.jpg?fit=1024%2C584&ssl=1",
-   "ts": 1797352323000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Неожиданная удача для Филадельфии от Национального комитета Демократической партии; «Иглз» поддерживают Сирианни; задержка с результатами школьных тестов продолжается | Утренний обзор",
-   "s": "#BILLYPENNGRAM ДНЯ Вид на огни на Уолнат-стрит (Фото: @_mtkrupka) Ожидается политическая и экономическая выгода от возвращения Национального съезда Демократической партии (DNC) в Филадельфию в 2028 году. Филадельфия обошла Атланту, Бостон, Чикаго и Денвер […] Публикация «Выгода для Филадельфии от DNC; Eagles…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/15/dnc-windfall-philly-eagles-support-sirianni-school-test-score-delay-pennsylvania-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-9.12.27-PM.png?fit=762%2C1024&ssl=1",
-   "ts": 1797337800000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Трамп накладывает вето на законопроект об Эпштейне. И Верховный суд США рассмотрит апелляцию Министерства юстиции по делу Э. Джин Кэрролл",
+   "s": "Президент Трамп наложил вето незадолго до того, как законопроект о прозрачности стал бы законом. Трамп также заявляет, что США должны заменить его в качестве ответчика по иску, поскольку он сделал заявления в качестве президента.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "img": "",
+   "ts": 1797509604000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Как перестать пытаться исправить себя и обрести удовлетворенность",
+   "s": "В этот Новый год вместо того, чтобы пытаться оптимизировать свою жизнь, узнайте, что значит «наслаждаться тем, что у вас уже есть». Вот совет от психиатра и дзэн-священника о том, как изменить свое мышление.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2002x1330+0+0/resize/2002x1330!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb5%2Fd0%2F1de45c44484087a3ea82554f57af%2Fsol-cotti-stop-fixing.jpg",
+   "ts": 1797508800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сенаторы Филиппин признали Сару Дутерте виновной в наличии необъяснимого богатства",
+   "s": "В четверг филиппинские сенаторы, выступавшие в качестве судей по делу об импичменте, признали вице-президента Сару Дутерте виновной в накоплении необъяснимого богатства. Приговор предусматривает ее отстранение от должности и пожизненный запрет на занятие государственных должностей.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
+   "ts": 1797502953000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Ходячий футбол» позволяет спортсменам оставаться на поле до глубокой старости",
+   "s": "Этот вид спорта, который сейчас популярен во всем мире, призван обеспечить все преимущества футбола (физические упражнения, общение и удовольствие) при минимальном риске травм.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1662+0+0/resize/2492x1662!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg",
+   "ts": 1797501960000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Китайский шок» привел к массовым увольнениям в 2000-х годах. Как США могут лучше подготовиться к внедрению ИИ?",
+   "s": "Перевод рабочих мест в Китай привел к массовым увольнениям в 2000-х годах и способствовал началу десятилетия политических потрясений. Как США могут лучше подготовить сегодняшнюю рабочую силу к потенциальным потрясениям, связанным с внедрением ИИ?",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5709x3640+0+0/resize/5709x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ff7%2Ffed4037a4fc1bca589c307dd099d%2Fgettyimages-1230808048.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как глава Федеральной пенитенциарной системы пытается решить проблему нехватки персонала",
+   "s": "Нехватка персонала в федеральных тюрьмах достигла того, что профсоюз сотрудников называет «катастрофической точкой». Представители NPR посетили тюрьму вместе с начальником Управления тюрем, который изложил планы по улучшению условий.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+0/resize/4500x2531!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F5d%2F16e5d61f4469a622ccdd021cf3fd%2Fnpr-prisoncrisis-final.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Дети, мигрирующие без сопровождения, имеют право на защиту. В 2026 году США депортировали 30 000 человек",
+   "s": "Система защиты детей, которые въезжают в США без сопровождения взрослых, рухнула этим летом. С тех пор, по словам юристов, детей депортируют с беспрецедентной частотой.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3637+0+0/resize/5456x3637!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Министр торговли Говард Лутник даст показания в Сенате в связи со скандалом вокруг Nvidia",
+   "s": "Латника спросят о том, как администрация Трампа обеспечивала соблюдение экспортного контроля и что было известно высокопоставленным чиновникам о контрабанде чипов в Китай на фоне продолжающегося скандала вокруг полупроводникового гиганта Nvidia.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F5d%2Fd4f5c74e4bc787cb9d70349f9bc3%2Fgettyimages-2296632513.jpg",
+   "ts": 1797501600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Утренний обзор новостей",
+   "s": "Министр торговли США Говард Лутник даст показания в Сенате, Трамп наложил вето на законопроект, предусматривающий обнародование большего количества документов по делу Эпштейна, Верховный суд рассмотрит апелляцию по делу Э. Джин Кэрролл.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+   "img": "",
+   "ts": 1797499144000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
   {
    "t": "Трамп накладывает вето на второй законопроект о прозрачности в деле Эпштейна",
    "s": "Это всего лишь третье вето президента за его второй срок. Это свидетельствует о его неодобрении двухпартийного вопроса, по которому его партия вновь пошла против его воли.",
@@ -385,26 +477,6 @@
    "sumDone": true
   },
   {
-   "t": "Распоряжение Трампа привело к созданию федеральной формы регистрации избирателей только на английском языке и судебному иску",
-   "s": "Правозащитные организации утверждают, что чиновники из администрации Трампа дискриминировали натурализованных граждан США, удалив ссылки на переводы федеральных форм регистрации избирателей и другие ресурсы на 20 языках.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg",
-   "ts": 1797461826000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Конгрессмен Генри Куэльяр, которого помиловал Трамп, теперь может столкнуться с осуждением в Палате представителей",
-   "s": "Комитет по этике Палаты представителей рекомендовал подвергнуть демократа из Техаса голосованию по вопросу о вынесении ему порицания после того, как пришел к выводу, что тот получил сотни тысяч долларов в виде «недопустимых платежей» от иностранных организаций.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/7560x5043!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg",
-   "ts": 1797461535000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "США потратили 3,9 млрд долларов на частные центры содержания иммигрантов под стражей. Государственный надзор может пострадать",
    "s": "Этот вопрос возник в связи с ужесточением мер в отношении иммигрантов сразу после возвращения президента Дональда Трампа на свой пост: куда девать сотни тысяч людей, которых массово арестовывают?",
    "src": "PBS NewsHour",
@@ -413,17 +485,6 @@
    "ts": 1797461170000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "К. депортировали до того, как она успела подать заявление о предоставлении убежища. Через несколько месяцев ее избили до смерти.",
-   "s": "Трансгендерная женщина была убита всего через несколько месяцев после того, как ее депортировали из США в родную Венесуэлу.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-   "img": "",
-   "ts": 1797460739000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   },
   {
    "t": "Россия и Украина проводят крупнейший обмен пленными с начала войны под наблюдением представителей США",
@@ -446,26 +507,6 @@
    "sumDone": true
   },
   {
-   "t": "Google заявляет, что позволит школам отключить функции ИИ после урегулирования спора на сумму 1 млрд долларов США",
-   "s": "Компания Google заявила, что позволит школам отключать функции ИИ в своей поисковой системе после урегулирования спора с Федеральной торговой комиссией (FTC) на сумму 1 миллиард долларов. FTC обвинила технологического гиганта в обманчивой интеграции ИИ в программное обеспечение.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3487x2325+0+0/resize/3487x2325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F49%2F533a096b42549d7900f87e89d8df%2Fap26350633032865.jpg",
-   "ts": 1797458502000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Верховный суд рассмотрит апелляцию Трампа на решение по делу о диффамации, поданную Э. Джин Кэрролл",
-   "s": "Верховный суд возобновил рассмотрение оспаривания президентом Трампом решения присяжных о выплате многомиллионной суммы, присужденной писательнице Э. Джин Кэрролл.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg",
-   "ts": 1797457967000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Власти Аляски закрыли расследование в связи с выборами в Сенат США, не обнаружив нарушений уголовного законодательства",
    "s": "Власти Аляски заявили в среду, что закрыли уголовное расследование по факту выборов в Сенат США в этом штате, не обнаружив доказательств нарушения законов в связи с тем, что в избирательном бюллетене фигурировал кандидат с тем же именем, что и у действующего сенатора.",
    "src": "PBS NewsHour",
@@ -482,47 +523,6 @@
    "link": "https://www.pbs.org/newshour/nation/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/03/2026-03-23T184913Z_1745606069_RC2GAKA4QYPX_RTRMADP_3_USA-CRASH-AIR-CANADA-1024x683.jpg",
    "ts": 1797457029000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ведущие «Утреннего выпуска» вспоминают свои любимые интервью 2026 года",
-   "s": "Хотите узнать, о чем мы говорили в этом году помимо новостных заголовков? Представляем восемь интервью из программы Morning Edition, которые стоит послушать еще раз.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg",
-   "ts": 1797454311000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На выходных в интернете стало популярным синее ведро объемом 5 галлонов. Да, именно ведро.",
-   "s": "Когда отец 26-летнего Картера Нельсона увидел проблему с классическим 5-галлонным ведром, Нельсон, предприниматель из Миннеаполиса, приступил к работе. Он разработал новое ведро — и теперь социальные сети не могут им налюбоваться.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg",
-   "ts": 1797446256000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Что может сделать Конгресс, контролируемый демократами, с Трампом в Белом доме?",
-   "s": "Главный корреспондент The New York Times в Конгрессе Карл Халс подводит итоги драматических изменений, которые произойдут в Вашингтоне в январе, когда демократы получат контроль над Палатой представителей и Сенатом, имея значительное большинство.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-   "img": "",
-   "ts": 1797439502000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "С 1 января вступает в силу новая система выставления счетов за услуги по ведению беременности и родовспоможению, и она не сулит ничего хорошего.",
-   "s": "Для пациенток, ожидающих ребенка, запланированный на 1 января переход на выставление счетов за услуги по ведению беременности по принципу «а-ля-карт» может привести к увеличению суммы доплат и расходов, оплачиваемых самостоятельно.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4320x2711+0+0/resize/4320x2711!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe9%2F02%2Ffac6f14e4563a5ca157faef18ee5%2Fgettyimages-900080892.jpg",
-   "ts": 1797438724000,
    "ru": true,
    "sumDone": true
   }
