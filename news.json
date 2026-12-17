@@ -1,69 +1,76 @@
 {
- "updated": "2026-12-17T17:50:35.831Z",
+ "updated": "2026-12-17T18:06:25.273Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Tamiflu doesn't improve survival chances for critically ill flu patients, study says",
-   "s": "Tamiflu is not effective for people who have severe influenza, a study published by The Lancet shows. Researchers found survival rates were better among severe flu patients who did not receive the antiviral medication.",
+   "t": "Согласно исследованию, Тамифлю не повышает шансы на выживание у тяжелобольных пациентов с гриппом",
+   "s": "Согласно исследованию, опубликованному в журнале The Lancet, Тамифлю неэффективен для людей с тяжелой формой гриппа. Исследователи обнаружили, что показатели выживаемости были выше среди пациентов с тяжелым гриппом, которые не получали противовирусный препарат.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/tamiflu-severe-flu-survival-rate-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121726_Tamiflu_Severe_Illness_Effectiveness.jpg",
    "ts": 1797529092000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Harry Potter drone show is returning to Subaru Park with 1,200 drones",
-   "s": "The Harry Potter drone show returns to Subaru Park in Chester June 4–5, 2027. See the 1,200-drone show’s start time, ticket prices and parking details.",
+   "t": "Шоу дронов по мотивам «Гарри Поттера» возвращается в Subaru Park с 1200 дронами",
+   "s": "Шоу дронов по мотивам «Гарри Поттера» снова пройдет в Subaru Park в Честере 4–5 июня 2027 года. Узнайте время начала шоу с участием 1200 дронов, цены на билеты и информацию о парковке.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/harry-potter-drone-show-subaru-park-chester-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/HarryPotterDroneShow_1.png",
    "ts": 1797526903000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Who is Paradise Media, the AI-forward company running local news?",
-   "s": "Why is a company based in Puerto Rico and Malta buying the website […] The post Who is Paradise Media, the AI-forward company running local news? appeared first on Billy Penn at WHYY .",
+   "t": "Что такое Paradise Media — компания, использующая ИИ для управления местными новостями?",
+   "s": "Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает веб-сайт […] Публикация «Кто такая Paradise Media, компания, использующая ИИ для управления местными новостями?» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/17/paradise-media-ai-slop-local-news-parasite-seo-marketing/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.12.07-AM-e1797434086177.png?fit=1024%2C739&ssl=1",
    "ts": 1797526800000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "John Madden’s Mythic Second Act with Scott Howard-Cooper",
-   "s": "Veteran sports writer Scott Howard-Cooper’s latest book highlights how John Madden still looms large in today’s NFL.",
+   "t": "Легендарный второй акт Джона Мэддена со Скоттом Говардом-Купером",
+   "s": "В своей последней книге опытный спортивный журналист Скотт Ховард-Купер рассказывает о том, какое большое влияние Джон Мэдден по-прежнему оказывает на современную НФЛ.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/john-maddens-mythic-second-act-with-scott-howard-cooper/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/sportsinamerica_howard-cooper.jpg",
    "ts": 1797526100000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "‘Sunday Best’ exhibition on Black style to open at Philadelphia Museum of Art in May",
-   "s": "“Sunday Best” runs May 1 through Aug. 22, 2027, at the Philadelphia Museum of Art. See Frederick Douglass’ tailcoat and more than 250 works tracing Black style.",
+   "t": "Выставка «Sunday Best», посвященная стилю афроамериканцев, откроется в Филадельфийском художественном музее в мае",
+   "s": "Выставка «Sunday Best» пройдет с 1 мая по 22 августа 2027 года в Филадельфийском художественном музее. Посмотрите фрак Фредерика Дугласа и более 250 произведений, отражающих стиль чернокожих.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sunday-best-black-style-philadelphia-museum-of-art-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/SNB-173893_AGO_loan_-_EXH.175156.jpg",
    "ts": 1797524164000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "House votes overwhelmingly to override Trump’s veto of Epstein transparency bill. Senate comes next",
-   "s": "The veto override is the first of Trump's second term and underscores the overwhelming support for transparency regarding the government's Epstein investigations.",
+   "t": "Палата представителей подавляющим большинством голосов отменяет вето Трампа на законопроект о прозрачности в отношении Эпштейна. Следующим на очереди — Сенат.",
+   "s": "Преодоление вето — первый такой случай во время второго срока Трампа. Это подчеркивает подавляющую поддержку прозрачности в отношении правительственных расследований по делу Эпштейна.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/epstein-files-trump-veto-override/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/trump-g20-ap-2026-12-17.jpg",
    "ts": 1797523703000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Philly police investigate pork delivery to Center City Mosque",
-   "s": "The Center City Mosque received a package containing pork and a handwritten, derogatory message on Wednesday morning. Philadelphia police are investigating the incident.",
+   "t": "Полиция Филадельфии расследует доставку свинины в мечеть в центре города",
+   "s": "В среду утром в мечеть в центре города пришла посылка со свининой и оскорбительным посланием, написанным от руки. Полиция Филадельфии расследует этот инцидент.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/center-city-mosque-pork-hate-crime-investigation/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121726_Center_City_Mosque_Pork_Package.jpg",
    "ts": 1797523693000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Отчет о травмах игроков «Иглз» и «Сихокс» на 15-й неделе с анализом",
@@ -76,22 +83,24 @@
    "sumDone": true
   },
   {
-   "t": "Week 15 NFL straight up, against the spread, and survivor pool picks",
-   "s": "For the gambling degenerates, here are my Week 15 NFL picks.",
+   "t": "Прогнозы на 15-ю неделю НФЛ: прямые ставки, ставки с форой и ставки на выбывание",
+   "s": "Для любителей азартных игр — мои прогнозы на 15-ю неделю НФЛ.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/week-15-nfl-straight-against-spread-and-survivor-pool-picks-2026-eagles-seahawks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T205113Z_1701502544_MT1USATODAY30583460_RTRMADP_3_NFL-INDIANAPOL.JPG",
    "ts": 1797522450000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Phoenixville theater to screen the entire ‘Lord of the Rings’ trilogy in one 13-hour marathon this January",
-   "s": "The Colonial Theatre in Phoenixville will screen all three extended ‘Lord of the Rings’ films in one 13-hour marathon Jan. 2, 2027. See the schedule and ticket prices.",
+   "t": "Кинотеатр в Фениксвилле покажет всю трилогию «Властелин колец» в рамках 13-часового марафона в январе этого года",
+   "s": "2 января 2027 года в кинотеатре Colonial Theatre в Финиксвилле пройдет 13-часовой марафон, в рамках которого будут показаны все три расширенные версии фильмов «Властелин колец». Ознакомьтесь с расписанием и ценами на билеты.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/lord-of-the-rings-extended-trilogy-marathon-phoenixville-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/colonial-theater-phoenixville.jpg",
    "ts": 1797520647000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Сериал «Позолоченный век» рассказывает о Нью-Йорке 1880-х годов, но в нем постоянно упоминается Филадельфия.",
@@ -104,22 +113,24 @@
    "sumDone": true
   },
   {
-   "t": "The power of asking questions",
-   "s": "While we crave easy answers, Philosopher Lani Watson says questions are the key to our evolution and our well-being.",
+   "t": "Сила постановки вопросов",
+   "s": "Хотя мы жаждем простых ответов, философ Лани Уотсон утверждает, что именно вопросы являются ключом к нашему развитию и благополучию.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/the-power-of-asking-questions/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/MixCollage-17-Dec-2026-09-40-AM-3136.jpg",
    "ts": 1797519409000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Who's left for the Phillies? A look at the top remaining relief pitchers",
-   "s": "At some point the players and owners will reach an agreement and the offseason will resume. Whenever that happens, the Phillies are going to be actively looking to sign some relievers.",
+   "t": "Кто остался в «Филлис»? Обзор лучших оставшихся питчеров-реливеров",
+   "s": "В какой-то момент игроки и владельцы команд придут к соглашению, и межсезонье возобновится. Когда это произойдет, «Филлис» будут активно искать возможности подписать контракты с несколькими питчерами-рельеверами.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/mlb-free-agent-rumors-phillies-top-remaining-relief-pitchers-bullpen-aj-minter-raisel-iglesias-gregory-soto-news/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-08T005348Z_1693322509_MT1USATODAY30023803_RTRMADP_3_MLB-NLDS-LOS-A.JPG",
    "ts": 1797516665000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Основные деловые события года в Филадельфии; эволюция карточной игры Dutch Blitz; новый стандарт в отношении кори в Пенсильвании | Утренний обзор",
@@ -294,103 +305,114 @@
  ],
  "us": [
   {
-   "t": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
-   "s": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+   "t": "ЕС оштрафовал TikTok на 2 миллиарда долларов, поскольку регулирующие органы обратили внимание на функции, которые заставляют пользователей бесконечно прокручивать ленту.",
+   "s": "Исполнительный орган ЕС заявил, что в ходе расследования было установлено, что TikTok не оценил «серьезные риски», которые структура платформы для обмена видео создает для ее 189 миллионов пользователей в блоке из 27 стран, особенно для подростков и уязвимых взрослых.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2024/12/2024-12-17T115018Z_143668702_RC2YQBADAVNJ_RTRMADP_3_EU-TIKTOK-1024x683.jpg",
    "ts": 1797529178000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-   "s": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell apart.",
+   "t": "Сенаторы Филиппин отстранили вице-президента Сару Дутерте от должности из-за необъяснимого происхождения ее состояния",
+   "s": "Приговор нанес сокрушительный удар по президентским амбициям Дутерте. Ее считали главной претенденткой на пост президента, который должен был занять Фердинанд Маркос-младший, ее напарник на выборах 2022 года, до того как их союз распался.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T025846Z_1665887326_RC2Q0PA8J2DV_RTRMADP_3_PHILIPPINES-POLITICS-1024x683.jpg",
    "ts": 1797528733000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
-   "s": "\"Yesterday was my last day serving in the Trump administration,\" Bruce said Thursday on social media. \"And soon, on my own terms, I'll tell my story.\"",
+   "t": "Источник: AP. Трамп увольняет Тэмми Брюс с поста заместителя посла США в ООН после скандала",
+   "s": "«Вчера был мой последний день работы в администрации Трампа, — заявил Брюс в четверг в социальных сетях. — «И вскоре, на своих условиях, я расскажу свою историю».",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-10T154611Z_665090460_RC23BMALJXN2_RTRMADP_3_IRAN-CRISIS-UN-1024x683.jpg",
    "ts": 1797527983000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-   "s": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+   "t": "Рост численности населения США резко замедлился, поскольку в 17 штатах и Вашингтоне, округ Колумбия, наблюдается его сокращение.",
+   "s": "Согласно новому отчету Бюро переписи населения, численность населения США незначительно увеличилась к середине 2026 года, но в стране также было зафиксировано наибольшее число штатов, потерявших население за один год со времен Второй мировой войны.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F3e%2Feb2bc6184ddd92139b9e587d45c9%2Fap26308662633955.jpg",
    "ts": 1797525298000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
-   "s": "The override came with remarkable speed as Democrats and Republicans united against Trump less than 12 hours after his veto message was received.",
+   "t": "Палата представителей подавляющим большинством голосов отменяет вето Трампа на законопроект о прозрачности в отношении Эпштейна. Далее — Сенат.",
+   "s": "Преодоление вето произошло с поразительной скоростью, поскольку демократы и республиканцы объединились против Трампа менее чем через 12 часов после получения его сообщения о вето.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131603Z_713074858_RC2O9PAL1R2E_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x638.jpg",
    "ts": 1797523985000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-   "s": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+   "t": "После приема таблеток для медикаментозного аборта большинство женщин, обращающихся к врачу, хотят знать, подействовали ли препараты.",
+   "s": "Новое исследование ставит под сомнение ключевое утверждение сторонников запрета абортов о последующем наблюдении после аборта, выполненного с помощью телемедицины.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5223x3081+0+0/resize/5223x3081!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fb7%2F00d7a337498c952d662d8ebd2992%2Fgettyimages-2286563968.jpg",
    "ts": 1797523200000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
-   "s": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
+   "t": "Прочитайте полное заявление Трампа о наложении вето на второй законопроект о публикации документов по делу Эпштейна",
+   "s": "Поздним вечером в среду президент Дональд Трамп наложил вето на законопроект, который обязывал бы его администрацию обнародовать больше документов, связанных с покойным осужденным сексуальным преступником Джеффри Эпштейном.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T220141Z_882382095_RC2L8PAUKYXY_RTRMADP_3_G20-SUMMIT-1024x684.jpg",
    "ts": 1797523199000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-   "s": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
+   "t": "Энди Бернхэм заявил, что Великобритания упразднит неизбираемую Палату лордов парламента до 2030 года",
+   "s": "Великобритания покончит с 700-летней традицией, упразднив невыборную Палату лордов парламента в рамках масштабного пакета экономических и политических реформ, заявил в четверг премьер-министр Энди Бернхэм.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
    "ts": 1797521336000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
-   "s": "Commerce Secretary Howard Lutnick told lawmakers he expects Alice Huang, who had an affair with Nvidia CEO Jensen Huang, and her husband Kang Wei to be indicted \"very, very soon\" during his opening remarks in a Senate Banking hearing Thursday.",
+   "t": "ВИДЕО: Лутник говорит, что обвинительные заключения в отношении Элис Хуан и ее мужа будут предъявлены «очень, очень скоро»",
+   "s": "Министр торговли Говард Лутник заявил законодателям, что ожидает, что Элис Хуанг, у которой был роман с генеральным директором Nvidia Дженсеном Хуангом, и ее муж Кан Вэй будут обвинены «очень, очень скоро». Об этом он сказал в своем вступительном слове на слушаниях в банковском комитете Сената в четверг.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg",
    "ts": 1797518768000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
-   "s": "President Donald Trump's veto is unlikely to stand for long. The House will immediately turn to an override of Trump's veto Thursday morning when members come into session.",
+   "t": "Трамп накладывает вето на второй законопроект о документах по делу Эпштейна, бросая вызов Конгрессу, чтобы тот отменил его решение",
+   "s": "Вето президента Дональда Трампа вряд ли продержится долго. Палата представителей немедленно приступит к преодолению вето Трампа в четверг утром, когда депутаты соберутся на заседание.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131542Z_305228924_RC2O9PA8GLDH_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
    "ts": 1797518425000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
-   "s": "Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee as senators dig into how Nvidia's high-powered artificial intelligence chips made their way to China, in a widening national security probe touching President…",
+   "t": "Оперативные новости: министр торговли Лютник дает показания на слушаниях в Сенате по вопросу об ИИ-чипах и Китае",
+   "s": "Министр торговли Говард Лутник должен дать показания в четверг перед Банковским комитетом Сената, поскольку сенаторы изучают, как высокопроизводительные чипы искусственного интеллекта Nvidia попали в Китай, в рамках расширяющегося расследования в области национальной безопасности, затрагивающего президента…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131521Z_383632662_RC2P9PA8W000_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
    "ts": 1797516772000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Трамп накладывает вето на законопроект об Эпштейне. И Верховный суд США рассмотрит апелляцию Министерства юстиции по делу Э. Джин Кэрролл",
