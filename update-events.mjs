@@ -216,7 +216,11 @@ async function eventcartel() {
 if (!TM && !SG) console.log('No TM_API_KEY or SEATGEEK_CLIENT_ID secret yet — keeping the old list.');
 if (TM) await ticketmaster().catch(e => console.log('Ticketmaster failed', e.message));
 if (SG) await seatgeek().catch(e => console.log('SeatGeek failed', e.message));
-if (!process.env.NO_RUN) await eventcartel().catch(e => console.log('Event Cartel failed', e.message));
+// Event Cartel closes its site to robots (answers 403), so its shows come from a list
+// that Claude prepares by hand: manual-events.json (an array of events). Upload a new one any time.
+const manual = await readFile('manual-events.json', 'utf8').then(JSON.parse).catch(() => []);
+for (const e of manual) add({ title: e.title, date: e.date, time: e.time || '', place: e.place || '', link: e.link || '', src: e.src || 'вручную', hood: e.hood || 'ne', why: e.why || 'список вручную' });
+console.log('manual-events.json:', manual.length, 'events');
 
 const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
 const old = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({ items: [] }));
