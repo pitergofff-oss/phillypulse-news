@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-17T19:08:54.116Z",
+ "updated": "2026-12-17T19:20:41.790Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
-  {
-   "t": "В Филадельфии только что выпал первый в этом сезоне мороз, и это самый поздний мороз за всю историю наблюдений.",
-   "s": "По данным станции Маунт-Холли Национальной метеорологической службы, в четверг в Филадельфии был установлен новый рекорд самого позднего первого заморозка сезона.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-new-record-late-first-frost/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Late_first_frost_Philadelphia_2026.jpg",
-   "ts": 1797533332000,
-   "ru": true,
-   "sumDone": true
-  },
   {
    "t": "Согласно исследованию, Тамифлю не повышает шансы на выживание у тяжелобольных пациентов с гриппом",
    "s": "Согласно исследованию, опубликованному в журнале The Lancet, Тамифлю неэффективен для людей с тяжелой формой гриппа. Исследователи обнаружили, что показатели выживаемости были выше среди пациентов с тяжелым гриппом, которые не получали противовирусный препарат.",
@@ -283,6 +273,16 @@
    "sumDone": true
   },
   {
+   "t": "В национальных парках разрешат носить оружие в центрах для посетителей и других объектах",
+   "s": "Служба национальных парков обновила свои правила, чтобы разрешить законным владельцам оружия иметь при себе огнестрельное оружие в центрах для посетителей и других общественных объектах парков при условии соблюдения федеральных, штатных и местных нормативных актов.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/national-parks-guns-nps-rules-lawful-firearm-possession/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121626_NPS_Guns.jpg",
+   "ts": 1797457277000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Сенатор США от штата Делавэр Кунс, выбранный председателем комитета по международным отношениям, заявил, что Трамп «подорвал наш авторитет в мире»",
    "s": "Демократ говорит, что ноябрьские выборы, в результате которых его партия получила контроль над Конгрессом, стали громким «призывом к переменам» со стороны граждан.",
    "src": "WHYY",
@@ -304,6 +304,16 @@
   }
  ],
  "us": [
+  {
+   "t": "Конгресс подавляющим большинством голосов преодолел вето Трампа и принял второй законопроект по делу Эпштейна",
+   "s": "После того, как президент наложил вето поздно вечером в среду, законодатели пообещали отменить его решение. Они легко получили большинство в две трети голосов в обеих палатах.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg",
+   "ts": 1797534258000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Согласно отчету, Learjet изменил курс, чтобы избежать плохой погоды, но попал в зону турбулентности.",
    "s": "Самолет Learjet, который разбился во Флориде в прошлом месяце, унеся жизни девяти человек, изменил курс, чтобы избежать самых неблагоприятных погодных условий на своем первоначальном маршруте, но его пилоты не прислушались к дополнительным предупреждениям о штормах впереди и попали в сильную турбулентность и обледенение, прежде чем…",
@@ -501,16 +511,6 @@
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3637+0+0/resize/5456x3637!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg",
-   "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как глава Федеральной пенитенциарной системы пытается решить проблему нехватки персонала",
-   "s": "Нехватка персонала в федеральных тюрьмах достигла того, что профсоюз сотрудников называет «катастрофической точкой». Представители NPR посетили тюрьму вместе с начальником Управления тюрем, который изложил планы по улучшению условий.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+0/resize/4500x2531!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F5d%2F16e5d61f4469a622ccdd021cf3fd%2Fnpr-prisoncrisis-final.jpg",
    "ts": 1797501600000,
    "ru": true,
    "sumDone": true
