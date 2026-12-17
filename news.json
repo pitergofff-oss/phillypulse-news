@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-17T19:20:41.790Z",
+ "updated": "2026-12-17T19:42:43.819Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Представители органов здравоохранения Филадельфии предупреждают о возможном контакте с больными корью в Детской больнице Филадельфии (CHOP)",
+   "s": "По словам представителей органов здравоохранения Филадельфии, люди, посещавшие стационарное отделение 8 South больницы CHOP в период с 18:30 9 декабря по 14:45 10 декабря, могли подвергнуться воздействию вируса кори. Людям, у которых нет иммунитета, рекомендуется сделать прививку и принять меры предосторожности.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/measles-exposure-chop-philly-pennsylvania/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121726_CHOP_Measles_Exposure.jpg",
+   "ts": 1797535512000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Филадельфии только что выпал первый в этом сезоне мороз, и это самый поздний мороз за всю историю наблюдений.",
+   "s": "В четверг в Филадельфии был установлен новый рекорд по самому позднему первому заморозку сезона, сообщает станция Маунт-Холли Национальной метеорологической службы.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-new-record-late-first-frost/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Late_first_frost_Philadelphia_2026.jpg",
+   "ts": 1797533332000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Согласно исследованию, Тамифлю не повышает шансы на выживание у тяжелобольных пациентов с гриппом",
    "s": "Согласно исследованию, опубликованному в журнале The Lancet, Тамифлю неэффективен для людей с тяжелой формой гриппа. Исследователи обнаружили, что показатели выживаемости были выше среди пациентов с тяжелым гриппом, которые не получали противовирусный препарат.",
@@ -243,16 +263,6 @@
    "sumDone": true
   },
   {
-   "t": "Полный отчет о травмах игроков «Сиксерс» и «Маверикс»",
-   "s": "Джейлен Браун и Дин Уэйд не играют с 25 ноября. Вернутся ли они, наконец, в четверг?",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-01T002604Z_866207521_MT1USATODAY30242927_RTRMADP_3_NBA-PHILADELPHI.JPG",
-   "ts": 1797460763000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "«Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию",
    "s": "Идея, лежащая в основе «Операции „Мясной фарш“», на самом деле абсурдна, и именно это делает ее […] The post «Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию appeared first on Billy Penn at WHYY .",
    "src": "Billy Penn",
@@ -269,16 +279,6 @@
    "link": "https://whyy.org/articles/i-have-a-dream-speech-notes-martin-luther-king-philadelphia-museum-of-the-american-revolution/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-16-e-lee-philadelphia-museum-of-the-american-revolution-mlk-speech-detail.jpeg",
    "ts": 1797458135000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В национальных парках разрешат носить оружие в центрах для посетителей и других объектах",
-   "s": "Служба национальных парков обновила свои правила, чтобы разрешить законным владельцам оружия иметь при себе огнестрельное оружие в центрах для посетителей и других общественных объектах парков при условии соблюдения федеральных, штатных и местных нормативных актов.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/national-parks-guns-nps-rules-lawful-firearm-possession/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121626_NPS_Guns.jpg",
-   "ts": 1797457277000,
    "ru": true,
    "sumDone": true
   },
@@ -304,6 +304,16 @@
   }
  ],
  "us": [
+  {
+   "t": "Законопроект о раскрытии документов по делу Эпштейна стал законом после того, как Сенат и Палата представителей оперативно преодолели вето Трампа.",
+   "s": "Законопроект, призванный обеспечить обнародование большего количества документов по делу Джеффри Эпштейна, стал законом в четверг, когда Сенат оперативно последовал за решением Палаты представителей, легко преодолев вето, наложенное президентом Дональдом Трампом в последнюю минуту накануне вечером, и нанес ему неожиданный удар со стороны Конгресса.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg",
+   "ts": 1797535370000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Конгресс подавляющим большинством голосов преодолел вето Трампа и принял второй законопроект по делу Эпштейна",
    "s": "После того, как президент наложил вето поздно вечером в среду, законодатели пообещали отменить его решение. Они легко получили большинство в две трети голосов в обеих палатах.",
@@ -512,16 +522,6 @@
    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3637+0+0/resize/5456x3637!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg",
    "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обвинения, выдвинутые штатом Миннесота против агента по делу об убийстве Претти, привели к юридическому противостоянию между штатом и федеральным правительством",
-   "s": "Прокуратура Миннесоты добивается ареста сотрудника пограничной службы, который прошлой зимой застрелил Алекса Претти. Агенту Хесусу Очоа предъявлено обвинение в убийстве второй степени. Он не находится под стражей, и считается, что он находится в Техасе. Министерство юстиции…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti-1-1024x683.jpg",
-   "ts": 1797465352000,
    "ru": true,
    "sumDone": true
   }
