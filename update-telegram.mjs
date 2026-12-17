@@ -56,11 +56,13 @@ const ruDate = d => { const [y, m, dd] = String(d).split('-').map(Number); retur
 const items = [];
 for (const e of await list('events')) {
   if (!e.title || !e.date || e.date < today) continue;
-  items.push({
-    id: 'ev:' + e.id, ts: Date.parse(e.date) - 30 * 864e5,
-    text: '🎭 <b>' + esc(e.title) + '</b>\n📅 ' + ruDate(e.date) + (e.time ? ', ' + esc(e.time) : '') + (e.place ? '\n📍 ' + esc(e.place) : '') + (e.details ? '\n\n' + esc(cut(e.details, 400)) : ''),
-    url: SITE + '/?e=' + encodeURIComponent(e.id), btn: 'Подробнее в Philly Pulse'
-  });
+  const body = '<b>' + esc(e.title) + '</b>\n📅 ' + ruDate(e.date) + (e.time ? ', ' + esc(e.time) : '') + (e.place ? '\n📍 ' + esc(e.place) : '') + (e.details ? '\n\n' + esc(cut(e.details, 400)) : '');
+  const url = SITE + '/?e=' + encodeURIComponent(e.id);
+  // Every upcoming event is announced once (key "evp:", so events from before the robot started are announced too) …
+  items.push({ id: 'evp:' + e.id, ts: Date.parse(e.date) - 30 * 864e5, ev: 1, text: '🎭 ' + body, url, btn: 'Подробнее в Philly Pulse' });
+  // … and reminded once more 1–2 days before it happens.
+  const days = (Date.parse(e.date) - Date.parse(today)) / 864e5;
+  if (days >= 0 && days <= 2) items.push({ id: 'evsoon:' + e.id, ts: Date.parse(e.date) - 864e5, ev: 1, text: (days < 1 ? '⏰ <b>Сегодня!</b>\n' : days < 2 ? '⏰ <b>Завтра!</b>\n' : '⏰ <b>Послезавтра!</b>\n') + body, url, btn: 'Подробнее в Philly Pulse' });
 }
 for (const d of await list('deals')) {
   if (!d.store || !d.publishedAt) continue;
@@ -92,6 +94,8 @@ for (const j of ads.jobs || []) {
   });
 }
 
+const cnt = k => items.filter(i => i.id.startsWith(k)).length;
+console.log('Found in the app: events', cnt('evp:'), '· businesses', cnt('biz:'), '· ads from people', cnt('post:'), '· vacancies', cnt('job:'));
 const state = await readFile('tg-state.json', 'utf8').then(JSON.parse).catch(() => null);
 if (!state) {
   await writeFile('tg-state.json', JSON.stringify({ posted: items.map(i => i.id) }));
@@ -99,19 +103,38 @@ if (!state) {
   process.exit(0);
 }
 const done = new Set(state.posted || []);
+// One-time welcome post, pinned at the top of the channel.
+const WELCOME = '👋 <b>Philly Pulse — русскоязычная Филадельфия</b>\n\nЗдесь появляется всё новое из приложения Philly Pulse:\n🎭 концерты и события на русском и украинском\n🏪 новые русскоговорящие бизнесы и скидки\n💼 работа и вакансии\n🏠 аренда, услуги, продам / отдам\n\n📲 Приложение бесплатное: phillypulse.app\nРазместить объявление или свой бизнес — тоже бесплатно.\n\nПодписывайтесь и делитесь с друзьями 🙌';
+if (!state.welcome) {
+  const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chat_id: CHANNEL, text: WELCOME, parse_mode: 'HTML', disable_web_page_preview: true, reply_markup: { inline_keyboard: [[{ text: '📲 Открыть Philly Pulse', url: SITE }]] } }) }).catch(() => null);
+  const j = r && await r.json().catch(() => null);
+  if (j && j.ok) {
+    state.welcome = j.result.message_id;
+    const p = await fetch('https://api.telegram.org/bot' + TOKEN + '/pinChatMessage', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chat_id: CHANNEL, message_id: j.result.message_id, disable_notification: true }) }).then(x => x.json()).catch(() => null);
+    console.log('Welcome post sent', p && p.ok ? 'and pinned' : '(could not pin — give the bot the right to pin or edit messages, or pin it by hand)');
+  } else console.log('Welcome post failed', j && j.description);
+  await sleep(1500);
+}
 const fresh = items.filter(i => !done.has(i.id) && i.ts > Date.now() - 14 * 864e5).sort((a, b) => a.ts - b.ts);
 // mark very old unseen items as done so they never get posted
-for (const i of items) if (!done.has(i.id) && i.ts <= Date.now() - 14 * 864e5 && !i.id.startsWith('ev:')) done.add(i.id);
-const evFresh = items.filter(i => i.id.startsWith('ev:') && !done.has(i.id));
-const all = [...new Map([...evFresh, ...fresh].map(i => [i.id, i])).values()], queue = all.slice(0, MAX);
+for (const i of items) if (!done.has(i.id) && i.ts <= Date.now() - 14 * 864e5 && !i.ev) done.add(i.id);
+// A reminder that is due replaces a first announcement that has not gone out yet (no double post).
+for (const i of items) if (i.id.startsWith('evsoon:') && !done.has(i.id)) done.add('evp:' + i.id.slice(7));
+const evFresh = items.filter(i => i.ev && !done.has(i.id)).sort((a, b) => a.ts - b.ts);
+console.log('Not posted yet:', fresh.length + evFresh.length);
+const other = fresh.filter(i => !i.ev);
+const all = [...evFresh, ...other];
+// Each run: up to 3 events, the rest of the places for ads, businesses and vacancies.
+let queue = [...evFresh.slice(0, 3), ...other.slice(0, MAX - Math.min(3, evFresh.length))];
+if (queue.length < MAX) queue = [...queue, ...evFresh.slice(3, 3 + MAX - queue.length)];
 let sent = 0;
 for (const it of queue) {
   const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ chat_id: CHANNEL, text: it.text, parse_mode: 'HTML', disable_web_page_preview: true, reply_markup: { inline_keyboard: [[{ text: it.btn, url: it.url }]] } })
   }).catch(e => ({ ok: false, status: e.message }));
-  if (r.ok) { done.add(it.id); sent++ } else { console.log('Telegram error', r.status, r.text ? await r.text() : ''); if (r.status === 401 || r.status === 403 || r.status === 400) break }
+  if (r.ok) { done.add(it.id); sent++ } else { console.log('Telegram error', r.status, r.text ? await r.text() : ''); if ([400, 401, 403, 404].includes(r.status)) break }
   await sleep(1500);
 }
-await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000) }));
+await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000), welcome: state.welcome || 0 }));
 console.log('Telegram: posted', sent, 'waiting', Math.max(0, all.length - sent));
