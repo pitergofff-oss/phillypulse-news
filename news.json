@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-16T23:59:53.552Z",
+ "updated": "2026-12-17T05:45:14.910Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Руководители компаний из Филадельфии делятся выводами, которые они сделали в 2026 году",
+   "s": "2026 год стал знаковым для Филадельфии: от чемпионата мира по футболу и […] Публикация «Руководители предприятий Филадельфии делятся своими выводами по итогам 2026 года» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/16/philly-business-takeaways-2026-center-city-real-estate-poverty-violence/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_3816-scaled.jpg?fit=1024%2C767&ssl=1",
+   "ts": 1797472813000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Полиция расследует отправку посылки со свининой в мечеть Филадельфии",
+   "s": "Мечеть, расположенная недалеко от мэрии, сообщила о получении посылки и оскорбительного сообщения в среду.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-mosque-pork-package-mail-investigation/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/center-city-mosque-philadelphia.jpg",
+   "ts": 1797468146000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Округ Сассекс одобряет спорный проект застройки размером с город в штате Делавэр",
    "s": "В рамках проекта Cool Springs Crossing, который совет округа Сассекс обсуждал в течение многих лет, недалеко от Милтона будет построено почти 2000 новых домов.",
@@ -54,153 +74,153 @@
   },
   {
    "t": "В национальных парках разрешат носить оружие в центрах для посетителей и других объектах",
-   "s": "",
+   "s": "Служба национальных парков обновила свои правила, чтобы разрешить законным владельцам оружия иметь при себе огнестрельное оружие в центрах для посетителей и других общественных объектах парков при условии соблюдения федеральных, штатных и местных нормативных актов.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/national-parks-guns-nps-rules-lawful-firearm-possession/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121626_NPS_Guns.jpg",
    "ts": 1797457277000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Полиция Бенсалема разыскивает мужчину, обвиняемого в установке скиммеров для кражи данных с кредитных карт в магазинах 7-Eleven",
-   "s": "",
+   "s": "Полицейское управление города Бетлехем получило ордер на арест 19-летнего Энрико Чиучу, который, по утверждению властей, установил скимминговые устройства для кражи данных с кредитных карт в нескольких магазинах 7-Eleven в юго-восточной части Пенсильвании.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/credit-card-skimmers-7-eleven-bensalem-philly-suburbs/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121626_7-Eleven_Credit_Card_Skimming_Scheme.JPG",
    "ts": 1797456586000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Сенатор США от штата Делавэр Кунс, выбранный председателем комитета по международным отношениям, заявил, что Трамп «подорвал наш авторитет в мире»",
-   "s": "",
+   "s": "Демократ говорит, что ноябрьские выборы, в результате которых его партия получила контроль над Конгрессом, стали громким «призывом к переменам» со стороны граждан.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/delaware-chris-coons-chair-foreign-relations-panel/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/03/2025-03-21-e-lee-chris-coons-philadelphia-whyy-us-sen-chris-coons-from-delaware-in-studio-4.jpeg",
    "ts": 1797453421000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Бесплатная рождественская Посада принесет пиньяты, народные танцы и Трех Королей в Южную Филадельфию",
-   "s": "",
+   "s": "20 декабря 2026 года на пересечении 10-й улицы и улицы Вулф в Южной Филадельфии пройдет бесплатная рождественская Посада с пиньятами, народными танцами, рождественским вертепом и Тремя волхвами.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/south-philly-christmas-posada-lower-moyamensing-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/WhatsApp_Image_2026-12-16_at_11.10.43_AM.jpeg",
    "ts": 1797452461000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Первая в стране библиотека с книговыдачей открыла возможности для американцев дореволюционной эпохи",
-   "s": "",
+   "s": "Филадельфия была эпицентром многих общенациональных событий, связанных с библиотеками, но все эти […] Публикация «Первая в стране библиотека с абонементом открыла возможности для американцев дореволюционного периода» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/16/52-weeks-of-firsts-first-lending-library-company-of-philadelphia/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_0468-scaled.jpg?fit=1024%2C768&ssl=1",
    "ts": 1797452008000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Группа Spinal Tap настаивает на существовании «проклятия барабанщика».Исследователи попытались выяснить, действительно ли это так.",
-   "s": "",
+   "s": "В псевдодокументальном фильме «Это — Spinal Tap» о вымышленной группе Spinal Tap утверждается, что существует «проклятие барабанщика».Однако исследователи обнаружили, что среди участников хэви-метал-групп самый высокий уровень смертности именно у вокалистов.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/spinal-tap-curse-drummer-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121626SpinalTapMovie.jpeg",
    "ts": 1797450654000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Дэвид Корренсвет сказал, что носил нижнее белье с символикой «Иглз», когда продвигал новый фильм об игроке «Джайентс»",
-   "s": "",
+   "s": "Актер Дэвид Корренсвет сказал, что нашел способы оставаться верным своим пристрастиям к «Иглз» и корням из Филадельфии, продвигая свой предстоящий фильм «Мистер Irrelevant», рассказывающем о жизни игрока «Нью-Йорк Джайентс» Джона Таггла.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/david-corenswet-eagles-underwear-movie-giants/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/David_Corenswet_flyers.JPG",
    "ts": 1797450433000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Семья из Флауртауна перенесла игру Dutch Blitz в будущее, сохранив при этом ее прежнее очарование.",
-   "s": "",
+   "s": "Когда семьи собираются вместе на праздники, многие достают полюбившиеся […] The post Семья из Флауртауна перенесла игру Dutch Blitz в будущее, сохранив ее прежнее очарование appeared first on Billy Penn at WHYY .",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/16/dutch-blitz-card-game-fisher-family-pennsylvania-dutch-werner-muller/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/2026-02-17-e-lee-philadelphia-whyy-dutch-blitz-package.jpeg?fit=1024%2C683&ssl=1",
    "ts": 1797447843000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Предложение о строительстве центра обработки данных Delco может быть реализовано после того, как комиссия по зонированию Трейнера отклонила возражения церкви",
-   "s": "",
+   "s": "Проект в Трейнере, штат Пенсильвания, под названием «Проект Redbud», находится на ранней стадии проектирования. Комиссия по зонированию отклонила возражение со стороны расположенной поблизости церкви.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/delco-pennsylvania-data-center-trainer-church-zoning/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/trainer-pennsylvania-delaware-county-potential-data-center-site-2026-09-22-ss-1-scaled.jpg",
    "ts": 1797445557000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Джейлен Браун и Дин Уэйд «хорошо передвигаются и чувствуют себя неплохо» перед вероятным возвращением в команду «Сиксерс»",
-   "s": "",
+   "s": "Из-за проблем с подколенными сухожилиями Джейлен Браун и Дин Уэйд не играют с 25 ноября.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-jaylen-brown-dean-wade-injury-update-return-nick-nurse-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-09T024104Z_1911010625_MT1USATODAY30033974_RTRMADP_3_NBA-PRESEASON-.JPG",
    "ts": 1797444875000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Величайший.",
-   "s": "",
+   "s": "Джаален Бест рассказывает о том, как он сыграл молодого Мухаммеда Али, когда тот еще был Кассиусом Клеем.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/the-greatest/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/flicks_thegreatest.jpg",
    "ts": 1797444446000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Установка ВМС может быть болезненной, а стратегии купирования боли часто оказываются неэффективными.",
-   "s": "",
+   "s": "Согласно новому исследованию, для женщин, испытывающих боль при установке внутриматочной спирали, по-прежнему нет хороших решений. Согласно результатам исследований, ни местные обезболивающие препараты, ни безрецептурные анальгетики не оказывают существенного влияния.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/iud-pain-relief-medications-effectiveness/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121626IUDpain.jpg",
    "ts": 1797443094000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Ведущая ток-шоу и выпускница Университета Темпл Тамрон Холл примет участие в мероприятии Свободной библиотеки",
-   "s": "",
+   "s": "Ведущая дневного ток-шоу и выпускница Университета Темпл Тамрон Холл расскажет о своих новых мемуарах в Свободной библиотеке Филадельфии 4 февраля 2027 года.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/tamron-hall-philadelphia-free-library-book-tour-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/TamronHall.png",
    "ts": 1797442976000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "В новой демо-коллекции Фиби Бриджерс представлен дуэт «Lost Boys» с Алексом Джи",
-   "s": "",
+   "s": "Фиби Бриджерс выпустила сборник из 47 демозаписей со своего знаменитого альбома «Lost Weekend», включая версию главного сингла «Lost Boys» в дуэте с коллегой по туру Алексом Г. Уроженец Хавертауна указан в качестве соавтора песни.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/phoebe-bridgers-lost-demos-alex-g-lost-weekend/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/121626_Phoebe_Bridgers.JPG",
    "ts": 1797441571000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Большое исправление: рецепт хорошей жизни",
-   "s": "",
+   "s": "Что нужно, чтобы жить наилучшей жизнью? Что нужно для самореализации и счастья?",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/big-fix-recipe-for-a-good-life/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/121626V1.jpg",
    "ts": 1797440401000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Обзор матча «Иглз» — «Сихокс»: 5 вещей, на которые стоит обратить внимание",
@@ -263,16 +283,6 @@
    "sumDone": true
   },
   {
-   "t": "В ответ на закон штата Делавэр о доступном жилье город Льюис вводит мораторий на заявки на строительство крупных жилых комплексов",
-   "s": "Городские чиновники следуют примеру руководства округа Сассекс и местных муниципалитетов, заявляя, что им необходимо изменить процедуры рассмотрения заявок, чтобы они соответствовали новому закону штата.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/lewes-moratorium-large-housing-development-applications/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/lewes-city-hall-file-sg-scaled.jpg",
-   "ts": 1797367926000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Вышел Гид Мишлен 2026. Вот как выступила Филадельфия",
    "s": "Вышел Гид Мишлен — 2026 для городов Северо-Востока, и уже второй год […] Публикация «Гид Мишлен — 2026 уже здесь. Вот как Филадельфия выступила. Впервые опубликовано на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -291,19 +301,29 @@
    "ts": 1797337800000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Philadelphia: The Jawn Game уже сегодня в магазинах — и это может быть тот самый подарок к праздникам, который вы искали",
-   "s": "Думаете, что хорошо разбираетесь в викторинах о Филадельфии? Местный знаток, который понимает все тонкости […] Публикация «Филадельфия: игра The Jawn Game уже в продаже — и это может быть тот самый подарок к праздникам, который вы искали» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/14/philadelphia-the-jawn-game-review-interview/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/12-10-2026-K-Paynter-philadelphia-jawn-game.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1797274863000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Трамп накладывает вето на второй законопроект о прозрачности в деле Эпштейна",
+   "s": "Это всего лишь третье вето президента за его второй срок. Это свидетельствует о его неодобрении двухпартийного вопроса, по которому его партия вновь пошла против его воли.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5211x3474+0+0/resize/5211x3474!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F8f%2F0c17239842798f45465eacae440e%2Fgettyimages-2307871555.jpg",
+   "ts": 1797485169000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обвинения, выдвинутые штатом Миннесота против агента по делу об убийстве Претти, привели к юридическому противостоянию между штатом и федеральным правительством",
+   "s": "Прокуратура Миннесоты добивается ареста сотрудника пограничной службы, который прошлой зимой застрелил Алекса Претти. Агенту Хесусу Очоа предъявлено обвинение в убийстве второй степени. Он не находится под стражей, и считается, что он находится в Техасе. Министерство юстиции…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti-1-1024x683.jpg",
+   "ts": 1797465352000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Обзор новостей: Верховный суд рассмотрит апелляцию Трампа на решение по делу Э. Джин Кэрролл",
    "s": "В среду в программе News Hour Верховный суд рассмотрит апелляцию президента Трампа на решение суда о выплате 83 миллионов долларов за клевету писательнице Э. Джин Кэрролл. Четыре штата подают в суд на некоторые из крупнейших мировых технологических компаний в связи с тем, что они называют их «высокорискованными»…",
@@ -331,6 +351,36 @@
    "link": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/farm-1024x683.jpg",
    "ts": 1797464435000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Документальный фильм «НАЗА» рассказывает о жертвах среди гражданского населения в результате войны Израиля в Газе",
+   "s": "«Наза» — это еврейская аббревиатура, обозначающая сопутствующий ущерб. Это также название документального фильма, в котором рассматривается, как израильская армия проводила свою кампанию в Газе после террористической атаки ХАМАС 7 октября 2023 года. Он номинирован на премию «Оскар» в категории «Лучший…»",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/naza-1024x576.jpg",
+   "ts": 1797464100000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Дискуссия о роли Америки в меняющемся мире",
+   "s": "Насколько США должны вмешиваться в дела других стран? Американцы обсуждают этот вопрос с момента основания страны, и сегодня они снова с ним сталкиваются. В вашингтонском DACOR Bacon House, месте встреч дипломатического сообщества…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/the-debate-over-americas-role-in-a-changing-world",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/crossraods-1024x576.jpg",
+   "ts": 1797463811000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Краткий, но впечатляющий взгляд на общение с людьми, которые с вами не согласны",
+   "s": "В то время, когда политические разногласия могут сделать диалог невозможным, Ману Мил считает, что демократия зависит от нашей готовности продолжать разговор. Он является основателем и генеральным директором BridgeUSA, организации, возглавляемой студентами, которая объединяет молодых людей по всей…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/a-brief-but-spectacular-take-on-talking-with-people-who-disagree-with-you",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/bbs-1024x576.jpg",
+   "ts": 1797463501000,
    "ru": true,
    "sumDone": true
   },
@@ -406,6 +456,16 @@
    "sumDone": true
   },
   {
+   "t": "Верховный суд рассмотрит апелляцию Трампа на решение по делу о диффамации, поданную Э. Джин Кэрролл",
+   "s": "Верховный суд возобновил рассмотрение оспаривания президентом Трампом решения присяжных о выплате многомиллионной суммы, присужденной писательнице Э. Джин Кэрролл.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg",
+   "ts": 1797457967000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Власти Аляски закрыли расследование в связи с выборами в Сенат США, не обнаружив нарушений уголовного законодательства",
    "s": "Власти Аляски заявили в среду, что закрыли уголовное расследование по факту выборов в Сенат США в этом штате, не обнаружив доказательств нарушения законов в связи с тем, что в избирательном бюллетене фигурировал кандидат с тем же именем, что и у действующего сенатора.",
    "src": "PBS NewsHour",
@@ -417,43 +477,13 @@
   },
   {
    "t": "Согласно служебной записке, 2 диспетчера аэропорта Ла-Гуардия были уволены за то, что ушли с работы раньше положенного времени в ночь, когда самолет врезался в грузовик.",
-   "s": "",
+   "s": "Два авиадиспетчера были уволены за то, что покинули диспетчерскую вышку аэропорта Ла-Гуардия в Нью-Йорке на час раньше в ту ночь, когда самолет Air Canada врезался в пожарную машину, пересекавшую взлетно-посадочную полосу, в результате чего погибли оба пилота.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/03/2026-03-23T184913Z_1745606069_RC2GAKA4QYPX_RTRMADP_3_USA-CRASH-AIR-CANADA-1024x683.jpg",
    "ts": 1797457029000,
    "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Куба помилует более 700 человек, но неизвестно, входят ли в их число лица, заключенные в тюрьму по политическим мотивам",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T144335Z_2086294201_RC2D8PAR30HI_RTRMADP_3_COLOMBIA-CUBA-1024x682.jpg",
-   "ts": 1797456219000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Мясо бегемота, зараженное сибирской язвой, стало причиной смерти 5 человек и госпитализации еще 23 в Кении",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26350237826790-1024x717.jpg",
-   "ts": 1797456130000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Федеральная комиссия отказывается от рассмотрения плана Трампа по обустройству променада у Мемориала Линкольна",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T232843Z_703499601_RC28VOAUB3U5_RTRMADP_3_USA-STORM-1024x683.jpg",
-   "ts": 1797455454000,
-   "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Ведущие «Утреннего выпуска» вспоминают свои любимые интервью 2026 года",
@@ -466,24 +496,14 @@
    "sumDone": true
   },
   {
-   "t": "Сообщение AP: генеральный прокурор Нью-Йорка проводит расследование в отношении Nvidia",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T201412Z_1460203467_RC20GOAK3KKO_RTRMADP_3_IHG-NEW-YORK-HOTEL-LAWSUIT-1024x683.jpg",
-   "ts": 1797454081000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
    "t": "На выходных в интернете стало популярным синее ведро объемом 5 галлонов. Да, именно ведро.",
-   "s": "",
+   "s": "Когда отец 26-летнего Картера Нельсона увидел проблему с классическим 5-галлонным ведром, Нельсон, предприниматель из Миннеаполиса, приступил к работе. Он разработал новое ведро — и теперь социальные сети не могут им налюбоваться.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg",
    "ts": 1797446256000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Что может сделать Конгресс, контролируемый демократами, с Трампом в Белом доме?",
@@ -503,26 +523,6 @@
    "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4320x2711+0+0/resize/4320x2711!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe9%2F02%2Ffac6f14e4563a5ca157faef18ee5%2Fgettyimages-900080892.jpg",
    "ts": 1797438724000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Привет из индийской гималайской деревни, усеянной «домами-призраками»",
-   "s": "В Гималаях, недалеко от границы Индии с Китаем, появились группы бетонных сооружений, в которых никто не живет. Местные жители называют их «домами-призраками».",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg",
-   "ts": 1797429496000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Штаты подают в суд на OpenAI, Meta, Anthropic и китайских гигантов ИИ из-за «катастрофических» рисков",
-   "s": "Двухпартийная группа генеральных прокуроров обратилась в федеральный суд с просьбой обязать разработчиков ИИ внедрить новые меры безопасности в связи с угрозами для безопасности и критически важной инфраструктуры.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6960x4640+0+0/resize/6960x4640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fe5%2F4f90f29749b6a7ba71f22b230aa1%2Fgettyimages-2296543622.jpg",
-   "ts": 1797426003000,
    "ru": true,
    "sumDone": true
   }
