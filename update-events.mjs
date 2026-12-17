@@ -1,6 +1,7 @@
 // Philly Pulse events robot: looks for upcoming Russian, Ukrainian and other
 // post-Soviet concerts, shows and performances around Philadelphia on Ticketmaster
-// and SeatGeek, and saves them to events.json. The app shows them to the owner
+// and SeatGeek, plus every Philadelphia event of Event Cartel (eventcartel.com),
+// and saves them to events.json. The app shows them to the owner
 // as "candidates": the owner decides what to publish.
 //
 // Free keys (GitHub → Settings → Secrets and variables → Actions → New repository secret):
@@ -63,7 +64,7 @@ function hood(city, zip, state) {
 const found = new Map();
 function add(e) {
   if (!e.title || !/^\d{4}-\d{2}-\d{2}$/.test(e.date)) return;
-  const w = why(e.title, e.place); if (!w) return;
+  const w = e.why || why(e.title, e.place); if (!w) return;
   const key = norm(e.title).slice(0, 60) + '|' + e.date;
   if (found.has(key)) { const o = found.get(key); if (!o.link && e.link) o.link = e.link; return; }
   e.why = w;
@@ -119,15 +120,93 @@ async function seatgeek() {
   console.log('SeatGeek: checked', n);
 }
 
+
+// ---- Event Cartel (eventcartel.com): the main promoter of Russian-language shows in Philly ----
+// No key needed. Reads the Philadelphia list page, then each event page.
+const EC = 'https://eventcartel.com';
+const EC_LISTS = ['/events/all-categories/philadelphia/all-dates', '/events/concert/philadelphia/all-dates', '/events/theater/philadelphia/all-dates', '/events/family/philadelphia/all-dates'];
+const MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, sept: 9, oct: 10, nov: 11, dec: 12 };
+const pad = n => String(n).padStart(2, '0');
+const unHtml = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+async function getText(u) {
+  for (let i = 0; i < 3; i++) {
+    try { const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (PhillyPulse events robot; https://phillypulse.app)', 'Accept': 'text/html' } }); if (r.status === 429) { await sleep(2000); continue } if (!r.ok) return ''; return await r.text(); }
+    catch { await sleep(800) }
+  }
+  return '';
+}
+export function ecLinks(html) {
+  const out = new Set();
+  const t = String(html).replace(/\\\//g, '/').replace(/\\u002F/gi, '/');
+  for (const m of t.matchAll(/\/events\/[a-z-]+\/[A-Za-z0-9-]+-tickets-\d+/g)) out.add(m[0]);
+  return [...out];
+}
+const VENUE_SLUG = [[/sweeneys-station-saloon/i, "Sweeney's Station Saloon"], [/sweeneys/i, "Sweeney's"], [/kleinlife/i, 'JCC KleinLife'], [/keswick/i, 'Keswick Theatre'], [/union-transfer/i, 'Union Transfer'], [/underground-arts/i, 'Underground Arts'], [/merriam/i, 'Merriam Theater'], [/kimmel/i, 'Kimmel Center'], [/miller-theater/i, 'Miller Theater'], [/fillmore/i, 'The Fillmore Philadelphia'], [/tla|theatre-of-living-arts/i, 'Theatre of Living Arts']];
+export function ecParse(html, path) {
+  const e = { title: '', date: '', time: '', place: '', zip: '' };
+  // 1) JSON-LD Event, if the page has it
+  for (const m of String(html).matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      let j = JSON.parse(m[1]); const arr = [].concat(j['@graph'] || j);
+      const ev = arr.find(x => x && /Event/.test([].concat(x['@type']).join(' ')));
+      if (ev) {
+        e.title = unHtml(ev.name);
+        const sd = String(ev.startDate || ''); if (/^\d{4}-\d{2}-\d{2}/.test(sd)) { e.date = sd.slice(0, 10); const tm = sd.match(/T(\d{2}:\d{2})/); if (tm && tm[1] !== '00:00') e.time = tm[1]; }
+        const loc = [].concat(ev.location || [])[0] || {}; const a = loc.address || {};
+        e.place = [loc.name, typeof a === 'string' ? a : [a.streetAddress, a.addressLocality, a.addressRegion].filter(Boolean).join(', ')].filter(Boolean).join(', ');
+        e.zip = (typeof a === 'object' && a.postalCode) || '';
+      }
+    } catch {}
+  }
+  const text = unHtml(String(html).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' '));
+  // 2) title from <h1> or og:title
+  if (!e.title) {
+    const h1 = String(html).match(/<h1[^>]*>([\s\S]*?)<\/h1>/i), og = String(html).match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)/i);
+    e.title = unHtml((h1 && h1[1]) || (og && og[1]) || '');
+  }
+  e.title = e.title.replace(/\s*[|–-]\s*EventCartel.*$/i, '').replace(/\s+(Concert|Show|Performance|Event)?\s*in Philadelphia(, ?PA)?\s*$/i, '').trim();
+  // 3) date like "Dec. 20, 2026 8:00 PM" or "December 20, 2026"
+  if (!e.date) {
+    const d = text.match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)(?:,?\s+(?:at\s+)?(\d{1,2}):(\d{2})\s*([AP]M))?/i);
+    if (d) {
+      e.date = d[3] + '-' + pad(MON[d[1].toLowerCase()]) + '-' + pad(d[2]);
+      if (d[4]) { let h = +d[4] % 12; if (/pm/i.test(d[6])) h += 12; e.time = pad(h) + ':' + d[5]; }
+    }
+  }
+  // 4) place: street address on the page, venue from the link
+  if (!e.zip) { const z = (text.match(/,\s*(PA|NJ)\s+(\d{5})/) || String(path).match(/-(?:pa|PA)-(\d{5})/) || [])[2] || (String(path).match(/(19\d{3}|08\d{3})/) || [])[1] || ''; e.zip = z; }
+  if (!e.place) {
+    const v = VENUE_SLUG.find(([r]) => r.test(path)); const addr = text.match(/\b\d{2,6} (?:[NSEW]\.? )?[A-Z][A-Za-z'-]+(?: [A-Z][A-Za-z'-]+){0,3} (?:Avenue|Ave|Street|St|Road|Rd|Boulevard|Blvd|Pike|Lane|Ln|Drive|Dr|Way|Highway|Hwy|Place|Pl)\.?, [A-Za-z .]{3,30}, (PA|NJ) \d{5}/);
+    e.place = [v && v[1], addr && addr[0]].filter(Boolean).join(', ') || 'Philadelphia';
+  }
+  return e;
+}
+async function eventcartel() {
+  const links = new Set();
+  for (const l of EC_LISTS) { for (const x of ecLinks(await getText(EC + l))) links.add(x); await sleep(400); }
+  let n = 0, ok = 0;
+  for (const path of [...links].slice(0, 60)) {
+    const html = await getText(EC + path); await sleep(400); n++;
+    if (!html) continue;
+    const e = ecParse(html, path);
+    if (!e.title || !e.date) { console.log('Event Cartel: could not read', path); continue; }
+    const st = /,\s*NJ\b/.test(e.place) || /^08/.test(e.zip) ? 'NJ' : 'PA';
+    add({ title: e.title, date: e.date, time: e.time, place: e.place, link: EC + path, src: 'Event Cartel', hood: hood(/philadelphia/i.test(e.place + path) ? 'philadelphia' : '', e.zip, st), why: 'афиша Event Cartel' });
+    ok++;
+  }
+  console.log('Event Cartel: links', links.size, '· pages', n, '· read', ok);
+}
+
 if (!TM && !SG) console.log('No TM_API_KEY or SEATGEEK_CLIENT_ID secret yet — keeping the old list.');
 if (TM) await ticketmaster().catch(e => console.log('Ticketmaster failed', e.message));
 if (SG) await seatgeek().catch(e => console.log('SeatGeek failed', e.message));
+if (!process.env.NO_RUN) await eventcartel().catch(e => console.log('Event Cartel failed', e.message));
 
 const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
 const old = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({ items: [] }));
 const firstSeen = new Map((old.items || []).map(e => [e.id, e.seen]));
 let items = [...found.values()];
-if (!items.length && !TM && !SG) items = old.items || []; // keep what we had if there are no keys
+if (!items.length) items = old.items || []; // keep what we had if there are no keys
 const now = new Date().toISOString();
 items = items.filter(e => e.date >= today).map(e => ({ ...e, seen: firstSeen.get(e.id) || now })).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).slice(0, 150);
 await writeFile('events.json', JSON.stringify({ updated: now, items }, null, 1));
