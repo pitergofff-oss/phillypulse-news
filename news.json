@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T13:29:53.646Z",
+ "updated": "2026-12-18T16:21:21.327Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Компания, использующая ИИ в местных новостях; похороны в кафе с хот-догами IKEA; изменения в законодательстве в 2027 году | Утренний обзор",
-   "s": "#ПУБЛИКАЦИЯ_ДНЯ_В_BILLY_PENN Музыка на Маркет-стрит (фото: @neptunosvws) Кто такая Paradise Media, передовая в области ИИ компания, управляющая местными новостями? Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает […] Публикация «Компания, использующая ИИ, в местных новостях; кафе с хот-догами IKEA…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/18/paradise-media-artificial-intelligence-local-news-philly-ikea-hot-dog-cafe-funeral-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.32.59-PM.png?fit=824%2C1024&ssl=1",
-   "ts": 1797597000000,
+   "t": "Житель Нью-Джерси признан виновным в предложении 12 000 долларов за заказное убийство жителя Филадельфии",
+   "s": "39-летний Брайант Джарвис из округа Глостер был осужден в четверг по обвинениям, связанным с заговором с целью заказного убийства мужчины в Филадельфии и запугиванием свидетелей.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-jersey-man-convicted-murder-hire-plot-man-philadelphia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/murder_for_hire.jpg",
+   "ts": 1797607229000,
    "ru": true,
    "sumDone": true
   },
@@ -18,7 +18,37 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-evan-tengesdahl-xavier-gilliam-dylan-riley-ryan-wingo-howard-sampson/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-11-08T004243Z_1213025789_MT1USATODAY30305115_RTRMADP_3_NCAA-FOOTBALL-.JPG",
-   "ts": 1797594726000,
+   "ts": 1797605307000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Компания Guinness ищет амбассадора пивоварни в Филадельфии с зарплатой в шесть цифр",
+   "s": "Ирландский пивной бренд Guinness ищет представителя пивоварни в Филадельфии. Должность предусматривает зарплату в размере от 100 000 до 120 000 долларов США и требует 7–10 лет опыта работы в сфере производства напитков или гостиничного бизнеса.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/guiness-hiring-philly-brewery-ambassador/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Guinness_Ambassador_job.jpg",
+   "ts": 1797604965000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джоэл Эмбиид говорит: «Меня не будут обменивать». Он хочет провести всю карьеру в «Сиксерс»",
+   "s": "После нескольких дней слухов о возможном обмене Джоэл Эмбиид заявил, что планирует провести всю свою карьеру в Филадельфии. «Меня не собираются обменивать», — сказал Эмбиид.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-nba-trade-rumors-contract-stats-highlights/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T020337Z_1210259314_MT1USATODAY30615681_RTRMADP_3_NBA-DALLAS-MAV.JPG",
+   "ts": 1797603718000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Компания, использующая ИИ в местных новостях; похороны в кафе с хот-догами IKEA; изменения в законодательстве в 2027 году | Утренний обзор",
+   "s": "#ПУБЛИКАЦИЯ_ДНЯ_В_BILLY_PENN Музыка на Маркет-стрит (фото: @neptunosvws) Кто такая Paradise Media, передовая в области ИИ компания, управляющая местными новостями? Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает […] Публикация «Компания, использующая ИИ, в местных новостях; кафе с хот-догами IKEA…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/18/paradise-media-artificial-intelligence-local-news-philly-ikea-hot-dog-cafe-funeral-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.32.59-PM.png?fit=824%2C1024&ssl=1",
+   "ts": 1797597000000,
    "ru": true,
    "sumDone": true
   },
@@ -83,16 +113,6 @@
    "sumDone": true
   },
   {
-   "t": "Компания Guinness ищет амбассадора пивоварни в Филадельфии с зарплатой в шесть цифр",
-   "s": "Ирландский пивной бренд Guinness ищет представителя пивоварни в Филадельфии. Должность предусматривает зарплату в размере от 100 000 до 120 000 долларов США и требует 7–10 лет опыта работы в сфере производства напитков или гостиничного бизнеса.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/guiness-hiring-philly-brewery-ambassador/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Guinness_Ambassador_job.jpg",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Прекращаете прием препарата для снижения веса на основе ГПП-1? Что ожидать и как подготовиться",
    "s": "Рост расходов на здравоохранение означает, что большему числу людей, возможно, придется прекратить прием препаратов для снижения веса, содержащих ГПП-1, таких как Оземпик, Вегови, Мунджаро и Зепбаунд. Рассказываем, чего ожидать и как подготовиться к переходу.",
    "src": "PhillyVoice",
@@ -109,16 +129,6 @@
    "link": "https://whyy.org/articles/delaware-emergency-shelter-beds-winter/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/wilmington-delaware-snow-storm-plow-JPG-02-012526-file.jpg",
    "ts": 1797586244000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Джоэл Эмбиид говорит: «Меня не будут обменивать». Он хочет провести всю карьеру в «Сиксерс»",
-   "s": "После нескольких дней слухов о возможном обмене Джоэл Эмбиид заявил, что планирует провести всю свою карьеру в Филадельфии. «Меня не собираются обменивать», — сказал Эмбиид.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-nba-trade-rumors-contract-stats-highlights/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T020337Z_1210259314_MT1USATODAY30615681_RTRMADP_3_NBA-DALLAS-MAV.JPG",
-   "ts": 1797566836000,
    "ru": true,
    "sumDone": true
   },
@@ -213,16 +223,6 @@
    "sumDone": true
   },
   {
-   "t": "Шоу дронов по мотивам «Гарри Поттера» возвращается в Subaru Park с 1200 дронами",
-   "s": "Шоу дронов по мотивам «Гарри Поттера» снова пройдет в Subaru Park в Честере 4–5 июня 2027 года. Узнайте время начала шоу с участием 1200 дронов, цены на билеты и информацию о парковке.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/harry-potter-drone-show-subaru-park-chester-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/HarryPotterDroneShow_1.png",
-   "ts": 1797526903000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Что такое Paradise Media — компания, использующая ИИ для управления местными новостями?",
    "s": "Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает веб-сайт […] Публикация «Кто такая Paradise Media, компания, использующая ИИ для управления местными новостями?» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -273,16 +273,6 @@
    "sumDone": true
   },
   {
-   "t": "После закрытия больницы Crozer в округе Делавэр осталась всего 1 родильная палата. Беременные пациентки ощущают напряжение",
-   "s": "Закрытие Crozer Health привело к кризису в сфере охраны материнского здоровья в Нижнем Делко, где жительницы сталкиваются с задержками при стимуляции родов и вынуждены совершать длительные поездки для получения стандартной медицинской помощи.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-county-hospital-maternity-care-crozer-pregnancy/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-15-2026-K-Paynter-declo-maternal-health-crisis.jpg",
-   "ts": 1797507004000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Кафе с хот-догами в ИКЕА закрылось. Комедиантка Бетси Кенни организует его похороны",
    "s": "В прошлом месяце Филадельфия лишилась настоящего кулинарного символа — шведского бистро в […] Публикация «Кафе с хот-догами IKEA закрылось. Комедиантка Бетси Кенни проводит его похороны» впервые появилась на сайте Billy Penn на WHYY.",
    "src": "Billy Penn",
@@ -301,9 +291,119 @@
    "ts": 1797472813000,
    "ru": true,
    "sumDone": true
+  },
+  {
+   "t": "«Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию",
+   "s": "Идея, лежащая в основе «Операции „Мясной фарш“», на самом деле абсурдна, и именно это делает ее […] The post «Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/16/operation-mincemeat-wartime-musical-comedy-forrest-theatre/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/OPERATION-MINCEMEAT-6-scaled.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1797460200000,
+   "ru": true,
+   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Сенат принял пятилетний законопроект о сельском хозяйстве, направленный на усиление поддержки продовольственного и сельскохозяйственного секторов, и направил его Трампу",
+   "s": "В пятницу Сенат подавляющим большинством голосов принял пятилетний законопроект о сельском хозяйстве, направленный на укрепление федеральной системы социальной защиты фермеров, отложив при этом на два года надвигающиеся изменения в национальной программе продовольственной помощи, которые были частью крупного налогового законопроекта республиканцев…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T235753Z_86241524_RC2LWOAG7W99_RTRMADP_3_IOWA-ARMY-DETONATION-1024x682.jpg",
+   "ts": 1797610166000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс принял долгожданный законопроект о сельском хозяйстве, отложив на 2 года сокращение федеральной программы SNAP",
+   "s": "Законодательство содержит ряд других положений, связанных с программой SNAP, например разрешение получателям помощи покупать жареных цыплят, используя свои продовольственные льготы.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg",
+   "ts": 1797609195000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Скоро ли появится более дешевый бензин? Конгресс проголосовал за то, чтобы сделать E15 законным круглый год",
+   "s": "Положение, которое входит в законопроект о сельском хозяйстве на 2026 год, может немного снизить стоимость бензина, а также дать толчок развитию сельскохозяйственного сектора.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
+   "ts": 1797609134000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Комитет Палаты представителей по этике передал дело конгрессмена-республиканца Кори Миллса на уголовное расследование в связи с внесением наличных депозитов на сумму более 450 000 долларов США",
+   "s": "В пятницу Комитет Палаты представителей по этике передал дело республиканского конгрессмена от Флориды Кори Миллса в Министерство юстиции в связи с тем, что, по его словам, были потенциальные преступления, связанные с получением им более 450 000 долларов наличными из неизвестного источника за время его работы в Конгрессе.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-29T170322Z_766535274_RC23ZKA63JDQ_RTRMADP_3_IRAN-CRISIS-USA-CONGRESS-1024x683.jpg",
+   "ts": 1797607992000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В борьбе за досье Эпштейна последнее слово остается за Томасом Масси, а не за Трампом",
+   "s": "Республиканец из Кентукки получил высокую оценку коллег из обеих партий за свои усилия по обнародованию документов по делу Джеффри Эпштейна.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
+   "ts": 1797607612000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ФИФА объявляет, что Netflix приобрел права на трансляцию чемпионатов мира по футболу среди мужчин 2030 и 2034 годов в США",
+   "s": "В четверг ФИФА официально объявила, что Netflix приобрел права на трансляцию чемпионатов мира по футболу среди мужчин 2030 и 2034 годов в США.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/fifa-announces-netflix-wins-u-s-broadcast-rights-to-the-2030-and-2034-mens-world-cups",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-30T160242Z_1389460296_RC27C6AALYOM_RTRMADP_3_INDIA-PAKISTAN-NETFLIX-1024x726.jpg",
+   "ts": 1797607466000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс проголосовал за запрет китайских автомобилей как минимум на 15 лет. Это благо для американских автопроизводителей",
+   "s": "В четверг Конгресс окончательно одобрил законопроект, запрещающий ввоз китайских автомобилей в Соединенные Штаты как минимум на 15 лет. Это — крупная победа американских автопроизводителей и профсоюзов, которая, по словам сторонников законопроекта, также укрепит национальную безопасность.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T060646Z_1998151328_RC2U2IAXM752_RTRMADP_3_CHINA-AUTOS-1024x701.jpg",
+   "ts": 1797604813000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Люди собрались на похороны, чтобы почтить память китайского повара, смертельно избитого на станции метро",
+   "s": "В пятницу скорбящие собрались в похоронном бюро Бруклина на поминальную службу по Ляну Цзецэю, шеф-повару-иммигранту, чья американская мечта закончилась шокирующим смертельным избиением на станции метро Нью-Йорка.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-beaten-in-subway-station",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T140523Z_179520542_RC2DAPADB91I_RTRMADP_3_USA-CRIME-NEW-YORK-1024x683.jpg",
+   "ts": 1797603559000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Информатор предупреждает, что «поспешное» внедрение инструмента на основе ИИ со стороны FAA ставит под угрозу безопасность пассажиров",
+   "s": "Авиадиспетчер с многолетним стажем утверждает, что поспешное внедрение FAA новой системы программного обеспечения с использованием ИИ ставит под угрозу безопасность авиапассажиров. Сегодня информатор обнародовал свою позицию в письме Конгрессу.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
+   "ts": 1797603336000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Искусственный интеллект», история создания ChatGPT, — это самая смешная хоррор-история или самая страшная комедия года.",
+   "s": "Фильм Луки Гуаданьино ловко преподносит эту историю об искусственном интеллекте в виде комедии о братстве гиков — с кодированием, играми, оскорблениями и тестостероном.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F75%2Fd4500bc14afebfc353deb5bf5f8b%2Fandrew-garfield-as-sam-altman-and-yura-borisov-as-ilya-sutskever-in-artificial-courtesy-of-neon.jpg",
+   "ts": 1797602507000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Памяти художника, писателя и режиссера Фрэнка Миллера",
    "s": "Миллер, скончавшийся 6 декабря, написал популярные серии комиксов для франшиз Marvel и DC Comics. Среди его работ — «Город грехов», «Новый Человек-паук» и «Сорвиголова». Первоначально транслировалось в 2005 году.",
@@ -354,56 +454,6 @@
    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
    "ts": 1797591600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Вашингтон отказался от плана по обучению детей чтению. Новое исследование показывает, что план был эффективным",
-   "s": "Программа «Чтение — прежде всего» была прекращена Конгрессом из-за сомнений в ее эффективности. Спустя годы некоторые исследователи придерживаются иного мнения.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5520x3339+0+0/resize/5520x3339!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Fe4%2F2ae18f6a436cb27a3093964e70f4%2Fgettyimages-494330475.jpg",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На фоне бума центров обработки данных в Бразилии некоторые жители страны обеспокоены воздействием на климат",
-   "s": "Бразилия — популярное место для строительства центров обработки данных американскими технологическими компаниями. Поскольку правительство рассматривает возможность предоставления налоговых льгот для центров обработки данных, работающих на ископаемом топливе, бразильцы опасаются, что это может отбросить страну назад.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Семья и друзья Джеки Ляна собрались, чтобы почтить его память в Бруклине",
-   "s": "Китайского иммигранта Ляна Цзе Цая, известного как Джеки, помнят как вежливого и трудолюбивого человека. Его смерть после жестокого избиения на платформе нью-йоркского метро вызвала возмущение и печаль.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8989x6226+0+0/resize/8989x6226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F1d%2F200551e441deb4ff2c61bed14688%2F2026-12-17-liangboroughpark-67.jpg",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Крупные штаты заявляют, что не будут соблюдать федеральный запрет на содержание ТГК в конопле. Как это будет работать?",
-   "s": "Действия штатов открывают предприятиям возможность производить и продавать продукцию, содержащую более 0,4 миллиграмма ТГК — психоактивного вещества, содержащегося в каннабисе. Но межштатная торговля запрещена.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5064x3376+0+0/resize/5064x3376!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F6a%2Fcbcb57734549972ce95ec8930eca%2Fgettyimages-2283702093.jpg",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Салаты из омаров, знаменитые Джастины и ведро — это последняя новостная викторина 2026 года!",
-   "s": "Тест: Насколько хорошо вы знаете Десять заповедей?",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F50%2Fddae77b049119770ab92fb0232e0%2Faiko-nicky-james.jpg",
-   "ts": 1797588000000,
    "ru": true,
    "sumDone": true
   },
@@ -474,56 +524,6 @@
    "link": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351570287004-1024x683.jpg",
    "ts": 1797550793000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенатор Ким утверждает, что Лутник «затягивал» расследования в отношении Nvidia ради финансовой выгоды",
-   "s": "Чтобы получить дополнительную информацию о показаниях министра торговли Говарда Лютника на Капитолийском холме, Амна Наваз поговорила с сенатором-демократом Энди Кимом из Нью-Джерси, членом Банковского комитета Сената.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat3-1024x576.jpg",
-   "ts": 1797550552000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: законопроект о фермерских хозяйствах преодолел процедурное препятствие в Сенате",
-   "s": "В нашем новостном обзоре за четверг: Сенат подавляющим большинством голосов преодолел последнее процедурное препятствие на пути к принятию пятилетнего законопроекта о сельском хозяйстве; президент Трамп сегодня уволил заместителя постоянного представителя США при ООН Тэмми Брукс на фоне сообщений о напряженности внутри миссии США при Организации Объединенных Наций и…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-5-1024x683.jpg",
-   "ts": 1797550233000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ЮНИСЕФ отмечает 80-летие на фоне роста потребностей детей и сокращения бюджетов на оказание помощи",
-   "s": "В этом месяце Детскому фонду Организации Объединенных Наций, или ЮНИСЕФ, исполняется 80 лет. Основанный на руинах Второй мировой войны, он помог сократить детскую смертность на 60% с 1990 года. Однако в прошлом году международная государственная помощь фонду сократилась на 23 %, что стало самым значительным снижением финансирования за всю историю. Поскольку помощь…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unicef-1024x683.jpg",
-   "ts": 1797549922000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Звезда фильма «Непривычная земля» Фрида Пинто о семье и представительстве Южной Азии",
-   "s": "Фрида Пинто исполняет главную роль в новом драматическом сериале Netflix «Непривычная земля». Сериал, вдохновленный одноименным сборником рассказов Джумпы Лахири 2008 года, повествует о двух индоамериканских семьях в Кембридже, штат Массачусетс. Амна Наваз встретилась с Пинто для нашей…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/unaccustomed-earth-star-freida-pinto-on-family-and-south-asian-representation",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unaccustomed-1024x576.jpg",
-   "ts": 1797549659000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как потепление климата меняет этот зимний рай",
-   "s": "Мерцающие огни, альпийские крыши и свежий снежный покров. Для миллионов людей это идеальная праздничная картина. Несколько десятилетий назад небольшой городок преобразился, чтобы воплотить эту мечту в жизнь. Но по мере того, как зимы становятся теплее и влажнее, реальность начинает…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/how-a-warming-climate-is-reshaping-this-winter-wonderland",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/wonderland-1024x576.jpg",
-   "ts": 1797549307000,
    "ru": true,
    "sumDone": true
   }

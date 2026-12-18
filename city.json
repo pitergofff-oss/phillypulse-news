@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:31:26.553Z",
+ "updated": "2026-12-18T16:22:29.595Z",
  "weather": [],
  "septa": [
   {
@@ -97,6 +97,16 @@
    "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
    "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
+  }
+ ],
+ "notices": [
+  {
+   "key": "irs:IRS reminder: Taxpayers can correct digital asset reporting errors",
+   "src": "irs",
+   "en": "IRS reminder: Taxpayers can correct digital asset reporting errors",
+   "ru": "Напоминание от Налогового управления США: налогоплательщики могут исправить ошибки в отчетности по цифровым активам",
+   "link": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
+   "ts": 1796947200000
   }
  ]
 }
