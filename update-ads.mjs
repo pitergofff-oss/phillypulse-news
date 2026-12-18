@@ -2,7 +2,7 @@
 //
 // 1) jobs — vacancies for Russian / Ukrainian speakers around Philadelphia from the
 //    Jooble jobs API (made for showing on other sites, with a link back to the job).
-//    The app shows them in «Объявления» automatically. Checked once every 3 days,
+//    The app shows them in «Объявления» automatically. Checked once a day,
 //    2 requests, because the free key has a limited number of requests.
 // 2) candidates — ads from open Russian-language boards (Ad&Life, Bazar.club, RusRek).
 //    They are NOT published: the owner sees them in «Я» and publishes only after
@@ -39,11 +39,11 @@ function jobHood(place) {
   return 'cc';
 }
 async function jooble() {
-  // The free key has a limited number of requests, so look only once every 3 days.
+  // The free key has a limited number of requests (2 per check), so look once a day.
   const last = Date.parse(old.jobsUpdated || 0) || 0;
-  if (Date.now() - last < 70 * 3600e3 && Array.isArray(old.jobs)) { console.log('Jooble: checked recently, keeping'); return { jobs: old.jobs, at: old.jobsUpdated } }
+  if (Date.now() - last < 22 * 3600e3 && Array.isArray(old.jobs)) { console.log('Jooble: checked recently, keeping'); return { jobs: old.jobs, at: old.jobsUpdated } }
   const map = new Map(), oldTr = new Map((old.jobs || []).map(j => [j.id, j.t]));
-  for (const keywords of ['russian speaking', 'ukrainian speaking']) {
+  for (const keywords of ['russian', 'ukrainian']) {
     let j = null;
     try {
       const r = await fetch('https://jooble.org/api/' + JKEY, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ keywords, location: 'Philadelphia, PA', radius: '50', page: '1' }) });
