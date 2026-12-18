@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-18T00:30:39.464Z",
+ "updated": "2026-12-18T09:29:00.900Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Джоэл Эмбиид говорит: «Меня не будут обменивать». Он хочет провести всю карьеру в «Сиксерс»",
+   "s": "После нескольких дней слухов о возможном обмене Джоэл Эмбиид заявил, что планирует провести всю свою карьеру в Филадельфии. «Меня не собираются обменивать», — сказал Эмбиид.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-nba-trade-rumors-contract-stats-highlights/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T020337Z_1210259314_MT1USATODAY30615681_RTRMADP_3_NBA-DALLAS-MAV.JPG",
+   "ts": 1797566836000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джейлен Браун вернулся в игру, а «Сиксерс» одержали победу благодаря Джоэлу Эмбииду и Тайризу Макси, которые преодолели спад формы",
+   "s": "Впервые с начала ноября у «Сиксерс» был в распоряжении полный стартовый состав. Впервые более чем за две недели они одержали победу.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-mavericks-76ers-news-analysis-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-vj-edgecombe/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T001246Z_1048896164_MT1USATODAY30614085_RTRMADP_3_NBA-DALLAS-MAV.JPG",
+   "ts": 1797566816000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "South Philly Barbacoa открыл свой первый международный поп-ап в Эквадоре",
    "s": "С 10 по 12 декабря ресторан South Philly Barbacoa провел свой первый международный поп-ап в Эквадоре. Шеф-повар Кристина Мартинес, удостоенная премии Джеймса Бирда и принимавшая участие в шоу «Стол шеф-повара», затем отправится в Вашингтон, округ Колумбия.",
@@ -153,26 +173,6 @@
    "sumDone": true
   },
   {
-   "t": "Прогнозы на 15-ю неделю НФЛ: прямые ставки, ставки с форой и ставки на выбывание",
-   "s": "Для любителей азартных игр — мои прогнозы на 15-ю неделю НФЛ.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/week-15-nfl-straight-against-spread-and-survivor-pool-picks-2026-eagles-seahawks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T205113Z_1701502544_MT1USATODAY30583460_RTRMADP_3_NFL-INDIANAPOL.JPG",
-   "ts": 1797522450000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Кинотеатр в Фениксвилле покажет всю трилогию «Властелин колец» в рамках 13-часового марафона в январе этого года",
-   "s": "2 января 2027 года в кинотеатре Colonial Theatre в Финиксвилле пройдет 13-часовой марафон, в рамках которого будут показаны все три расширенные версии фильмов «Властелин колец». Ознакомьтесь с расписанием и ценами на билеты.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/lord-of-the-rings-extended-trilogy-marathon-phoenixville-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/colonial-theater-phoenixville.jpg",
-   "ts": 1797520647000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Сила постановки вопросов",
    "s": "Хотя мы жаждем простых ответов, философ Лани Уотсон утверждает, что именно вопросы являются ключом к нашему развитию и благополучию.",
    "src": "WHYY",
@@ -304,6 +304,17 @@
   }
  ],
  "us": [
+  {
+   "t": "Утренний обзор новостей",
+   "s": "Министр торговли Лютник столкнулся с жесткими вопросами в Сенате, Конгресс преодолел вето президента на закон об Эпштейне, Манджоне будет вынесен приговор в федеральном суде за убийство руководителя медицинского учреждения.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+   "img": "",
+   "ts": 1797584501000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
   {
    "t": "Расследование антисемитизма в Австралии не выявило просчетов разведки до стрельбы на пляже Бонди-Бич",
    "s": "В заключительном отчете по итогам крупного независимого расследования антисемитизма в Австралии говорится, что среди служб безопасности и правоохранительных органов страны не было никаких просчетов в разведывательной деятельности, которые могли бы предотвратить смертельную стрельбу, произошедшую в 2025 году во время празднования Хануки…",
@@ -512,16 +523,6 @@
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1662+0+0/resize/2492x1662!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg",
    "ts": 1797501960000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Китайский шок» привел к массовым увольнениям в 2000-х годах. Как США могут лучше подготовиться к внедрению ИИ?",
-   "s": "Перевод рабочих мест в Китай привел к массовым увольнениям в 2000-х годах и способствовал началу десятилетия политических потрясений. Как США могут лучше подготовить сегодняшнюю рабочую силу к потенциальным потрясениям, связанным с внедрением ИИ?",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5709x3640+0+0/resize/5709x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ff7%2Ffed4037a4fc1bca589c307dd099d%2Fgettyimages-1230808048.jpg",
-   "ts": 1797501600000,
    "ru": true,
    "sumDone": true
   }
