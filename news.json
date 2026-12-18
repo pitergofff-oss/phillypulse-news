@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-18T09:29:00.900Z",
+ "updated": "2026-12-18T13:29:53.646Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Компания, использующая ИИ в местных новостях; похороны в кафе с хот-догами IKEA; изменения в законодательстве в 2027 году | Утренний обзор",
+   "s": "#ПУБЛИКАЦИЯ_ДНЯ_В_BILLY_PENN Музыка на Маркет-стрит (фото: @neptunosvws) Кто такая Paradise Media, передовая в области ИИ компания, управляющая местными новостями? Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает […] Публикация «Компания, использующая ИИ, в местных новостях; кафе с хот-догами IKEA…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/18/paradise-media-artificial-intelligence-local-news-philly-ikea-hot-dog-cafe-funeral-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.32.59-PM.png?fit=824%2C1024&ssl=1",
+   "ts": 1797597000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
+   "s": "Каждый год в течение сезона университетского футбола, пока вы смотрите игры, мы каждую неделю указываем пять игроков, за которыми стоит понаблюдать и которые логично подходят для «Филадельфия Иглз» на драфте НФЛ следующего года.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-evan-tengesdahl-xavier-gilliam-dylan-riley-ryan-wingo-howard-sampson/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-11-08T004243Z_1213025789_MT1USATODAY30305115_RTRMADP_3_NCAA-FOOTBALL-.JPG",
+   "ts": 1797594726000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "За каждым случаем передачи ребенка на воспитание стоит семья, которая сталкивается с новыми трудностями, но тем, кто заботится о детях с особыми потребностями, требуется больше поддержки.",
+   "s": "Приемные родители, заботящиеся о детях с особыми потребностями, сталкиваются с дополнительными трудностями, что подчеркивает необходимость в более углубленной подготовке, ресурсах и постоянной поддержке.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-foster-care-special-needs-childrens-beach-house/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/childrens-beach-house-2026-12-17-1.png",
+   "ts": 1797593453000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "2026 год в фотографиях: WHYY News освещает год торжеств и конфликтов",
+   "s": "Взгляд на 2026 год глазами отмеченных наградами фотографов WHYY News.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/2026-year-in-photos-best-philadelphia-delaware-valley/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-07-03-k-paynter-250th-heat-bust-7.jpeg",
+   "ts": 1797591651000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Можем ли мы найти техническое решение проблемы изменения климата?",
+   "s": "Во всем мире все больше сообществ сталкиваются с угрозами существованию, вызванными изменением климата. В этом выпуске мы рассмотрим поиск решений: от многолетней борьбы одного района с повышением уровня воды до спорных солнечных…",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/can-we-engineer-our-way-out-of-climate-change/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-09-2026-K-Paynter-eastwick-brenda-whitfield-1.jpg",
+   "ts": 1797591646000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Этой зимой Эль-Ниньо принесет в регион Филадельфии теплые температуры и «резкие перепады погоды»",
+   "s": "Естественный климатический режим также может привести к увеличению числа зимних штормов в регионе Филадельфии.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-region-el-nino-weather-winter-storms/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/03/03-26-2025-philadelphia-aerial-housing-9.jpg",
+   "ts": 1797589840000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пенсильвания присоединяется к программе школьных ваучеров, поддерживаемой Трампом. Вот как это работает",
+   "s": "Республиканцы приветствовали этот план, в то время как многие демократы и лидеры в сфере образования раскритиковали его, назвав скрытой схемой ваучеров для частных школ.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/pennsylvania-school-voucher-program-trump/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/josh-shapiro-2026-11-13-ap-1-scaled.jpg",
+   "ts": 1797588918000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Филадельфия станет первым городом в США, где будут защищены права работниц, находящихся в периоде менопаузы, перименопаузы и менструации",
+   "s": "Новый городской закон обязывает работодателей предоставлять разумные условия, когда проблемы репродуктивного здоровья «существенно» мешают работнику выполнять свои обязанности.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-menopause-protection-reproductive-health-employment/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Philadelphia-menopause-forum-2-scaled.jpg",
+   "ts": 1797588050000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Компания Guinness ищет амбассадора пивоварни в Филадельфии с зарплатой в шесть цифр",
+   "s": "Ирландский пивной бренд Guinness ищет представителя пивоварни в Филадельфии. Должность предусматривает зарплату в размере от 100 000 до 120 000 долларов США и требует 7–10 лет опыта работы в сфере производства напитков или гостиничного бизнеса.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/guiness-hiring-philly-brewery-ambassador/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Guinness_Ambassador_job.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Прекращаете прием препарата для снижения веса на основе ГПП-1? Что ожидать и как подготовиться",
+   "s": "Рост расходов на здравоохранение означает, что большему числу людей, возможно, придется прекратить прием препаратов для снижения веса, содержащих ГПП-1, таких как Оземпик, Вегови, Мунджаро и Зепбаунд. Рассказываем, чего ожидать и как подготовиться к переходу.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/glp1-weight-loss-medications-stopping-tips/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121826_Zepbound_GLP1_Weight_Loss_Drugs.JPG",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Буквально спасая жизни»: жилищное управление штата Делавэр финансирует места в приютах для экстренного размещения с приближением зимы",
+   "s": "Приюты Code Purple предоставляют дополнительные койки для размещения людей, живущих на улице, в периоды суровой погоды.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-emergency-shelter-beds-winter/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/wilmington-delaware-snow-storm-plow-JPG-02-012526-file.jpg",
+   "ts": 1797586244000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Джоэл Эмбиид говорит: «Меня не будут обменивать». Он хочет провести всю карьеру в «Сиксерс»",
    "s": "После нескольких дней слухов о возможном обмене Джоэл Эмбиид заявил, что планирует провести всю свою карьеру в Филадельфии. «Меня не собираются обменивать», — сказал Эмбиид.",
@@ -133,42 +243,12 @@
    "sumDone": true
   },
   {
-   "t": "Выставка «Sunday Best», посвященная стилю афроамериканцев, откроется в Филадельфийском художественном музее в мае",
-   "s": "Выставка «Sunday Best» пройдет с 1 мая по 22 августа 2027 года в Филадельфийском художественном музее. Посмотрите фрак Фредерика Дугласа и более 250 произведений, отражающих стиль чернокожих.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sunday-best-black-style-philadelphia-museum-of-art-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/SNB-173893_AGO_loan_-_EXH.175156.jpg",
-   "ts": 1797524164000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Палата представителей подавляющим большинством голосов отменяет вето Трампа на законопроект о прозрачности в отношении Эпштейна. Следующим на очереди — Сенат.",
    "s": "Преодоление вето — первый такой случай во время второго срока Трампа. Это подчеркивает подавляющую поддержку прозрачности в отношении правительственных расследований по делу Эпштейна.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/epstein-files-trump-veto-override/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/trump-g20-ap-2026-12-17.jpg",
    "ts": 1797523703000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Полиция Филадельфии расследует доставку свинины в мечеть в центре города",
-   "s": "В среду утром в мечеть в центре города пришла посылка со свининой и оскорбительным посланием, написанным от руки. Полиция Филадельфии расследует этот инцидент.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/center-city-mosque-pork-hate-crime-investigation/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121726_Center_City_Mosque_Pork_Package.jpg",
-   "ts": 1797523693000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о травмах игроков «Иглз» и «Сихокс» на 15-й неделе с анализом",
-   "s": "«Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах, опубликованный во вторник, перед матчем с «Сиэтл Сихокс», который состоится вечером в субботу. Это меньше, чем 26 игроков на прошлой неделе, хотя они внесли Джаликса Ханта и Джонатана Гринарда в список травмированных…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-22T180558Z_1183857558_MT1USATODAY30424571_RTRMADP_3_NFL-PITTSBUR_mUdBbX6.JPG",
-   "ts": 1797522797000,
    "ru": true,
    "sumDone": true
   },
@@ -203,62 +283,12 @@
    "sumDone": true
   },
   {
-   "t": "Новые законы штата вступят в силу в Пенсильвании в 2027 году. Что нужно знать",
-   "s": "От новых ограничений на использование мобильных телефонов в школах до изменений в системе медицинского страхования и законах о защите детей — вот чего могут ожидать жители Пенсильвании в новом году.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/new-pennsylvania-laws-2027/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/06/pennsylvania-capitol.jpg",
-   "ts": 1797505238000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "После нескольких лет закрытия больниц и сокращения услуг банкротство Redeemer Health вызывает новые опасения у пациентов в районе Филадельфии",
-   "s": "Больница Святого Искупителя в городке Абингтон, одна из последних независимых больниц в регионе Филадельфии, стала последней системой здравоохранения, которая не выдержала давления со стороны отрасли.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/redeemer-health-bankruptcy-hospital-abington-twp/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-16-2026-K-Paynter-holy-redeemer-hospital-file-art-5.jpg",
-   "ts": 1797503417000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В Северной Филадельфии молодые люди, достигшие возраста выхода из системы патронатного воспитания, находят дом без ограничений по времени проживания",
-   "s": "По оценкам, 20% молодых людей, воспитывающихся в приемных семьях, становятся бездомными, когда им исполняется 18 лет. В резиденции Глории Касарес, организованной в рамках проекта HOME, молодые люди получают поддержку, необходимую для создания стабильной жизни.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/north-philadelphia-foster-care-project-home/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/roshanda-price-markese-williams-2-am-121626.jpg",
-   "ts": 1797501626000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Кафе с хот-догами в ИКЕА закрылось. Комедиантка Бетси Кенни организует его похороны",
    "s": "В прошлом месяце Филадельфия лишилась настоящего кулинарного символа — шведского бистро в […] Публикация «Кафе с хот-догами IKEA закрылось. Комедиантка Бетси Кенни проводит его похороны» впервые появилась на сайте Billy Penn на WHYY.",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/17/ikea-hot-dog-cafe-philadelphia-funeral-comedian-betsy-kenney/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Hot-Dog-e1797456612147.jpg?fit=1024%2C832&ssl=1",
    "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Чем заняться в Филадельфии: праздничные концерты, комик Тиг Нотаро, «Операция «Мясной фарш» в театре Форрест и многое другое",
-   "s": "17–20 декабря: два больших вечера стендапа в театре The Playhouse в Уилмингтоне, а также концерт Филадельфийского оркестра «Великолепные звуки Рождества».",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/things-to-do-december-2026-weekend-3/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/tig-notaro-2026-02-15-ap-scaled.jpg",
-   "ts": 1797499800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сможет ли внутренний специалист «Филлис» спасти их резерв перспективных игроков?",
-   "s": "Клуб «Филлис» назначил на вакантную должность старшего директора по развитию игроков сотрудника из числа своих работников. Не совершают ли они ошибку, не обращаясь за пределами организации за новыми идеями о том, как исправить слабеющую систему подготовки игроков?",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/can-the-phillies-internal-hire-save-their-prospect-pipeline/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/05/Hittin-Season-Podcast-Tile-Update-3-26-scaled.jpeg",
-   "ts": 1797487227000,
    "ru": true,
    "sumDone": true
   },
@@ -271,49 +301,111 @@
    "ts": 1797472813000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Полиция расследует отправку посылки со свининой в мечеть Филадельфии",
-   "s": "Мечеть, расположенная недалеко от мэрии, сообщила о получении посылки и оскорбительного сообщения в среду.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-mosque-pork-package-mail-investigation/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/center-city-mosque-philadelphia.jpg",
-   "ts": 1797468146000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Округ Сассекс одобряет спорный проект застройки размером с город в штате Делавэр",
-   "s": "В рамках проекта Cool Springs Crossing, который совет округа Сассекс обсуждал в течение многих лет, недалеко от Милтона будет построено почти 2000 новых домов.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/sussex-county-cool-springs-crossing-homes/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/cool-spring-road-lewes-georgetown-highway-sg-121626-scaled.jpg",
-   "ts": 1797461446000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию",
-   "s": "Идея, лежащая в основе «Операции „Мясной фарш“», на самом деле абсурдна, и именно это делает ее […] The post «Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию appeared first on Billy Penn at WHYY .",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/16/operation-mincemeat-wartime-musical-comedy-forrest-theatre/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/OPERATION-MINCEMEAT-6-scaled.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1797460200000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Утренний обзор новостей",
-   "s": "Министр торговли Лютник столкнулся с жесткими вопросами в Сенате, Конгресс преодолел вето президента на закон об Эпштейне, Манджоне будет вынесен приговор в федеральном суде за убийство руководителя медицинского учреждения.",
+   "t": "Памяти художника, писателя и режиссера Фрэнка Миллера",
+   "s": "Миллер, скончавшийся 6 декабря, написал популярные серии комиксов для франшиз Marvel и DC Comics. Среди его работ — «Город грехов», «Новый Человек-паук» и «Сорвиголова». Первоначально транслировалось в 2005 году.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
    "img": "",
-   "ts": 1797584501000,
+   "ts": 1797599559000,
    "ru": true,
    "sumDone": true,
    "imgTried": true
+  },
+  {
+   "t": "Организация, основанная Чарли Кирком, смотрит в будущее после Трампа",
+   "s": "Ежегодное мероприятие организации Turning Point USA для молодых консерваторов проходит в непростое время, когда Трамп сталкивается с неудачами в Вашингтоне.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2688x1792+0+0/resize/2688x1792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2F39%2F421c84f24b11ac7265341093ee1d%2Fap26352049240273.jpg",
+   "ts": 1797599018000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс преодолевает вето Трампа на законопроект по делу Эпштейна. И Луиджи Манджоне грозит тюремный срок",
+   "s": "Конгресс проголосовал за преодоление вето и принял законопроект, обязывающий обнародовать больше документов по делу Эпштейна. Кроме того, Луиджи Манджоне может быть приговорен к пожизненному заключению за убийство Брайана Томпсона.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+   "img": "",
+   "ts": 1797596679000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Как отпуск по уходу за ребенком влияет на потребительские привычки?",
+   "s": "Как дети меняют потребительские привычки своих родителей? В новой статье рассматривается вопрос о том, как появление ребенка может повлиять на расходы родителей.",
+   "src": "NPR",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+   "img": "",
+   "ts": 1797595200000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Генеральный секретарь Антониу Гутерриш прощается с «глубоко обеспокоенной» ООН",
+   "s": "Антониу Гутерриш говорит, что он «глубоко обеспокоен состоянием нашего мира», но сохраняет «непоколебимую веру в силу многосторонности», готовясь покинуть пост главы ООН в конце месяца.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
+   "ts": 1797591600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Вашингтон отказался от плана по обучению детей чтению. Новое исследование показывает, что план был эффективным",
+   "s": "Программа «Чтение — прежде всего» была прекращена Конгрессом из-за сомнений в ее эффективности. Спустя годы некоторые исследователи придерживаются иного мнения.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5520x3339+0+0/resize/5520x3339!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Fe4%2F2ae18f6a436cb27a3093964e70f4%2Fgettyimages-494330475.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "На фоне бума центров обработки данных в Бразилии некоторые жители страны обеспокоены воздействием на климат",
+   "s": "Бразилия — популярное место для строительства центров обработки данных американскими технологическими компаниями. Поскольку правительство рассматривает возможность предоставления налоговых льгот для центров обработки данных, работающих на ископаемом топливе, бразильцы опасаются, что это может отбросить страну назад.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Семья и друзья Джеки Ляна собрались, чтобы почтить его память в Бруклине",
+   "s": "Китайского иммигранта Ляна Цзе Цая, известного как Джеки, помнят как вежливого и трудолюбивого человека. Его смерть после жестокого избиения на платформе нью-йоркского метро вызвала возмущение и печаль.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8989x6226+0+0/resize/8989x6226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F1d%2F200551e441deb4ff2c61bed14688%2F2026-12-17-liangboroughpark-67.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Крупные штаты заявляют, что не будут соблюдать федеральный запрет на содержание ТГК в конопле. Как это будет работать?",
+   "s": "Действия штатов открывают предприятиям возможность производить и продавать продукцию, содержащую более 0,4 миллиграмма ТГК — психоактивного вещества, содержащегося в каннабисе. Но межштатная торговля запрещена.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5064x3376+0+0/resize/5064x3376!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F6a%2Fcbcb57734549972ce95ec8930eca%2Fgettyimages-2283702093.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Салаты из омаров, знаменитые Джастины и ведро — это последняя новостная викторина 2026 года!",
+   "s": "Тест: Насколько хорошо вы знаете Десять заповедей?",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F50%2Fddae77b049119770ab92fb0232e0%2Faiko-nicky-james.jpg",
+   "ts": 1797588000000,
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Расследование антисемитизма в Австралии не выявило просчетов разведки до стрельбы на пляже Бонди-Бич",
@@ -432,97 +524,6 @@
    "link": "https://www.pbs.org/newshour/show/how-a-warming-climate-is-reshaping-this-winter-wonderland",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/wonderland-1024x576.jpg",
    "ts": 1797549307000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ЕС оштрафовал TikTok на 2 миллиарда долларов за «вызывающий привыкание» дизайн",
-   "s": "Регулирующие органы Европейского союза в сфере цифровых технологий наложили на TikTok рекордный штраф в размере 1,9 миллиарда евро (2 миллиарда долларов США) и потребовали внести такие изменения, как отказ от бесконечной прокрутки и автоматического воспроизведения.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
-   "ts": 1797545362000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Конгресс подавляющим большинством голосов преодолел вето Трампа и принял второй законопроект по делу Эпштейна",
-   "s": "После того, как президент наложил вето поздно вечером в среду, законодатели пообещали отменить его решение. Они легко получили большинство в две трети голосов в обеих палатах.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg",
-   "ts": 1797534258000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На напряженном слушании в Банковском комитете Сената Лутник отстаивает свой подход к Nvidia",
-   "s": "Министр торговли Говард Лутник столкнулся с непростыми вопросами со стороны Банковского комитета Сената на слушании, где под сомнение были поставлены его связи с Nvidia и то, что чипы технологического гиганта нарушают правила экспортного контроля.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
-   "ts": 1797531913000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рост численности населения США резко замедлился, поскольку в 17 штатах и Вашингтоне, округ Колумбия, наблюдается его сокращение.",
-   "s": "Согласно новому отчету Бюро переписи населения, численность населения США незначительно увеличилась к середине 2026 года, но в стране также было зафиксировано наибольшее число штатов, потерявших население за один год со времен Второй мировой войны.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F3e%2Feb2bc6184ddd92139b9e587d45c9%2Fap26308662633955.jpg",
-   "ts": 1797525298000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "После приема таблеток для медикаментозного аборта большинство женщин, обращающихся к врачу, хотят знать, подействовали ли препараты.",
-   "s": "Новое исследование ставит под сомнение ключевое утверждение сторонников запрета абортов о последующем наблюдении после аборта, выполненного с помощью телемедицины.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5223x3081+0+0/resize/5223x3081!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fb7%2F00d7a337498c952d662d8ebd2992%2Fgettyimages-2286563968.jpg",
-   "ts": 1797523200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп накладывает вето на законопроект об Эпштейне. И Верховный суд США рассмотрит апелляцию Министерства юстиции по делу Э. Джин Кэрролл",
-   "s": "Президент Трамп наложил вето незадолго до того, как законопроект о прозрачности стал бы законом. Трамп также заявляет, что США должны заменить его в качестве ответчика по иску, поскольку он сделал заявления в качестве президента.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-   "img": "",
-   "ts": 1797509604000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Как перестать пытаться исправить себя и обрести удовлетворенность",
-   "s": "В этот Новый год вместо того, чтобы пытаться оптимизировать свою жизнь, узнайте, что значит «наслаждаться тем, что у вас уже есть». Вот совет от психиатра и дзэн-священника о том, как изменить свое мышление.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2002x1330+0+0/resize/2002x1330!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb5%2Fd0%2F1de45c44484087a3ea82554f57af%2Fsol-cotti-stop-fixing.jpg",
-   "ts": 1797508800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенаторы Филиппин признали Сару Дутерте виновной в наличии необъяснимого богатства",
-   "s": "В четверг филиппинские сенаторы, выступавшие в качестве судей по делу об импичменте, признали вице-президента Сару Дутерте виновной в накоплении необъяснимого богатства. Приговор предусматривает ее отстранение от должности и пожизненный запрет на занятие государственных должностей.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
-   "ts": 1797502953000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Ходячий футбол» позволяет спортсменам оставаться на поле до глубокой старости",
-   "s": "Этот вид спорта, который сейчас популярен во всем мире, призван обеспечить все преимущества футбола (физические упражнения, общение и удовольствие) при минимальном риске травм.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1662+0+0/resize/2492x1662!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg",
-   "ts": 1797501960000,
    "ru": true,
    "sumDone": true
   }
