@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-18T16:21:21.327Z",
+ "updated": "2026-12-18T17:40:57.191Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "«Иглз» — «Сихокс»: прогнозы экспертов, коэффициенты ставок и многое другое в преддверии субботнего матча, приближающего нас к финалу",
+   "s": "«Иглз» проиграли два матча подряд слабым командам. Теперь им предстоит сыграть с действующим чемпионом «Сихокс», у которого одна из лучших защит в лиге.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-picks-betting-odds-predictions-joe-milton-quinyon-mitchell-jaxon-smith-njigba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T201207Z_1249539740_MT1USATODAY30584749_RTRMADP_3_NFL-NEW-YORK_ncjfxZo.JPG",
+   "ts": 1797611629000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Выбор шеф-повара: Мелисса МакГрат из ресторана Field Day говорит, что ее вдохновляют «люди, выращивающие нашу еду»",
+   "s": "В интервью для серии PhillyVoice «Выбор шеф-повара» Мелисса МакГрат, шеф-повар ресторанов Field Day и Sweet Amalia, рассказала, что ее вдохновляют местные продукты, мясо и морепродукты.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/chefs-pick-melissa-mcgrath-field-day/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Melissa_McGrath_chefs_Pick.jpg",
+   "ts": 1797610020000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Житель Нью-Джерси признан виновным в предложении 12 000 долларов за заказное убийство жителя Филадельфии",
    "s": "39-летний Брайант Джарвис из округа Глостер был осужден в четверг по обвинениям, связанным с заговором с целью заказного убийства мужчины в Филадельфии и запугиванием свидетелей.",
@@ -173,16 +193,6 @@
    "sumDone": true
   },
   {
-   "t": "Выбор шеф-повара: Мелисса МакГрат из ресторана Field Day говорит, что ее вдохновляют «люди, выращивающие нашу еду»",
-   "s": "В интервью для серии PhillyVoice «Выбор шеф-повара» Мелисса МакГрат, шеф-повар ресторанов Field Day и Sweet Amalia, рассказала, что ее вдохновляют местные продукты, мясо и морепродукты.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/chefs-pick-melissa-mcgrath-field-day/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Melissa_McGrath_chefs_Pick.jpg",
-   "ts": 1797537619000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "«STOMP» представляет свои фирменные ритмы в филадельфийском театре Миллера",
    "s": "Это был странный день, когда в квартире включили радиаторы отопления […] Сообщение «STOMP» привозит свои фирменные ритмы в филадельфийский театр Миллера впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -209,16 +219,6 @@
    "link": "https://www.phillyvoice.com/philadelphia-new-record-late-first-frost/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Late_first_frost_Philadelphia_2026.jpg",
    "ts": 1797533332000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Согласно исследованию, Тамифлю не повышает шансы на выживание у тяжелобольных пациентов с гриппом",
-   "s": "Согласно исследованию, опубликованному в журнале The Lancet, Тамифлю неэффективен для людей с тяжелой формой гриппа. Исследователи обнаружили, что показатели выживаемости были выше среди пациентов с тяжелым гриппом, которые не получали противовирусный препарат.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/tamiflu-severe-flu-survival-rate-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121726_Tamiflu_Severe_Illness_Effectiveness.jpg",
-   "ts": 1797529092000,
    "ru": true,
    "sumDone": true
   },
@@ -305,12 +305,32 @@
  ],
  "us": [
   {
-   "t": "Сенат принял пятилетний законопроект о сельском хозяйстве, направленный на усиление поддержки продовольственного и сельскохозяйственного секторов, и направил его Трампу",
-   "s": "В пятницу Сенат подавляющим большинством голосов принял пятилетний законопроект о сельском хозяйстве, направленный на укрепление федеральной системы социальной защиты фермеров, отложив при этом на два года надвигающиеся изменения в национальной программе продовольственной помощи, которые были частью крупного налогового законопроекта республиканцев…",
+   "t": "Поражение Трампа в связи с материалами по делу Эпштейна может свидетельствовать об ослаблении его влияния на собственную партию",
+   "s": "Подавляющее большинство членов Конгресса, проголосовавших за отмену попытки президента Дональда Трампа заблокировать публикацию дополнительных документов по делу Джеффри Эпштейна, дали ему возможность заранее ощутить неприятности, которые, вероятно, будут возникать чаще в последние два года его президентского срока.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T235753Z_86241524_RC2LWOAG7W99_RTRMADP_3_IOWA-ARMY-DETONATION-1024x682.jpg",
-   "ts": 1797610166000,
+   "link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T003035Z_4473146_RC2G8PAC7HFF_RTRMADP_3_G20-SUMMIT-1024x686.jpg",
+   "ts": 1797615090000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Луиджи Манджоне прибывает на вынесение приговора по делу об убийстве генерального директора UnitedHealthcare",
+   "s": "В пятницу Луиджи Манджоне предстал перед судом для вынесения приговора по федеральному обвинению в преследовании в связи с убийством генерального директора UnitedHealthcare Брайана Томпсона. Это нападение в упор потрясло корпоративную Америку и вызвало волну гнева в отношении страховой отрасли.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T145448Z_854451493_RC225PA00GT0_RTRMADP_3_UNITEDHEALTH-CEO-MANGIONE-1024x683.jpg",
+   "ts": 1797614074000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Хорошие новости для большинства потребителей природного газа в прогнозе по зимним видам топлива, но не для потребителей нефти и электроэнергии",
+   "s": "Нейт Темз хорошо разбирается в колебаниях цен на мазут, и у него есть таблицы, подтверждающие это. Тем не менее, даже он был шокирован этой осенью, когда бензовоз с грохотом спустился по его длинной крутой подъездной дороге в сельской местности Вермонта.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-10-31T204338Z_799680545_RC2GEOATLEW3_RTRMADP_3_USA-ELECTION-MAINE-ENERGY-PRICES-1024x683.jpg",
+   "ts": 1797611465000,
    "ru": true,
    "sumDone": true
   },
@@ -504,26 +524,6 @@
    "link": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseatpackage-1024x683.jpg",
    "ts": 1797551139000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "По словам сенатора-республиканца Бэнкса, США больше не могут полагаться на корпорации в вопросе недопущения поставок чипов для ИИ в Китай",
-   "s": "Сенатор-республиканец Джим Бэнкс открыто критиковал как Nvidia, так и администрацию Трампа за поставки передовых американских чипов в Китай. В четверг он спросил министра торговли Лутника, почему администрация не приняла меры раньше, чтобы остановить поставки чипов, предположительно…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat2-1024x576.jpg",
-   "ts": 1797550852000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ричард Глоссип приговорен в Оклахоме к уже отбытому сроку и условному наказанию за убийство в мотеле в 1997 году",
-   "s": "В четверг судья приговорил бывшего заключенного из Оклахомы, приговоренного к смертной казни, Ричарда Глоссипа к сроку, который он уже отбыл, и к условному наказанию за убийство в мотеле в 1997 году, из-за которого он трижды оказывался на грани казни.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351570287004-1024x683.jpg",
-   "ts": 1797550793000,
    "ru": true,
    "sumDone": true
   }
