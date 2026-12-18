@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-17T19:42:43.819Z",
+ "updated": "2026-12-18T00:30:39.464Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "South Philly Barbacoa открыл свой первый международный поп-ап в Эквадоре",
+   "s": "С 10 по 12 декабря ресторан South Philly Barbacoa провел свой первый международный поп-ап в Эквадоре. Шеф-повар Кристина Мартинес, удостоенная премии Джеймса Бирда и принимавшая участие в шоу «Стол шеф-повара», затем отправится в Вашингтон, округ Колумбия.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/south-philly-barbacoa-international-pop-up-ecuador/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121726_south_philly_barbacoa_pop-up.jpg",
+   "ts": 1797545665000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Китайские государственные СМИ распространяли слухи о студентке Принстонского университета Еве И Сэ, пока она находилась под стражей в Иммиграционной и таможенной полиции США (ICE)",
+   "s": "Непроверенные слухи касались ходатайства о предоставлении убежища студентки-аспирантки, изучающей нейробиологию, которая подружилась с другими задержанными ICE в Вирджинии.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/princeton-student-ice-custody-china-state-media/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/11/princeton-student-2026-11-20.png",
+   "ts": 1797542615000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По словам правозащитников, женщины в Центре временного содержания Мошаннон-Вэлли делят камеры-одиночки, чтобы освободить место для большего числа мужчин.",
+   "s": "По словам правозащитников, выступающих в защиту иммигрантов, в четверг ICE и GEO Group перевели всех женщин в Центре временного содержания Мошаннон-Вэлли в одиночные камеры, чтобы разместить больше мужчин. По словам одной из задержанных из Филадельфии, это началось 7 декабря.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/moshannon-valley-processing-center-ice-solitary-confinement/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121726_moshannon_valley_ice_center.JPG",
+   "ts": 1797541703000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Выбор шеф-повара: Мелисса МакГрат из ресторана Field Day говорит, что ее вдохновляют «люди, выращивающие нашу еду»",
+   "s": "В интервью для серии PhillyVoice «Выбор шеф-повара» Мелисса МакГрат, шеф-повар ресторанов Field Day и Sweet Amalia, рассказала, что ее вдохновляют местные продукты, мясо и морепродукты.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/chefs-pick-melissa-mcgrath-field-day/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Melissa_McGrath_chefs_Pick.jpg",
+   "ts": 1797537619000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«STOMP» представляет свои фирменные ритмы в филадельфийском театре Миллера",
+   "s": "Это был странный день, когда в квартире включили радиаторы отопления […] Сообщение «STOMP» привозит свои фирменные ритмы в филадельфийский театр Миллера впервые появилось на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/17/stomp-brings-its-signature-rhythms-to-phillys-miller-theater/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/DSCF7015.jpg?fit=1024%2C768&ssl=1",
+   "ts": 1797537600000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Представители органов здравоохранения Филадельфии предупреждают о возможном контакте с больными корью в Детской больнице Филадельфии (CHOP)",
    "s": "По словам представителей органов здравоохранения Филадельфии, люди, посещавшие стационарное отделение 8 South больницы CHOP в период с 18:30 9 декабря по 14:45 10 декабря, могли подвергнуться воздействию вируса кори. Людям, у которых нет иммунитета, рекомендуется сделать прививку и принять меры предосторожности.",
@@ -123,32 +173,12 @@
    "sumDone": true
   },
   {
-   "t": "Сериал «Позолоченный век» рассказывает о Нью-Йорке 1880-х годов, но в нем постоянно упоминается Филадельфия.",
-   "s": "В сериале «Позолоченный век» часто упоминается Филадельфия, хотя действие происходит в Манхэттене 1880-х годов. Сериал HBO снимался в Академии музыки и включал реальных исторических деятелей города. Финальная серия 4-го сезона выходит в эфир в воскресенье.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/gilded-age-hbo-philadelphia-history/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121626_gilded_age_philly_connections.jpg",
-   "ts": 1797519645000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Сила постановки вопросов",
    "s": "Хотя мы жаждем простых ответов, философ Лани Уотсон утверждает, что именно вопросы являются ключом к нашему развитию и благополучию.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/the-power-of-asking-questions/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/MixCollage-17-Dec-2026-09-40-AM-3136.jpg",
    "ts": 1797519409000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Кто остался в «Филлис»? Обзор лучших оставшихся питчеров-реливеров",
-   "s": "В какой-то момент игроки и владельцы команд придут к соглашению, и межсезонье возобновится. Когда это произойдет, «Филлис» будут активно искать возможности подписать контракты с несколькими питчерами-рельеверами.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/mlb-free-agent-rumors-phillies-top-remaining-relief-pitchers-bullpen-aj-minter-raisel-iglesias-gregory-soto-news/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-08T005348Z_1693322509_MT1USATODAY30023803_RTRMADP_3_MLB-NLDS-LOS-A.JPG",
-   "ts": 1797516665000,
    "ru": true,
    "sumDone": true
   },
@@ -203,16 +233,6 @@
    "sumDone": true
   },
   {
-   "t": "Выбор шеф-повара: Мелисса МакГрат из ресторана Field Day говорит, что ее вдохновляют «люди, выращивающие нашу еду»",
-   "s": "В интервью для серии PhillyVoice «Выбор шеф-повара» Мелисса МакГрат, шеф-повар ресторанов Field Day и Sweet Amalia, рассказала, что ее вдохновляют местные продукты, мясо и морепродукты.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/chefs-pick-melissa-mcgrath-field-day/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Melissa_McGrath_chefs_Pick.jpg",
-   "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Кафе с хот-догами в ИКЕА закрылось. Комедиантка Бетси Кенни организует его похороны",
    "s": "В прошлом месяце Филадельфия лишилась настоящего кулинарного символа — шведского бистро в […] Публикация «Кафе с хот-догами IKEA закрылось. Комедиантка Бетси Кенни проводит его похороны» впервые появилась на сайте Billy Penn на WHYY.",
    "src": "Billy Penn",
@@ -229,6 +249,16 @@
    "link": "https://whyy.org/articles/things-to-do-december-2026-weekend-3/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/tig-notaro-2026-02-15-ap-scaled.jpg",
    "ts": 1797499800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сможет ли внутренний специалист «Филлис» спасти их резерв перспективных игроков?",
+   "s": "Клуб «Филлис» назначил на вакантную должность старшего директора по развитию игроков сотрудника из числа своих работников. Не совершают ли они ошибку, не обращаясь за пределами организации за новыми идеями о том, как исправить слабеющую систему подготовки игроков?",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/can-the-phillies-internal-hire-save-their-prospect-pipeline/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/05/Hittin-Season-Podcast-Tile-Update-3-26-scaled.jpeg",
+   "ts": 1797487227000,
    "ru": true,
    "sumDone": true
   },
@@ -271,46 +301,136 @@
    "ts": 1797460200000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Записи Мартина Лютера Кинга для его речи «У меня есть мечта» представлены в Музее американской революции в Филадельфии",
-   "s": "Недавно была вновь обнаружена оригинальная рукопись знаменитой речи Кинга 1963 года. Она будет выставлена на аукцион.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/i-have-a-dream-speech-notes-martin-luther-king-philadelphia-museum-of-the-american-revolution/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-16-e-lee-philadelphia-museum-of-the-american-revolution-mlk-speech-detail.jpeg",
-   "ts": 1797458135000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенатор США от штата Делавэр Кунс, выбранный председателем комитета по международным отношениям, заявил, что Трамп «подорвал наш авторитет в мире»",
-   "s": "Демократ говорит, что ноябрьские выборы, в результате которых его партия получила контроль над Конгрессом, стали громким «призывом к переменам» со стороны граждан.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-chris-coons-chair-foreign-relations-panel/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/03/2025-03-21-e-lee-chris-coons-philadelphia-whyy-us-sen-chris-coons-from-delaware-in-studio-4.jpeg",
-   "ts": 1797453421000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Первая в стране библиотека с книговыдачей открыла возможности для американцев дореволюционной эпохи",
-   "s": "Филадельфия была эпицентром многих общенациональных событий, связанных с библиотеками, но все эти […] Публикация «Первая в стране библиотека с абонементом открыла возможности для американцев дореволюционного периода» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/16/52-weeks-of-firsts-first-lending-library-company-of-philadelphia/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_0468-scaled.jpg?fit=1024%2C768&ssl=1",
-   "ts": 1797452008000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Законопроект о раскрытии документов по делу Эпштейна стал законом после того, как Сенат и Палата представителей оперативно преодолели вето Трампа.",
-   "s": "Законопроект, призванный обеспечить обнародование большего количества документов по делу Джеффри Эпштейна, стал законом в четверг, когда Сенат оперативно последовал за решением Палаты представителей, легко преодолев вето, наложенное президентом Дональдом Трампом в последнюю минуту накануне вечером, и нанес ему неожиданный удар со стороны Конгресса.",
+   "t": "Расследование антисемитизма в Австралии не выявило просчетов разведки до стрельбы на пляже Бонди-Бич",
+   "s": "В заключительном отчете по итогам крупного независимого расследования антисемитизма в Австралии говорится, что среди служб безопасности и правоохранительных органов страны не было никаких просчетов в разведывательной деятельности, которые могли бы предотвратить смертельную стрельбу, произошедшую в 2025 году во время празднования Хануки…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg",
-   "ts": 1797535370000,
+   "link": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T065303Z_2053932177_RC2H7PA8M23A_RTRMADP_3_AUSTRALIA-CRIME-BONDI-1024x683.jpg",
+   "ts": 1797553215000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Turning Point USA проводит AmericaFest на фоне противостояния с Республиканской партией после ухода Трампа",
+   "s": "Спустя десять лет после того, как Чарли Кирк стал одним из основателей организации Turning Point USA, эта влиятельная консервативная группа оказалась на потенциально опасном перепутье, пытаясь сохранить свое влияние в деморализованной Республиканской партии, которая осторожно готовится к будущему после президентства Дональда…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-12-19T021134Z_901005517_RC2DJIAKTRLE_RTRMADP_3_USA-TURNINGPOINT-1-1024x683.jpg",
+   "ts": 1797552634000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс дает отпор Трампу, отменяя его вето на раскрытие документов по делу Эпштейна",
+   "s": "Законопроект, направленный на принудительную публикацию большего количества документов по делу Эпштейна, теперь стал законом. В редком проявлении неповиновения Конгресс быстро и подавляющим большинством проголосовал за отмену вето президента Трампа — впервые с тех пор, как он вернулся в Белый дом. Сенат одобрил…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/epstein1-1024x813.jpg",
+   "ts": 1797551741000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пострадавшая от Эпштейна о вето Трампа и борьбе за обнародование документов",
+   "s": "Дани Бенски — жертва Эпштейна, которая дала показания в Конгрессе о насилии, которому она подверглась. Лорен Херш — генеральный директор организации World Without Exploitation, национальной коалиции групп, работающих над искоренением торговли людьми и эксплуатации. Лиз Лэндерс поговорила с Бенски и…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/epstein2-1024x683.jpg",
+   "ts": 1797551438000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Латник проявляет неповиновение на фоне усиления контроля со стороны обеих партий в связи с поставками чипов Nvidia в Китай",
+   "s": "На Капитолийском холме министр торговли Говард Лутник предстал перед сенатским комитетом, расследующим, как Китай получил новейшие компьютерные чипы от компании Nvidia. Эта технология обладает огромным военным и экономическим потенциалом. Репортаж Лизы Дежарден.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseatpackage-1024x683.jpg",
+   "ts": 1797551139000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По словам сенатора-республиканца Бэнкса, США больше не могут полагаться на корпорации в вопросе недопущения поставок чипов для ИИ в Китай",
+   "s": "Сенатор-республиканец Джим Бэнкс открыто критиковал как Nvidia, так и администрацию Трампа за поставки передовых американских чипов в Китай. В четверг он спросил министра торговли Лутника, почему администрация не приняла меры раньше, чтобы остановить поставки чипов, предположительно…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat2-1024x576.jpg",
+   "ts": 1797550852000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Ричард Глоссип приговорен в Оклахоме к уже отбытому сроку и условному наказанию за убийство в мотеле в 1997 году",
+   "s": "В четверг судья приговорил бывшего заключенного из Оклахомы, приговоренного к смертной казни, Ричарда Глоссипа к сроку, который он уже отбыл, и к условному наказанию за убийство в мотеле в 1997 году, из-за которого он трижды оказывался на грани казни.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351570287004-1024x683.jpg",
+   "ts": 1797550793000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сенатор Ким утверждает, что Лутник «затягивал» расследования в отношении Nvidia ради финансовой выгоды",
+   "s": "Чтобы получить дополнительную информацию о показаниях министра торговли Говарда Лютника на Капитолийском холме, Амна Наваз поговорила с сенатором-демократом Энди Кимом из Нью-Джерси, членом Банковского комитета Сената.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat3-1024x576.jpg",
+   "ts": 1797550552000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: законопроект о фермерских хозяйствах преодолел процедурное препятствие в Сенате",
+   "s": "В нашем новостном обзоре за четверг: Сенат подавляющим большинством голосов преодолел последнее процедурное препятствие на пути к принятию пятилетнего законопроекта о сельском хозяйстве; президент Трамп сегодня уволил заместителя постоянного представителя США при ООН Тэмми Брукс на фоне сообщений о напряженности внутри миссии США при Организации Объединенных Наций и…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-5-1024x683.jpg",
+   "ts": 1797550233000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ЮНИСЕФ отмечает 80-летие на фоне роста потребностей детей и сокращения бюджетов на оказание помощи",
+   "s": "В этом месяце Детскому фонду Организации Объединенных Наций, или ЮНИСЕФ, исполняется 80 лет. Основанный на руинах Второй мировой войны, он помог сократить детскую смертность на 60% с 1990 года. Однако в прошлом году международная государственная помощь фонду сократилась на 23 %, что стало самым значительным снижением финансирования за всю историю. Поскольку помощь…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unicef-1024x683.jpg",
+   "ts": 1797549922000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Звезда фильма «Непривычная земля» Фрида Пинто о семье и представительстве Южной Азии",
+   "s": "Фрида Пинто исполняет главную роль в новом драматическом сериале Netflix «Непривычная земля». Сериал, вдохновленный одноименным сборником рассказов Джумпы Лахири 2008 года, повествует о двух индоамериканских семьях в Кембридже, штат Массачусетс. Амна Наваз встретилась с Пинто для нашей…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/unaccustomed-earth-star-freida-pinto-on-family-and-south-asian-representation",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unaccustomed-1024x576.jpg",
+   "ts": 1797549659000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как потепление климата меняет этот зимний рай",
+   "s": "Мерцающие огни, альпийские крыши и свежий снежный покров. Для миллионов людей это идеальная праздничная картина. Несколько десятилетий назад небольшой городок преобразился, чтобы воплотить эту мечту в жизнь. Но по мере того, как зимы становятся теплее и влажнее, реальность начинает…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/how-a-warming-climate-is-reshaping-this-winter-wonderland",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/wonderland-1024x576.jpg",
+   "ts": 1797549307000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ЕС оштрафовал TikTok на 2 миллиарда долларов за «вызывающий привыкание» дизайн",
+   "s": "Регулирующие органы Европейского союза в сфере цифровых технологий наложили на TikTok рекордный штраф в размере 1,9 миллиарда евро (2 миллиарда долларов США) и потребовали внести такие изменения, как отказ от бесконечной прокрутки и автоматического воспроизведения.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
+   "ts": 1797545362000,
    "ru": true,
    "sumDone": true
   },
@@ -325,62 +445,12 @@
    "sumDone": true
   },
   {
-   "t": "Согласно отчету, Learjet изменил курс, чтобы избежать плохой погоды, но попал в зону турбулентности.",
-   "s": "Самолет Learjet, который разбился во Флориде в прошлом месяце, унеся жизни девяти человек, изменил курс, чтобы избежать самых неблагоприятных погодных условий на своем первоначальном маршруте, но его пилоты не прислушались к дополнительным предупреждениям о штормах впереди и попали в сильную турбулентность и обледенение, прежде чем…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/report-says-learjet-turned-to-avoid-bad-weather-before-fatal-crash-but-flew-into-turbulence",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-02T000640Z_1935066020_RC2AFOAP1COA_RTRMADP_3_USA-CRASH-FLORIDA-1024x683.jpg",
-   "ts": 1797532862000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "На напряженном слушании в Банковском комитете Сената Лутник отстаивает свой подход к Nvidia",
    "s": "Министр торговли Говард Лутник столкнулся с непростыми вопросами со стороны Банковского комитета Сената на слушании, где под сомнение были поставлены его связи с Nvidia и то, что чипы технологического гиганта нарушают правила экспортного контроля.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
    "ts": 1797531913000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Администрация Трампа прекращает действие временного статуса защиты для граждан Судана",
-   "s": "Администрация президента Дональда Трампа заявила в среду, что прекращает действие временного статуса, который защищал почти 1800 граждан Судана от депортации и позволял им легально работать в Соединенных Штатах в течение почти трех десятилетий.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-13T220752Z_1823125045_RC2ANOAM16V7_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1797531464000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ЕС оштрафовал TikTok на 2 миллиарда долларов, поскольку регулирующие органы обратили внимание на функции, которые заставляют пользователей бесконечно прокручивать ленту.",
-   "s": "Исполнительный орган ЕС заявил, что в ходе расследования было установлено, что TikTok не оценил «серьезные риски», которые структура платформы для обмена видео создает для ее 189 миллионов пользователей в блоке из 27 стран, особенно для подростков и уязвимых взрослых.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2024/12/2024-12-17T115018Z_143668702_RC2YQBADAVNJ_RTRMADP_3_EU-TIKTOK-1024x683.jpg",
-   "ts": 1797529178000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенаторы Филиппин отстранили вице-президента Сару Дутерте от должности из-за необъяснимого происхождения ее состояния",
-   "s": "Приговор нанес сокрушительный удар по президентским амбициям Дутерте. Ее считали главной претенденткой на пост президента, который должен был занять Фердинанд Маркос-младший, ее напарник на выборах 2022 года, до того как их союз распался.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T025846Z_1665887326_RC2Q0PA8J2DV_RTRMADP_3_PHILIPPINES-POLITICS-1024x683.jpg",
-   "ts": 1797528733000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Источник: AP. Трамп увольняет Тэмми Брюс с поста заместителя посла США в ООН после скандала",
-   "s": "«Вчера был мой последний день работы в администрации Трампа, — заявил Брюс в четверг в социальных сетях. — «И вскоре, на своих условиях, я расскажу свою историю».",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-10T154611Z_665090460_RC23BMALJXN2_RTRMADP_3_IRAN-CRISIS-UN-1024x683.jpg",
-   "ts": 1797527983000,
    "ru": true,
    "sumDone": true
   },
@@ -395,72 +465,12 @@
    "sumDone": true
   },
   {
-   "t": "Палата представителей подавляющим большинством голосов отменяет вето Трампа на законопроект о прозрачности в отношении Эпштейна. Далее — Сенат.",
-   "s": "Преодоление вето произошло с поразительной скоростью, поскольку демократы и республиканцы объединились против Трампа менее чем через 12 часов после получения его сообщения о вето.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131603Z_713074858_RC2O9PAL1R2E_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x638.jpg",
-   "ts": 1797523985000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "После приема таблеток для медикаментозного аборта большинство женщин, обращающихся к врачу, хотят знать, подействовали ли препараты.",
    "s": "Новое исследование ставит под сомнение ключевое утверждение сторонников запрета абортов о последующем наблюдении после аборта, выполненного с помощью телемедицины.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5223x3081+0+0/resize/5223x3081!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fb7%2F00d7a337498c952d662d8ebd2992%2Fgettyimages-2286563968.jpg",
    "ts": 1797523200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прочитайте полное заявление Трампа о наложении вето на второй законопроект о публикации документов по делу Эпштейна",
-   "s": "Поздним вечером в среду президент Дональд Трамп наложил вето на законопроект, который обязывал бы его администрацию обнародовать больше документов, связанных с покойным осужденным сексуальным преступником Джеффри Эпштейном.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T220141Z_882382095_RC2L8PAUKYXY_RTRMADP_3_G20-SUMMIT-1024x684.jpg",
-   "ts": 1797523199000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Энди Бернхэм заявил, что Великобритания упразднит неизбираемую Палату лордов парламента до 2030 года",
-   "s": "Великобритания покончит с 700-летней традицией, упразднив невыборную Палату лордов парламента в рамках масштабного пакета экономических и политических реформ, заявил в четверг премьер-министр Энди Бернхэм.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
-   "ts": 1797521336000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ВИДЕО: Лутник говорит, что обвинительные заключения в отношении Элис Хуан и ее мужа будут предъявлены «очень, очень скоро»",
-   "s": "Министр торговли Говард Лутник заявил законодателям, что ожидает, что Элис Хуанг, у которой был роман с генеральным директором Nvidia Дженсеном Хуангом, и ее муж Кан Вэй будут обвинены «очень, очень скоро». Об этом он сказал в своем вступительном слове на слушаниях в банковском комитете Сената в четверг.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg",
-   "ts": 1797518768000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп накладывает вето на второй законопроект о документах по делу Эпштейна, бросая вызов Конгрессу, чтобы тот отменил его решение",
-   "s": "Вето президента Дональда Трампа вряд ли продержится долго. Палата представителей немедленно приступит к преодолению вето Трампа в четверг утром, когда депутаты соберутся на заседание.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131542Z_305228924_RC2O9PA8GLDH_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
-   "ts": 1797518425000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Оперативные новости: министр торговли Лютник дает показания на слушаниях в Сенате по вопросу об ИИ-чипах и Китае",
-   "s": "Министр торговли Говард Лутник должен дать показания в четверг перед Банковским комитетом Сената, поскольку сенаторы изучают, как высокопроизводительные чипы искусственного интеллекта Nvidia попали в Китай, в рамках расширяющегося расследования в области национальной безопасности, затрагивающего президента…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131521Z_383632662_RC2P9PA8W000_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
-   "ts": 1797516772000,
    "ru": true,
    "sumDone": true
   },
@@ -511,16 +521,6 @@
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5709x3640+0+0/resize/5709x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ff7%2Ffed4037a4fc1bca589c307dd099d%2Fgettyimages-1230808048.jpg",
-   "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Дети, мигрирующие без сопровождения, имеют право на защиту. В 2026 году США депортировали 30 000 человек",
-   "s": "Система защиты детей, которые въезжают в США без сопровождения взрослых, рухнула этим летом. С тех пор, по словам юристов, детей депортируют с беспрецедентной частотой.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3637+0+0/resize/5456x3637!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg",
    "ts": 1797501600000,
    "ru": true,
    "sumDone": true
