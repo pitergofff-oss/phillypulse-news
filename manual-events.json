@@ -1,13 +1,110 @@
 [
- {"title":"СПЕКТР ГАЗА — легендарный трибьют группы «Сектор Газа»!","date":"2026-12-20","time":"20:00","place":"Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116","link":"https://eventcartel.com/events/concert/spektr-gaza-legendarnyy-tribyut-gruppy-sektor-gaza-philadelphia-PA-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-21841","src":"Event Cartel","hood":"ne"},
- {"title":"🎄 Рождество с группой «Интерес» — рок-дискотека 80-х и 90-х!","date":"2026-12-25","time":"20:00","place":"Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116","link":"https://eventcartel.com/events/concert/rozhdestvo-s-gruppoy-interes-rok-diskoteka-80-kh-i-90-kh-21056-philadelphia-PA-sweeneys-station-saloon-tickets-21056","src":"Event Cartel","hood":"ne"},
- {"title":"Бременские музыканты «Новогодние приключения»","date":"2026-12-30","time":"18:30","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/theater/bremenskie-muzykanty-novogodnie-priklyucheniya-19801-philadelphia-pa-jcc-kleinlife-tickets-19801","src":"Event Cartel","hood":"ne"},
- {"title":"The Launch — A Live Tribute to Queen","date":"2027-01-15","time":"21:00","place":"Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116","link":"https://eventcartel.com/events/concert/the-launch-a-live-tribute-to-queen-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-24759","src":"Event Cartel","hood":"ne"},
- {"title":"FLYING TO SANREMO","date":"2027-01-21","time":"20:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/concert/flying-to-sanremo-18938-philadelphia-PA-jcc-kleinlife-tickets-18938","src":"Event Cartel","hood":"ne"},
- {"title":"Андрей Айрапетов — стендап","date":"2027-01-30","time":"19:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/concert/andrey-ayrapetov-stand-up-kontsert-18885-philadelphia-PA-jcc-kleinlife-tickets-18885","src":"Event Cartel","hood":"ne"},
- {"title":"Спектакль «Свободная пара»","date":"2027-02-02","time":"20:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/theater/svobodnaja-para-14609-philadelphia-PA-jcc-kleinlife-tickets-14609","src":"Event Cartel","hood":"ne"},
- {"title":"Максим Галкин — юбилейный тур","date":"2027-02-19","time":"20:00","place":"Keswick Theatre, 291 N Keswick Ave, Glenside, PA","link":"https://eventcartel.com/events/concert/maxim-galkin-50th-anniversary-tour-2-14247-philadelphia-PA-keswick-theatre-tickets-14247","src":"Event Cartel","hood":"mont"},
- {"title":"Спектакль «Женский день, или Мужчины особого назначения»","date":"2027-03-03","time":"20:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/theater/womens-day-or-special-assignment-men-philadelphia-PA-jcc-kleinlife-tickets-20753","src":"Event Cartel","hood":"ne"},
- {"title":"Спектакль «Альфа Центавра»","date":"2027-03-14","time":"19:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/theater/alfa-tsentavra-24151-philadelphia-pa-jcc-kleinlife-tickets-24151","src":"Event Cartel","hood":"ne"},
- {"title":"Спектакль «Сюрприз»","date":"2027-04-10","time":"19:00","place":"JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA","link":"https://eventcartel.com/events/theater/spektakl-syurpriz-philadelphia-PA-jcc-kleinlife-tickets-15737","src":"Event Cartel","hood":"ne"}
+ {
+  "title": "СПЕКТР ГАЗА — легендарный трибьют группы «Сектор Газа»!",
+  "date": "2026-12-20",
+  "time": "20:00",
+  "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
+  "link": "https://eventcartel.com/events/concert/spektr-gaza-legendarnyy-tribyut-gruppy-sektor-gaza-philadelphia-PA-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-21841",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "🎄 Рождество с группой «Интерес» — рок-дискотека 80-х и 90-х!",
+  "date": "2026-12-25",
+  "time": "20:00",
+  "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
+  "link": "https://eventcartel.com/events/concert/rozhdestvo-s-gruppoy-interes-rok-diskoteka-80-kh-i-90-kh-21056-philadelphia-PA-sweeneys-station-saloon-tickets-21056",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Бременские музыканты «Новогодние приключения»",
+  "date": "2026-12-30",
+  "time": "18:30",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/theater/bremenskie-muzykanty-novogodnie-priklyucheniya-19801-philadelphia-pa-jcc-kleinlife-tickets-19801",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "The Launch — A Live Tribute to Queen",
+  "date": "2027-01-15",
+  "time": "21:00",
+  "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
+  "link": "https://eventcartel.com/events/concert/the-launch-a-live-tribute-to-queen-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-24759",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "FLYING TO SANREMO",
+  "date": "2027-01-21",
+  "time": "20:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/concert/flying-to-sanremo-18938-philadelphia-PA-jcc-kleinlife-tickets-18938",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Андрей Айрапетов — стендап",
+  "date": "2027-01-30",
+  "time": "19:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/concert/andrey-ayrapetov-stand-up-kontsert-18885-philadelphia-PA-jcc-kleinlife-tickets-18885",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Спектакль «Свободная пара»",
+  "date": "2027-02-02",
+  "time": "20:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/theater/svobodnaja-para-14609-philadelphia-PA-jcc-kleinlife-tickets-14609",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Максим Галкин — юбилейный тур",
+  "date": "2027-02-19",
+  "time": "20:00",
+  "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
+  "link": "https://eventcartel.com/events/concert/maxim-galkin-50th-anniversary-tour-2-14247-philadelphia-PA-keswick-theatre-tickets-14247",
+  "src": "Event Cartel",
+  "hood": "mont"
+ },
+ {
+  "title": "Святослав Вакарчук — сольный концерт (one-man show)",
+  "date": "2027-02-28",
+  "time": "20:00",
+  "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
+  "link": "https://forvipro.com/",
+  "src": "Forvi Productions",
+  "hood": "mont"
+ },
+ {
+  "title": "Спектакль «Женский день, или Мужчины особого назначения»",
+  "date": "2027-03-03",
+  "time": "20:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/theater/womens-day-or-special-assignment-men-philadelphia-PA-jcc-kleinlife-tickets-20753",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Спектакль «Альфа Центавра»",
+  "date": "2027-03-14",
+  "time": "19:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/theater/alfa-tsentavra-24151-philadelphia-pa-jcc-kleinlife-tickets-24151",
+  "src": "Event Cartel",
+  "hood": "ne"
+ },
+ {
+  "title": "Спектакль «Сюрприз»",
+  "date": "2027-04-10",
+  "time": "19:00",
+  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+  "link": "https://eventcartel.com/events/theater/spektakl-syurpriz-philadelphia-PA-jcc-kleinlife-tickets-15737",
+  "src": "Event Cartel",
+  "hood": "ne"
+ }
 ]
