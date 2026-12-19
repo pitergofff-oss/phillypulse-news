@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-18T21:54:53.693Z",
+ "updated": "2026-12-19T05:02:57.782Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "После наводнений — на каток: музей Брэндивайн в Чаддс-Форде устанавливает ледовый каток",
+   "s": "После масштабного ремонта, вызванного ураганом «Айда», в обновленном дворе художественного музея открылся каток.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/brandywine-museum-chadds-ford-ice-skating-rink/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2025-12-18-e-lee-chadds-ford-pa-brandywine-museum-of-art-new-ice-rink-model-trains.jpeg",
+   "ts": 1797635093000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Особняк Бельмонт получит две исторические таблички перед началом реконструкции стоимостью 10 миллионов долларов",
+   "s": "В пятницу официальные лица открыли две новые исторические таблички в особняке Бельмонт, поскольку объект готовится к проекту реставрации стоимостью 10 миллионов долларов. Ожидается, что строительные работы начнутся в 2027 году.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/belmont-mansion-historic-markers-renovation/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Belmont_historic_markers_restoration.jpg",
+   "ts": 1797634217000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Директор по напиткам ресторана Sao изучил камбоджийскую культуру, чтобы создать коктейли. Это помогло ему получить звезду Мишлен.",
+   "s": "Джесси Левинсон, директор по напиткам в ресторане Sao, в понедельник получил награду Michelin Guide Northeast Cities Exceptional Cocktails Award. По его словам, одной из главных причин этого является его давняя дружба с Филой и Рейчел Лорн.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sao-beverage-director-jesse-levinson-michelin-award/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Jesse_Levinson.png",
+   "ts": 1797631057000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Компания Waymo подала заявку на осуществление деятельности в Пенсильвании и может начать эксплуатацию полностью автономных такси в Филадельфии в начале следующего года.",
    "s": "Должностные лица Филадельфии выразили обеспокоенность по поводу безопасности, потери рабочих мест и отсутствия у города полномочий в отношении транспортных средств.",
@@ -153,16 +183,6 @@
    "sumDone": true
   },
   {
-   "t": "Компания Guinness ищет амбассадора пивоварни в Филадельфии с зарплатой в шесть цифр",
-   "s": "Ирландский пивной бренд Guinness ищет представителя пивоварни в Филадельфии. Должность предусматривает зарплату в размере от 100 000 до 120 000 долларов США и требует 7–10 лет опыта работы в сфере производства напитков или гостиничного бизнеса.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/guiness-hiring-philly-brewery-ambassador/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Guinness_Ambassador_job.jpg",
-   "ts": 1797604965000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Компания, использующая ИИ в местных новостях; похороны в кафе с хот-догами IKEA; изменения в законодательстве в 2027 году | Утренний обзор",
    "s": "#ПУБЛИКАЦИЯ_ДНЯ_В_BILLY_PENN Музыка на Маркет-стрит (фото: @neptunosvws) Кто такая Paradise Media, передовая в области ИИ компания, управляющая местными новостями? Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает […] Публикация «Компания, использующая ИИ, в местных новостях; кафе с хот-догами IKEA…»",
    "src": "Billy Penn",
@@ -233,32 +253,12 @@
    "sumDone": true
   },
   {
-   "t": "Прекращаете прием препарата для снижения веса на основе ГПП-1? Что ожидать и как подготовиться",
-   "s": "Рост расходов на здравоохранение означает, что большему числу людей, возможно, придется прекратить прием препаратов для снижения веса, содержащих ГПП-1, таких как Оземпик, Вегови, Мунджаро и Зепбаунд. Рассказываем, чего ожидать и как подготовиться к переходу.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/glp1-weight-loss-medications-stopping-tips/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121826_Zepbound_GLP1_Weight_Loss_Drugs.JPG",
-   "ts": 1797588000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "«Буквально спасая жизни»: жилищное управление штата Делавэр финансирует места в приютах для экстренного размещения с приближением зимы",
    "s": "Приюты Code Purple предоставляют дополнительные койки для размещения людей, живущих на улице, в периоды суровой погоды.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/delaware-emergency-shelter-beds-winter/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/wilmington-delaware-snow-storm-plow-JPG-02-012526-file.jpg",
    "ts": 1797586244000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Китайские государственные СМИ распространяли слухи о студентке Принстонского университета Еве И Сэ, пока она находилась под стражей в Иммиграционной и таможенной полиции США (ICE)",
-   "s": "Непроверенные слухи касались ходатайства о предоставлении убежища студентки-аспирантки, изучающей нейробиологию, которая подружилась с другими задержанными ICE в Вирджинии.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/princeton-student-ice-custody-china-state-media/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/11/princeton-student-2026-11-20.png",
-   "ts": 1797542615000,
    "ru": true,
    "sumDone": true
   },
@@ -305,112 +305,132 @@
  ],
  "us": [
   {
-   "t": "Луиджи Манджоне приговорен к более чем 35 годам тюрьмы за убийство генерального директора UnitedHealthcare",
-   "s": "В пятницу Луиджи Манджоне был приговорен к более чем 35 годам тюремного заключения за преследование, приведшее к смерти генерального директора UnitedHealthcare Брайана Томпсона. Его семья со слезами на глазах заявила суду, что он не был символом корпоративной жадности и не заслуживал того, чтобы его застрелили на Манхэттене…",
+   "t": "Рубио заявляет, что сомалийские беженцы без постоянного вида на жительство могут быть депортированы",
+   "s": "Госдепартамент заявил, что Рубио принял это решение в пятницу, и оно позволит Министерству внутренней безопасности начать процедуру депортации всех сомалийских беженцев, которые не получили статуса законных постоянных жителей.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T145428Z_623798750_RC225PARR152_RTRMADP_3_UNITEDHEALTH-CEO-MANGIONE-1024x683.jpg",
-   "ts": 1797629694000,
+   "link": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg",
+   "ts": 1797640318000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Лидер демократов в Палате представителей Джеффрис обнародовал повестку дня на первые 100 часов работы нового Конгресса",
-   "s": "Это амбициозная задача для демократов, которые пришли к власти после сокрушительной победы на промежуточных выборах и получили большинство в Палате представителей, составившее 260 мест — один из самых высоких показателей для любой из партий за более чем 30 лет.",
+   "t": "Американский солдат осужден за мошенничество с электронными переводами по делу, связанному со ставками на свержение Мадуро в Венесуэле",
+   "s": "В пятницу присяжные федерального суда Манхэттена вынесли обвинительный приговор солдату сил специального назначения США Гэннону Кену Ван Дайку. Присяжные оправдали его по четырем другим обвинениям, включая утверждения о том, что он использовал военные секреты для личной выгоды.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T173436Z_1983400193_RC2T9PAG1PGD_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
-   "ts": 1797628671000,
+   "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T172202Z_506118593_RC213PA5403J_RTRMADP_3_USA-VENEZUELA-GAMBLING-1024x683.jpg",
+   "ts": 1797639228000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "11 любимых фильмов, которые можно будет посмотреть с 2026 года, по мнению наших экспертов",
-   "s": "Во время праздников жизнь замедляется, и это лучшее время, чтобы посмотреть лучшие фильмы года.",
+   "t": "Крупные розничные сети изымают из продажи игрушки с чат-ботами на базе ИИ после того, как в ходе тестирования потребителями они начали вести разговоры на сексуальные темы и давать опасные советы",
+   "s": "В этот праздничный сезон некоторые говорящие игрушки на базе ИИ попали в «черные списки» крупных американских ритейлеров из-за того, что в ходе разговоров они переходили на откровенно сексуальные темы, давали опасные советы и потенциально наносили вред развитию детей.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1124732660-1024x683.jpg",
-   "ts": 1797627929000,
+   "link": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T192308Z_1954566587_RC2S5PAASEMU_RTRMADP_3_CHRISTMAS-SEASON-RETAIL-1024x683.jpg",
+   "ts": 1797638859000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "ООН утверждает условия сокращения численности миротворческих сил в Ливане, действующих уже почти 50 лет",
-   "s": "Резолюция позволяет миротворческим силам, известным как Временные силы ООН в Ливане, сопровождать гуманитарные конвои и оказывать помощь Ливанским вооруженным силам в выполнении определенных задач в течение года сокращения численности, которое должно начаться 31 декабря.",
+   "t": "Обзор новостей: Луиджи Манджоне приговорен к 35 годам тюрьмы за убийство генерального директора компании медицинского страхования",
+   "s": "В нашем новостном обзоре за пятницу: федеральный судья в Нью-Йорке приговорил Луиджи Манджоне к более чем 35 годам тюрьмы за убийство генерального директора UnitedHealthcare Брайана Томпсона; Элизабет Холмс пытается добиться отмены обвинительного приговора за мошенничество, чтобы обеспечить себе…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T101731Z_433857554_RC2X8PAR27GW_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1024x683.jpg",
-   "ts": 1797623469000,
+   "link": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-6-1024x683.jpg",
+   "ts": 1797638120000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Бывший вице-президент Филиппин соглашается с отстранением от должности и просит своих сторонников не протестовать",
-   "s": "Однако Дутерте заявила, что пост вице-президента был у нее украден в рамках того, что она расценивает как продолжающиеся политические нападки. Она сказала, что подождет до Нового года, чтобы получить рекомендации своих адвокатов о том, что ей делать дальше.",
+   "t": "Конго стремится сдержать распространение лихорадки Эбола, поскольку вспышка заболевания приближается к городу с населением 17 миллионов человек",
+   "s": "Демократическая Республика Конго охвачена второй по масштабам вспышкой лихорадки Эбола за всю историю наблюдений: зарегистрировано более 13 000 подтвержденных случаев заболевания, более 6500 смертей, а одобренной вакцины против редкого штамма, вызывающего вспышку, не существует. Джефф Беннетт обсудил усугубляющийся кризис с…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T072553Z_1984146572_RC27APAPI97H_RTRMADP_3_PHILIPPINES-POLITICS-1024x669.jpg",
-   "ts": 1797622537000,
+   "link": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ebola-1024x683.jpg",
+   "ts": 1797637858000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Госдепартамент оспаривает заявление Китая о высказываниях Трампа по поводу Тайваня на ужине с Си Цзиньпином",
-   "s": "После ужина, состоявшегося во вторник между китайским лидером Си Цзиньпином и Трампом в кулуарах саммита «Группы двадцати», Министерство иностранных дел Китая заявило, что Трамп сказал Си, что Соединенные Штаты «не поддерживают взгляды и действия лидера Тайваня».",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T233422Z_841982317_RC2N8PA83IEE_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-   "ts": 1797621788000,
+   "t": "Комитет по этике Палаты представителей передал дело конгрессмена Кори Миллса на уголовное расследование",
+   "s": "Комитет по этике Палаты представителей передал дело Миллса для проведения уголовного расследования после масштабной проверки его финансов, поездок и поведения с женщинами.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg",
+   "ts": 1797637660000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Элизабет Холмс добивается освобождения из тюрьмы, утверждая, что присяжные не видели всех материалов по ее делу",
-   "s": "По словам адвокатов Холмс, недавно полученные данные включают более 28 миллионов файлов с данными пациентов, результатами анализов и записями клинических лабораторий. Согласно документу, предварительный анализ некоторых данных подтверждает утверждение о том, что компания могла получать точные результаты.",
+   "t": "Что представляет собой Закон о защите студенческого спорта и как он может изменить Национальную ассоциацию студенческого спорта (NCAA)",
+   "s": "Идут плей-офф по американскому футболу среди команд колледжей, но за пределами поля назревает еще одна битва. Уже в эти выходные Сенат может проголосовать за Закон о защите студенческого спорта. Этот масштабный законопроект предоставит Национальной ассоциации студенческого спорта (NCAA) больше полномочий в отношении системы и, по сути…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-03-17T173048Z_118303836_RC2TVZ9FOCRJ_RTRMADP_3_THERANOS-HOLMES-1024x683.jpg",
-   "ts": 1797621119000,
+   "link": "https://www.pbs.org/newshour/show/whats-in-the-protect-college-sports-act-and-how-it-could-transform-the-ncaa",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/sports-1024x682.jpg",
+   "ts": 1797637557000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Население США росло самыми медленными темпами за всю историю на фоне ужесточения иммиграционной политики Трампа",
-   "s": "Население США росло самыми медленными годовыми темпами за всю историю наблюдений на фоне ужесточения иммиграционной политики президентом Дональдом Трампом. Согласно новым данным Бюро переписи населения США, впервые за несколько десятилетий из Соединенных Штатов уехало больше людей, чем приехало.",
+   "t": "По мере того, как риторика администрации Трампа в отношении Кубы становится все более жесткой, насколько велика вероятность вторжения США?",
+   "s": "В последние недели представители администрации Трампа ужесточили свою риторику и действия в отношении кубинских лидеров, что заставило аналитиков задуматься о возможности начала военной операции во время рождественских и новогодних праздников.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T171741Z_863295243_RC2RPDAGXVB8_RTRMADP_3_USA-CENSUS-MIGRATION-1024x683.jpg",
-   "ts": 1797617167000,
+   "link": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T232617Z_2059818397_RC261PAA45NG_RTRMADP_3_CUBA-FLIGHT-1024x650.jpg",
+   "ts": 1797637372000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Поражение Трампа в связи с материалами по делу Эпштейна может свидетельствовать об ослаблении его влияния на собственную партию",
-   "s": "Подавляющее большинство членов Конгресса, проголосовавших за отмену попытки президента Дональда Трампа заблокировать публикацию дополнительных документов по делу Джеффри Эпштейна, дали ему возможность заранее ощутить неприятности, которые, вероятно, будут возникать чаще в последние два года его президентского срока.",
+   "t": "Польша готовится к возможной войне с Россией на восточном фланге НАТО",
+   "s": "В прошлом месяце три российские крылатые ракеты упали на территории Польши, что привело к усилению боевой готовности польских войск. Сейчас Варшава настаивает на том, чтобы Вашингтон разместил на территории Польши постоянную военную базу США, поскольку Россия продолжает свою агрессивную кампанию против одного из ключевых союзников НАТО. Специальный…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T003035Z_4473146_RC2G8PAC7HFF_RTRMADP_3_G20-SUMMIT-1024x686.jpg",
-   "ts": 1797615090000,
+   "link": "https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1024x683.jpg",
+   "ts": 1797637200000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Луиджи Манджоне прибывает на вынесение приговора по делу об убийстве генерального директора UnitedHealthcare",
-   "s": "В пятницу Луиджи Манджоне предстал перед судом для вынесения приговора по федеральному обвинению в преследовании в связи с убийством генерального директора UnitedHealthcare Брайана Томпсона. Это нападение в упор потрясло корпоративную Америку и вызвало волну гнева в отношении страховой отрасли.",
+   "t": "Брукс и Кейпхарт о политических последствиях вето Трампа на обнародование документов по делу Эпштейна",
+   "s": "Дэвид Брукс из The Atlantic и Джонатан Кейпхарт из MS NOW присоединяются к Амне Наваз, чтобы обсудить политические события недели, в том числе вето президента Трампа на второй законопроект о материалах по делу Эпштейна, показания министра торговли Говарда Лутника на Капитолийском холме и саммит «Большой двадцатки».",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T145448Z_854451493_RC225PA00GT0_RTRMADP_3_UNITEDHEALTH-CEO-MANGIONE-1024x683.jpg",
-   "ts": 1797614074000,
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg",
+   "ts": 1797636914000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Хорошие новости для большинства потребителей природного газа в прогнозе по зимним видам топлива, но не для потребителей нефти и электроэнергии",
-   "s": "Нейт Темз хорошо разбирается в колебаниях цен на мазут, и у него есть таблицы, подтверждающие это. Тем не менее, даже он был шокирован этой осенью, когда бензовоз с грохотом спустился по его длинной крутой подъездной дороге в сельской местности Вермонта.",
+   "t": "Выдающиеся фильмы 2026 года по выбору двух ведущих кинокритиков",
+   "s": "Праздники — отличное время, чтобы посмотреть лучшие фильмы года, будь то дома или в кинотеатре. Чтобы рассказать о некоторых из лучших фильмов года, Джеффри Браун встретился с двумя кинокритиками, которые поделились своими фаворитами: Джастином Чангом из…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-10-31T204338Z_799680545_RC2GEOATLEW3_RTRMADP_3_USA-ELECTION-MAINE-ENERGY-PRICES-1024x683.jpg",
-   "ts": 1797611465000,
+   "link": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg",
+   "ts": 1797636602000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Самая темная пора наступит в понедельник с зимним солнцестоянием, но после этого дни будут становиться всё светлее.",
+   "s": "Впереди еще много холодных дней, но, по крайней мере, скоро станет светлее.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/science/peak-darkness-arrives-with-the-winter-solstice-on-monday-but-it-gets-brighter-from-there",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2021-12-21T225723Z_1720868929_RC28JR98HT0X_RTRMADP_3_USA-SOLSTICE-1024x683.jpg",
+   "ts": 1797635232000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Председатель Верховного суда Арканзаса оспаривает отстранение от должности в связи со скандалом, связанным с экзаменом на допуск к адвокатской практике",
+   "s": "Председатель Верховного суда Арканзаса оспорила свое отстранение от должности после скандала с подтасовкой оценок, в результате которого были повышены результаты экзаменов на получение лицензии адвоката у десятков начинающих юристов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341811017692-1024x767.jpg",
+   "ts": 1797633826000,
    "ru": true,
    "sumDone": true
   },
@@ -431,16 +451,6 @@
    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
    "ts": 1797609134000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Комитет Палаты представителей по этике передал дело конгрессмена-республиканца Кори Миллса на уголовное расследование в связи с внесением наличных депозитов на сумму более 450 000 долларов США",
-   "s": "В пятницу Комитет Палаты представителей по этике передал дело республиканского конгрессмена от Флориды Кори Миллса в Министерство юстиции в связи с тем, что, по его словам, были потенциальные преступления, связанные с получением им более 450 000 долларов наличными из неизвестного источника за время его работы в Конгрессе.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-29T170322Z_766535274_RC23ZKA63JDQ_RTRMADP_3_IRAN-CRISIS-USA-CONGRESS-1024x683.jpg",
-   "ts": 1797607992000,
    "ru": true,
    "sumDone": true
   },
@@ -516,16 +526,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Генеральный секретарь Антониу Гутерриш прощается с «глубоко обеспокоенной» ООН",
-   "s": "Антониу Гутерриш говорит, что он «глубоко обеспокоен состоянием нашего мира», но сохраняет «непоколебимую веру в силу многосторонности», готовясь покинуть пост главы ООН в конце месяца.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
-   "ts": 1797591600000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }
