@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-19T21:13:10.101Z",
+ "updated": "2026-12-19T23:51:34.903Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "«Иглз» против «Сихокс», неделя 15: новости в режиме реального времени и открытая дискуссия",
+   "s": "Следите за игрой «Иглз» — «Сихокс» и обсуждайте ее в чате, пока «Птицы» доигрывают оставшиеся матчи по своему расписанию.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-vs-seahawks-week-15-live-updates-and-open-thread/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T201947Z_1836051740_MT1USATODAY30627463_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1797720541000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Неактивные игроки «Иглз» и «Сихокс» на 15-й неделе с анализом",
+   "s": "«Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах, опубликованный во вторник, перед матчем с «Сиэтл Сихокс», который состоится в субботу вечером. Это меньше, чем 26 игроков на прошлой неделе, хотя они внесли Джаликса Ханта и Джонатана Гринарда в список травмированных…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-inactives-analysis-riq-woolen/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T205046Z_413178421_MT1USATODAY30545432_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1797712777000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Парад ряженых — 2027: где посмотреть новогоднее шествие в Филадельфии",
    "s": "Парад маммеров в Филадельфии 2027 года начнется в 9:00 в Новый год. Посмотрите маршрут по Брод-стрит, места для бесплатного просмотра, цены на билеты и информацию о том, как посмотреть парад в прямом эфире.",
@@ -49,16 +69,6 @@
    "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-15/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T183531Z_1738933581_MT1USATODAY30124042_RTRMADP_3_INDIANAPOLIS-C.JPG",
    "ts": 1797690014000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» — «Сихокс»: прогнозы экспертов, коэффициенты ставок и многое другое в преддверии субботнего матча, приближающего нас к финалу",
-   "s": "«Иглз» проиграли два матча подряд слабым командам. Теперь им предстоит сыграть с действующим чемпионом «Сихокс», у которого одна из лучших линий защиты в лиге.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-picks-betting-odds-predictions-joe-milton-quinyon-mitchell-jaxon-smith-njigba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T201207Z_1249539740_MT1USATODAY30584749_RTRMADP_3_NFL-NEW-YORK_ncjfxZo.JPG",
-   "ts": 1797689097000,
    "ru": true,
    "sumDone": true
   },
@@ -139,16 +149,6 @@
    "link": "https://whyy.org/articles/philadelphia-orchestra-ceo-public-arts-funding/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2025-09-05-e-lee-ryan-fleur-philadelphia-dilworth-park-water-orchestra-1.jpeg",
    "ts": 1797674425000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Осаждаемые кибератаками государства, уступающие в техническом оснащении, готовятся к кризису, связанному с ИИ",
-   "s": "После серии кибератак с использованием ИИ, в результате которых в этом месяце были выведены из строя десятки важнейших государственных систем, эксперты заявляют, что этот эпизод, вероятно, является лишь началом кризиса, который может поставить под угрозу основные функции правительства и общественную безопасность.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/cyberattacks-ai-crisis-state-government-systems/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/chatbots1792481629.jpg",
-   "ts": 1797674400000,
    "ru": true,
    "sumDone": true
   },
@@ -305,6 +305,37 @@
  ],
  "us": [
   {
+   "t": "Верховный суд штата Огайо оставляет в силе запрет штата на гормональную терапию и блокаторы полового созревания для трансгендерной молодежи",
+   "s": "Законопроект 68, внесенный в Палату представителей, запрещает врачам назначать гормональную терапию или препараты, блокирующие половое созревание, пациентам младше 18 лет с целью гендерного перехода. Он также запрещает операции по смене пола для несовершеннолетних и не позволяет трансгендерным девочкам и женщинам участвовать в соревнованиях для девочек…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26353766917561-1024x728.jpg",
+   "ts": 1797720405000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Вооружитесь терпением», — говорит Министерство транспорта США, поскольку штормы угрожают праздничным поездкам",
+   "s": "Снег, ветер и сильные грозы могут нарушить воздушное и автомобильное сообщение для миллионов людей в центральной и восточной частях США, начиная со вторника.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png",
+   "ts": 1797719502000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Эквадоре ведутся поиски пропавших без вести после сильных дождей, вызванных Эль-Ниньо, которые привели к смертоносным наводнениям.",
+   "s": "По меньшей мере девять человек погибли в пятницу в Сан-Висенте, расположенном на побережье в западной провинции Манаби, после нескольких часов непрерывных дождей, выхода рек из берегов и внезапного наводнения. Три человека погибли в расположенном неподалеку крупном портовом городе Манта, также находящемся в провинции Манаби.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T185426Z_78360523_RC2IAPAWRGQ9_RTRMADP_3_ECUADOR-FLOODS-2.jpg",
+   "ts": 1797718365000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
    "t": "Рубио заявляет, что сомалийские беженцы представляют «угрозу», и предпринимает шаги по депортации тысяч людей",
    "s": "Госсекретарь Марко Рубио издал указ, в котором группа сомалийских беженцев в США была названа угрозой внешней политике. Эта мера направлена на депортацию более 4400 граждан Сомали.",
    "src": "NPR",
@@ -455,26 +486,6 @@
    "sumDone": true
   },
   {
-   "t": "Американский солдат осужден за мошенничество с электронными переводами по делу, связанному со ставками на свержение Мадуро в Венесуэле",
-   "s": "В пятницу присяжные федерального суда Манхэттена вынесли обвинительный приговор солдату сил специального назначения США Гэннону Кену Ван Дайку. Присяжные оправдали его по четырем другим обвинениям, включая утверждения о том, что он использовал военные секреты для личной выгоды.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T172202Z_506118593_RC213PA5403J_RTRMADP_3_USA-VENEZUELA-GAMBLING-1024x683.jpg",
-   "ts": 1797639228000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Крупные розничные сети изымают из продажи игрушки с чат-ботами на базе ИИ после того, как в ходе тестирования потребителями они начали вести разговоры на сексуальные темы и давать опасные советы",
-   "s": "В этот праздничный сезон некоторые говорящие игрушки на базе ИИ попали в «черные списки» крупных американских ритейлеров из-за того, что в ходе разговоров они переходили на откровенно сексуальные темы, давали опасные советы и потенциально наносили вред развитию детей.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T192308Z_1954566587_RC2S5PAASEMU_RTRMADP_3_CHRISTMAS-SEASON-RETAIL-1024x683.jpg",
-   "ts": 1797638859000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Комитет по этике Палаты представителей передал дело конгрессмена Кори Миллса на уголовное расследование",
    "s": "Комитет по этике Палаты представителей передал дело Миллса для проведения уголовного расследования после масштабной проверки его финансов, поездок и поведения с женщинами.",
    "src": "NPR",
@@ -511,16 +522,6 @@
    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
    "ts": 1797607612000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Информатор предупреждает, что «поспешное» внедрение инструмента на основе ИИ со стороны FAA ставит под угрозу безопасность пассажиров",
-   "s": "Авиадиспетчер с многолетним стажем утверждает, что поспешное внедрение FAA новой системы программного обеспечения с использованием ИИ ставит под угрозу безопасность авиапассажиров. Сегодня информатор обнародовал свою позицию в письме Конгрессу.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
-   "ts": 1797603336000,
    "ru": true,
    "sumDone": true
   }
