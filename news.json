@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-20T12:04:52.915Z",
+ "updated": "2026-12-20T17:16:46.661Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Из-за таких неудачных сезонов «Иглз» всегда увольняют тренера.",
+   "s": "Энди Рида уволили, когда дела у «Иглз» пошли плохо, то же самое случилось и с Дугом Педерсоном. Возможно, для Ника Сирианни всё будет так же.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/nick-sirianni-hot-seat-rumors-eagles-coach-firing-history-any-reid-doug-pederson-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003905Z_1449993448_MT1USATODAY30630114_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1797781789000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Бесплатное мороженое на завтрак снова появится в Центральной библиотеке Парквея в Филадельфии в феврале",
+   "s": "День мороженого на завтрак снова пройдет в Центральной библиотеке Филадельфии на Парквей 6 февраля 2027 года. Гостей ждут бесплатный детский концерт, кукольный театр и мороженое.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/ice-cream-for-breakfast-day-philadelphia-free-library-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/free-library-ice-cream.png",
+   "ts": 1797781390000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Лучший игрок матча, три звезды и анализ количества снэпов: неделя 15, «Иглз» против «Сихокс»",
+   "s": "У «Иглз» была редкая игра, в которой они превзошли своего соперника по количеству снэпов. Но они все равно проиграли.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/game-ball-three-stars-and-snap-count-analysis-week-15-eagles-vs-seahawks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T230748Z_1976047566_MT1USATODAY30628924_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1797778647000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Наблюдение за «Иглз» в 2026 году: неделя 15",
+   "s": "Команда Philadelphia Eagles практически потеряла шансы на выход в плей-офф, и в долгосрочной перспективе для нее важнее проигрыши, чем победы.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-15/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T183531Z_1738933581_MT1USATODAY30124042_RTRMADP_3_INDIANAPOLIS-C.JPG",
+   "ts": 1797778103000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Более 600 реконструкторов воссоздадут две битвы времен Войны за независимость в Трентоне",
+   "s": "Посмотрите две бесплатные реконструкции битвы при Трентоне 26 декабря 2026 года в 11:00 и 15:00. Узнайте, где лучше встать и чем еще заняться во время Недели патриотов.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/battle-of-trenton-reenactment-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/battle-of-trenton.png",
+   "ts": 1797771795000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Власти штата Делавэр призывают участников праздничных мероприятий использовать ваучеры на 20 $ в рамках программы Sober Rides в «праздничные дни с высоким уровнем риска»",
    "s": "Инициатива сотрудничает с платформами совместных поездок Uber и Lyft. Во многих барах висят плакаты с QR-кодом, который посетители могут отсканировать.",
@@ -89,56 +139,6 @@
    "link": "https://www.phillyvoice.com/eagles-vs-seahawks-week-15-live-updates-and-open-thread/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T201947Z_1836051740_MT1USATODAY30627463_RTRMADP_3_NFL-SEATTLE-SE.JPG",
    "ts": 1797727736000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Неактивные игроки «Иглз» и «Сихокс» на 15-й неделе с анализом",
-   "s": "«Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах, опубликованный во вторник, перед матчем с «Сиэтл Сихокс», который состоится в субботу вечером. Это меньше, чем 26 игроков на прошлой неделе, хотя они внесли Джаликса Ханта и Джонатана Гринарда в список травмированных…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-inactives-analysis-riq-woolen/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T205046Z_413178421_MT1USATODAY30545432_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1797712777000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Парад ряженых — 2027: где посмотреть новогоднее шествие в Филадельфии",
-   "s": "Парад маммеров в Филадельфии 2027 года начнется в 9:00 в Новый год. Посмотрите маршрут по Брод-стрит, места для бесплатного просмотра, цены на билеты и информацию о том, как посмотреть парад в прямом эфире.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-mummers-parade-2027-route-how-to-watch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/16019412100_88cfdd4c03_o.jpg",
-   "ts": 1797706467000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как Денвер Барки и другие молодые игроки «Флайерз» получают возможность участвовать в более важных матчах",
-   "s": "Денвер Барки борется за позицию перед воротами, как правило, с гораздо более крупными соперниками, создавая при этом хорошие моменты вместе с Тайсоном Фёрстером и Коулом Кнаблом.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/flyers-denver-barkey-goals-tyson-foerster-cole-knuble-impact-line-red-wings-highlights-nhl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T003322Z_1018859187_MT1USATODAY30621734_RTRMADP_3_NHL-DETROIT-RE.JPG",
-   "ts": 1797704761000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В Си-Айл-Сити Новый год отметят спуском шара днем и фейерверком на пляже в 20:00.",
-   "s": "Фейерверк в честь Нового года в Си-Айл-Сити начнется 31 декабря 2026 года в 20:00 на пляже у бульвара Джона Ф. Кеннеди. Во второй половине дня в общественном центре состоится спуск шара для детей.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sea-isle-city-new-years-eve-beach-fireworks-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/nye-sea_isle-nj.png",
-   "ts": 1797692604000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В канун Нового года в садах Лонгвуд рождественские огни будут сопровождаться живой музыкой",
-   "s": "Полюбуйтесь рождественской иллюминацией и послушайте колядки, духовые инструменты и живую органную музыку в садах Лонгвуд 31 декабря 2026 года. Узнайте время представлений и цены на билеты.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/longwood-gardens-new-years-eve-lights-music-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/874760_Christmas_Install___Carol_DeGuiseppi.jpg",
-   "ts": 1797690819000,
    "ru": true,
    "sumDone": true
   },
@@ -243,16 +243,6 @@
    "sumDone": true
   },
   {
-   "t": "За каждым случаем передачи ребенка на воспитание стоит семья, которая сталкивается с новыми трудностями, но тем, кто заботится о детях с особыми потребностями, требуется больше поддержки.",
-   "s": "Приемные родители, заботящиеся о детях с особыми потребностями, сталкиваются с дополнительными трудностями, что подчеркивает необходимость в более углубленной подготовке, ресурсах и постоянной поддержке.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-foster-care-special-needs-childrens-beach-house/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/childrens-beach-house-2026-12-17-1.png",
-   "ts": 1797593453000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "«STOMP» представляет свои фирменные ритмы в филадельфийском театре Миллера",
    "s": "Это был странный день, когда в квартире включили радиаторы отопления […] Сообщение «STOMP» привозит свои фирменные ритмы в филадельфийский театр Миллера впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -301,16 +291,106 @@
    "ts": 1797472813000,
    "ru": true,
    "sumDone": true
+  },
+  {
+   "t": "«Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию",
+   "s": "Идея, лежащая в основе «Операции „Мясной фарш“», на самом деле абсурдна, и именно это делает ее […] The post «Операция „Мясной фарш“» превращает военную дезинформацию в музыкальную комедию appeared first on Billy Penn at WHYY .",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/16/operation-mincemeat-wartime-musical-comedy-forrest-theatre/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/OPERATION-MINCEMEAT-6-scaled.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1797460200000,
+   "ru": true,
+   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "4 миллиона американцев не имеют права голоса в Конгрессе. Кто их представляет?",
-   "s": "Жители Гуама, Американского Самоа, Северных Марианских островов, Американских Виргинских островов, Пуэрто-Рико и Вашингтона, округ Колумбия, вносят свой вклад в экономику и служат в армии, но не имеют права голоса в Конгрессе.",
+   "t": "Власти северной части штата Нью-Йорк подали в суд на Трампа из-за переименования озера Онтарио",
+   "s": "В поданном в пятницу иске правительства утверждают, что президент не имел полномочий отдавать распоряжение о внесении изменений, нарушил федеральное законодательство и проигнорировал юридическое требование о получении мнений общественности, правительств племен и Канады.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1797786126000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пытаетесь достичь цели? Достигните прорыва в этом году с нашей рассылкой",
+   "s": "Вместо того чтобы ставить себе новую цель в новом году, попробуйте вернуться к хобби, которым вы когда-то занимались. Подпишитесь на руководство Life Kit «Попробовать еще раз», чтобы получить советы о том, как превратить свою цель в постоянную привычку.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg",
-   "ts": 1797760800000,
+   "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png",
+   "ts": 1797786120000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Полномочия американских спецслужб будут временно продлены после окончательного одобрения Конгрессом",
+   "s": "Сторонники утверждают, что этот инструмент слежки необходим для национальной безопасности, но критики уже давно добиваются усиления защиты гражданских свобод для обеспечения конфиденциальности американцев.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T224158Z_298617774_RC2J8PAIG3YV_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
+   "ts": 1797784906000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сенат утвердил более 100 кандидатов Трампа в одном из последних решений республиканского большинства",
+   "s": "В группу кандидатов, в отношении которых в основном не было разногласий, вошли новый глава Бюро финансовой защиты потребителей, два члена Комиссии по ценным бумагам и биржам и пять федеральных прокуроров США.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T095149Z_1257496719_RC2W9PAA7IEW_RTRMADP_3_USA-DEFENSE-CONGRESS-1024x683.jpg",
+   "ts": 1797783889000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Законопроект об обороне не прошел, несмотря на то, что в течение шести десятилетий он принимался Конгрессом.",
+   "s": "Масштабный законопроект под названием «Закон об ассигнованиях на национальную оборону» предусматривает повышение заработной платы военнослужащим и определяет политику Пентагона на год. Он считается одним из законопроектов, которые обязательно должны быть приняты Конгрессом, и, по сути, утверждается каждый год со времен Второй мировой войны.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg",
+   "ts": 1797782668000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс одобрил масштабную реформу студенческого спорта и направил соответствующий законопроект Трампу",
+   "s": "Законопроект, известный как Закон о защите студенческого спорта, является кульминацией многолетних усилий обеих партий, которые приобрели особую актуальность после того, как в 2025 году было принято историческое судебное решение, разрешающее колледжам напрямую выплачивать деньги своим спортсменам.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T091012Z_1376703617_MT1USATODAY30630393_RTRMADP_3_FOOTBALL-NCAA-1024x708.jpg",
+   "ts": 1797782052000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сенат работает допоздна в последние часы работы 119-го Конгресса",
+   "s": "Сенат завершил работу за год ранним утром в воскресенье. Сенаторы одобрили федеральную реформу студенческого спорта, но не приняли ежегодный законопроект об обороне.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5504x3669+0+0/resize/5504x3669!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F73%2F5be1c0364538ba84cc795b65a564%2Fgettyimages-2309420741.jpg",
+   "ts": 1797780200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Папа Римский приветствует рождественские инициативы по освобождению заключенных на Кубе и прекращению огня в Украине",
+   "s": "Лео сделал эти заявления в конце своего еженедельного воскресного полуденного благословения, последнего перед тем, как он будет председательствовать на праздничных рождественских торжествах в Ватикане в конце недели.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "ts": 1797775960000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сторонники «Хезболлы» стекаются в Бейрут на антиправительственную акцию протеста",
+   "s": "В воскресенье тысячи сторонников ливанской военизированной группировки «Хезболла» провели в Бейруте самую масштабную за последние недели антиправительственную демонстрацию на фоне обострения борьбы за власть между двумя сторонами.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+   "ts": 1797774094000,
    "ru": true,
    "sumDone": true
   },
@@ -325,12 +405,12 @@
    "sumDone": true
   },
   {
-   "t": "Конгресс одобрил масштабную реформу студенческого спорта и направил соответствующий законопроект Трампу",
-   "s": "Сенат одобрил масштабную реформу студенческого спорта, которая кардинально изменит правила игры, установив общенациональные нормы, регулирующие выплаты спортсменам и их переходы. Это знаковое вмешательство в сферу, которая долгое время сталкивалась с трудностями в вопросах регулирования…",
+   "t": "4 миллиона американцев не имеют права голоса в Конгрессе. Кто их представляет?",
+   "s": "Жители Гуама, Американского Самоа, Северных Марианских островов, Американских Виргинских островов, Пуэрто-Рико и Вашингтона, округ Колумбия, вносят свой вклад в экономику и служат в армии, но не имеют права голоса в Конгрессе.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg",
-   "ts": 1797755230000,
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg",
+   "ts": 1797760800000,
    "ru": true,
    "sumDone": true
   },
@@ -386,22 +466,22 @@
    "imgTried": true
   },
   {
-   "t": "Рубио заявляет, что сомалийские беженцы представляют «угрозу», и предпринимает шаги по депортации тысяч людей",
-   "s": "Госсекретарь Марко Рубио издал указ, в котором группа сомалийских беженцев в США была названа угрозой внешней политике. Эта мера направлена на депортацию более 4400 граждан Сомали.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/3741x3174!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
-   "ts": 1797714036000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "ВИДЕО: Выступление Вэнса на конференции AmericaFest, организованной Turning Point USA в Финиксе",
    "s": "После долгой прогулки по просторному банкетному залу Вэнса встретила группа громких критиков, которые освистали его и выкрикивали оскорбления, когда он признал, что промежуточные выборы прошли неудачно для республиканцев.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T204403Z_1398419165_RC28BPACU0ZM_RTRMADP_3_USA-TURNING-POINT-1024x683.jpg",
    "ts": 1797713480000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тысячи людей вышли на самую масштабную с момента вступления в должность Эйзенкота демонстрацию в Тель-Авиве",
+   "s": "Историческая явка палестинских граждан Израиля на выборах 27 октября способствовала отставке предыдущего премьер-министра Биньямина Нетаньяху, который поощрял протесты. Сейчас он возглавляет оппозицию.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T192342Z_2075874599_RC27BPAFJ8U9_RTRMADP_3_ISRAEL-PROTESTS-2-1024x682.jpg",
+   "ts": 1797712541000,
    "ru": true,
    "sumDone": true
   },
@@ -432,86 +512,6 @@
    "link": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg",
    "ts": 1797707216000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Миссия Национальной гвардии Трампа в Вашингтоне, округ Колумбия, будет опираться на войска из меньшего числа штатов, управляемых республиканцами",
-   "s": "С тех пор как Трамп подписал указ о чрезвычайном положении в 2025 году, войска Национальной гвардии стали наглядным напоминанием о чрезмерном влиянии президента-республиканца на управляемый демократами город с ограниченным самоуправлением.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-03T145916Z_173502276_RC29GOAJPIYO_RTRMADP_3_USA-ELECTION-WASHINGTON-DC-1024x683.jpg",
-   "ts": 1797701193000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Глава ВОЗ прибыл на восток Конго, чтобы добиться перемирия, поскольку насилие препятствует борьбе с Эболой",
-   "s": "Выступая по прибытии в восточно-конголезский город Буниа, Тедрос Адханом Гебрейесус призвал все стороны прекратить боевые действия и открыть гуманитарные коридоры, чтобы медицинские работники могли добраться до пострадавших сообществ.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T140421Z_482661186_RC2PPOA7ORPD_RTRMADP_3_HEALTH-WHO-2-1024x683.jpg",
-   "ts": 1797699881000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ричард Глоссип говорит, что его называли «кошачьим человеком» в камере смертников после того, как он 9 раз избежал казни",
-   "s": "Сидя в своей квартире в Оклахома-Сити со своей женой в пятницу, на следующий день после того, как судья постановил, что он останется на свободе, Глоссип с трудом мог поверить, что опасность миновала.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26352739573888-1024x683.jpg",
-   "ts": 1797699141000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Судья сомневается в сроках слушаний комиссии 31 декабря по проектам Трампа в Вашингтоне, округ Колумбия",
-   "s": "В пятницу федеральный судья оказал давление на адвоката администрации Трампа в связи с заседанием ключевой комиссии, которая должна была одобрить несколько проектов президента в Вашингтоне, округ Колумбия, выразив скептицизм по поводу администрации и настаивания комиссии на том, чтобы заседание состоялось через несколько дней…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-15T201505Z_406837109_RC2IOOA17WKV_RTRMADP_3_USA-TRUMP-WASHINGTON-1024x683.jpg",
-   "ts": 1797697448000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Эти вдовы потеряли почти всё. Они хотят сделать всё возможное, чтобы это никогда не случилось с другими.",
-   "s": "Во многих странах, включая Кению, женщина, потерявшая мужа, может также лишиться своего имущества и столкнуться с другими проявлениями несправедливости. Сейчас проводится кампания по защите прав лишенных имущества вдов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
-   "ts": 1797681489000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Высокие расходы на топливо истощают городские бюджеты, что приводит к эффекту домино.",
-   "s": "Цены на бензин снизились, но города тратят все свои бюджеты на топливо. Это негативно сказывается на их способности финансировать другие приоритетные задачи.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg",
-   "ts": 1797678000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Бывшие сотрудники утверждают, что OpenAI и Anthropic ставили успех выше безопасности",
-   "s": "В исковых заявлениях бывшие сотрудники подробно рассказали о том, как руководство компании ослабило свои обязательства в области безопасности, и раскрыли новую информацию о взломе Hugging Face компанией OpenAI.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
-   "ts": 1797674400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рубио заявляет, что сомалийские беженцы без постоянного вида на жительство могут быть депортированы",
-   "s": "Госдепартамент заявил, что Рубио принял это решение в пятницу, и оно позволит Министерству внутренней безопасности начать процедуру депортации всех сомалийских беженцев, которые не получили статуса законных постоянных жителей.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg",
-   "ts": 1797640318000,
    "ru": true,
    "sumDone": true
   }
