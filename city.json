@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:04:06.959Z",
+ "updated": "2026-12-21T22:37:23.229Z",
  "weather": [],
  "septa": [
   {
@@ -99,5 +99,14 @@
    "link": "https://www.septa.org/service-alerts/"
   }
  ],
- "notices": []
+ "notices": [
+  {
+   "key": "irs:Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal al",
+   "src": "irs",
+   "en": "Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal aliens",
+   "ru": "Министерство финансов и Налоговое управление США издали окончательные правила, направленные на защиту возмещаемых налоговых льгот от злоупотреблений со стороны нелегальных иностранцев",
+   "link": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens",
+   "ts": 1797811200000
+  }
+ ]
 }
