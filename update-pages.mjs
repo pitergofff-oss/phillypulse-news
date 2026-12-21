@@ -48,7 +48,7 @@ ul.l li:last-child{border:0}.tags a{display:inline-block;background:#eef3fd;bord
 footer{max-width:760px;margin:0 auto;padding:6px 18px 30px;font-size:13px;color:#6b7280}`;
 const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${SITE}/pics/og.jpg">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${SITE}/pics/og-v2.jpg">
 <link rel="icon" href="${SITE}/pics/favicon-64.png">${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}<style>${CSS}</style></head>
 <body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px">· русскоязычная Филадельфия</span></header><main>${body}
 <div class="card"><h2>Philly Pulse — приложение русскоязычной Филадельфии</h2><p class="muted" style="margin:0 0 6px">Справочник русскоговорящих бизнесов, объявления, работа, события и новости Филадельфии на русском. Бесплатно.</p>
