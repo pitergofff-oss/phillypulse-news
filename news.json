@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-20T21:30:50.777Z",
+ "updated": "2026-12-21T05:29:10.311Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Report: Eagles QB Joe Milton's season is likely over",
+   "s": "Joe Milton was fun to watch in an otherwise not-so-fun Eagles season.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/report-eagles-qb-joe-milton-season-over/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T224621Z_1551923909_MT1USATODAY30633373_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1797810938000,
+   "ru": false
+  },
+  {
+   "t": "Full injury reports for Sixers-Hornets on Monday",
+   "s": "Joel Embiid rolled his ankle on Thursday and is set to miss at least three games.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-report-joel-embiid-timeline-update-return-video-nick-nurse-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T010531Z_1084246498_MT1USATODAY30613356_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1797804488000,
+   "ru": false
+  },
+  {
+   "t": "Eagles 2027 first-round draft pick position tracker",
+   "s": "Where will the Eagles be picking in the 2027 NFL Draft? We'll track that here.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-2027-first-round-draft-pick-position-tracker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-05T025038Z_776059413_MT1USATODAY30002882_RTRMADP_3_NFL-LOS-ANGELES.JPG",
+   "ts": 1797802991000,
+   "ru": false
+  },
   {
    "t": "Из-за таких неудачных сезонов «Иглз» всегда увольняют тренера.",
    "s": "Энди Рида уволили, когда дела у «Иглз» пошли плохо, то же самое случилось и с Дугом Педерсоном. Возможно, для Ника Сирианни всё будет так же.",
@@ -119,36 +146,6 @@
    "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-seahawks-game-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T223413Z_2088256353_MT1USATODAY30628550_RTRMADP_3_NFL-SEATTLE-SE.JPG",
    "ts": 1797737173000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Нужно отдать должное «Иглз»: они боролись до самого конца.",
-   "s": "Игра с «Сихокс» оказалась намного более напряженной, чем многие думали, но все равно закончилась поражением «Иглз». Все кончено. Пора двигаться дальше.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-fought-playoffs-joe-milton-nick-sirianni-jalen-hurts-future-seahawks-loss-rebuild/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T225047Z_1760343932_MT1USATODAY30628906_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1797729307000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о матче 15-й недели между «Иглз» и «Сихокс»: камбэк Джо Милтона, хорошая игра защиты, несмотря на очередное поражение",
-   "s": "Оценка игры «Иглз», проигравших «Сихокс» со счетом 25–17 на стадионе «Линкольн-файнел-филд» в 15-м туре.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-report-card-grades-joe-milton-jaxon-smith-njigba-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T223423Z_175116685_MT1USATODAY30628568_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
-   "ts": 1797729159000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор акций за 15-ю неделю: наконец-то «Иглз» могут (официально) смотреть в будущее",
-   "s": "Если не учитывать результаты «Иглз» (до субботнего матча они были 4–9), то игра на поле между двумя последними чемпионами Суперкубка в отдельном матче, транслируемом по национальному телевидению, была именно такой, какую можно было ожидать.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-week-15-stock-watch-seahawks-joe-milton-playoffs-news-analysis-2027-nfl-draft-position/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T230317Z_680444761_MT1USATODAY30628910_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
-   "ts": 1797728355000,
    "ru": true,
    "sumDone": true
   },
@@ -291,19 +288,45 @@
    "ts": 1797501600000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Руководители компаний из Филадельфии делятся выводами, которые они сделали в 2023 году",
-   "s": "2026 год стал знаменательным для Филадельфии: от чемпионата мира по футболу до […] Публикация «Руководители предприятий Филадельфии делятся своими выводами по итогам 2026 года» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/16/philly-business-takeaways-2026-center-city-real-estate-poverty-violence/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_3816-scaled.jpg?fit=1024%2C767&ssl=1",
-   "ts": 1797472813000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+   "s": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F86%2Fe4f049684e68812945da44249f27%2Fgettyimages-2308470653.jpg",
+   "ts": 1797811735000,
+   "ru": false
+  },
+  {
+   "t": "Why is Christmas celebrated on Dec. 25?",
+   "s": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T182251Z_1524448451_RC243PA5S8PF_RTRMADP_3_CHRISTMAS-SEASON-VATICAN-1024x683.jpg",
+   "ts": 1797806410000,
+   "ru": false
+  },
+  {
+   "t": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+   "s": "The world's biggest and most powerful rocket was almost halfway fueled when leaking ground equipment at the Texas base automatically halted the countdown.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T212355Z_2043978464_RC2WBPADPBUI_RTRMADP_3_SPACEX-STARSHIP-2-1024x683.jpg",
+   "ts": 1797803968000,
+   "ru": false
+  },
+  {
+   "t": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+   "s": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-05-19T113333Z_503230100_RC23LO96TOLL_RTRMADP_3_GLOBAL-PANDEMICS-BATS-SPREAD-1024x768.jpg",
+   "ts": 1797802431000,
+   "ru": false
+  },
   {
    "t": "Конгресс спешит ужесточить контроль над экспортом ИИ после расследований в отношении Nvidia",
    "s": "Три законопроекта получили широкую двухпартийную поддержку в Сенате и были приняты без возражений рано утром в воскресенье. Ожидается, что Палата представителей, которая планирует провести короткое заседание в понедельник, одобрит аналогичные законопроекты.",
@@ -405,36 +428,6 @@
    "sumDone": true
   },
   {
-   "t": "Полномочия американских спецслужб будут временно продлены после окончательного одобрения Конгрессом",
-   "s": "Сторонники утверждают, что этот инструмент слежки необходим для национальной безопасности, но критики уже давно добиваются усиления защиты гражданских свобод для обеспечения конфиденциальности американцев.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T224158Z_298617774_RC2J8PAIG3YV_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
-   "ts": 1797784906000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенат утвердил более 100 кандидатов Трампа в одном из последних решений республиканского большинства",
-   "s": "В группу кандидатов, в отношении которых в основном не было разногласий, вошли новый глава Бюро финансовой защиты потребителей, два члена Комиссии по ценным бумагам и биржам и пять федеральных прокуроров США.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T095149Z_1257496719_RC2W9PAA7IEW_RTRMADP_3_USA-DEFENSE-CONGRESS-1024x683.jpg",
-   "ts": 1797783889000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Законопроект об обороне не прошел, несмотря на то, что в течение шести десятилетий он принимался Конгрессом.",
-   "s": "Масштабный законопроект под названием «Закон об ассигнованиях на национальную оборону» предусматривает повышение заработной платы военнослужащим и определяет политику Пентагона на год. Он считается одним из законопроектов, которые обязательно должны быть приняты Конгрессом, и, по сути, утверждается каждый год со времен Второй мировой войны.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg",
-   "ts": 1797782668000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Сенат работает допоздна в последние часы работы 119-го Конгресса",
    "s": "Сенат завершил работу за год ранним утром в воскресенье. Сенаторы одобрили федеральную реформу студенческого спорта, но не приняли ежегодный законопроект об обороне.",
    "src": "NPR",
@@ -511,16 +504,6 @@
    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fca%2Fa40ed0b64ce19ec59ee6b6e60800%2Fgettyimages-2309769556.jpg",
    "ts": 1797727121000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Вооружитесь терпением», — говорит Министерство транспорта США, поскольку штормы угрожают праздничным поездкам",
-   "s": "Снег, ветер и сильные грозы могут нарушить воздушное и автомобильное сообщение для миллионов людей в центральной и восточной частях США, начиная со вторника.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png",
-   "ts": 1797719502000,
    "ru": true,
    "sumDone": true
   }

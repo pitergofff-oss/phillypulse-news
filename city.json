@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:31:58.793Z",
+ "updated": "2026-12-21T05:29:33.815Z",
  "weather": [],
  "septa": [
   {
@@ -99,14 +99,5 @@
    "link": "https://www.septa.org/service-alerts/"
   }
  ],
- "notices": [
-  {
-   "key": "irs:IRS reminder: Taxpayers can correct digital asset reporting errors",
-   "src": "irs",
-   "en": "IRS reminder: Taxpayers can correct digital asset reporting errors",
-   "ru": "Напоминание от Налогового управления США: налогоплательщики могут исправить ошибки в отчетности по цифровым активам",
-   "link": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
-   "ts": 1796947200000
-  }
- ]
+ "notices": []
 }
