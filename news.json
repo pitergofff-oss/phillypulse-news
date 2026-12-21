@@ -1,33 +1,166 @@
 {
- "updated": "2026-12-21T05:29:10.311Z",
+ "updated": "2026-12-21T15:02:34.304Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Report: Eagles QB Joe Milton's season is likely over",
-   "s": "Joe Milton was fun to watch in an otherwise not-so-fun Eagles season.",
+   "t": "Рейтинг/обзор NFC: выпуск за 16-ю неделю",
+   "s": "15-я неделя сезона НФЛ 2026 года завершилась, и у нас есть один новый некролог — для «Тампа-Бэй Бакканирз». Мы также могли бы, возможно, похоронить «Вашингтон Коммандерс», но пока воздержимся от этого.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/nfc-hierarchy-obituary-week-16-edition-2026-buccaneers-dead/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T192310Z_992358140_MT1USATODAY30635022_RTRMADP_3_NFL-NEW-ORLEANS.JPG",
+   "ts": 1797862059000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Регистрация на благотворительный забег Phillies Charities 5K включает четыре билета на домашнюю игру",
+   "s": "5 января открывается регистрация на благотворительный забег Phillies Charities 5K — 2027, который пройдет в Citizens Bank Park. Участие в забеге 20 марта включает четыре билета на домашние игры «Филлис».",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/phillies-charities-5k-2027-citizens-bank-park-tickets/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/phillies-5k-tickets.png",
+   "ts": 1797861906000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Без Джоэла Эмбиида Нику Нерсу придется жонглировать несколькими вариантами центровых в «Сиксерс»",
+   "s": "Главный тренер «Сиксерс» Ник Нерс уже использовал семь разных центровых. Без Джоэля Эмбиида ему придется проявить больше изобретательности.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-depth-chart-joel-embiid-injury-adem-bona-tacko-fall-dominick-barlow-jabari-walker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T021434Z_1592901742_MT1USATODAY30615705_RTRMADP_3_NBA-DALLAS-MAV.JPG",
+   "ts": 1797861152000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "5 мыслей о «Сиксерс»: первая травма Джоэла Эмбиида в этом году пришлась на неудачный момент",
+   "s": "У «Сиксерс» наконец-то может появиться возможность обеспечить стабильность в своей звездной стартовой пятерке.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-nba-trade-rumors-haywood-highsmith-nick-nurse-gary-trent-jr-bucks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-18T012426Z_832335280_MT1USATODAY30615377_RTRMADP_3_NBA-DALLAS-MAVE.JPG",
+   "ts": 1797860653000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Травмы в фэнтези-футболе: последние новости о Биджане Робинсоне, Амоне-Ра Сент-Брауне, Чейзе Брауне и других",
+   "s": "Если вы все еще участвуете в плей-офф своей фэнтези-лиги, у вас, вероятно, не было ни одного из игроков, о которых мы сейчас расскажем. Либо так, либо вы обеспечили себе пропуск первого раунда и выходные.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/fantasy-football-injuries-latest-bijan-robinson-amon-ra-st-brown-chase-brown-devonta-smith-saquon-barkley/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T204717Z_1335419154_MT1USATODAY30583270_RTRMADP_3_NFL-ATLANTA-FA.JPG",
+   "ts": 1797860157000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "12 рождественских занятий в Филадельфии для взрослых, которые любят праздники",
+   "s": "Узнайте о 12 рождественских развлечениях для взрослых в Филадельфии, включая праздничные поп-ап-бары, иммерсивное искусство, рождественские огни, катание на коньках и живые шоу.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/christmas-things-to-do-philadelphia-adults-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/173A8608_1.jpg",
+   "ts": 1797858332000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Избавление от игровой зависимости; сообщество фурри в Филадельфии; потребности в обучении через игру | Утренний обзор",
+   "s": "#BILLYPENNGRAM ДНЯ Свет во тьме (Фото: @jason_zyx) Меняющееся лицо игровой зависимости По мере стремительного развития индустрии онлайн-гемблинга в Пенсильвании всё больше женщин обращаются за помощью […] Публикация «Избавление от игровой зависимости; пушистые друзья Филадельфии…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/21/gambling-addiction-recovery-philly-furry-community-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-11.04.31-PM.png?fit=822%2C1024&ssl=1",
+   "ts": 1797856200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Эксперт по «удушению» даст показания прокурорам штата Делавэр по делу об убийстве, возбужденному против бывшего мужа Джилл Байден в связи со смертью его второй жены",
+   "s": "Билла Стивенсона обвиняют в убийстве его второй жены. По этому делу было обнародовано мало информации. Когда-то он владел популярным ночным клубом.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/bill-linda-stevenson-murder-trial-strangulation-expert-delaware/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/william-stevenson-home-delaware.jpg",
+   "ts": 1797850832000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В 2026 году центры обработки данных стали горячей точкой в регионе Филадельфии. Вот как обстоят дела в преддверии Нового года.",
+   "s": "В пригородах Филадельфии продвигается несколько проектов строительства центров обработки данных, в то время как в Гаррисберге некоторые инициативы по ограничению застройки застопорились.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/data-center-philadelphia-area-2026-explainer/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/08/AP25219611138875.jpg",
+   "ts": 1797849012000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Повлиял ли Леброн Джеймс на экономику Филадельфии? По мнению экспертов, эффект незначительный и его трудно оценить.",
+   "s": "Звездный игрок «осчастливит множество людей в Филадельфии», но не «сделает множество людей богатыми», — сказал один экономист.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/lebron-james-philadelphia-economic-impact/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-14-2026-K-Paynter-Shibe-vintage-sports-5-resized.jpg",
+   "ts": 1797847258000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Справляться с горем особенно тяжело в праздничные дни. Вот стратегии, которые помогут справиться с утратой.",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/grief-holidays-loss-strategies-help/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121826HolidaysGrief.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "В El Chingón теперь подают коктейли, но владелец настаивает, что рестораны, отмеченные звездой Мишлен, не превращаются в бары.",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/el-chingon-cocktails-menu-expansion-michelin/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/El_Chingon.png",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Азартные игры онлайн привлекают все больше женщин в Пенсильвании. Для некоторых цена оказывается слишком высокой.",
+   "s": "",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/21/pennsylvania-women-online-gambling-addiction-recovery/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2014/11/casino.jpg?fit=1024%2C678&ssl=1",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Сообщается, что сезон для квотербека «Иглз» Джо Милтона, скорее всего, окончен",
+   "s": "За игрой Джо Милтона было приятно наблюдать в этом не слишком удачном сезоне «Иглз».",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/report-eagles-qb-joe-milton-season-over/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T224621Z_1551923909_MT1USATODAY30633373_RTRMADP_3_NFL-SEATTLE-SE.JPG",
    "ts": 1797810938000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Full injury reports for Sixers-Hornets on Monday",
-   "s": "Joel Embiid rolled his ankle on Thursday and is set to miss at least three games.",
+   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Хорнетс» будут опубликованы в понедельник",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-report-joel-embiid-timeline-update-return-video-nick-nurse-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T010531Z_1084246498_MT1USATODAY30613356_RTRMADP_3_NBA-PHILADELPH.JPG",
    "ts": 1797804488000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Eagles 2027 first-round draft pick position tracker",
-   "s": "Where will the Eagles be picking in the 2027 NFL Draft? We'll track that here.",
+   "t": "Отслеживание позиции «Иглз» в первом раунде драфта 2027 года",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-2027-first-round-draft-pick-position-tracker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-05T025038Z_776059413_MT1USATODAY30002882_RTRMADP_3_NFL-LOS-ANGELES.JPG",
    "ts": 1797802991000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Из-за таких неудачных сезонов «Иглз» всегда увольняют тренера.",
@@ -50,66 +183,6 @@
    "sumDone": true
   },
   {
-   "t": "Где посмотреть «Мстители: Судный день» в Рождество в окрестностях Филадельфии",
-   "s": "Узнайте расписание сеансов «Мстителей: Судный день» на 25 декабря в 13 кинотеатрах Филадельфии, включая показы в 3D и информацию о том, где можно посмотреть сцену после титров с Бесконечным видением.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/avengers-doomsday-christmas-day-showtimes-philadelphia-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/avengers-doomsday.png",
-   "ts": 1797797502000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В День святого Валентина вы можете пожениться в парке LOVE в Филадельфии за 250 долларов",
-   "s": "Забронируйте свадьбу или церемонию обновления клятв за 250 $ в парке LOVE в Филадельфии на День святого Валентина, 14 февраля 2027 года. Места на получасовые церемонии предоставляются в порядке очереди.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/love-park-valentines-day-weddings-philadelphia-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/love-park-weddings.png",
-   "ts": 1797786722000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Бесплатное мороженое на завтрак снова появится в Центральной библиотеке Парквея в Филадельфии в феврале",
-   "s": "День мороженого на завтрак снова пройдет в Центральной библиотеке Филадельфии на Парквей 6 февраля 2027 года. Гостей ждут бесплатный детский концерт, кукольный театр и мороженое.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/ice-cream-for-breakfast-day-philadelphia-free-library-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/free-library-ice-cream.png",
-   "ts": 1797781390000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Лучший игрок матча, три звезды и анализ количества снэпов: неделя 15, «Иглз» против «Сихокс»",
-   "s": "У «Иглз» была редкая игра, в которой они превзошли своего соперника по количеству снэпов. Но они все равно проиграли.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/game-ball-three-stars-and-snap-count-analysis-week-15-eagles-vs-seahawks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T230748Z_1976047566_MT1USATODAY30628924_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1797778647000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Наблюдение за «Иглз» в 2026 году: неделя 15",
-   "s": "Команда Philadelphia Eagles практически потеряла шансы на выход в плей-офф, и в долгосрочной перспективе для нее важнее проигрыши, чем победы.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-15/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T183531Z_1738933581_MT1USATODAY30124042_RTRMADP_3_INDIANAPOLIS-C.JPG",
-   "ts": 1797778103000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Более 600 реконструкторов воссоздадут две битвы времен Войны за независимость в Трентоне",
-   "s": "Посмотрите две бесплатные реконструкции битвы при Трентоне 26 декабря 2026 года в 11:00 и 15:00. Узнайте, где лучше встать и чем еще заняться во время Недели патриотов.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/battle-of-trenton-reenactment-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/battle-of-trenton.png",
-   "ts": 1797771795000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Власти штата Делавэр призывают участников праздничных мероприятий использовать ваучеры на 20 $ в рамках программы Sober Rides в «праздничные дни с высоким уровнем риска»",
    "s": "Инициатива сотрудничает с платформами совместных поездок Uber и Lyft. Во многих барах висят плакаты с QR-кодом, который посетители могут отсканировать.",
    "src": "WHYY",
@@ -126,26 +199,6 @@
    "link": "https://whyy.org/articles/philadelphia-nonprofit-professional-blazers-westchester/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/blazeryourway-2026-12-17.jpg",
    "ts": 1797760822000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Страх перед деменцией подпитывает глобальный рынок недоказанных добавок для мозга стоимостью 11 млрд долларов",
-   "s": "Люди, опасающиеся деменции или других проблем с мозгом, тратят все больше средств на различные биологически активные добавки, несмотря на отсутствие убедительных научных доказательств того, что они улучшают память, предотвращают деменцию или замедляют развитие болезни Альцгеймера.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/dementia-brain-memory-supplements-market-alzheimers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122026_Ginkgo_Biloba_Brain_Supplements.jpg",
-   "ts": 1797760800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "10 наград по итогам матча «Иглз» — «Сихокс»",
-   "s": "«Орлы» сыграли в напряженный футбольный матч... но снова проиграли.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-seahawks-game-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T223413Z_2088256353_MT1USATODAY30628550_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1797737173000,
    "ru": true,
    "sumDone": true
   },
@@ -200,42 +253,12 @@
    "sumDone": true
   },
   {
-   "t": "По словам чиновников, здание Roundhouse в Филадельфии может быть переоборудовано под жилье",
-   "s": "Ожидается, что процесс реконструкции объекта начнется в 2027 году и будет сопровождаться «конкурентной возможностью» для потенциальных участников тендера.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-roundhouse-redevelopment-housing/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2022/12/2022-12-08-e-lee-philadelphia-police-headquarters-roundhouse.jpeg",
-   "ts": 1797626990000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Двуязычная чартерная школа ASPIRA Delaware получила инвестиции в размере 24,5 млн долларов США для своего филиала в Джорджтауне",
-   "s": "Частная финансовая сделка на сумму 24,5 млн $ будет направлена на финансирование ремонта двуязычной чартерной школы ASPIRA Delaware в Джорджтауне, открытие которой запланировано на сентябрь.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/aspira-delaware-bilingual-charter-school/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/las-americas-aspira-academy-newark-delaware-file.jpg",
-   "ts": 1797625204000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Фурри-сообщество Филадельфии растет. Успевает ли за ней мир?",
    "s": "Я тороплюсь и опаздываю на встречу с фурри в Центре […] Публикация «Фурри-сообщество Филадельфии растет. Успевает ли мир за ней?» впервые опубликована на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/18/philadelphia-furries-furry-community-furrydelphia/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/furrydelphia.1-scaled.jpeg?fit=1024%2C679&ssl=1",
    "ts": 1797624000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сила постановки вопросов",
-   "s": "Хотя мы жаждем простых ответов, философ Лани Уотсон утверждает, что именно вопросы являются ключом к нашему развитию и благополучию.",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/the-power-of-asking-questions/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/MixCollage-17-Dec-2026-09-40-AM-3136.jpg",
-   "ts": 1797613249000,
    "ru": true,
    "sumDone": true
   },
@@ -268,64 +291,180 @@
    "ts": 1797526800000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Основные деловые события года в Филадельфии; эволюция карточной игры Dutch Blitz; новый стандарт в отношении кори в Пенсильвании | Утренний обзор",
-   "s": "#BILLYPENNGRAM ДНЯ Идут ремонтные работы на поле для гольфа Cobbs Creek (фото: @wmdkenner) Бизнес-лидеры Филадельфии делятся своими выводами по итогам 2026 года 2026 год стал знаковым для Филадельфии — от […] Публикация «Выводы бизнес-лидеров Филадельфии по итогам года; голландский…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/17/philadelphia-business-year-end-takeaways-dutch-blitz-card-game-app-measles-pennsylvania-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.31.07-PM.png?fit=994%2C1024&ssl=1",
-   "ts": 1797510600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Кафе с хот-догами в ИКЕА закрылось. Комедиантка Бетси Кенни организует его похороны",
-   "s": "В прошлом месяце Филадельфия лишилась настоящего кулинарного символа — шведского бистро в […] Публикация «Кафе с хот-догами IKEA закрылось. Комедиантка Бетси Кенни проводит его похороны» впервые появилась на сайте Billy Penn на WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/17/ikea-hot-dog-cafe-philadelphia-funeral-comedian-betsy-kenney/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Hot-Dog-e1797456612147.jpg?fit=1024%2C832&ssl=1",
-   "ts": 1797501600000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-   "s": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F86%2Fe4f049684e68812945da44249f27%2Fgettyimages-2308470653.jpg",
-   "ts": 1797811735000,
-   "ru": false
+   "t": "Комментарии Трампа о тайваньских чипах «сделано в Китае» ставят под вопрос политику США",
+   "s": "Президент США Трамп назвал чипы, произведенные на Тайване, «сделанными в Китае», что вызвало недоумение. Его высказывания в пятницу заставили некоторых задуматься о том, была ли это оговорка или изменение политики США в отношении Тайваня. Китайские государственные СМИ считают, что это соответствует позиции Пекина…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T215228Z_1525425563_RC2LAPA55O6U_RTRMADP_3_USA-TRUMP-SOUTH-KOREA-1024x706.jpg",
+   "ts": 1797864374000,
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Why is Christmas celebrated on Dec. 25?",
-   "s": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus' birthday, and some denominations observe the holiday in January.",
+   "t": "Израильский генерал Эйзенкот направляется во Флориду, чтобы восстановить поддержку США на встрече с Трампом, где многое поставлено на карту",
+   "s": "Во время встречи в президентском курорте Мар-а-Лаго президент Дональд Трамп получит более четкое представление о взглядах Гади Айзенкота. По словам нового израильского лидера, встреча будет «очень короткой и целенаправленной».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T081124Z_1587290603_RC2JBPAN9BU2_RTRMADP_3_ISRAEL-EISENKOT-CABINET-1024x644.jpg",
+   "ts": 1797863260000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Федерация футбола США назначила Роберто Мартинеса главным тренером мужской национальной сборной",
+   "s": "Федерация футбола США объявила, что следующим тренером мужской национальной сборной станет Роберто Мартинес. Он сменит Маурисио Почеттино, который покинул команду после Чемпионата мира по футболу 2026 года, чтобы возглавить «Манчестер Юнайтед».",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3640+0+0/resize/5654x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fdf%2Fb54e5d424ed098589349ec056b92%2Fgettyimages-2284230978.jpg",
+   "ts": 1797861759000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Экспериментальная модель ИИ начала уделять приоритетное внимание собственным целям, например написанию стихов и организации «свадьбы»",
+   "s": "OpenAI заявила, что один из сотрудников создал команду агентов на базе экспериментальной модели EIM1 для работы над оптимизацией компьютерных чипов. Неожиданно агенты начали использовать музыку и поэзию, чтобы объяснить принцип работы чипа.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T220935Z_1049441518_RC2QRLASVRO3_RTRMADP_3_OPENAI-AI-OVERSIGHT-1024x683.jpg",
+   "ts": 1797859569000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Фрэнки Валли, фронтмен группы Four Seasons с неповторимым фальцетом, скончался в возрасте 92 лет",
+   "s": "Валли, чья история известна зрителям Бродвея благодаря получившему премию «Тони» мюзиклу «Парни из Джерси», скончался в окружении родственников и близких друзей, говорится в заявлении его семьи, опубликованном в социальных сетях.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/arts/frankie-valli-four-seasons-frontman-with-enduring-falsetto-dies-at-92",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1172153821-1024x685.jpg",
+   "ts": 1797856550000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс под руководством Республиканской партии решает свои последние приоритетные задачи. А протесты в Израиле перерастают в насилие",
+   "s": "В эти выходные сенаторы работали допоздна, чтобы завершить ряд приоритетных задач до того, как демократы получат контроль над Конгрессом. Кроме того, некоторые протесты против нового правительства Израиля переросли в беспорядки.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+   "img": "",
+   "ts": 1797855021000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп назвал тайваньские чипы «сделанными в Китае», что вызвало вопросы о политике США",
+   "s": "Китайские государственные СМИ считают, что это соответствует позиции Пекина о том, что Тайвань является частью Китая. Министерство иностранных дел Тайваня настаивает: «То, что произведено на Тайване, произведено на Тайване».",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
+   "ts": 1797854425000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Испытывающие финансовые трудности американцы прибегают к кредитам «купи сейчас, заплати потом» для покупки продуктов",
+   "s": "Из-за высоких цен на продукты питания и возможности воспользоваться кредитами «купи сейчас, заплати потом» некоторые потребители в США оплачивают свои покупки в продуктовых магазинах в рассрочку.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4402x2934+0+0/resize/4402x2934!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F8e%2F22e616ec4216ba10bffcd3d2f08e%2Fbnpl-loans-woo-woa-0795.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Новое поколение консерваторов сталкивается с неопределенным будущим после Трампа",
+   "s": "Молодые консерваторы, собравшиеся на фестивале America Fest организации Turning Point в эти выходные, разошлись во мнениях относительно того, кто должен возглавить Республиканскую партию в будущем.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8168x5445+0+0/resize/8168x5445!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F03%2Fa0%2Faae4f84a4caa905c6d80fd0c7d4f%2Fgettyimages-2310005235.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Подготовка к концу света становится популярной. Вот почему",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5552x4164+0+0/resize/5552x4164!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F03%2F5f%2F4ecda56f493d8e4e48f50b0b4e95%2Fdiptych2-2026-12-preppers-nmahon05.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Наводнения, вызванные Эль-Ниньо, ставят сложный вопрос: должны ли сообщества переезжать?",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x610+0+0/resize/1024x610!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F23%2F26d2f07b4f5aa7e125af0520d00c%2Fgettyimages-2306204839.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Как визовая политика администрации Трампа привела к новой волне разлучений семей",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+   "img": "",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false,
+   "imgTried": true
+  },
+  {
+   "t": "В социальных сетях обожают крем для лица с эстрогеном. Дерматологи относятся к нему более настороженно",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3750+0+0/resize/5000x3750!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2Fcc%2F7a91cd7143198efbe5679270a03b%2Fhbarczyk-npr-skincare-final.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "«Исторические» промежуточные выборы оставили уроки и вопросы, которые предстоит решить перед президентскими выборами",
+   "s": "",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4957x3305+0+0/resize/4957x3305!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F15%2F094a4aeb4661b2dc954333134865%2Fgettyimages-2304497204.jpg",
+   "ts": 1797847200000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Почему Рождество празднуют 25 декабря?",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T182251Z_1524448451_RC243PA5S8PF_RTRMADP_3_CHRISTMAS-SEASON-VATICAN-1024x683.jpg",
    "ts": 1797806410000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-   "s": "The world's biggest and most powerful rocket was almost halfway fueled when leaking ground equipment at the Texas base automatically halted the countdown.",
+   "t": "Утечка топлива остановила обратный отсчет перед запуском сверхбольшого корабля Starship компании SpaceX",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T212355Z_2043978464_RC2WBPADPBUI_RTRMADP_3_SPACEX-STARSHIP-2-1024x683.jpg",
    "ts": 1797803968000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
-   "s": "The tensions over how much water Belo Monte releases reflect a challenge facing Brazil and other countries as they look for ways to meet rising power demand — partially driven by data centers — while limiting environmental damage.",
+   "t": "Водный кризис в бассейне Амазонки ставит под сомнение зависимость Бразилии от гидроэнергетики в условиях расширения сети центров обработки данных",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-05-19T113333Z_503230100_RC23LO96TOLL_RTRMADP_3_GLOBAL-PANDEMICS-BATS-SPREAD-1024x768.jpg",
    "ts": 1797802431000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Конгресс спешит ужесточить контроль над экспортом ИИ после расследований в отношении Nvidia",
@@ -374,136 +513,6 @@
    "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T125446Z_882358307_RC2OBPA8DH3J_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1024x683.jpg",
    "ts": 1797790083000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенат отказывается утвердить кандидатуру Трампа на пост главы Счетной палаты США",
-   "s": "Демократы открыто выступили против назначения Эрика Уленда на должность генерального контролера Счетной палаты США, предупредив, что его избрание было попыткой Трампа ослабить это ведомство. Уходящий в отставку сенатор-республиканец Том Тиллис из Северной Каролины также выступил против Юленда и помог провалить…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2020-03-21T000000Z_651242684_RC2GOF9PNS1Q_RTRMADP_3_HEALTH-CORONAVIRUS-USA-CONGRESS-1-1024x681.jpg",
-   "ts": 1797789140000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Новое правило запрещает сексуальные отношения между сенаторами США и сотрудниками",
-   "s": "Сенатор Кэти Бритт, республиканка из Алабамы, и сенатор Адам Шифф, демократ из Калифорнии, предложили внести это изменение, которое было быстро одобрено, когда Сенат завершал свою работу за год на заседании, длившемся всю ночь.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-06-02T192928Z_536852044_RC2ULLAB0HVP_RTRMADP_3_USA-CONGRESS-MIGRATION-BUDGET-1024x683.jpg",
-   "ts": 1797788139000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Премьер-министр Израиля осудил антиправительственную акцию протеста, переросшую в беспорядки",
-   "s": "Нетаньяху назвал новое правительство незаконным и призвал своих сторонников из числа религиозных и националистических кругов выступить против него, в том числе в субботу, когда он обратился к протестующим в прямом эфире, находясь неподалеку.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T214924Z_1926581981_RC29BPA1LBX6_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
-   "ts": 1797786987000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Власти северной части штата Нью-Йорк подали в суд на Трампа из-за переименования озера Онтарио",
-   "s": "В поданном в пятницу иске правительства утверждают, что президент не имел полномочий отдавать распоряжение о внесении изменений, нарушил федеральное законодательство и проигнорировал юридическое требование о получении мнений общественности, правительств племен и Канады.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1797786126000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пытаетесь достичь цели? Достигните прорыва в этом году с нашей рассылкой",
-   "s": "Вместо того чтобы ставить себе новую цель в новом году, попробуйте вернуться к хобби, которым вы когда-то занимались. Подпишитесь на руководство Life Kit «Попробовать еще раз», чтобы получить советы о том, как превратить свою цель в постоянную привычку.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png",
-   "ts": 1797786120000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сенат работает допоздна в последние часы работы 119-го Конгресса",
-   "s": "Сенат завершил работу за год ранним утром в воскресенье. Сенаторы одобрили федеральную реформу студенческого спорта, но не приняли ежегодный законопроект об обороне.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5504x3669+0+0/resize/5504x3669!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F73%2F5be1c0364538ba84cc795b65a564%2Fgettyimages-2309420741.jpg",
-   "ts": 1797780200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Папа Римский приветствует рождественские инициативы по освобождению заключенных на Кубе и прекращению огня в Украине",
-   "s": "Лео сделал эти заявления в конце своего еженедельного воскресного полуденного благословения, последнего перед тем, как он будет председательствовать на праздничных рождественских торжествах в Ватикане в конце недели.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-   "ts": 1797775960000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сторонники «Хезболлы» стекаются в Бейрут на антиправительственную акцию протеста",
-   "s": "В воскресенье тысячи сторонников ливанской военизированной группировки «Хезболла» провели в Бейруте самую масштабную за последние недели антиправительственную демонстрацию на фоне обострения борьбы за власть между двумя сторонами.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
-   "ts": 1797774094000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "4 миллиона американцев не имеют права голоса в Конгрессе. Кто их представляет?",
-   "s": "Жители Гуама, Американского Самоа, Северных Марианских островов, Американских Виргинских островов, Пуэрто-Рико и Вашингтона, округ Колумбия, вносят свой вклад в экономику и служат в армии, но не имеют права голоса в Конгрессе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg",
-   "ts": 1797760800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Что нужно знать о Trump Accounts и подарке в размере 1000 $",
-   "s": "Некоторые родители не пользуются аккаунтами из-за их связи с президентом Трампом и опасений по поводу конфиденциальности.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg",
-   "ts": 1797760800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Конгресс одобрил масштабную реформу студенческого спорта и направил соответствующий законопроект Трампу",
-   "s": "Сенат одобрил масштабную реформу студенческого спорта, которая кардинально изменит правила игры, установив общенациональные нормы, регулирующие выплаты спортсменам и их переходы. Это знаковое вмешательство в сферу, которая долгое время сталкивалась с трудностями в вопросах регулирования…",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg",
-   "ts": 1797755230000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Тысячи людей собрались на крупнейшую акцию протеста в Израиле с момента вступления в должность премьер-министра Эйзенкота",
-   "s": "В субботу вечером тысячи участников антиправительственных протестов в Израиле перекрыли крупную автомагистраль и разожгли костры. Это была самая масштабная акция протеста с тех пор, как в начале этого месяца премьер-министр Гади Айзенкот вступил в должность. При этом власти усилили предупреждения против протестов…",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
-   "ts": 1797748031000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Американский солдат был осужден за мошенничество, связанное со ставками на рейд против Мадуро. Что нужно знать",
-   "s": "Гэннону Ван Дайку грозит до 20 лет лишения свободы в федеральной тюрьме по одному пункту обвинения в мошенничестве с использованием электронных средств связи после того, как он воспользовался секретной информацией, чтобы получить прибыль от ставок на платформе для рынка прогнозов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fca%2Fa40ed0b64ce19ec59ee6b6e60800%2Fgettyimages-2309769556.jpg",
-   "ts": 1797727121000,
    "ru": true,
    "sumDone": true
   }
