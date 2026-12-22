@@ -1,25 +1,126 @@
 {
- "updated": "2026-12-22T16:42:51.930Z",
+ "updated": "2026-12-22T20:33:39.420Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Продуктовые магазины Pathmark вернутся в Филадельфию и Южный Джерси спустя более десяти лет после того, как все они были закрыты в этом регионе",
-   "s": "Сеть продуктовых магазинов Pathmark впервые за более чем десять лет возвращается в Филадельфию, Южный Джерси и Делавэр в рамках сделки, которая предусматривает преобразование 12 бывших магазинов Save A Lot в новый формат.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/pathmark-grocery-stores-return-philly-and-south-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122126_Pathmark_Daily.JPG",
-   "ts": 1797952674000,
+   "t": "Арендаторы из Западной Филадельфии отпраздновали отмену «скрытых комиссий» после трехмесячной забастовки",
+   "s": "С жильцов двух многоквартирных домов больше не будет взиматься обязательная ежемесячная плата в размере 25 долларов США. Забастовка является частью кампании по запрету этих сборов по всей Филадельфии.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/junk-fees-philadelphia-tenants/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/tenant-junk-fees-rally-2026-10-01-philadelphia-city-hall-FILE.jpg",
+   "ts": 1797969866000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Almanac is permanently closing in the aftermath of its unruly anniversary party",
-   "s": "The cocktail bar Almanac and its adjoining restaurant, Ogawa Sushi & Kappo, are permanently closing. The ownership group is breaking up following Almanac's unruly anniversary party on Dec. 7, 2026.",
+   "t": "Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену?",
+   "s": "Десять лет назад, когда Кайл Колбе посещал школы Филадельфии, чтобы обсудить опасности […] Статья «Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену?» впервые опубликована на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/22/pennsylvania-gambling-revenue-addiction-prevention-funding/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8774-scaled.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1797969600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор рейтинга силы «Иглз»: неделя 16",
+   "s": "Являются ли рейтинги силы совершенно глупыми и бессмысленными? Да. Да, именно так. Однако, если говорить лично обо мне, то всякий раз, когда я их вижу, я на них нажимаю. И теперь, когда я заманил вас обещаниями множества рейтингов силы, вы прочитаете это и вам понравится. Вот где люди вокруг…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-power-ranking-roundup-week-16-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T185301Z_1122939722_MT1USATODAY30545131_RTRMADP_3_NFL-PHILADELPH.JPG",
+   "ts": 1797967961000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Магазины LEGO рядом с Филадельфией в январе будут раздавать взрослым бесплатные миниатюрные модели Ferrari",
+   "s": "24 января взрослые смогут собрать и забрать домой бесплатный мини-конструктор LEGO Ferrari F80 в магазинах, участвующих в акции, в Черри-Хилле, Кинг-оф-Пруссии и Делавэре.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/lego-free-mini-ferrari-f80-giveaway-cherry-hill-king-of-prussia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/lego-store-ferrari.png",
+   "ts": 1797966380000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Оператор центра обработки данных в Вайнленде оштрафован почти на 2 млн долларов за нарушения природоохранного законодательства",
+   "s": "Оператору центра обработки данных DataOne, расположенного в городе Вайнленд, предписано выплатить почти 2 миллиона долларов в связи с нарушениями экологических норм в штате Нью-Джерси. Компании, которая строит гипермасштабный центр обработки данных для поддержки ИИ-инфраструктуры Microsoft, было предписано…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/vineland-dataone-center-fined-violations-new-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122226_DataOne.JPG",
+   "ts": 1797966323000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Скорая помощь сбила и убила 16-летнего подростка в Пеннсоукене",
+   "s": "Рано утром в понедельник в Пеннсоукене машина скорой помощи сбила 16-летнего пешехода. Столкновение произошло недалеко от пересечения шоссе 130 и Террас-авеню. Сотрудники округа Камден и Virtua Health проводят расследование.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/ambulance-crash-pennsauken-teen-dies/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122226_fatal_ambulance_crash.png",
+   "ts": 1797964285000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сайт округа Делавэр был отключен после публикации видео с иранской военной группой",
+   "s": "Во вторник днем сайт администрации округа Делавэр не работал после того, как в понедельник и во вторник утром посетителей встречало видео, которое, по всей видимости, выражало поддержку иранской военной группировке. Его главная страница по-прежнему отображалась в результатах поиска в Интернете…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/delaware-county-website-iran-military-hackers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Delaware_County_website.png",
+   "ts": 1797964113000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Almanac и Ogawa Sushi & Kappo объявляют о закрытии",
+   "s": "Всего месяц назад Ogawa Sushi & Kappo и его подпольный бар Almanac […] Сообщение «Almanac и Ogawa Sushi & Kappo объявляют о закрытии» впервые появилось на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/22/almanac-ogawa-sushi-closure-announcement-philly/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-1.06.34-PM.png?fit=1020%2C950&ssl=1",
+   "ts": 1797963700000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Попробуйте пиво по древнему рецепту во время экскурсии для взрослых в Пенсильванском музее археологии и антропологии",
+   "s": "Участники экскурсий для лиц старше 21 года узнают о древнегреческих играх с алкоголем, пиршестве, устроенном царем Мидасом, и о том, как люди изготавливали спиртные напитки тысячи лет назад.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/penn-museum-ancient-alcohol-tour-beer-tasting-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/PR_18_AlcoholTour_RB_186.jpg",
+   "ts": 1797963208000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Рождественская афера в Филадельфии: тайна пропавшей кепки из Bud’s Barbershop",
+   "s": "",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/22/taco-heart-stolen-hat-philly-christmas-buds-barbershop/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/gjsf5bmx5q8i1.png?fit=1024%2C768&ssl=1",
+   "ts": 1797958942000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "На автосалоне в Филадельфии 2027 года на крытом треке будут представлены автомобили с бензиновыми двигателями и гибридные автомобили",
+   "s": "",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-auto-show-2027-new-track-tickets-hours/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-philadelphia-auto-show.png",
+   "ts": 1797954568000,
+   "ru": true,
+   "sumDone": false
+  },
+  {
+   "t": "Almanac навсегда закрывается после своей бурной юбилейной вечеринки",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/almanac-ogawa-closing-owners-anniversary-party/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Almanac_ogawa_closure.jpg",
    "ts": 1797951948000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Вопросы болельщиков «Сиксерс»: почему Тайриз Макси и Анферни Саймонс так часто играют вместе",
@@ -112,16 +213,6 @@
    "sumDone": true
   },
   {
-   "t": "Почему некоторые собаки постоянно лижут лапы? Такое поведение может указывать на проблему со здоровьем",
-   "s": "По словам ветеринаров, собаки, которые чрезмерно облизывают лапы, обычно имеют скрытую проблему со здоровьем. Первым делом следует проверить наличие признаков инфекции или аллергии, которые могут вызывать раздражение кожи или появление язв.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/dogs-paw-licking-health-problems/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121626DogsPawLicking.jpg",
-   "ts": 1797933600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Паровая электростанция в Южной Филадельфии подписывает коллективный договор с обещаниями повысить заработную плату и решить постоянные проблемы с безопасностью",
    "s": "На электростанции Vicinity Energy в Грейс-Ферри неоднократно происходили взрывы и выбросы пара, в том числе в ноябре, когда жители соседних домов 30 часов страдали от шума.",
    "src": "WHYY",
@@ -132,62 +223,12 @@
    "sumDone": true
   },
   {
-   "t": "У «Флайерз» был отличный шанс изменить ситуацию, но они его упустили.",
-   "s": "«Флайерз» одержали шестую победу подряд и получили шанс сразу же вернуться в борьбу. Затем они упустили преимущество и проиграли «Блю Джекетс».",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/flyers-blown-lead-blue-jackets-ot-loss-playoff-odds-chances-outlook/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T002701Z_532619323_MT1USATODAY30644067_RTRMADP_3_NHL-COLUMBUS-BL.JPG",
-   "ts": 1797913785000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Недавние проблемы «Сиксерс» с подборами усугубились поражением от «Хорнетс»",
-   "s": "В своей первой игре, в которой Джоэл Эмбиид, возможно, будет отсутствовать длительное время, «Сиксерс» были разгромлены.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-hornets-76ers-news-analysis-lebron-james-tyrese-maxey-jaylen-brown-vj-edgecombe-nick-nurse-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T002202Z_1711914833_MT1USATODAY30644648_RTRMADP_3_NBA-PHILADELPH.JPG",
-   "ts": 1797909362000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Аудит Amtrak показал, что мост в Филадельфии может не выдержать новые поезда Airo",
    "s": "Если условия на мосту 52-й улицы не улучшатся, Amtrak может «не иметь возможности безопасно эксплуатировать» свой новый парк поездов стоимостью 8 миллиардов долларов.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/amtrak-audit-bridges-repair-new-trains/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/52nd-street-bridge-west-philadelphia-file.jpg",
    "ts": 1797900719000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Подарки к праздникам в последнюю минуту, которые полезны для тела и разума",
-   "s": "Представляем несколько товаров для здоровья и хорошего самочувствия, которые станут отличными подарками на праздники, даже если вы покупаете их в последнюю минуту. Наборы для ароматерапии, чайные дегустационные наборы и корзины с орехами могут оказаться именно тем, что доктор прописал людям из вашего списка.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/christmas-gifts-last-minute-wellness-health/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/121726MassageHealthyGifts.jpg",
-   "ts": 1797891537000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мужчину ранили ножом для резки коробок у «Рождественской деревни»",
-   "s": "По словам полиции, в воскресенье вечером у Рождественской деревни был ранен ножом мужчина. Следователи произвели арест в связи с нападением, в результате которого 28-летний мужчина получил порезы возле левого глаза.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/man-stabbed-boxcutter-christmas-village/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/christmas_village_stabbing_2026.jpg",
-   "ts": 1797890231000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Исторический отель Congress Hall в Кейп-Мей продает мебель из своих номеров",
-   "s": "Распродажа мебели в отеле Congress Hall в Кейп-Мей пройдет 3 января с 13:00 до 16:00 и 4 января с 8:00 до 13:00. В бальном зале можно будет приобрести кресла, лампы и предметы искусства.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/congress-hall-furniture-sale-cape-may-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/ShustackDroneCHAugust2019v2.jpg",
-   "ts": 1797889988000,
    "ru": true,
    "sumDone": true
   },
@@ -260,83 +301,169 @@
    "ts": 1797874740000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "«Каждому нужна жена»",
-   "s": "Мы говорим о проблемах современных семей и о том, почему женщины по-прежнему несут на себе основную нагрузку.",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/everyone-needs-a-wife/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/annie-spratt-HGgTL5evJ3U-unsplash.jpg",
-   "ts": 1797872453000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Избавление от игровой зависимости; сообщество фурри в Филадельфии; потребности в обучении через игру | Утренний обзор",
-   "s": "#BILLYPENNGRAM ДНЯ Свет во тьме (Фото: @jason_zyx) Меняющееся лицо игровой зависимости По мере стремительного развития индустрии онлайн-гемблинга в Пенсильвании всё больше женщин обращаются за помощью […] Публикация «Избавление от игровой зависимости; пушистые друзья Филадельфии…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/gambling-addiction-recovery-philly-furry-community-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-11.04.31-PM.png?fit=822%2C1024&ssl=1",
-   "ts": 1797856200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Азартные игры онлайн привлекают все больше женщин в Пенсильвании. Для некоторых цена оказывается слишком высокой.",
-   "s": "Год назад Дженнифер заехала на парковку Hallmark, припарковала свой автомобиль […] Публикация «Азартные игры онлайн привлекают все больше женщин в Пенсильвании. Для некоторых цена слишком высока. Впервые опубликовано на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/pennsylvania-women-online-gambling-addiction-recovery/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2014/11/casino.jpg?fit=1024%2C678&ssl=1",
-   "ts": 1797847200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Philly’s furry community is growing. Is the world catching up?",
-   "s": "I’m in a rush and late to meet a furry in a Center […] The post Philly’s furry community is growing. Is the world catching up? appeared first on Billy Penn at WHYY .",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/18/philadelphia-furries-furry-community-furrydelphia/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/furrydelphia.1-scaled.jpeg?fit=1024%2C679&ssl=1",
-   "ts": 1797624000000,
-   "ru": false
   }
  ],
  "us": [
   {
-   "t": "Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks",
-   "s": "President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time Tuesday.",
+   "t": "Демократы планируют вызвать Хегсета и других чиновников Пентагона для дачи показаний о войне с Ираном",
+   "s": "Во вторник один из ведущих сенаторов-демократов заявил, что в январе планирует провести серию контрольных слушаний, посвященных войне с Ираном, с намерением вызвать для дачи показаний министра обороны Пита Хегсета и других американских военных чиновников.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T204715Z_1034344419_RC2KCPAIYDW1_RTRMADP_3_USA-TRUMP-1024x795.jpg",
-   "ts": 1797956684000,
-   "ru": false
+   "link": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T204225Z_576540946_RC2K8PAV1P2X_RTRMADP_3_USA-SOUTHKOREA-1024x683.jpg",
+   "ts": 1797971079000,
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "s": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+   "t": "Археологи обнаружили древнюю мозаику на месте, где Аристотель обучал Александра Македонского",
+   "s": "Археологи в северной Греции обнаружили потрясающую мозаику середины IV века до н. э. на месте, где, как считается, Аристотель обучал Александра Македонского.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T084256Z_950035062_RC2WCPAJHEDX_RTRMADP_3_GREECE-ARCHAEOLOGY-1024x1024.jpg",
+   "ts": 1797968983000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Место в законодательном органе Огайо переходит к другому кандидату после пересчета пропущенных бюллетеней",
+   "s": "Демократы получили место в Палате представителей штата Огайо после пересчета голосов, когда было обнаружено, что более 2500 голосов не были учтены при первоначальном подсчете результатов выборов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/ohio-legislative-seat-flips-after-recounts-of-overlooked-ballots",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2023/08/afterroe-1024x682.jpg",
+   "ts": 1797968427000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Врачи и сиделки Диего Марадоны приговорены к тюремному заключению за смерть легенды футбола",
+   "s": "Аргентинский суд приговорил шестерых медицинских работников к тюремному заключению за их роль в смерти Диего Марадоны в 2020 году. Марадона скончался от сердечной недостаточности в возрасте 60 лет во время восстановления после операции.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-04T120657Z_493394867_RC239O35PEBZ_RTRMADP_3_REUTERS-ARCHIVE-ARGENTINA-SOCCER-POLITICS-1024x660.jpg",
+   "ts": 1797965877000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Судья распорядился освободить женщину, задержанную Службой иммиграционного и таможенного контроля США (ICE) на телескопическом трапе в аэропорту Сиэтла.",
+   "s": "Хаотичная сцена была снята на видео с помощью мобильного телефона и широко распространена в социальных сетях.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-22T191454Z_1659293598_RC27TOAZRLK0_RTRMADP_3_USA-IMMIGRATION-SEATTLE.jpg",
+   "ts": 1797965731000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп говорит, что Doral взял «копейки» за проведение саммита G20. Ведущий демократ хочет увидеть квитанции",
+   "s": "Один из ведущих демократов Палаты представителей требует предоставить полный отчет о доходах гольф-курорта президента Дональда Трампа недалеко от Майами, где в этом месяце проходил саммит «Группы двадцати».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-says-doral-charged-peanuts-for-g20-summit-top-democrat-wants-the-receipts",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T131145Z_1859087832_RC2O7PAG9H0M_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+   "ts": 1797965143000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Суд отклонил попытку администрации Трампа заблокировать победу Мэри Пелтолы на выборах в Сенат от Аляски",
+   "s": "Федеральный апелляционный суд отклонил попытку администрации Трампа воспрепятствовать победе демократки Мэри Пелтолы на выборах в Сенат США от штата Аляска.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg",
+   "ts": 1797964586000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Расходы на праздники растут удивительными темпами, несмотря на экономические трудности",
+   "s": "В первые семь недель праздничного сезона потребители увеличили свои расходы с неожиданной скоростью, поскольку снижение цен на бензин оставило больше возможностей для маневра в их бюджетах.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T192558Z_1227523584_RC2S5PAIRYCI_RTRMADP_3_CHRISTMAS-SEASON-RETAIL-1024x576.jpg",
+   "ts": 1797963875000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "На землях Гитлера, Муссолини и Франко снова поднимаются ультраправые",
+   "s": "Эти партии приблизились к мейнстриму — или мейнстрим приблизился к ним?",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T185937Z_1126611642_RC2E6PA6Y9J9_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-PROTEST-1024x683.jpg",
+   "ts": 1797963670000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Центры по контролю и профилактике заболеваний США (CDC) опубликовали план реагирования на вспышку кори, в котором мало конкретики",
+   "s": "План был представлен через месяц после того, как США утратили статус страны, в которой была ликвидирована передача кори. Более подробная информация о расходах и реализации плана будет опубликована в феврале.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/health/cdc-releases-a-measles-response-plan-short-on-specifics",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/03/Health-1024x683.jpg",
+   "ts": 1797963379000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Центры по контролю и профилактике заболеваний США (CDC) опубликовали план реагирования на вспышку кори, но в нем мало конкретики",
+   "s": "План ЦКЗ сосредоточен на обеспечении готовности, проведении вакцинации и отслеживании вспышек заболеваний за рубежом. План был представлен через месяц после того, как США утратили статус страны, в которой была ликвидирована передача кори.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
+   "ts": 1797961878000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп заявляет, что его библиотечный фонд покупает штаб-квартиру Красного Креста для проекта расширения Белого дома",
+   "s": "В публикации в социальных сетях Трамп заявил, что «основная цель» покупки — сделать здание Красного Креста «частью» прилегающего комплекса Белого дома. Он сказал, что физическую структуру Белого дома не придется менять «никаким образом, в какой бы то ни было форме или…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1024x683.jpg",
+   "ts": 1797959914000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ФОТО: Толпы людей приветствуют восход солнца в Стоунхендже, отмечая возвращение более длинного светового дня",
+   "s": "Стоунхендж был центром празднования солнцестояния на протяжении тысяч лет.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/photos-crowds-cheer-sunrise-at-stonehenge-marking-return-of-longer-daylight-hours",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T141616Z_1434030038_RC2VCPA8MB3C_RTRMADP_3_BRITAIN-SOLSTICE-1024x650.jpg",
+   "ts": 1797959383000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Агенты OpenAI написали стихи и организовали «свадьбу»",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5230x3487+0+0/resize/5230x3487!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F04%2F55246b3e48488e05b5f85874cbb2%2Fgettyimages-1708655254.jpg",
    "ts": 1797955929000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-   "s": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+   "t": "Органы надзора и демократы критикуют план Трампа по продаже штаб-квартиры Красного Креста в Вашингтоне его фонду",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg",
    "ts": 1797954520000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "As famine looms, the people of the world's youngest nation are losing hope",
-   "s": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+   "t": "По мере того как приближается голод, жители самого молодого государства мира теряют надежду",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg",
    "ts": 1797950601000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Задержка в принятии правила в засекреченном управлении экспортного контроля свидетельствует о проблемах с чипами для ИИ в США",
@@ -398,126 +525,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Как слово «вычислять» превратилось из глагола в любимое существительное в сфере технологий",
-   "s": "Спрос на «вычисления» — сокращенное обозначение «вычислительной мощности» — приводит к изменению языковых норм от залов заседаний советов директоров до голливудских фильмов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3106x2070+0+747/resize/3106x2070!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F48%2Fcbd363ca4c8b9a9a6a029c0ef866%2Fgettyimages-3416365.jpg",
-   "ts": 1797937200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Инфлюенсеру Руби Франке, осужденной за жестокое обращение с детьми в штате Юта, не предоставили условно-досрочное освобождение",
-   "s": "Руби Франке, автор YouTube-канала с советами по воспитанию детей, которая в 2024 году была осуждена за жестокое обращение со своими детьми, останется в тюрьме еще как минимум на пять лет после того, как в понедельник комиссия по условно-досрочному освобождению штата Юта отказалась предоставить ей условно-досрочное освобождение.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/parenting-influencer-ruby-franke-convicted-of-child-abuse-in-utah-not-granted-parole",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341725313524-1024x683.jpg",
-   "ts": 1797900231000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Стример-луксмаксер Clavicular не признает себя виновным в изнасиловании 17-летней девушки",
-   "s": "Стример, занимающийся «луксмаксингом», Брейден Питерс, известный как Clavicular, в понедельник не признал себя виновным по обвинениям в том, что он напоил алкоголем 17-летнюю девушку, а затем изнасиловал ее в доме своей семьи в Кейп-Коде.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355543759310-1024x733.jpg",
-   "ts": 1797899452000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Стипендии, финансируемые налогоплательщиками, стали спасением для приходящих в упадок католических школ",
-   "s": "За последнее десятилетие в штате Флорида число учащихся католических школ увеличилось больше, чем в любом другом штате, в то время как в большинстве епархий по всей территории США наблюдалось снижение числа учащихся. Католические деятели считают, что в основном это связано с щедрыми стипендиями штата, предоставляемыми в рамках программы выбора школы…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/education/taxpayer-funded-scholarships-have-been-a-saving-grace-for-catholic-schools-in-decline",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341744332774-1024x683.jpg",
-   "ts": 1797898985000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Жестокий рынок труда сильнее всего бьет по чернокожим женщинам, поскольку уровень длительной безработицы стремительно растет",
-   "s": "Застой на рынке труда оказался особенно коварным для чернокожих женщин с любым уровнем образования, которые тратили больше времени на поиск работы, чем представительницы любой другой женской демографической группы.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2009-03-04T000000Z_1235791727_GM1E5350C7N01_RTRMADP_3_USA-ECONOMY-1024x646.jpg",
-   "ts": 1797897487000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: суровая погода угрожает праздничным поездкам миллионов людей",
-   "s": "В нашем обзоре новостей в понедельник сообщалось, что сложные погодные условия по всей стране могут повлиять на праздничные поездки миллионов американцев, администрация Трампа выдвинула предложение о выделении федеральных средств на уход за детьми для некоторых родителей, находящихся дома, и...",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-severe-weather-threatens-holiday-travel-for-millions-2",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/travelnewswrap-1024x683.jpg",
-   "ts": 1797896749000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мэр Хьюстона возражает против иска Министерства юстиции США к городу в связи с обеспечением соблюдения иммиграционного законодательства",
-   "s": "Министерство юстиции подало в суд на город Хьюстон из-за распоряжения, ограничивающего сотрудничество полиции с сотрудниками иммиграционной службы. Политика была объявлена через несколько дней после того, как демократы Техаса заняли должности по всему штату на промежуточных выборах. Иск подан на фоне сообщения о том, что…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_08_33-pm-2026-12-21-1024x576.jpg",
-   "ts": 1797896400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Редкий взгляд на иранский остров, оказавшийся в центре борьбы за Ормузский пролив",
-   "s": "Большую часть этого года Ормузский пролив был в центре глобального беспокойства. Иран фактически закрыл его после нападений США и Израиля в конце марта, и потребовались титанические усилия, чтобы восстановить потоки нефти и природного газа перед лицом…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg",
-   "ts": 1797896159000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Майк Джонсон размышляет о своем наследии на посту спикера Палаты представителей и о поражении Республиканской партии на промежуточных выборах",
-   "s": "Майк Джонсон не претендовал на пост спикера Палаты представителей, когда республиканцы впервые попытались найти замену Кевину Маккарти в октябре 2023 года. Он получил эту должность, а затем три года опровергал ожидания скептиков, сохраняя ее и руководя самой незначительной большинством в Палате представителей за…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_24_08-pm-2026-12-21-0-1024x576.jpg",
-   "ts": 1797895846000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Эми Уолтер и Жасмин Райт о послужном списке Джонсона на посту спикера",
-   "s": "Эми Уолтер из Cook Political Report with Amy Walter и Жасмин Райт из The Washington Sun присоединяются к Амне Наваз, чтобы обсудить последние политические новости, в том числе реакцию спикера Майка Джонсона на потерю республиканцами контроля над Конгрессом, наследие Джонсона как…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/amy-walter-and-jasmine-wright-on-johnsons-record-as-speaker",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_35_00-pm-2026-12-21-1-1024x576.jpg",
-   "ts": 1797895556000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему птенцам скопы трудно выжить вблизи Чесапикского залива",
-   "s": "На протяжении десятилетий рост популяции скоп в восточной части страны считался большим успехом в области охраны природы. Но теперь скопы сталкиваются с серьезными проблемами в таких местах, как Чесапикский залив, и им с трудом удается произвести на свет достаточное количество птенцов, чтобы они выжили. Поскольку…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/why-osprey-chicks-are-struggling-to-survive-near-the-chesapeake-bay",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ospreys-part-1-chesapeake-bay-1024x576.jpg",
-   "ts": 1797895254000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Вспоминая жизнь и легендарную музыкальную карьеру Фрэнки Валли",
-   "s": "Легенда музыки Фрэнки Валли скончался в воскресенье в возрасте 92 лет. Будучи солистом группы The Four Seasons и на протяжении своей успешной сольной карьеры, Валли благодаря своему культовому голосу и невероятно высокому фальцету стал движущей силой десятков хитов и даже вдохновил создание бродвейского мюзикла…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/remembering-frankie-vallis-life-and-iconic-musical-career",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26182638168402-1024x648.jpg",
-   "ts": 1797894912000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }

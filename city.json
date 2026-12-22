@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T16:43:16.307Z",
+ "updated": "2026-12-22T20:35:04.327Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.0939f9bfcaf213a5dfcb66f601361e398709275a.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.92cb825a633ba920121699e4b0e48825beb07fe1.001.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "Предупреждение о наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 22 декабря в 01:37 EST до 25 декабря в 07:00 EST",
-   "en": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 22 декабря в 13:47 EST до 25 декабря 07:00 EST",
+   "en": "Flood Watch issued December 22 at 1:47PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
    "starts": "2026-12-23T19:00:00-05:00",
    "ends": "2026-12-25T07:00:00-05:00",
@@ -119,6 +119,14 @@
    "ru": "25 декабря — Рождество: почта, банки и госучреждения закрыты.",
    "link": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
    "ts": 1798156800000
+  },
+  {
+   "key": "school:A Holiday Message from Dr. Watlington",
+   "src": "school",
+   "en": "A Holiday Message from Dr. Watlington",
+   "ru": "Праздничное послание от доктора Уотлингтона",
+   "link": "https://www.philasd.org/blog/2026/12/22/holiday-message-2026/",
+   "ts": 1797966023000
   },
   {
    "key": "irs:Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal al",
