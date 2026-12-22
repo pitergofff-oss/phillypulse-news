@@ -1,0 +1,52 @@
+# Publishes phillypulse.app on GitHub Pages (free, no deploy limits).
+# Runs when the site or the robots change something, and after every robots run.
+# What it publishes:
+#   site/            → the app itself (index.html, pics, sw.js …)
+#   pages/biz, e     → business and event pages for Google, at /biz/ and /e/
+#   *.json, pages/   → robot data, also at the old addresses the app already uses
+name: Deploy site
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Update news"]
+    types: [completed]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Put the site together
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          rm -f _site/_redirects _site/netlify.toml
+          cp -r pages/biz _site/biz 2>/dev/null || true
+          cp -r pages/e _site/e 2>/dev/null || true
+          cp pages/sitemap.xml _site/sitemap.xml 2>/dev/null || true
+          cp -r pages _site/pages
+          for f in news.json events.json city.json ads.json; do [ -f "$f" ] && cp "$f" _site/; done
+          mkdir -p _site/install
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/?install=1"><link rel="canonical" href="https://phillypulse.app/?install=1"><a href="/?install=1">Philly Pulse</a>' > _site/install/index.html
+          cp _site/index.html _site/404.html
+          touch _site/.nojekyll
+          echo "files: $(find _site -type f | wc -l)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
