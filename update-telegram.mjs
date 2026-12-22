@@ -164,7 +164,6 @@ if (hour >= 7 && state.digest !== today) {
   const newPosts = items.filter(i => i.id.startsWith('post:') && i.ts > Date.now() - 864e5).length;
   let t = '☀️ <b>Доброе утро, русская Филадельфия!</b>\n<i>' + WD[dow] + ', ' + ruDate(today) + '</i>\n';
   if (imp.length) t += '\n<b>Важно сегодня</b>\n' + imp.join('\n') + '\n';
-  if ((city.septa || []).length) t += '\n🚌 SEPTA: изменений в расписании — ' + city.septa.length + ' (смотрите свой маршрут в приложении)\n';
   if (nws.length) t += '\n<b>Новости</b>\n' + nws.join('\n') + '\n';
   if (week.length) t += '\n<b>Афиша на неделю</b>\n' + week.join('\n') + '\n';
   t += newPosts ? '\n📋 Новых объявлений за сутки: ' + newPosts + '\n' : '\n📋 Своё объявление можно разместить бесплатно\n';
