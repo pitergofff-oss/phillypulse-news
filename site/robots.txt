@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phillypulse.app/sitemap.xml

@@ -1,0 +1,8 @@
+# Netlify settings for phillypulse.app.
+# In Netlify the site is linked to this repository with Base directory = site.
+# The robots commit to this repository every few hours; a deploy happens only when
+# something inside site/ changed, so the robots do not use up build minutes.
+[build]
+  publish = "."
+  command = ""
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
