@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-21T22:35:59.601Z",
+ "updated": "2026-12-22T05:28:59.844Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Продуктовые магазины Pathmark вернутся в Филадельфию и Южный Джерси спустя более десяти лет после того, как все они были закрыты в этом регионе",
+   "s": "Сеть продуктовых магазинов Pathmark впервые за более чем десять лет возвращается в Филадельфию, Южный Джерси и Делавэр в рамках сделки, которая предусматривает преобразование 12 бывших магазинов Save A Lot в новый формат.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/pathmark-grocery-stores-return-philly-and-south-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122126_Pathmark_Daily.JPG",
+   "ts": 1797914074000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "У «Флайерз» был отличный шанс изменить ситуацию, но они его упустили.",
+   "s": "«Флайерз» одержали шестую победу подряд и получили шанс сразу же вернуться в борьбу. Затем они упустили преимущество и проиграли «Блю Джекетс».",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/flyers-blown-lead-blue-jackets-ot-loss-playoff-odds-chances-outlook/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T002701Z_532619323_MT1USATODAY30644067_RTRMADP_3_NHL-COLUMBUS-BL.JPG",
+   "ts": 1797913785000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Недавние проблемы «Сиксерс» с подборами усугубились поражением от «Хорнетс»",
+   "s": "В своей первой игре, в которой Джоэл Эмбиид, возможно, будет отсутствовать длительное время, «Сиксерс» были разгромлены.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-hornets-76ers-news-analysis-lebron-james-tyrese-maxey-jaylen-brown-vj-edgecombe-nick-nurse-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T002202Z_1711914833_MT1USATODAY30644648_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1797909362000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Аудит Amtrak показал, что мост в Филадельфии может не выдержать новые поезда Airo",
+   "s": "Если условия на мосту 52-й улицы не улучшатся, Amtrak может «не иметь возможности безопасно эксплуатировать» свой новый парк поездов стоимостью 8 миллиардов долларов.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/amtrak-audit-bridges-repair-new-trains/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/52nd-street-bridge-west-philadelphia-file.jpg",
+   "ts": 1797900719000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Подарки к праздникам в последнюю минуту, которые полезны для тела и разума",
+   "s": "Представляем несколько товаров для здоровья и хорошего самочувствия, которые станут отличными подарками на праздники, даже если вы покупаете их в последнюю минуту. Наборы для ароматерапии, чайные дегустационные наборы и корзины с орехами могут оказаться именно тем, что доктор прописал людям из вашего списка.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/christmas-gifts-last-minute-wellness-health/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121726MassageHealthyGifts.jpg",
+   "ts": 1797891537000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Мужчину ранили ножом для резки коробок у «Рождественской деревни»",
    "s": "По словам полиции, в воскресенье вечером у Рождественской деревни был ранен ножом мужчина. Следователи произвели арест в связи с нападением, в результате которого 28-летний мужчина получил порезы возле левого глаза.",
@@ -94,83 +144,53 @@
   },
   {
    "t": "Где искупаться в ледяной воде в Новый год на побережье Джерси",
-   "s": "",
+   "s": "Узнайте о новогодних заплывах в ледяной воде в Оушен-Сити, Атлантик-Сити, Бригантине, Вентноре и Мейс-Лэндинге, а также о времени проведения мероприятий и порядке регистрации.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/new-years-day-polar-plunges-jersey-shore-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/OC_Polar_Plunge.png",
    "ts": 1797881826000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Дата-центр в Вайнленде выплатит штату Нью-Джерси 2 млн долларов за нарушения природоохранного законодательства",
-   "s": "",
+   "s": "На дата-центр был наложен штраф за эксплуатацию генераторов, работающих на природном газе, без соответствующего разрешения.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/vineland-data-center-fine-environmental-violations/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/09-03-2026-k-paynter-data-center-file-3.jpg",
    "ts": 1797881430000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "На премии Billies Awards 2026 года представлены бомбы с семенами, Джо Фрейзер и создание произведений искусства из ногтей на ногах",
-   "s": "",
+   "s": "В 21-м эпизоде The Source рассказывается о лауреатах премии The Billies Awards, выбранных Билли Пенном на WHYY в 2026 году. «Премию за правду» получили Розалин Макферсон, Майкл Коард, Миджуэл Джонсон и Райна Янси за их борьбу за сохранение и восстановление...",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/the-source-episode-21/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/the-source-logo_1920x108086.jpg",
    "ts": 1797880883000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "В El Chingón теперь подают коктейли, но владелец настаивает, что рестораны, отмеченные звездой Мишлен, не превращаются в бары.",
-   "s": "",
+   "s": "Владелец El Chingón Карлос Апарисио говорит, что в его ресторанах, отмеченных гидом Мишлен, в Южной Филадельфии и Фиштауне теперь подают коктейли, но решение подавать алкоголь не означает, что тако-рестораны превращаются в бары.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/el-chingon-cocktails-menu-expansion-michelin/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/El_Chingon.png",
    "ts": 1797880349000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Сильные дожди и ветер могут нарушить планы поездок на праздники",
-   "s": "",
+   "s": "Сотрудники станции Маунт-Холли Национальной метеорологической службы ожидают, что с вечера среды до утра четверга выпадет не менее 5 сантиметров осадков. Это может повлиять на людей, которые отправляются в дорогу на автомобиле или самолете в связи с праздниками.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/storm-disrupt-christmas-travel-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Christmas_travel_2026_storm.jpg",
    "ts": 1797879884000,
    "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Количество посетителей набережной Оушен-Сити сократилось с тех пор, как закрылся парк развлечений Wonderland Pier.",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/ocean-city-boardwalk-wonderland-pier-hotel-tourism-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122126_Ocean_City_Study.jpg",
-   "ts": 1797878446000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "В новогоднюю ночь в Кеннет-Скуэре в полночь упадет гигантский гриб",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/kennett-square-mushroom-drop-new-years-eve-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Mushroom_Drop_in_Parade_by_Kennett_Collaborative_2.jpg",
-   "ts": 1797878169000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Какой номер драфта НФЛ 2027 года получат «Иглз», если проиграют все оставшиеся матчи?",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/where-will-eagles-pick-nfl-draft-if-they-lose-rest-their-games/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T212002Z_1500097367_MT1USATODAY30125781_RTRMADP_3_NFL-CAROLINA-P.JPG",
-   "ts": 1797877831000,
-   "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Календарь еженедельных мероприятий в Филадельфии: с 21 по 27 декабря",
@@ -183,24 +203,14 @@
    "sumDone": false
   },
   {
-   "t": "Прогноз коэффициентов на матч «Иглз» — «Тексанс» в 16-й неделе: никто больше не воспринимает «Орлов» всерьез",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-odds-moneylines-preview-tanner-mckee-cj-stroud-christmas-eve-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-09-28T173745Z_1789688603_MT1USATODAY27194065_RTRMADP_3_NFL-TENNESSEE-.JPG",
-   "ts": 1797872989000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
    "t": "«Каждому нужна жена»",
-   "s": "",
+   "s": "Мы говорим о проблемах современных семей и о том, почему женщины по-прежнему несут на себе основную нагрузку.",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/everyone-needs-a-wife/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/annie-spratt-HGgTL5evJ3U-unsplash.jpg",
    "ts": 1797872453000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Избавление от игровой зависимости; сообщество фурри в Филадельфии; потребности в обучении через игру | Утренний обзор",
@@ -291,19 +301,129 @@
    "ts": 1797624000000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Компания, использующая ИИ в местных новостях; похороны в кафе с хот-догами IKEA; изменения в законодательстве в 2027 году | Утренний обзор",
-   "s": "#ПУБЛИКАЦИЯ_ДНЯ_В_BILLY_PENN Музыка на Маркет-стрит (фото: @neptunosvws) Кто такая Paradise Media, передовая в области ИИ компания, управляющая местными новостями? Почему компания, базирующаяся в Пуэрто-Рико и на Мальте, покупает […] Публикация «Компания, использующая ИИ, в местных новостях; кафе с хот-догами IKEA…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/18/paradise-media-artificial-intelligence-local-news-philly-ikea-hot-dog-cafe-funeral-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.32.59-PM.png?fit=824%2C1024&ssl=1",
-   "ts": 1797597000000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Инфлюенсеру Руби Франке, осужденной за жестокое обращение с детьми в штате Юта, не предоставили условно-досрочное освобождение",
+   "s": "Руби Франке, автор YouTube-канала с советами по воспитанию детей, которая в 2024 году была осуждена за жестокое обращение со своими детьми, останется в тюрьме еще как минимум на пять лет после того, как в понедельник комиссия по условно-досрочному освобождению штата Юта отказалась предоставить ей условно-досрочное освобождение.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/parenting-influencer-ruby-franke-convicted-of-child-abuse-in-utah-not-granted-parole",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341725313524-1024x683.jpg",
+   "ts": 1797900231000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Стример-луксмаксер Clavicular не признает себя виновным в изнасиловании 17-летней девушки",
+   "s": "Стример, занимающийся «луксмаксингом», Брейден Питерс, известный как Clavicular, в понедельник не признал себя виновным по обвинениям в том, что он напоил алкоголем 17-летнюю девушку, а затем изнасиловал ее в доме своей семьи в Кейп-Коде.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355543759310-1024x733.jpg",
+   "ts": 1797899452000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Стипендии, финансируемые налогоплательщиками, стали спасением для приходящих в упадок католических школ",
+   "s": "За последнее десятилетие в штате Флорида число учащихся католических школ увеличилось больше, чем в любом другом штате, в то время как в большинстве епархий по всей территории США наблюдалось снижение числа учащихся. Католические деятели считают, что в основном это связано с щедрыми стипендиями штата, предоставляемыми в рамках программы выбора школы…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/education/taxpayer-funded-scholarships-have-been-a-saving-grace-for-catholic-schools-in-decline",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341744332774-1024x683.jpg",
+   "ts": 1797898985000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Жестокий рынок труда сильнее всего бьет по чернокожим женщинам, поскольку уровень длительной безработицы стремительно растет",
+   "s": "Застой на рынке труда оказался особенно коварным для чернокожих женщин с любым уровнем образования, которые тратили больше времени на поиск работы, чем представительницы любой другой женской демографической группы.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2009-03-04T000000Z_1235791727_GM1E5350C7N01_RTRMADP_3_USA-ECONOMY-1024x646.jpg",
+   "ts": 1797897487000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: суровая погода угрожает праздничным поездкам миллионов людей",
+   "s": "В нашем обзоре новостей в понедельник сообщалось, что сложные погодные условия по всей стране могут повлиять на праздничные поездки миллионов американцев, администрация Трампа выдвинула предложение о выделении федеральных средств на уход за детьми для некоторых родителей, находящихся дома, и...",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-severe-weather-threatens-holiday-travel-for-millions-2",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/travelnewswrap-1024x683.jpg",
+   "ts": 1797896749000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Мэр Хьюстона возражает против иска Министерства юстиции США к городу в связи с обеспечением соблюдения иммиграционного законодательства",
+   "s": "Министерство юстиции подало в суд на город Хьюстон из-за распоряжения, ограничивающего сотрудничество полиции с сотрудниками иммиграционной службы. Политика была объявлена через несколько дней после того, как демократы Техаса заняли должности по всему штату на промежуточных выборах. Иск подан на фоне сообщения о том, что…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_08_33-pm-2026-12-21-1024x576.jpg",
+   "ts": 1797896400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Редкий взгляд на иранский остров, оказавшийся в центре борьбы за Ормузский пролив",
+   "s": "Большую часть этого года Ормузский пролив был в центре глобального беспокойства. Иран фактически закрыл его после нападений США и Израиля в конце марта, и потребовались титанические усилия, чтобы восстановить потоки нефти и природного газа перед лицом…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg",
+   "ts": 1797896159000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Майк Джонсон размышляет о своем наследии на посту спикера Палаты представителей и о поражении Республиканской партии на промежуточных выборах",
+   "s": "Майк Джонсон не претендовал на пост спикера Палаты представителей, когда республиканцы впервые попытались найти замену Кевину Маккарти в октябре 2023 года. Он получил эту должность, а затем три года опровергал ожидания скептиков, сохраняя ее и руководя самой незначительной большинством в Палате представителей за…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_24_08-pm-2026-12-21-0-1024x576.jpg",
+   "ts": 1797895846000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Эми Уолтер и Жасмин Райт о послужном списке Джонсона на посту спикера",
+   "s": "Эми Уолтер из Cook Political Report with Amy Walter и Жасмин Райт из The Washington Sun присоединяются к Амне Наваз, чтобы обсудить последние политические новости, в том числе реакцию спикера Майка Джонсона на потерю республиканцами контроля над Конгрессом, наследие Джонсона как…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/amy-walter-and-jasmine-wright-on-johnsons-record-as-speaker",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_35_00-pm-2026-12-21-1-1024x576.jpg",
+   "ts": 1797895556000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему птенцам скопы трудно выжить вблизи Чесапикского залива",
+   "s": "На протяжении десятилетий рост популяции скоп в восточной части страны считался большим успехом в области охраны природы. Но теперь скопы сталкиваются с серьезными проблемами в таких местах, как Чесапикский залив, и им с трудом удается произвести на свет достаточное количество птенцов, чтобы они выжили. Поскольку…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/why-osprey-chicks-are-struggling-to-survive-near-the-chesapeake-bay",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ospreys-part-1-chesapeake-bay-1024x576.jpg",
+   "ts": 1797895254000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Вспоминая жизнь и легендарную музыкальную карьеру Фрэнки Валли",
+   "s": "Легенда музыки Фрэнки Валли скончался в воскресенье в возрасте 92 лет. Будучи солистом группы The Four Seasons и на протяжении своей успешной сольной карьеры, Валли благодаря своему культовому голосу и невероятно высокому фальцету стал движущей силой десятков хитов и даже вдохновил создание бродвейского мюзикла…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/remembering-frankie-vallis-life-and-iconic-musical-career",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26182638168402-1024x648.jpg",
+   "ts": 1797894912000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ВИДЕО: Палата представителей приняла законопроект об ограничении экспорта чипов для ИИ после слушаний по делу Nvidia, последовавших за слушаниями в Сенате.",
+   "s": "В понедельник Палата представителей одобрила законопроект, призванный не допустить получения иностранными противниками доступа к самым передовым компьютерным чипам американских компаний. Это стало приоритетной задачей после того, как члены обеих партий выразили обеспокоенность по поводу того, что администрация Трампа медлила с…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1024x683.jpg",
+   "ts": 1797894328000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Конгресс только что усложнил продажу чипов Nvidia в Китай. Вот что содержится в законопроекте",
    "s": "Законодательство запрещает продажу передовых чипов противникам США, требует установки на этих чипах устройств отслеживания местоположения и ограничивает продажу передового оборудования для производства чипов.",
@@ -311,26 +431,6 @@
    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg",
    "ts": 1797892198000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Что нужно знать о Saver's Match — новой федеральной пенсионной льготе, которая вступит в силу в 2027 году",
-   "s": "По мнению экспертов, хотя программа ограничена уровнем дохода и правительству еще предстоит решить логистические проблемы, она может охватить больше людей и помочь работникам сделать первый шаг, когда у них нет других возможностей.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/what-to-know-about-savers-match-a-new-federal-retirement-benefit-coming-in-2027",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1440703929-1024x683.jpg",
-   "ts": 1797889669000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Смерть любимого врача в резервации навахо вновь вызывает обеспокоенность по поводу бездомных собак",
-   "s": "Согласно результатам вскрытия, опубликованным на прошлой неделе, 49-летняя доктор Хизер Кович скончалась 31 октября от травм, полученных в результате нападения собак во время утренней пробежки в Шипроке, в резервации навахо.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/death-of-beloved-doctor-on-the-navajo-nation-renews-concerns-about-stray-dogs",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355693064573-1024x683.jpg",
-   "ts": 1797887475000,
    "ru": true,
    "sumDone": true
   },
@@ -345,16 +445,6 @@
    "sumDone": true
   },
   {
-   "t": "Мужчина, убивший 10 чернокожих в магазине в Буффало, осужден за преступления на почве ненависти и может быть приговорен к смертной казни",
-   "s": "Те же присяжные, которые вынесли обвинительный приговор по более чем 20 пунктам обвинения, вернутся в окружной суд США в начале следующего года, чтобы решить, будет ли 23-летний Пейтон Гендрон приговорен к смертной казни.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26328737942593-1024x683.jpg",
-   "ts": 1797885244000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Начинаются судебные процессы. Когда мы сможем увидеть больше документов по делу Эпштейна?",
    "s": "Конгресс преодолел вето Трампа, чтобы принять второй закон о прозрачности в отношении Эпштейна. Это не обязательно означает, что Министерство юстиции вскоре обнародует больше документов по делу Эпштейна.",
    "src": "NPR",
@@ -363,97 +453,6 @@
    "ts": 1797884638000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Пакистан заявляет, что расследование связывает Индию и Афганистан с нападением на шахтерский лагерь, в результате которого погибли 8 заложников",
-   "s": "Пакистанские официальные лица обнародовали стенограммы сообщений в WhatsApp на транслировавшейся по телевидению пресс-конференции и проиграли записи того, что, по их словам, было разговорами между нападавшими и их кураторами в юго-западной афганской провинции Нимруз.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341506077965-1024x683.jpg",
-   "ts": 1797884519000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "США аннулировали визы 9 латиноамериканцев, обвиняемых в содействии Китаю в подрыве американских интересов",
-   "s": "В понедельник Государственный департамент объявил, что госсекретарь Марко Рубио принял меры против девяти человек в связи с обвинениями в сотрудничестве с Пекином с целью продвижения прокитайской риторики и политики в ущерб политическим и деловым интересам США.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349831766153-1024x683.jpg",
-   "ts": 1797883834000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Конгресс принял законопроект о запрете ставок на рынке прогнозов, связанных со смертью, убийствами и войнами",
-   "s": "Такие организации, как Американская ассоциация азартных игр, выразили обеспокоенность по поводу влияния этого решения на государственное и племенное регулирование ставок на спорт.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T223212Z_448672609_RC2X9PA538Z9_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
-   "ts": 1797882916000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Администрация Трампа хочет платить некоторым родителям за то, чтобы они оставались дома со своими детьми",
-   "s": "Предложение, обнародованное Министерством здравоохранения и социальных служб в понедельник, направлено на поощрение традиционных семейных ролей путем оказания поддержки супружеским парам, в которых один из родителей находится дома.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-10-14T151926Z_967438300_RC213OATGMKO_RTRMADP_3_USA-HEALTH-FRAUD-1024x683.jpg",
-   "ts": 1797882401000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пограничная стена угрожает кактусам, имеющим духовное значение для племени коренных американцев",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/border-wall-threatens-cacti-of-spiritual-importance-for-native-american-tribe",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2017-04-12T000000Z_712703200_RC1120060B20_RTRMADP_3_USA-WALL-RESERVATION-CLIMATE-CHANGE-1024x592.jpg",
-   "ts": 1797880304000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Избранный губернатор Миннесоты Клобушар назначила члена Палаты представителей Келли Моррисон своим преемником в Сенате",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355538574664.jpg",
-   "ts": 1797879747000,
-   "ru": true,
-   "sumDone": false,
-   "imgTried": true
-  },
-  {
-   "t": "Эйзенкот обсуждает мирный план по Газе перед поездкой в США для встречи с Трампом",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T151640Z_1695123802_RC2FCPAVG67E_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg",
-   "ts": 1797879162000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Правительство Гренландии опасалось, что США захватят его премьер-министра, как Мадуро в Венесуэле",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T183624Z_690022263_RC294PA6NO8C_RTRMADP_3_USA-TRUMP-GREENLAND-PRIMEMINISTER-1024x716.jpg",
-   "ts": 1797877942000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Сильный снегопад затрудняет поездки в период рождественских праздников и приводит к отключению электроэнергии на северо-западе Тихоокеанского побережья",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/heavy-snow-snarls-christmas-travel-knocks-out-power-in-pacific-northwest",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T105000Z_406852669_RC2ACPAG7NFY_RTRMADP_3_USA-WEATHER-SEATTLE-AIRPORT-574x1024.jpg",
-   "ts": 1797877133000,
-   "ru": true,
-   "sumDone": false
   },
   {
    "t": "Федерация футбола США назначила Роберто Мартинеса главным тренером мужской национальной сборной",
