@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T05:30:16.914Z",
- "weather": [],
+ "updated": "2026-12-22T06:39:54.071Z",
+ "weather": [
+  {
+   "key": "nws:urn:oid:2.49.0.1.840.0.0939f9bfcaf213a5dfcb66f601361e398709275a.001.1",
+   "event": "Flood Watch",
+   "title": "Возможно наводнение",
+   "ru": "Предупреждение о наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 22 декабря в 01:37 EST до 25 декабря в 07:00 EST",
+   "en": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+   "severity": "Severe",
+   "starts": "2026-12-23T19:00:00-05:00",
+   "ends": "2026-12-25T07:00:00-05:00",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
+  }
+ ],
  "septa": [
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
