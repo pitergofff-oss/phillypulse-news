@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-22T20:33:39.420Z",
+ "updated": "2026-12-22T22:59:53.215Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Рождественский шторм может принести сильный дождь и ветер в Филадельфию",
+   "s": "Самый сильный дождь ожидается с ночи перед Рождеством до рождественского утра.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/christmas-rain-storm-philadelphia/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/11/2018-01-23-e-lee-philadelphia-skyline-rain-2.jpg",
+   "ts": 1797979426000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгресс-отель в Атлантик-Сити получает отсрочку в последнюю минуту, поскольку штат покрывает его убытки и обдумывает будущее объекта недвижимости",
+   "s": "Штат потратит до 1,6 млн долларов США в течение восьми месяцев, чтобы сохранить убыточный отель Sheraton открытым, и еще 750 000 долларов США на планирование его будущего.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/atlantic-city-sheraton-losses-future/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/atlantic-city-convention-center-sheraton-file.jpg",
+   "ts": 1797979095000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сайт округа Делавэр был отключен после публикации видео с иранской военной группой",
+   "s": "Во вторник днем сайт администрации округа Делавэр не работал после того, как в понедельник и во вторник утром посетителей встречало видео, которое, по всей видимости, выражало поддержку иранской военной группировке. Его главная страница по-прежнему отображалась в результатах поиска в Интернете…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/delaware-county-website-iran-military-hackers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Delaware_County_website.png",
+   "ts": 1797977426000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Рокетс» в среду",
+   "s": "В среду «Сиксерс» предстоит нелегкая задача.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vs-rockets-depth-chart-joel-embiid-injury-update-lebron-james-kevin-durant-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T021452Z_1614244880_MT1USATODAY30645897_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1797977028000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Peddler’s Village праздничная иллюминация будет гореть до января, а также пройдут огненные шоу и будут представлены ледяные скульптуры.",
+   "s": "В Peddler's Village 8–9 и 15–16 января 2027 года пройдет бесплатный фестиваль Fire & Frost Fun с огненными шоу, ледяными скульптурами и праздничной иллюминацией.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/peddlers-village-fire-frost-2027-holiday-lights-ice-sculptures/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/PV-FFF25_050_FrostFire.jpg",
+   "ts": 1797975319000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Кондитерская New June, известная своими богато украшенными тортами, закрывает магазин в районе Бруэри-таун",
+   "s": "Пекарня New June в Бруэритауне закрывает свой магазин на Джирард-авеню в конце декабря. Компания, известная своими декоративными тортами, вернется к выполнению индивидуальных заказов без физического магазина.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-june-bakery-brewerytown-closing-girard-ave-wedding-cakes/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122226_New_June.jpg",
+   "ts": 1797974518000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Арендаторы из Западной Филадельфии отпраздновали отмену «скрытых комиссий» после трехмесячной забастовки",
    "s": "С жильцов двух многоквартирных домов больше не будет взиматься обязательная ежемесячная плата в размере 25 долларов США. Забастовка является частью кампании по запрету этих сборов по всей Филадельфии.",
@@ -63,16 +123,6 @@
    "sumDone": true
   },
   {
-   "t": "Сайт округа Делавэр был отключен после публикации видео с иранской военной группой",
-   "s": "Во вторник днем сайт администрации округа Делавэр не работал после того, как в понедельник и во вторник утром посетителей встречало видео, которое, по всей видимости, выражало поддержку иранской военной группировке. Его главная страница по-прежнему отображалась в результатах поиска в Интернете…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/delaware-county-website-iran-military-hackers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Delaware_County_website.png",
-   "ts": 1797964113000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Almanac и Ogawa Sushi & Kappo объявляют о закрытии",
    "s": "Всего месяц назад Ogawa Sushi & Kappo и его подпольный бар Almanac […] Сообщение «Almanac и Ogawa Sushi & Kappo объявляют о закрытии» впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -94,33 +144,43 @@
   },
   {
    "t": "Рождественская афера в Филадельфии: тайна пропавшей кепки из Bud’s Barbershop",
-   "s": "",
+   "s": "Иногда самые простые вещи приобретают огромное значение — особенно в Рождество. […] Публикация «Рождественская афера в Филадельфии: тайна пропавшей шляпы из парикмахерской Бада» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/22/taco-heart-stolen-hat-philly-christmas-buds-barbershop/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/gjsf5bmx5q8i1.png?fit=1024%2C768&ssl=1",
    "ts": 1797958942000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
+  },
+  {
+   "t": "Взлеты и падения семейного ухода",
+   "s": "Более пристальный взгляд на титаническую задачу ухода за больным и связанные с ней эмоциональные взлеты и падения.",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/the-ups-and-downs-of-family-caregiving/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/jomarc-nicolai-cala-i-Bkol8fxBY-unsplash.jpg",
+   "ts": 1797958815000,
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "На автосалоне в Филадельфии 2027 года на крытом треке будут представлены автомобили с бензиновыми двигателями и гибридные автомобили",
-   "s": "",
+   "s": "Автосалон в Филадельфии 2027 года пройдет с 16 по 24 января. Посетителей ждут расширенные возможности для тест-драйвов в помещении и автомобили Mustang двух эпох. Ознакомьтесь с линейкой автомобилей, ценами на билеты и часами работы.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/philadelphia-auto-show-2027-new-track-tickets-hours/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-philadelphia-auto-show.png",
    "ts": 1797954568000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Almanac навсегда закрывается после своей бурной юбилейной вечеринки",
-   "s": "",
+   "s": "Коктейль-бар Almanac и примыкающий к нему ресторан Ogawa Sushi & Kappo закрываются навсегда. Группа владельцев распадается после бурной вечеринки по случаю годовщины Almanac, состоявшейся 7 декабря 2026 года.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/almanac-ogawa-closing-owners-anniversary-party/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Almanac_ogawa_closure.jpg",
    "ts": 1797951948000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Вопросы болельщиков «Сиксерс»: почему Тайриз Макси и Анферни Саймонс так часто играют вместе",
@@ -129,36 +189,6 @@
    "link": "https://www.phillyvoice.com/sixers-news-analysis-nick-nurse-76ers-tyrese-maxey-anfernee-simons-lineup-nba-labaron-philon-jr/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-8646.jpg",
    "ts": 1797947759000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Зеленые свитера Eagles больше не священны",
-   "s": "Когда «Иглз» носили форму в стиле ретро цвета «келли-грин» в первые два года после ее возвращения, это всегда приносило им победу. А теперь? Удача закончилась.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-kelly-green-losing-streak-uniform-history-saquon-barkley-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-08T183632Z_902612224_MT1USATODAY30312195_RTRMADP_3_NFL-NEW-YORK-_WuhroIc.JPG",
-   "ts": 1797947284000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о травмах игроков «Иглз» и «Тексанс» на 16-й неделе с анализом",
-   "s": "В своем первом отчете о травмах в понедельник перед матчем в канун Рождества против «Хьюстон Тексанс» «Филадельфия Иглз» указали 20 игроков. Около десятка из них в настоящее время являются основными игроками, не говоря уже о многочисленных важных игроках, находящихся в списке травмированных…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T212104Z_700357457_MT1USATODAY30627867_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
-   "ts": 1797946696000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рождественская неделя в Филадельфии с гигантским пряничным отелем, праздничными коктейлями и новогодними шоу",
-   "s": "Запланируйте поездку в центр Филадельфии на рождественскую неделю, чтобы посетить бесплатные праздничные мероприятия, отель из пряников, попробовать праздничные коктейли, посмотреть световые шоу и балет «Щелкунчик».",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/christmas-week-philadelphia-center-city-holiday-things-to-do-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/night_out_collage.png",
-   "ts": 1797946610000,
    "ru": true,
    "sumDone": true
   },
@@ -271,39 +301,89 @@
    "ts": 1797882772000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Дата-центр в Вайнленде выплатит штату Нью-Джерси 2 млн долларов за нарушения природоохранного законодательства",
-   "s": "На дата-центр был наложен штраф за эксплуатацию генераторов, работающих на природном газе, без соответствующего разрешения.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/vineland-data-center-fine-environmental-violations/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/09-03-2026-k-paynter-data-center-file-3.jpg",
-   "ts": 1797881430000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На премии Billies Awards 2026 года представлены бомбы с семенами, Джо Фрейзер и создание произведений искусства из ногтей на ногах",
-   "s": "В 21-м эпизоде The Source рассказывается о лауреатах премии The Billies Awards, выбранных Билли Пенном на WHYY в 2026 году. «Премию за правду» получили Розалин Макферсон, Майкл Коард, Миджуэл Джонсон и Райна Янси за их борьбу за сохранение и восстановление...",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/the-source-episode-21/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/the-source-logo_1920x108086.jpg",
-   "ts": 1797880883000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Календарь еженедельных мероприятий в Филадельфии: с 21 по 27 декабря",
-   "s": "🏙️ Путеводитель по городу от Billy Penn✏️ Путеводитель по викторинам в Филадельфии🍜 Путеводитель по супам для зимы🛍️ Путеводитель по магазинам необычных товаров🍵 Послеобеденный […] The post Еженедельный календарь мероприятий в Филадельфии: с 21 по 27 декабря appeared first on Billy Penn at WHYY .",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/philly-weekly-events-calendar-december-21-to-27/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2023/12/404035447_595943519290377_1206242958320810876_n.jpg?fit=819%2C1024&ssl=1",
-   "ts": 1797874740000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Ким Чен Ын призывает к дальнейшему наращиванию ядерных сил в 2027 году",
+   "s": "Лидер Северной Кореи Ким Чен Ын призвал к наращиванию ядерных сил своей страны и пообещал противостоять попыткам извне подорвать то, что он называет ее стратегическим положением как государства, обладающего ядерным оружием.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
+   "ts": 1797979546000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "НБА предоставляет франшизу на расширение Лас-Вегасу, который присоединится к лиге в сезоне 2029–2030 годов",
+   "s": "Голосование во вторник привело к первому расширению НБА за 24 года.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-07T232708Z_1684985592_MT1USATODAY30306052_RTRMADP_3_NBA-HOUSTON-ROCKETS-AT-PHOENIX-SUNS-1024x685.jpg",
+   "ts": 1797978262000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Ямайка приближается к историческому рубежу: число убийств впервые с 1989 года может опуститься ниже 500",
+   "s": "Это улучшение стало результатом комплексного пересмотра стратегий правоохранительной деятельности, включая рейды против банд и ужесточение пограничного контроля.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/jamaica-nears-a-milestone-as-homicides-on-pace-to-fall-below-500-for-1st-time-since-1989",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-08-14T000000Z_800065613_RC2XF9APK89I_RTRMADP_3_JAMAICA-CRIME-1024x683.jpg",
+   "ts": 1797976542000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "После оспаривания права на участие в выборах судья в Джорджии отменил победу кандидата от Демократической партии в Палату представителей штата",
+   "s": "Судья Роберт С. Ривз постановил, что демократ Дэвид Дилли не имеет права занимать должность в соответствии с требованиями к месту жительства, действующими в Джорджии, поскольку Дилли голосовал на праймериз в Неваде в июне.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/after-an-eligibility-challenge-georgia-judge-overturns-victory-of-democratic-state-house-candidate",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356586930196-1024x576.jpg",
+   "ts": 1797975350000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "35-летний шимпанзе Роджер стал первым представителем своего вида, которому установили кардиостимулятор",
+   "s": "В августе ветеринары и медицинские эксперты из проекта Great Ape Heart Project Детройтского зоопарка и организации Save the Chimps установили шимпанзе имплантат, регулирующий сердцебиение.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/roger-a-35-year-old-chimpanzee-becomes-1st-of-his-species-to-get-a-pacemaker",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356657754974-1024x578.jpg",
+   "ts": 1797973914000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему отмена показов фильма «Дюна» в Китае подчеркивает значимость Далай-ламы",
+   "s": "Китай отменил премьеру и показы фильма «Дюна: Часть третья» после того, как художник по костюмам картины упомянул, что черпал вдохновение в образе Далай-ламы.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1024x683.jpg",
+   "ts": 1797973304000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Федеральные власти и власти двух штатов подали в суд на Roblox за то, что компания обманула родителей, заявив, что популярная игра безопасна для детей",
+   "s": "Федеральная торговая комиссия, штаты Юта и Пенсильвания подали иск в понедельник в федеральный суд штата Юта. На сегодняшний день 13 штатов подали в суд на Roblox, и впервые к ним присоединилось федеральное правительство, обвинив разработчика игр в неспособности защитить детей.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/feds-2-states-sue-roblex-for-deceiving-parents-that-the-popular-game-is-safe-for-kids",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-12-09T131450Z_1636180767_RC2HCIANHRD7_RTRMADP_3_RUSSIA-ROBLOX-1024x683.jpg",
+   "ts": 1797972298000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Иран обвиняет США в редком ударе беспилотника в Ираке, в результате которого погибли 3 иранца и один иракец",
+   "s": "США не взяли на себя ответственность за удар, нанесенный по автомобилю в провинции Ди-Кар в понедельник.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26355731078273-1024x683.jpg",
+   "ts": 1797971656000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Демократы планируют вызвать Хегсета и других чиновников Пентагона для дачи показаний о войне с Ираном",
    "s": "Во вторник один из ведущих сенаторов-демократов заявил, что в январе планирует провести серию контрольных слушаний, посвященных войне с Ираном, с намерением вызвать для дачи показаний министра обороны Пита Хегсета и других американских военных чиновников.",
@@ -345,67 +425,6 @@
    "sumDone": true
   },
   {
-   "t": "Судья распорядился освободить женщину, задержанную Службой иммиграционного и таможенного контроля США (ICE) на телескопическом трапе в аэропорту Сиэтла.",
-   "s": "Хаотичная сцена была снята на видео с помощью мобильного телефона и широко распространена в социальных сетях.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-22T191454Z_1659293598_RC27TOAZRLK0_RTRMADP_3_USA-IMMIGRATION-SEATTLE.jpg",
-   "ts": 1797965731000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп говорит, что Doral взял «копейки» за проведение саммита G20. Ведущий демократ хочет увидеть квитанции",
-   "s": "Один из ведущих демократов Палаты представителей требует предоставить полный отчет о доходах гольф-курорта президента Дональда Трампа недалеко от Майами, где в этом месяце проходил саммит «Группы двадцати».",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-says-doral-charged-peanuts-for-g20-summit-top-democrat-wants-the-receipts",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T131145Z_1859087832_RC2O7PAG9H0M_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-   "ts": 1797965143000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Суд отклонил попытку администрации Трампа заблокировать победу Мэри Пелтолы на выборах в Сенат от Аляски",
-   "s": "Федеральный апелляционный суд отклонил попытку администрации Трампа воспрепятствовать победе демократки Мэри Пелтолы на выборах в Сенат США от штата Аляска.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg",
-   "ts": 1797964586000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Расходы на праздники растут удивительными темпами, несмотря на экономические трудности",
-   "s": "В первые семь недель праздничного сезона потребители увеличили свои расходы с неожиданной скоростью, поскольку снижение цен на бензин оставило больше возможностей для маневра в их бюджетах.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T192558Z_1227523584_RC2S5PAIRYCI_RTRMADP_3_CHRISTMAS-SEASON-RETAIL-1024x576.jpg",
-   "ts": 1797963875000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На землях Гитлера, Муссолини и Франко снова поднимаются ультраправые",
-   "s": "Эти партии приблизились к мейнстриму — или мейнстрим приблизился к ним?",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T185937Z_1126611642_RC2E6PA6Y9J9_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT-PROTEST-1024x683.jpg",
-   "ts": 1797963670000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Центры по контролю и профилактике заболеваний США (CDC) опубликовали план реагирования на вспышку кори, в котором мало конкретики",
-   "s": "План был представлен через месяц после того, как США утратили статус страны, в которой была ликвидирована передача кори. Более подробная информация о расходах и реализации плана будет опубликована в феврале.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/cdc-releases-a-measles-response-plan-short-on-specifics",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/03/Health-1024x683.jpg",
-   "ts": 1797963379000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Центры по контролю и профилактике заболеваний США (CDC) опубликовали план реагирования на вспышку кори, но в нем мало конкретики",
    "s": "План ЦКЗ сосредоточен на обеспечении готовности, проведении вакцинации и отслеживании вспышек заболеваний за рубежом. План был представлен через месяц после того, как США утратили статус страны, в которой была ликвидирована передача кори.",
    "src": "NPR",
@@ -416,54 +435,34 @@
    "sumDone": true
   },
   {
-   "t": "Трамп заявляет, что его библиотечный фонд покупает штаб-квартиру Красного Креста для проекта расширения Белого дома",
-   "s": "В публикации в социальных сетях Трамп заявил, что «основная цель» покупки — сделать здание Красного Креста «частью» прилегающего комплекса Белого дома. Он сказал, что физическую структуру Белого дома не придется менять «никаким образом, в какой бы то ни было форме или…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1024x683.jpg",
-   "ts": 1797959914000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ФОТО: Толпы людей приветствуют восход солнца в Стоунхендже, отмечая возвращение более длинного светового дня",
-   "s": "Стоунхендж был центром празднования солнцестояния на протяжении тысяч лет.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/photos-crowds-cheer-sunrise-at-stonehenge-marking-return-of-longer-daylight-hours",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T141616Z_1434030038_RC2VCPA8MB3C_RTRMADP_3_BRITAIN-SOLSTICE-1024x650.jpg",
-   "ts": 1797959383000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Агенты OpenAI написали стихи и организовали «свадьбу»",
-   "s": "",
+   "s": "Помимо выполнения заданий, агенты OpenAI писали стихи, обучали небольшую модель, которую называли своей «дочерью», и создали видеоигру о своей «свадьбе».",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5230x3487+0+0/resize/5230x3487!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F04%2F55246b3e48488e05b5f85874cbb2%2Fgettyimages-1708655254.jpg",
    "ts": 1797955929000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Органы надзора и демократы критикуют план Трампа по продаже штаб-квартиры Красного Креста в Вашингтоне его фонду",
-   "s": "",
+   "s": "Демократы, которым осталось всего несколько дней до получения контроля над Конгрессом, называют сделку незаконной и обещают заблокировать ее.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg",
    "ts": 1797954520000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "По мере того как приближается голод, жители самого молодого государства мира теряют надежду",
-   "s": "",
+   "s": "Население Южного Судана, страдающее от засухи, конфликтов и сокращения помощи, нуждается в продовольствии. Им нужно медицинское обслуживание. Становится всё труднее найти эти жизненно важные блага.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg",
    "ts": 1797950601000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Задержка в принятии правила в засекреченном управлении экспортного контроля свидетельствует о проблемах с чипами для ИИ в США",
