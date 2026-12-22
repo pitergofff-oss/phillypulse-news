@@ -136,5 +136,52 @@ for (const it of queue) {
   if (r.ok) { done.add(it.id); sent++ } else { console.log('Telegram error', r.status, r.text ? await r.text() : ''); if ([400, 401, 403, 404].includes(r.status)) break }
   await sleep(1500);
 }
-await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000), welcome: state.welcome || 0 }));
+// ── Promotion robot: a daily morning digest, a Thursday "weekend" post and channel statistics ──
+const send = async (text, btn, url) => {
+  const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: CHANNEL, text, parse_mode: 'HTML', disable_web_page_preview: true, reply_markup: { inline_keyboard: [[{ text: btn, url }]] } }) }).catch(() => null);
+  const j = r && await r.json().catch(() => null); if (!(j && j.ok)) console.log('Promo post failed', j && j.description); return !!(j && j.ok);
+};
+const et = new Date(Date.now() - 5 * 3600e3), hour = et.getUTCHours(), dow = et.getUTCDay();
+const WD = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+const short = d => { const [, m, dd] = String(d).split('-').map(Number); return dd + ' ' + ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'][m - 1] };
+const addDays = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
+const evAll = [];
+{ const seenT = new Set();
+  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(e.title.trim().toLowerCase()); evAll.push(e) }
+  const ej = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(e.title.trim().toLowerCase())) evAll.push(e);
+  evAll.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))); }
+const evLine = e => '• <b>' + short(e.date) + (e.time ? ', ' + esc(e.time) : '') + '</b> — ' + esc(cut(e.title, 80));
+const stats = state.stats || [];
+if (hour >= 7 && state.digest !== today) {
+  const city = await readFile('city.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  const news = await readFile('news.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  const imp = [...(city.weather || []).map(w => '🌦 ' + esc(cut(w.ru || w.en, 150))), ...(city.notices || []).slice(0, 2).map(n => '📌 ' + esc(cut(n.ru || n.en, 150)))];
+  const calm = n => !/ранил|ранен|убит|убий|стрельб|застрел|нож|арест|погиб|ограб|напад|изнасил|труп|смерт/i.test((n.t || '') + ' ' + (n.s || ''));
+  const nws = (news.philly || []).filter(calm).slice(0, 3).map(n => '• ' + esc(cut(n.t, 110)));
+  const week = evAll.filter(e => e.date <= addDays(7)).slice(0, 4).map(evLine);
+  const newPosts = items.filter(i => i.id.startsWith('post:') && i.ts > Date.now() - 864e5).length;
+  let t = '☀️ <b>Доброе утро, русская Филадельфия!</b>\n<i>' + WD[dow] + ', ' + ruDate(today) + '</i>\n';
+  if (imp.length) t += '\n<b>Важно сегодня</b>\n' + imp.join('\n') + '\n';
+  if ((city.septa || []).length) t += '\n🚌 SEPTA: изменений в расписании — ' + city.septa.length + ' (смотрите свой маршрут в приложении)\n';
+  if (nws.length) t += '\n<b>Новости</b>\n' + nws.join('\n') + '\n';
+  if (week.length) t += '\n<b>Афиша на неделю</b>\n' + week.join('\n') + '\n';
+  t += newPosts ? '\n📋 Новых объявлений за сутки: ' + newPosts + '\n' : '\n📋 Своё объявление можно разместить бесплатно\n';
+  t += '\nПоделитесь с друзьями: t.me/' + CHANNEL.replace(/^@/, '');
+  if (await send(t, '📲 Открыть Philly Pulse', SITE + '/?from=tg-digest')) { state.digest = today; console.log('Morning digest sent') }
+  await sleep(1500);
+}
+const wk = addDays(-((dow + 3) % 7)); // the Thursday that starts this week's weekend window
+if (dow === 4 && hour >= 12 && state.weekend !== wk) {
+  const fri = addDays(1), sun = addDays(3);
+  const L = evAll.filter(e => e.date >= fri && e.date <= sun).slice(0, 8).map(evLine);
+  if (L.length && await send('🎉 <b>Куда пойти на выходных</b>\n\n' + L.join('\n') + '\n\nВсе события и «Пойду» — в Philly Pulse.', '🎭 Вся афиша', SITE + '/?from=tg-weekend#events')) { state.weekend = wk; console.log('Weekend post sent') }
+  else if (!L.length) state.weekend = wk;
+}
+if (!stats.length || stats[stats.length - 1].d !== today) {
+  const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/getChatMemberCount?chat_id=' + encodeURIComponent(CHANNEL)).then(r => r.json()).catch(() => null);
+  if (r && r.ok) { stats.push({ d: today, members: r.result, posts: items.filter(i => i.id.startsWith('post:')).length, biz: items.filter(i => i.id.startsWith('biz:')).length }); console.log('Channel members:', r.result) }
+}
+await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000), welcome: state.welcome || 0, digest: state.digest || '', weekend: state.weekend || '', stats: stats.slice(-180) }));
 console.log('Telegram: posted', sent, 'waiting', Math.max(0, all.length - sent));

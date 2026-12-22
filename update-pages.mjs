@@ -3,7 +3,7 @@
 // ("русский стоматолог Филадельфия" → phillypulse.app/biz/...).
 // Pages go to the pages/ folder of this repository. GitHub Pages serves them, and
 // Netlify shows them under phillypulse.app/biz/ (see _redirects on the site).
-import { mkdir, writeFile, rm } from 'node:fs/promises';
+import { mkdir, writeFile, rm, readFile } from 'node:fs/promises';
 
 const SITE = 'https://phillypulse.app';
 const FS = 'https://firestore.googleapis.com/v1/projects/phillypulseapp/databases/(default)/documents/';
@@ -63,6 +63,10 @@ for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.stor
 }
 const actSlug = new Map([...byAct.keys()].map(a => [a, slugify(a)]));
 
+// IndexNow (Bing, Yandex, Seznam, Naver): once a day tell the search engines which pages exist.
+// The key file f135a371438efdad5133691f5d804ce8.txt lies in the root of phillypulse.app (site zip).
+const INDEXNOW_KEY = 'f135a371438efdad5133691f5d804ce8';
+const lastPing = await readFile('pages/indexnow.json', 'utf8').then(JSON.parse).catch(() => ({}));
 await rm('pages', { recursive: true, force: true });
 await mkdir('pages/biz', { recursive: true });
 
@@ -103,8 +107,49 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
   `<div class="card"><h1>Русскоговорящие бизнесы Филадельфии</h1><p class="muted">${deals.length} компаний в справочнике Philly Pulse. Выберите, что ищете:</p>
 <div class="tags">${acts.map(([a, ds]) => `<a href="${SITE}/biz/c/${actSlug.get(a)}/">${esc(a)} (${ds.length})</a>`).join('')}</div></div>
 <div class="card"><h2>Все компании</h2><ul class="l">${deals.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(actName(d.activity))}${d.hood && HOOD[d.hood] ? ' · ' + HOOD[d.hood] : ''}</div></li>`).join('')}</ul></div>`));
+// Event pages with schema.org Event markup, so events can show in Google's event search
+// ("русский концерт Филадельфия", "куда пойти на выходных").
+{
+  const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+  const evs = [], seenT = new Set();
+  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(String(e.title).trim().toLowerCase()); evs.push(e) }
+  const ej = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(String(e.title).trim().toLowerCase())) evs.push(e);
+  evs.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+  const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  const ruD = d => { const [, m, dd] = d.split('-').map(Number); return dd + ' ' + MON[m - 1] };
+  const t24 = t => { const m = String(t || '').match(/(\d{1,2}):(\d{2})\s*(am|pm)?/i); if (!m) return ''; let h = +m[1]; if (m[3]) { h = h % 12 + (/pm/i.test(m[3]) ? 12 : 0) } return String(h).padStart(2, '0') + ':' + m[2] };
+  const evUsed = new Set(), evLinks = [];
+  for (const e of evs.slice(0, 200)) {
+    const title = String(e.title).replace(/^[^\p{L}\p{N}«"]+/u, '').trim() || String(e.title);
+    let sl = slugify(title).slice(0, 50) + '-' + e.date; if (evUsed.has(sl)) sl += '-' + evUsed.size; evUsed.add(sl);
+    const canon = `${SITE}/e/${sl}/`, tm = t24(e.time);
+    const place = String(e.place || '').trim(), [pname, ...paddr] = place.split(',');
+    const ld = { '@context': 'https://schema.org', '@type': 'Event', name: title, startDate: e.date + (tm ? 'T' + tm + ':00-05:00' : ''), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', inLanguage: 'ru',
+      location: { '@type': 'Place', name: (pname || 'Philadelphia').trim(), address: { '@type': 'PostalAddress', streetAddress: paddr.join(',').trim() || place || 'Philadelphia, PA', addressLocality: 'Philadelphia', addressRegion: 'PA', addressCountry: 'US' } },
+      description: String(e.details || title).slice(0, 300), image: [`${SITE}/pics/og-v2.jpg`] };
+    if (e.link && /^https:\/\//.test(e.link)) ld.offers = { '@type': 'Offer', url: e.link, availability: 'https://schema.org/InStock', validFrom: today };
+    const body = `<div class="card"><p class="muted">Афиша русскоязычной Филадельфии</p><h1>${esc(title)}</h1>
+<div class="row">📅 <b>${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}</b></div>${place ? `<div class="row">📍 ${esc(place)}</div>` : ''}
+${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.link) ? `<a class="btn" href="${esc(e.link)}" rel="nofollow noopener">Билеты и подробности</a>` : ''}<a class="btn g" href="${SITE}/?from=seo-event#events">Вся афиша в Philly Pulse</a></div>`;
+    await mkdir('pages/e/' + sl, { recursive: true });
+    await writeFile(`pages/e/${sl}/index.html`, shell(`${title} — ${ruD(e.date)}, Филадельфия | Philly Pulse`, `${title}: ${ruD(e.date)}${e.time ? ' в ' + e.time : ''}${place ? ', ' + place : ''}. Афиша русскоязычной Филадельфии.`.slice(0, 300), canon, body, ld));
+    urls.push(canon); evLinks.push(`<li><a href="${canon}"><b>${esc(title)}</b></a><div class="muted">${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}${place ? ' · ' + esc(pname.trim()) : ''}</div></li>`);
+  }
+  await mkdir('pages/e', { recursive: true });
+  await writeFile('pages/e/index.html', shell('Афиша русской Филадельфии — концерты, спектакли, праздники | Philly Pulse', `Русскоязычные концерты, спектакли, стендап и праздники в Филадельфии и пригородах: ${evs.length} событий.`, `${SITE}/e/`,
+    `<div class="card"><h1>Афиша русской Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul></div>`));
+  urls.push(`${SITE}/e/`);
+  console.log('pages: events', evLinks.length);
+}
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
 
 const day = new Date().toISOString().slice(0, 10);
 await writeFile('pages/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages: businesses', deals.length, 'kinds', byAct.size);
+if (lastPing.day !== day) {
+  const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify({ host: 'phillypulse.app', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls.slice(0, 10000) }) }).catch(e => ({ status: 'error ' + e.message }));
+  console.log('IndexNow: sent', urls.length, 'pages, answer', r.status);
+  await writeFile('pages/indexnow.json', JSON.stringify({ day: (r.status === 200 || r.status === 202) ? day : lastPing.day || '', status: r.status, n: urls.length }));
+} else await writeFile('pages/indexnow.json', JSON.stringify(lastPing));
