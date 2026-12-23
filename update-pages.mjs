@@ -254,6 +254,10 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
   await mkdir('pages/e/chem-zanyatsya', { recursive: true });
   await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — 26 мест: история, музеи, парки, с детьми | Philly Pulse',
     'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото, картой и официальными сайтами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
+  // The same guide as data for the app's own «Чем заняться» section
+  await writeFile('guide.json', JSON.stringify({ updated: new Date().toISOString(), tags: TAGS, items: G.map(([wk, name, tags, txt, where]) => ({
+    id: wk, name, tags: tags.split(','), txt, where, img: img[wk] || '',
+    site: SITEOF[wk] && live[wk] ? SITEOF[wk] : '', map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(wk.replace(/_/g, ' ').replace(/\(mall\)/, 'Mall') + ', ' + where + ', PA') })) }));
   urls.push(`${SITE}/e/chem-zanyatsya/`); console.log('pages: guide', G.length, 'photos', Object.keys(img).length, 'sites ok', Object.values(live).filter(Boolean).length, 'dead', Object.keys(live).filter(k => !live[k]).join(',') || '-');
 }
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);

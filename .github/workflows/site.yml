@@ -38,7 +38,7 @@ jobs:
           cp -r pages/e _site/e 2>/dev/null || true
           cp pages/sitemap.xml _site/sitemap.xml 2>/dev/null || true
           cp -r pages _site/pages
-          for f in news.json events.json city.json ads.json; do [ -f "$f" ] && cp "$f" _site/; done
+          for f in news.json events.json city.json ads.json guide.json; do [ -f "$f" ] && cp "$f" _site/; done
           mkdir -p _site/install
           printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/?install=1"><link rel="canonical" href="https://phillypulse.app/?install=1"><a href="/?install=1">Philly Pulse</a>' > _site/install/index.html
           cp _site/index.html _site/404.html
