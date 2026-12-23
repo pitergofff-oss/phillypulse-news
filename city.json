@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-23T13:41:06.293Z",
+ "updated": "2026-12-23T19:18:29.932Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.457462206abff113a19f02447b18ccc859a80b85.005.1",
-   "event": "Coastal Flood Watch",
+   "key": "nws:urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.003.2",
+   "event": "Coastal Flood Warning",
    "title": "",
-   "ru": "Предупреждение о наводнении в прибрежной зоне, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 23 декабря в 04:08 EST и действующее до 24 декабря 17:00 EST",
-   "en": "Coastal Flood Watch issued December 23 at 4:08AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
+   "ru": "",
+   "en": "Coastal Flood Warning issued December 23 at 2:00PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+   "severity": "Severe",
    "starts": "2026-12-24T10:00:00-05:00",
    "ends": "2026-12-24T17:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   },
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.717398ba91b471ae44cb9385b720047aa7817671.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 23 декабря в 01:52 EST и действует до 25 декабря 07:00 EST",
-   "en": "Flood Watch issued December 23 at 1:52AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+   "ru": "",
+   "en": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
    "starts": "2026-12-23T19:00:00-05:00",
    "ends": "2026-12-25T07:00:00-05:00",
@@ -25,6 +25,14 @@
   }
  ],
  "septa": [
+  {
+   "key": "septa:generic:Heavy rain, high winds and possible flooding are expected from Wednesday evening",
+   "route": "Generic",
+   "ru": "",
+   "en": "Heavy rain, high winds and possible flooding are expected from Wednesday evening, December 23 through early Friday, December 25. This may cause delays, detours, or service suspensions. Please allow extra travel time. Check septa.org/alerts for the latest information and use plan.septa.org to find…",
+   "updated": "2026-12-23 12:48 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
    "route": "1",
@@ -87,14 +95,6 @@
    "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, на которых не предусмотрено движение по воскресным расписаниям, не обслуживаются.",
    "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
    "updated": "2023-05-28 01:18 pm",
-   "link": "https://www.septa.org/service-alerts/"
-  },
-  {
-   "key": "septa:bus_route_24:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
-   "route": "24",
-   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
-   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
-   "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
   },
   {
