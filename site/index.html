@@ -342,6 +342,7 @@ h1,h2,h3,.name,.head .t b,.sender,.chname,.price,.card h2,.card h3{font-family:v
 .bizmini{display:flex;align-items:center;gap:12px;justify-content:space-between}.bizmini b{display:block;font-size:16px}.bizmini span{color:var(--mute);font-size:13.5px}.bizmini .ghost{white-space:nowrap}
 .me-grid .card:empty{display:none}
 .qa{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.qa button{border:1px solid var(--line);background:var(--card,#fff);border-radius:14px;padding:12px 10px;font-weight:700;font-size:14.5px;cursor:pointer;text-align:left}.evown .evdel{color:#C2272D}
+.evguide{display:block;margin:10px 0 0;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#1E5BD8,#0E8A5F);color:#fff;text-decoration:none;font-size:16px}.evguide span{display:block;font-size:13px;opacity:.9;margin-top:2px}
 .evadd{display:block;width:100%;margin:10px 0 4px;border:1.5px dashed #0E8A5F;background:transparent;color:#0B6E4C;border-radius:14px;padding:12px;font-weight:800;font-size:15px;cursor:pointer}
 .pc{display:grid;gap:8px}.pc-it{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--card,#fff);border-radius:14px;padding:10px 12px;cursor:pointer;color:inherit}.pc-it:hover{border-color:#0E8A5F}.pc-e{font-size:26px;width:34px;text-align:center}.pc-it b{display:block;font-size:15.5px}.pc-it small{color:var(--mute);font-size:13px}
 .qa button.main{grid-column:1/-1;background:#0E8A5F;color:#fff;border:0;text-align:center;font-size:16px}
@@ -1613,7 +1614,7 @@ function evTile(e,act){const k=evKind(e),d=(e.date||'').split('-');
 function evBrowse(list){
   const today=new Date(),iso=x=>x.toISOString().slice(0,10),wk=iso(new Date(today.getTime()+7*864e5)),mo=iso(new Date(today.getFullYear(),today.getMonth()+1,1));
   const a=list.filter(e=>e.date<=wk),b=list.filter(e=>e.date>wk&&e.date<mo),c=list.filter(e=>e.date>wk&&e.date>=mo);
-  let h='<div class="dhero ev"><span class="dh-n">'+list.length+' '+plural(list.length,'событие','события','событий')+'</span><h2>Афиша русской Филадельфии</h2><p>Концерты, спектакли, стендап и праздники. Нажмите на карточку — подробности и «Пойду».</p></div><button type="button" class="evadd" data-act="ev-suggest">＋ Добавить своё событие в афишу</button>';
+  let h='<div class="dhero ev"><span class="dh-n">'+list.length+' '+plural(list.length,'событие','события','событий')+'</span><h2>Афиша русской Филадельфии</h2><p>Концерты, спектакли, стендап и праздники. Нажмите на карточку — подробности и «Пойду».</p></div><a class="evguide" href="/e/chem-zanyatsya/">🗽 <b>Чем заняться в Филадельфии</b><span>Гид: история, музеи, парки, с детьми — 26 мест с фото ›</span></a><button type="button" class="evadd" data-act="ev-suggest">＋ Добавить своё событие в афишу</button>';
   h+=row('🔥 На этой неделе','',a.map(e=>evTile(e)).join(''));
   h+=row('📅 Позже в этом месяце','',b.map(e=>evTile(e)).join(''));
   h+=row('🗓 Дальше','',c.map(e=>evTile(e)).join(''));
