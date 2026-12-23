@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-23T20:38:31.180Z",
+ "updated": "2026-12-23T22:08:40.056Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
+   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
+   "ts": 1798062550000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
+   "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/08-25-2025-k-paynter-SEPTA-cuts-reax-in-South-Philly-6-cropped.jpg",
+   "ts": 1798062440000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о травмах игроков «Иглз» и «Тексанс» на 16-й неделе с анализом",
+   "s": "В своем первом отчете о травмах, опубликованном в понедельник перед матчем с «Хьюстон Тексанс», который состоится в канун Рождества, «Филадельфия Иглз» указали 20 игроков. Около десятка из них в настоящее время являются основными игроками, не говоря уже о многочисленных важных игроках, находящихся в списке травмированных…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T212104Z_700357457_MT1USATODAY30627867_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
+   "ts": 1798062251000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
+   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
+   "ts": 1798061442000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» поместили раннинбека Сакуона Баркли, квотербека Джо Милтона и дефенсив-тэкла Байрона Янга в список травмированных игроков",
+   "s": "Список травмированных игроков «Иглз» увеличился втрое перед Рождеством.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-place-saquon-barkley-joe-milton-byron-young-injured-reserve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-11-26T194625Z_882561253_MT1USATODAY30452424_RTRMADP_3_NFL-PHILADELP_X84G6Ry.JPG",
+   "ts": 1798061235000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пять игроков, которых «Иглз» должны остановить до конца сезона",
+   "s": "«Филадельфия Иглз» математически лишились шансов на выход в плей-офф, и им осталось сыграть три бессмысленные игры. На данном этапе сезона нет смысла выпускать на поле нескольких травмированных игроков, которые имеют решающее значение для…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T220312Z_1288547548_MT1USATODAY30547888_RTRMADP_3_NFL-PHILADELPH.JPG",
+   "ts": 1798059551000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Old Navy откроет магазин в Фэшн-Дистрикте после принятия решения о закрытии двух других магазинов в Филадельфии",
+   "s": "Old Navy планирует открыть новый магазин в Фэшн-Дистрикте осенью 2027 года. Это заявление было сделано после того, как ритейлер подал в органы штата уведомления о закрытии магазинов в Центр-Сити и торговом центре Franklin Mall.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/old-navy-relocate-fashion-district/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Old_Navy_CC.original.jpg",
+   "ts": 1798059248000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Наполните сумку винтажной одеждой всего за 10 $ на этой масштабной распродаже в Филадельфии",
+   "s": "Покопайтесь в более чем 1800 кг винтажной одежды и наполните сумку за 10 $ на временной распродаже в Филадельфии, которая пройдет 17 января в Groundfloor at Craft Hall.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-10-dollar-vintage-clothing-fill-a-bag-sale/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/pexels-neosiam-38909990.jpg",
+   "ts": 1798059092000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Садовый магазин Floral & Hardy в Скиппаке закрывается навсегда",
    "s": "Садовый центр и магазин подарков Floral and Hardy в Скиппаке окончательно закроется 31 декабря 2026 года. Расположенное рядом кафе Blossom продолжит свою работу, а в освободившееся помещение переедет новое предприятие.",
@@ -93,66 +173,6 @@
    "sumDone": true
   },
   {
-   "t": "Филадельфийский оркестр даст бесплатный концерт в День Мартина Лютера Кинга в Центре Киммеля",
-   "s": "18 января 2027 года Филадельфийский оркестр даст бесплатный концерт, посвященный Дню Мартина Лютера Кинга, в Центре Киммеля. В программе — выступления студенческих хоров и мероприятия для всей семьи.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-orchestra-free-mlk-day-concert-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/mlk-concert-orchestra.png",
-   "ts": 1798039594000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Звезда «Чудаков» Бэм Марджера арестован на заправке во Флориде по подозрению в вождении в нетрезвом виде",
-   "s": "Звезда шоу «Чудаки» Бэм Марджера был арестован во вторник на заправочной станции во Флориде по подозрению в вождении в состоянии алкогольного опьянения. Это уже третий арест уроженца Уэст-Честера по подозрению в вождении в нетрезвом виде.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/bam-margera-florida-dui-arrest/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_Bam_Margera_DUI_Florida.jpg",
-   "ts": 1798038870000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
-   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
-   "ts": 1798038695000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сегодня ночью взойдет самая близкая к Земле полная Луна почти за 9 лет. Вот когда ее можно будет увидеть недалеко от Филадельфии",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/december-2026-supermoon-philadelphia-moonrise/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/dmytro-koplyk-atMhEhh7GJs-unsplash.jpg",
-   "ts": 1798038634000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Пять игроков, которых «Иглз» должны остановить до конца сезона",
-   "s": "«Филадельфия Иглз» математически лишились шансов на выход в плей-офф, и им осталось сыграть три бессмысленные игры. На данном этапе сезона нет смысла выпускать на поле нескольких травмированных игроков, которые имеют решающее значение для…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T220312Z_1288547548_MT1USATODAY30547888_RTRMADP_3_NFL-PHILADELPH.JPG",
-   "ts": 1798033130000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "29 занятий на выходные после Рождества в Филадельфии, пригородах и Южном Джерси",
-   "s": "Узнайте о 29 мероприятиях, которые пройдут 26 и 27 декабря в Филадельфии, пригородах и Южном Джерси, включая шоу Disney On Ice, Рождественскую деревню, Кванзу и праздничную иллюминацию.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/things-to-do-weekend-after-christmas-philly-dec-26-27-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/001_CVP_2026_Pyramid.jpg",
-   "ts": 1798030538000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
    "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
    "src": "Billy Penn",
@@ -199,16 +219,6 @@
    "link": "https://whyy.org/articles/delaware-homeless-shelter-code-purple-cape/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Bethany-Beach-Code-Purple-at-the-Cape-location.jpg",
    "ts": 1798020057000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Услуги офтальмолога могут быть дорогими, но эти организации Филадельфии предлагают помощь",
-   "s": "Расходы на очки и другие средства коррекции зрения, которые приходится оплачивать самостоятельно, остаются серьезным препятствием для многих семей. Для людей, которым требуется пройти обследование зрения или приобрести очки, но у которых нет страховки или нет возможности оплатить долю расходов, в регионе Филадельфии есть организации, которые…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/vision-care-assistance-philadelphia-eyeglasses/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122126_Vision_Care_Costs.jpg",
-   "ts": 1798020000000,
    "ru": true,
    "sumDone": true
   },
@@ -291,19 +301,29 @@
    "ts": 1797958942000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Взлеты и падения семейного ухода",
-   "s": "Более пристальный взгляд на титаническую задачу ухода за больным и связанные с ней эмоциональные взлеты и падения.",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/the-ups-and-downs-of-family-caregiving/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/jomarc-nicolai-cala-i-Bkol8fxBY-unsplash.jpg",
-   "ts": 1797958815000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "ИИ может помочь управлять финансами. Банки обеспокоены этим.",
+   "s": "Компании, работающие в сфере ИИ, всё чаще выходят за рамки стандартных чат-ботов и создают инструменты для управления личными финансами, которые могут выполнять операции в банковских счетах, счетах брокерских компаний и счетах кредитных карт. В ответ на это финансовые учреждения публикуют новые рекомендации для потребителей, особенно когда…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/economy/ai-can-help-manage-your-finances-banks-have-concerns",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/04/2016-07-18T120000Z_66150435_S1AETQFAONAB_RTRMADP_3_BANK-OF-AMERICA-RESULTS-1024x681.jpg",
+   "ts": 1798060980000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В следующем году FDA примет решение об одобрении первого психоделического препарата для лечения депрессии",
+   "s": "Регулирующие органы США в сфере здравоохранения примут решение о том, следует ли одобрить находящийся под пристальным вниманием препарат от депрессии, изготовленный с использованием псилоцибина — психоактивного вещества, содержащегося в галлюциногенных грибах, — не раньше следующего года. В случае одобрения это будет первый психоделический препарат, когда-либо одобренный Управлением по санитарному надзору за качеством пищевых продуктов и медикаментов…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T202219Z_845673421_RC2K8PAUD0IR_RTRMADP_3_GRAIL-FDA-CANCER-TEST-1024x683.jpg",
+   "ts": 1798059299000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Федеральный судья приостановил план администрации Трампа по депортации тысяч сомалийских беженцев",
    "s": "Окружной судья США Мён Чжун вынес решение о приостановке действия плана до 8 января. Решение было принято через день после того, как несколько организаций по делам беженцев подали иск с целью заблокировать план, о котором было объявлено в пятницу.",
@@ -417,34 +437,14 @@
   },
   {
    "t": "Романист Уильям Кеннеди, сделавший Олбани своей музой, скончался в возрасте 98 лет",
-   "s": "",
+   "s": "За свою семидесятилетнюю карьеру Уильям Кеннеди внес свой родной город Олбани, штат Нью-Йорк, в литературную карту. Автор романов «Ноги» и «Железная трава» говорил, что сила его произведений коренится в его родном городе.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
    "img": "",
    "ts": 1798038407000,
    "ru": true,
-   "sumDone": false,
+   "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Кения объявила себя свободной от лихорадки Эбола после 42 дней без новых случаев заражения",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357316526765-1024x683.jpg",
-   "ts": 1798036956000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Европейский союз и Нидерланды выступают против новых ограничений США на поставки чипов",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-   "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26343305354724-1024x683.jpg",
-   "ts": 1798036257000,
-   "ru": true,
-   "sumDone": false
   },
   {
    "t": "Трамп и Айзенкот сигнализируют о новом подходе к войне. А также о том, чего ожидать от поездок в праздничные дни",
@@ -459,35 +459,25 @@
   },
   {
    "t": "Конгрессмен Рик Ларсен о том, смогут ли демократы остановить план Трампа по продаже штаб-квартиры Красного Креста",
-   "s": "",
+   "s": "Могут ли демократы помешать администрации Трампа продать первоклассный объект недвижимости в Вашингтоне фонду президентской библиотеки? Лейла Фадель задает этот вопрос члену Палаты представителей от Демократической партии Рику Ларсену из штата Вашингтон.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
    "img": "",
    "ts": 1798026103000,
    "ru": true,
-   "sumDone": false,
+   "sumDone": true,
    "imgTried": true
   },
   {
    "t": "Почему на платформе ACA, по-видимому, регистрируется меньше людей во время открытого периода регистрации",
-   "s": "",
+   "s": "Высокая стоимость медицинского страхования означает, что меньше людей регистрируются на сайте HealthCare.gov для участия в программах на 2027 год. Кибератаки и запутанные новые правила также создают проблемы.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
    "img": "",
    "ts": 1798026094000,
    "ru": true,
-   "sumDone": false,
+   "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
-   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
   },
   {
    "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
@@ -495,6 +485,16 @@
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
+   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
    "ts": 1798020000000,
    "ru": true,
    "sumDone": true
