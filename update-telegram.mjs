@@ -49,7 +49,7 @@ async function list(col) {
   return out;
 }
 
-const CAT = { job: '💼 Работа', svc: '🛠 Услуги', sell: '🛍 Продам / отдам', home: '🏠 Аренда жилья', realty: '🏡 Недвижимость' };
+const CAT = { job: '💼 Работа', svc: '🛠 Услуги', sell: '🛍 Продам', free: '🎁 Отдам даром', food: '🥧 Домашняя еда', kids: '🧸 Дети', lost: '🐾 Потерялось / нашлось', ride: '🚗 Подвезу / попутчики', help: '🤝 Помощь соседям', home: '🏠 Аренда жилья', realty: '🏡 Недвижимость' };
 const HOOD = { ne: 'Northeast', cc: 'Center City', south: 'South Philly', fishtown: 'Fishtown', mont: 'Montgomery County', bucks: 'Bucks County', nj: 'New Jersey' };
 const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
 const ruDate = d => { const [y, m, dd] = String(d).split('-').map(Number); return dd + ' ' + ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'][m - 1] };

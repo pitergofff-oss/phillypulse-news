@@ -843,6 +843,12 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 .gc2-w{font-size:13px;color:var(--mute)}.gc2-a{display:flex;gap:8px;margin-top:auto;padding-top:6px}
 .gc2-a a{flex:1;text-align:center;border-radius:12px;padding:9px 6px;font-weight:700;font-size:13.5px;text-decoration:none;white-space:nowrap}.gc2-a a.gc2-map{flex:0 0 auto;padding:9px 14px}
 .gc2-site{background:linear-gradient(160deg,#3A7BF2,#1E5BD8);color:#fff}.gc2-map{border:1px solid var(--line,#dfe3ea);color:var(--ink)}
+
+.fidea{max-width:980px;width:100%;align-self:center;margin:10px 0 4px}.fidea-h{font-weight:700;font-size:15px;margin:0 0 8px 2px}
+.fidea-s{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.fidea-s::-webkit-scrollbar{display:none}
+.fidea-b{flex:none;display:flex;align-items:center;gap:7px;border:1px solid var(--line,#dfe3ea);background:var(--card,#fff);color:var(--ink);border-radius:14px;padding:9px 13px;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap}
+.fidea-b span{font-size:20px}.fidea-b:hover{border-color:#1E5BD8}
+.pc{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}.pc .pc-it{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 11px;margin:0!important;min-width:0}.pc .pc-it b{font-size:14.5px;line-height:1.2}.pc .pc-it small{font-size:12px;line-height:1.25;display:block}.pc .pc-e{font-size:24px}
 </style>
 </head>
 <body>
@@ -971,11 +977,12 @@ const HOOD=Object.fromEntries(HOODS);
 // Only three areas are offered in menus; older posts keep their detailed areas and fall into these groups.
 const PICK=[['phl','Philadelphia'],['bucks','Bucks County'],['mont','Montgomery County']];
 function hgrp(h){return h==='bucks'||h==='mont'?h:'phl'}
-const ALLCATS=[['q','Вопрос'],['tip','Совет'],['job','Работа'],['svc','Услуги'],['sell','Отдам / продам'],['home','Аренда жилья'],['realty','Недвижимость'],['news','Новость']];
+const ALLCATS=[['q','Вопрос'],['tip','Совет'],['job','Работа'],['svc','Услуги'],['sell','Продам'],['free','Отдам даром'],['food','Домашняя еда'],['kids','Дети'],['lost','Потерялось / нашлось'],['ride','Подвезу / попутчики'],['help','Помощь соседям'],['home','Аренда жилья'],['realty','Недвижимость'],['news','Новость']];
 /* Пауза: чаты и посты-вопросы скрыты, в ленте только объявления */
 const ADS_ONLY=true;
-const CATS=ADS_ONLY?ALLCATS.filter(c=>['job','svc','sell','home','realty'].includes(c[0])):ALLCATS;
+const CATS=ADS_ONLY?ALLCATS.filter(c=>['job','svc','sell','free','food','kids','lost','ride','help','home','realty'].includes(c[0])):ALLCATS;
 const ADC=new Set(CATS.map(c=>c[0]));
+const CATHINT={job:'Работа: кого ищете или что умеете, район, телефон',svc:'Ваша услуга: что делаете, район, цена, телефон',sell:'Что продаёте, цена, район, телефон',free:'Что отдаёте даром, где забрать, телефон',food:'Что готовите: торты, пельмени, выпечка — цена, телефон',kids:'Няня, кружок, репетитор или детские вещи — район, телефон',lost:'Что потерялось или нашлось, где и когда, телефон. Добавьте фото',ride:'Куда и когда еду, сколько мест, телефон',help:'Чем можете помочь или какая помощь нужна',home:'Сдаю / сниму: район, цена, телефон',realty:'Продажа / покупка: район, цена, телефон'};
 const CAT=Object.fromEntries(CATS);
 const CATCOL={q:'#3d72ed',tip:'#0fb297',job:'#fa790f',svc:'#0e7490',sell:'#895dd5',home:'#d54fbd',realty:'#0b8a5a',news:'#e0a000'};
 const ROOMS=[['general','Общий чат'],['jobs','Работа'],['housing','Аренда жилья'],['realty','Недвижимость'],['moms','Мамы Филадельфии'],['auto','Авто'],['new','Новичкам']];
@@ -1216,7 +1223,7 @@ function renderPane(){
   if(v==='feed')html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="post-choose">✍️ Войти и разместить объявление</button></div>':
     '<div class="compose"><form id="composer"><div class="inbar">'+(S.cat==='all'?'<label for="post-cat" class="sr">Тема</label><select id="post-cat" required><option value="" selected disabled>Выберите тему…</option>'+CATS.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join('')+'</select>':'')+
     (S.hood==='all'?'<label for="post-hood" class="sr">Район</label><select id="post-hood">'+PICK.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('')+'</select>':'')+
-    '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?'Написать в «'+CAT[S.cat]+'»'+'':(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button></form></div>';
+    '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?(CATHINT[S.cat]||'Написать в «'+CAT[S.cat]+'»'):(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button></form></div>';
   else if(v.startsWith('room-'))html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="auth">✍️ Войти и написать объявление</button></div>':
     '<div class="compose"><form id="chat-form"><div class="inbar"><label class="attach" for="chat-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="chat-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="chat-input" class="sr">Сообщение</label><textarea id="chat-input" rows="1" maxlength="500" placeholder="Сообщение"></textarea></div><button class="send" type="submit" aria-label="Отправить"><svg><use href="#i-send"/></svg></button></form></div>';
   else if(v==='deals')html+='<div class="chanbar"><button type="button" data-act="ad-form">Добавить свой бизнес</button></div>';
@@ -1677,13 +1684,14 @@ function evBrowse(list){
   h+=row('🗓 Дальше','',c.map(e=>evTile(e)).join(''));
   return h+'<div class="dirhdr">Все события по датам</div>';
 }
-const CATEMO={job:'💼',svc:'🛠️',sell:'🛍️',home:'🏠',realty:'🏡',q:'❓',tip:'💡',news:'📰'};
+const CATEMO={job:'💼',svc:'🛠️',sell:'🛍️',free:'🎁',food:'🥧',kids:'🧸',lost:'🐾',ride:'🚗',help:'🤝',home:'🏠',realty:'🏡',q:'❓',tip:'💡',news:'📰'};
 const CATBG={job:'linear-gradient(160deg,#ffb86b,#e8590c)',svc:'linear-gradient(160deg,#38c6a6,#0b7a6b)',sell:'linear-gradient(160deg,#9b8cff,#5b3fd1)',home:'linear-gradient(160deg,#ff8fb1,#c2185b)',realty:'linear-gradient(160deg,#4fb3ff,#1565c0)'};
 function postImg1(p){if(!p.img)return '';const u=S.imgs[p.id];if(u===undefined)loadPostImg(p.id);return u||''}
 function postTile(p,act){const t=String(p.text||'').replace(/^[^\wА-Яа-яЁё]+/,'').split('\n')[0];
   return tile({bg:CATBG[p.cat]||'linear-gradient(160deg,#7aa2ff,#3b5bdb)',img:postImg1(p),emo:CATEMO[p.cat]||'📌',tag:((isNewPost(p)||Date.now()-(p.ts||0)<864e5)?'<span class="dt-tag new">новое</span>':''),title:t.slice(0,70),sub:nameOf(p)+' · '+listTime(p.ts),act:act||'pjump',id:p.id})}
 function feedBrowse(list){
-  let h='<div class="dhero ads"><span class="dh-n">'+list.length+' '+plural(list.length,'объявление','объявления','объявлений')+'</span><h2>Объявления для своих</h2><p>Работа, услуги, жильё, продам-отдам. Разместить — бесплатно.</p></div>';
+  let h='<div class="dhero ads"><span class="dh-n">'+list.length+' '+plural(list.length,'объявление','объявления','объявлений')+'</span><h2>Объявления для своих</h2><p>Работа, услуги, отдам даром, домашняя еда, потерялось-нашлось. Разместить — бесплатно.</p></div>';
+  h+='<div class="fidea"><div class="fidea-h">Что можно разместить — бесплатно:</div><div class="fidea-s">'+[['free','🎁','Отдам даром'],['food','🥧','Домашняя выпечка'],['lost','🐾','Потерялось / нашлось'],['kids','🧸','Няня, кружки'],['ride','🚗','Подвезу'],['help','🤝','Помощь соседям'],['svc','🛠️','Мои услуги'],['job','💼','Работа'],['home','🏠','Сдам / сниму'],['sell','🛍️','Продам']].map(x=>'<button type="button" class="fidea-b" data-act="qa-post" data-v="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></div>';
   h+=row('🆕 Самые новые','',list.slice(0,10).map(p=>postTile(p)).join(''));
   CATS.forEach(c=>{const L=list.filter(p=>p.cat===c[0]);if(!L.length)return;
     const nn=L.filter(isNewPost).length;
@@ -1906,7 +1914,7 @@ let adsTs=0,adsBusy=false;
 async function loadAds(force){const u=adsUrl();if(!u||adsBusy||(!force&&Date.now()-adsTs<15*60000))return;adsBusy=true;adsTs=Date.now();
   try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/300000),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&(Array.isArray(j.jobs)||Array.isArray(j.cands))){S.ads=j;buildPosts();refresh()}}}catch(e){}finally{adsBusy=false}}
 function adSkip(){try{return JSON.parse(localStorage.getItem('pp.adskip')||'[]')}catch(e){return []}}
-const ADCATN={job:'Работа',svc:'Услуги',sell:'Продам / отдам',home:'Аренда жилья',realty:'Недвижимость'};
+const ADCATN={job:'Работа',svc:'Услуги',sell:'Продам',free:'Отдам даром',food:'Домашняя еда',kids:'Дети',lost:'Потерялось / нашлось',ride:'Подвезу',help:'Помощь соседям',home:'Аренда жилья',realty:'Недвижимость'};
 function adbotHtml(){const A=S.ads,u=adsUrl();
   if(!u)return '<p class="hint" style="margin:0">Сначала сохраните ссылку на news.json в карточке «Новости».</p>';
   if(!A)return '<p class="hint" style="margin:0">Загружаем список робота… Если долго пусто — робот ещё не запускался.</p>';
@@ -2314,7 +2322,13 @@ function postChooser(){
   return '<h2 style="font-size:20px">Что хотите разместить?</h2><p style="margin:4px 0 12px;color:var(--mute)">Бесплатно. Выберите, куда:</p><div class="pc">'+
     it('qa-post','job','💼','Работа','вакансия или ищу работу')+
     it('qa-post','svc','🛠️','Услуги','ремонт, красота, репетитор, перевозки')+
-    it('qa-post','sell','🛍️','Отдам / продам','вещи, мебель, детское')+
+    it('qa-post','sell','🛍️','Продам','вещи, мебель, техника, машина')+
+    it('qa-post','free','🎁','Отдам даром','бесплатно: вещи, мебель, детское')+
+    it('qa-post','food','🥧','Домашняя еда','выпечка, торты, пельмени, соленья на заказ')+
+    it('qa-post','kids','🧸','Дети','няня, кружки, репетитор, детские вещи')+
+    it('qa-post','lost','🐾','Потерялось / нашлось','питомец, ключи, документы, телефон')+
+    it('qa-post','ride','🚗','Подвезу / попутчики','аэропорт, Нью-Йорк, по городу')+
+    it('qa-post','help','🤝','Помощь соседям','помогу или нужна помощь: перевод, врач, переезд')+
     it('qa-post','home','🏠','Аренда жилья','сдаю или сниму')+
     it('qa-post','realty','🏡','Недвижимость','продажа, покупка дома')+
     it('ev-suggest','','📅','Событие в афишу','концерт, праздник, встреча — проверим и опубликуем')+
@@ -2523,7 +2537,7 @@ document.addEventListener('click',async e=>{
       if(!await write(()=>db.doc('events/ev-'+x.date+'-'+newId()).set(ev)))return}
     const ref=db.doc('eventSubs/'+x.uid);try{const d=await ref.get();const it=Object.assign({},(d.data()||{}).items||{});if(it[x.k])it[x.k]=Object.assign({},it[x.k],{status:a==='o-evs-pub'?'pub':'no'});await write(()=>ref.set({items:it}))}catch(_){}
     S.evSubs.splice(+v,1);renderEvSubs();toast(a==='o-evs-pub'?'Событие опубликовано в афише':'Отклонено');return}
-  if(a==='qa-post'){if(v&&ADC.has(v))S.cat=v;closeSheet&&closeSheet();go('feed');setTimeout(()=>{const t=document.querySelector('#composer textarea');if(t){t.scrollIntoView({behavior:'smooth',block:'center'});t.focus()}},250);return}
+  if(a==='qa-post'){if(!S.uid){needLogin('Войдите, чтобы разместить объявление — это бесплатно.');return}if(v&&ADC.has(v))S.cat=v;closeSheet&&closeSheet();go('feed');setTimeout(()=>{const t=document.querySelector('#composer textarea');if(t){t.scrollIntoView({behavior:'smooth',block:'center'});t.focus()}},250);return}
   if(a==='biz-open'){closeSheet&&closeSheet();S.bizOpen=true;go('me');setTimeout(()=>{updBiz();const el=$('#biz');if(el)el.scrollIntoView({behavior:'smooth'})},80);return}
   if(a==='login-reset'){e.preventDefault();const em=($('#login-em')&&$('#login-em').value||'').trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){toast('Сначала впишите свой email');return}try{await window.ppResetPw(em);toast('Письмо для нового пароля отправлено на '+em+' — проверьте и «Спам»')}catch(err){toast('Не получилось отправить ('+(err&&err.code||'ошибка')+')')}return}
   if(a==='login-fb'){if(window.ppSignInFb)window.ppSignInFb();return}
@@ -2748,7 +2762,7 @@ document.addEventListener('submit',async e=>{
   if(f.id==='composer'){
     if(window.__pimgWait){const bw=f.querySelector('button[type=submit]');if(bw)bw.disabled=true;toast('Подождите секунду — проверяем фото…');try{await window.__pimgWait}catch(_){}if(bw)bw.disabled=false;if(!S.pimg&&$('#post-photo')&&$('#post-photo').value)return}
     const ta=$('#post-text'),text=ta.value.trim();if(!text&&!S.pimg){ta.focus();return}
-    if(S.cat==='all'&&$('#post-cat')&&!$('#post-cat').value){toast('Выберите тему: работа, услуги, отдам / продам…');$('#post-cat').focus();return}
+    if(S.cat==='all'&&$('#post-cat')&&!$('#post-cat').value){toast('Выберите раздел: работа, отдам даром, домашняя еда…');$('#post-cat').focus();return}
     if(!S.uid&&db){needLogin('Войдите, чтобы опубликовать объявление — это бесплатно.');return}
     const btn=f.querySelector('button[type=submit]');btn.disabled=true;
     const hood=S.hood!=='all'?S.hood:$('#post-hood').value;
