@@ -817,6 +817,14 @@ body{font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
 :root{--card:#fff}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#162130}:root:not([data-theme="light"]) .hinstall{background:linear-gradient(135deg,#17284a,#132036)} :root:not([data-theme="light"]) .drec{background:linear-gradient(135deg,#123326,#10291f);border-color:#1f5a40} :root:not([data-theme="light"]) .drec .drow-h h3,:root:not([data-theme="light"]) .drec-empty b{color:#8fe3b8} :root:not([data-theme="light"]) .drec-empty div span{color:#b9d9c8} :root:not([data-theme="light"]) .queue{background:#3a3020;color:#f3dca8} :root:not([data-theme="light"]) .rq-wait{background:#3a2a14;color:#f6dcb0} :root:not([data-theme="light"]) .hbadge{background:#3a1c1c;border-color:#6b2a2a}}
 :root[data-theme="dark"]{--card:#162130}:root[data-theme="dark"] .hinstall{background:linear-gradient(135deg,#17284a,#132036)} :root[data-theme="dark"] .drec{background:linear-gradient(135deg,#123326,#10291f);border-color:#1f5a40} :root[data-theme="dark"] .drec .drow-h h3,:root[data-theme="dark"] .drec-empty b{color:#8fe3b8} :root[data-theme="dark"] .drec-empty div span{color:#b9d9c8} :root[data-theme="dark"] .queue{background:#3a3020;color:#f3dca8} :root[data-theme="dark"] .rq-wait{background:#3a2a14;color:#f6dcb0} :root[data-theme="dark"] .hbadge{background:#3a1c1c;border-color:#6b2a2a}
+
+/* Menu: small rounded squares with bright pictures instead of big circles */
+.ci .av{width:44px!important;height:44px!important;border-radius:13px!important;box-shadow:0 2px 6px rgba(0,0,0,.14)!important;overflow:visible}
+.ci .av::before{display:none!important}
+.ci .av::after{width:46%!important;height:40%!important;top:-22%!important;right:-14%!important}
+.avem{font-size:25px;line-height:1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.18))}
+.ci{gap:12px;padding:7px 9px}
+@media (max-width:760px){.ci .av{width:46px!important;height:46px!important}.avem{font-size:26px}}
 </style>
 </head>
 <body>
@@ -1114,13 +1122,13 @@ function markSeen(){
 function chats(){
   const lp=S.posts[0],ld=activeDeals().filter(d=>!d.unclaimed)[0],le=upcoming()[0];
   const list=[
-    {id:'home',name:'Главная',type:'pin',av:'<svg><use href="#i-home"/></svg>',bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',prev:'Погода, новости и объявления',ts:0},
-    {id:'me',name:'Мой Pulse',type:'pin',av:'<svg><use href="#i-user"/></svg>',bg:'linear-gradient(180deg,#72d5fd,#2a9ef1)',prev:S.myReq?'<b>Бизнес:</b> '+esc(S.myReq.business):'Купоны, события, реклама бизнеса',ts:0},
-    {id:'feed',name:ADS_ONLY?'Объявления':'Лента района',type:'ch',av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',prev:lp?'<b>'+esc(nameOf(lp))+':</b> '+esc(lp.text):(S.demo?'Войдите, чтобы увидеть':'Напишите первый пост'),ts:lp&&lp.ts},
-    {id:'deals',name:'Бизнесы и скидки',type:'ch',av:'<svg><use href="#i-tag"/></svg>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',prev:ld?'<b>'+esc(ld.store)+':</b> '+esc(ld.title):(S.demo?'Войдите, чтобы увидеть':'Скоро здесь будут скидки'),ts:0},
+    {id:'home',name:'Главная',type:'pin',av:'<span class="avem">🏠</span>',bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',prev:'Погода, новости и объявления',ts:0},
+    {id:'me',name:'Мой Pulse',type:'pin',av:'<span class="avem">🙋</span>',bg:'linear-gradient(180deg,#72d5fd,#2a9ef1)',prev:S.myReq?'<b>Бизнес:</b> '+esc(S.myReq.business):'Купоны, события, реклама бизнеса',ts:0},
+    {id:'feed',name:ADS_ONLY?'Объявления':'Лента района',type:'ch',av:'<span class="avem">📢</span>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',prev:lp?'<b>'+esc(nameOf(lp))+':</b> '+esc(lp.text):(S.demo?'Войдите, чтобы увидеть':'Напишите первый пост'),ts:lp&&lp.ts},
+    {id:'deals',name:'Бизнесы и скидки',type:'ch',av:'<span class="avem">🏷️</span>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',prev:ld?'<b>'+esc(ld.store)+':</b> '+esc(ld.title):(S.demo?'Войдите, чтобы увидеть':'Скоро здесь будут скидки'),ts:0},
     false&&{id:'news',name:'Новости',type:'ch',av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)',prev:newsPrev(),ts:0},
-    {id:'guide',name:'Чем заняться в Филадельфии',type:'ch',av:'<span style="font-size:26px;line-height:1">🗽</span>',bg:'linear-gradient(180deg,#c39bff,#7b4fe0)',prev:'Музеи, парки, история, с детьми — 26 мест',ts:0},
-    {id:'events',name:'События',type:'ch',av:'<svg><use href="#i-cal"/></svg>',bg:'linear-gradient(180deg,#a0de7e,#54cb68)',prev:le?'<b>'+(+le.date.split('-')[2])+' '+MONTHS[+le.date.split('-')[1]-1]+':</b> '+esc(le.title):(S.demo?'Войдите, чтобы увидеть':'Ближайших событий нет'),ts:0}
+    {id:'guide',name:'Чем заняться в Филадельфии',type:'ch',av:'<span class="avem">🗽</span>',bg:'linear-gradient(180deg,#c39bff,#7b4fe0)',prev:'Музеи, парки, история, с детьми — 26 мест',ts:0},
+    {id:'events',name:'События',type:'ch',av:'<span class="avem">🎭</span>',bg:'linear-gradient(180deg,#a0de7e,#54cb68)',prev:le?'<b>'+(+le.date.split('-')[2])+' '+MONTHS[+le.date.split('-')[1]-1]+':</b> '+esc(le.title):(S.demo?'Войдите, чтобы увидеть':'Ближайших событий нет'),ts:0}
   ];
   const mr=myRooms(),openR=jGet('pp.roomsOpen',false);
   if(!ADS_ONLY)ROOMS.forEach(r=>{const vis=S.q||S.view==='room-'+r[0]||(openR&&(!mr||mr.includes(r[0])));if(!vis)return;const l=S.roomLast[r[0]]||[],m=l[0];list.push({id:'room-'+r[0],name:r[1],type:'gr',av:ROOMICON[r[0]]||esc(initials(r[1])),bg:grad(r[0]),prev:m?'<b>'+esc(m.author===S.uid?'Вы':nameOf(m))+':</b> '+esc(m.text):(false&&DEMO.msgs[r[0]]?'<b>'+esc(DEMO.msgs[r[0]].slice(-1)[0].authorName)+':</b> '+esc(DEMO.msgs[r[0]].slice(-1)[0].text):(S.demo?'Войдите, чтобы читать':'Нет сообщений')),ts:m&&m.ts})});
