@@ -825,6 +825,12 @@ body{font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
 .avem{font-size:25px;line-height:1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.18))}
 .ci{gap:12px;padding:7px 9px}
 @media (max-width:760px){.ci .av{width:46px!important;height:46px!important}.avem{font-size:26px}}
+
+/* Ukrainian: Google translates the page when the person presses UA */
+.langbtn{margin-left:auto;flex:none;border:1px solid var(--line,#dfe3ea);background:var(--card,#fff);color:inherit;border-radius:16px;padding:7px 10px;font-weight:700;font-size:13px;white-space:nowrap;cursor:pointer}
+.langbtn+.authtop{margin-left:6px}.hlang{margin-left:auto;margin-right:6px}.hlang+.hshare{margin-left:0}@media (min-width:761px){.hlang{display:none}}
+.goog-te-banner-frame,iframe.skiptranslate,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}
+body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 </style>
 </head>
 <body>
@@ -858,7 +864,7 @@ body{font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
 
 <div class="tg">
   <aside class="sidebar" aria-label="Чаты">
-    <div class="brand"><div class="brand-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div><div><b>Philly Pulse</b><span>Жизнь в Филадельфии. Без иллюзий.</span></div><button type="button" class="authtop" id="authtop" data-act="auth">Войти</button></div>
+    <div class="brand"><div class="brand-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div><div><b>Philly Pulse</b><span>Жизнь в Филадельфии. Без иллюзий.</span></div><button type="button" class="langbtn notranslate" id="langbtn" data-act="lang" translate="no" title="Українською / По-русски">🇺🇦 UA</button><button type="button" class="authtop" id="authtop" data-act="auth">Войти</button></div><div id="gt" style="display:none"></div>
     <div class="sb-top">
       <button class="round" type="button" data-act="menu" aria-label="Меню"><svg class="i"><use href="#i-menu"/></svg></button>
       <div class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><label for="q" class="sr">Поиск</label><input id="q" type="search" placeholder="Поиск" autocomplete="off"></div>
@@ -1182,7 +1188,7 @@ function renderPane(){
   pane.className='pane'+(v==='home'||v==='me'||v==='chats'||v==='news'||(v==='deals'&&S.dmode!=='deals')?' settings':'')+(v.startsWith('room-')?' room':'');
   let html='<header class="head"><button class="round back" type="button" data-act="back" aria-label="Назад к чатам"><svg class="i"><use href="#i-back"/></svg></button>'+
     '<div class="av" style="background:'+h.bg+'">'+h.av+'</div><div class="t"><b id="h-title">'+esc(h.t)+'</b><span id="h-sub">'+esc(h.s)+'</span></div>'+
-    '<button type="button" class="round hshare" data-act="share" data-v="'+APPURL+'" data-t="" aria-label="Поделиться" title="Поделиться"><svg class="i"><use href="#i-share"/></svg></button>'+(S.live&&!S.uid&&!(S.canWrite===false&&(v==='feed'||v.startsWith('room-')))?'<button type="button" class="authtop" data-act="auth">Войти</button>':'')+'</header><div id="pphero"></div>';
+    '<button type="button" class="langbtn hlang notranslate" data-act="lang" translate="no" title="Українською / По-русски">'+(lsGet('pp.lang')==='uk'?'Рус':'🇺🇦 UA')+'</button><button type="button" class="round hshare" data-act="share" data-v="'+APPURL+'" data-t="" aria-label="Поделиться" title="Поделиться"><svg class="i"><use href="#i-share"/></svg></button>'+(S.live&&!S.uid&&!(S.canWrite===false&&(v==='feed'||v.startsWith('room-')))?'<button type="button" class="authtop" data-act="auth">Войти</button>':'')+'</header><div id="pphero"></div>';
   if(v==='feed')html+='<div class="topics" role="group" aria-label="Темы"><button type="button" class="topic-chip" data-act="feed-cat" data-v="all" aria-pressed="'+(S.cat==='all')+'">'+(ADS_ONLY?'Все':'Все темы')+'</button>'+CATS.map(c=>{const n=newInCat(c[0]);return '<button type="button" class="topic-chip" data-act="feed-cat" data-v="'+c[0]+'" aria-pressed="'+(S.cat===c[0])+'">'+c[1]+(n?'<span class="tc-new" aria-label="новых: '+n+'">'+n+'</span>':'')+'</button>'}).join('')+'</div>';
   if(v==='deals')html+='<div class="topics" role="group" aria-label="Раздел"><button type="button" class="topic-chip" data-act="dmode" data-v="dir" aria-pressed="'+(S.dmode!=='deals')+'">Справочник</button><button type="button" class="topic-chip" data-act="dmode" data-v="deals" aria-pressed="'+(S.dmode==='deals')+'">Скидки</button>'+(S.dmode==='deals'?'':'<label class="sr" for="dir-act">Вид деятельности</label><select id="dir-act" class="actsel'+(S.dact?' on':'')+'">'+bizOptions(S.dact||'','Вид деятельности ▾')+'</select>')+'</div>'+(S.dmode!=='deals'&&S.dq?'<div class="dqchip"><span>Показан: «'+esc(S.dq)+'»</span><button type="button" data-act="dq-clear">Показать всех ×</button></div>':'');
   if(v==='news')html+='<div class="topics" role="group" aria-label="Раздел новостей"><button type="button" class="topic-chip" data-act="nmode" data-v="philly" aria-pressed="'+(S.nmode!=='us')+'">🏙️ Филадельфия</button><button type="button" class="topic-chip" data-act="nmode" data-v="us" aria-pressed="'+(S.nmode==='us')+'">🇺🇸 США</button></div>';
@@ -2291,6 +2297,21 @@ function renderEvSubs(){const el=$('#own-evsubs');if(!el)return;const L=S.evSubs
   el.innerHTML=L.length?L.map((x,i)=>'<div class="mini" style="display:block;padding:8px 0;border-bottom:1px solid var(--line)"><b>'+esc(x.title)+'</b><br><span class="hint">'+esc(x.date)+(x.time?' '+esc(x.time):'')+' · '+esc(x.place)+(x.details?' · '+esc(x.details):'')+(x.link?' · <a href="'+esc(x.link)+'" target="_blank" rel="noopener">ссылка</a>':'')+' · от '+esc(x.name||'')+'</span><div style="display:flex;gap:8px;margin-top:6px"><button type="button" class="btn" data-act="o-evs-pub" data-v="'+i+'">Опубликовать</button><button type="button" class="ghost" data-act="o-evs-no" data-v="'+i+'">Отклонить</button></div></div>').join(''):'<p class="hint">Новых предложений нет.</p>'}
 
 function welcomeSheet(n){return '<h2 style="font-size:20px">Добро пожаловать'+(n?', '+esc(n):'')+'! 🎉</h2><p style="margin:6px 0 0;color:var(--mute)">Что хотите сделать?</p>'+quickActs().replace('style="margin-top:0"','')+'<div style="display:flex;justify-content:flex-end;margin-top:10px"><button type="button" class="ghost" data-act="close">Просто посмотрю</button></div>'}
+function setLang(l){
+  try{localStorage.setItem('pp.lang',l)}catch(_){}
+  const h=location.hostname,v=l==='uk'?'/ru/uk':'',exp=l==='uk'?'':';expires=Thu, 01 Jan 1970 00:00:00 GMT';
+  [h,'.'+h.replace(/^www\./,'')].forEach(d=>{document.cookie='googtrans='+v+';path=/;domain='+d+exp});document.cookie='googtrans='+v+';path=/'+exp;
+  location.reload();
+}
+(function initLang(){
+  const b=document.getElementById('langbtn');
+  if(lsGet('pp.lang')!=='uk')return;
+  if(b)b.textContent='Рус';
+  if(!/googtrans=\/ru\/uk/.test(document.cookie))document.cookie='googtrans=/ru/uk;path=/';
+  window.googleTranslateElementInit=function(){try{new google.translate.TranslateElement({pageLanguage:'ru',includedLanguages:'uk',autoDisplay:false},'gt')}catch(_){}};
+  const sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';sc.async=true;
+  sc.onerror=()=>toast('Не вдалося завантажити переклад. Спробуйте пізніше.');document.head.appendChild(sc);
+})();
 function nameSheet(){return '<h2 style="font-size:19px">Вы вошли! Как вас зовут?</h2><p class="hint" style="margin:4px 0 10px">Имя будет видно соседям рядом с вашими сообщениями.</p><form id="login-name" style="display:flex;gap:8px;flex-wrap:wrap"><input id="login-nm" maxlength="40" placeholder="Например, Ольга" required style="flex:1 1 180px;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px"><button class="btn" type="submit">Готово</button></form>'}
 function showNudge(){
   if(S.uid||!S.live||document.querySelector('.nudge')||lsGet('ppNudgeOff')===new Date().toDateString())return;
@@ -2449,6 +2470,7 @@ document.addEventListener('click',async e=>{
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
   if(a==='login-g'){if(window.ppSignIn)window.ppSignIn();return}
+  if(a==='lang'){setLang(lsGet('pp.lang')==='uk'?'ru':'uk');return}
   if(a==='qa-go'){closeSheet&&closeSheet();go(v);return}
   if(a==='post-choose'){if(!S.uid){needLogin('Войдите, чтобы разместить объявление — это бесплатно.');return}openSheet(postChooser());return}
   if(a==='ev-suggest'){if(!S.uid){needLogin('Войдите, чтобы предложить событие в афишу.');return}openSheet(evSuggestSheet());return}
