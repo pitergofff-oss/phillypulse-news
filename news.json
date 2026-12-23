@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23T22:13:24.591Z",
+ "updated": "2026-12-23T22:19:45.344Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
+   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
+   "ts": 1798062550000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
    "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
@@ -9,6 +19,26 @@
    "link": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/08-25-2025-k-paynter-SEPTA-cuts-reax-in-South-Philly-6-cropped.jpg",
    "ts": 1798062440000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о травмах игроков «Иглз» и «Тексанс» на 16-й неделе с анализом",
+   "s": "В своем первом отчете о травмах, опубликованном в понедельник перед матчем с «Хьюстон Тексанс», который состоится в канун Рождества, «Филадельфия Иглз» указали 20 игроков. Около десятка из них в настоящее время являются основными игроками, не говоря уже о многочисленных важных игроках, находящихся в списке травмированных…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T212104Z_700357457_MT1USATODAY30627867_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
+   "ts": 1798062251000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
+   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
+   "ts": 1798061442000,
    "ru": true,
    "sumDone": true
   },
@@ -139,36 +169,6 @@
    "link": "https://whyy.org/calendar/becoming-american-philadelphias-story-film-screening-and-paper-art-exhibition/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/247x164_Philadelphia-Story-12-26.jpg",
    "ts": 1798039692000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Филадельфийский оркестр даст бесплатный концерт в День Мартина Лютера Кинга в Центре Киммеля",
-   "s": "18 января 2027 года Филадельфийский оркестр даст бесплатный концерт, посвященный Дню Мартина Лютера Кинга, в Центре Киммеля. В программе — выступления студенческих хоров и мероприятия для всей семьи.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-orchestra-free-mlk-day-concert-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/mlk-concert-orchestra.png",
-   "ts": 1798039594000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Звезда «Чудаков» Бэм Марджера арестован на заправке во Флориде по подозрению в вождении в нетрезвом виде",
-   "s": "Звезда шоу «Чудаки» Бэм Марджера был арестован во вторник на заправочной станции во Флориде по подозрению в вождении в состоянии алкогольного опьянения. Это уже третий арест уроженца Уэст-Честера по обвинению в вождении в нетрезвом виде.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/bam-margera-florida-dui-arrest/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_Bam_Margera_DUI_Florida.jpg",
-   "ts": 1798038870000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
-   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
-   "ts": 1798038695000,
    "ru": true,
    "sumDone": true
   },
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "Из-за буллинга эти семьи перешли на домашнее обучение. Уход из государственной школы был сопряжен с издержками",
+   "s": "В четвертом классе Джерин Брю — когда-то жизнерадостный ребенок — стала подавленной, тревожной и раздражительной.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/education/bullying-drove-these-families-to-homeschooling-leaving-public-school-came-at-a-cost",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343048065665-1024x683.jpg",
+   "ts": 1798063931000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "ИИ может помочь управлять финансами. Банки обеспокоены этим.",
    "s": "Компании, работающие в сфере ИИ, всё чаще выходят за рамки стандартных чат-ботов и создают инструменты для управления личными финансами, которые могут выполнять операции в банковских счетах, счетах брокерских компаний и счетах кредитных карт. В ответ на это финансовые учреждения публикуют новые рекомендации для потребителей, особенно когда…",
    "src": "PBS NewsHour",
@@ -411,16 +421,6 @@
    "link": "https://www.pbs.org/newshour/arts/from-arnold-schwarzenegger-to-martin-scorsese-tributes-pour-in-for-clint-eastwood",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2011-11-04T000000Z_835621964_GM1E7B410VN01_RTRMADP_3_USA-1024x827.jpg",
    "ts": 1798042768000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Согласно предпочитаемому ФРС показателю инфляции, в прошлом месяце цены выросли на 3,8%, что превышает целевой показатель центрального банка.",
-   "s": "Любимый показатель инфляции Федеральной резервной системы продемонстрировал, что ценовое давление в прошлом месяце оставалось на неприемлемо высоком уровне.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356191500196-1024x683.jpg",
-   "ts": 1798040308000,
    "ru": true,
    "sumDone": true
   },
