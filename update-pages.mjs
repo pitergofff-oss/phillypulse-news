@@ -209,6 +209,22 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
     ['Philadelphia_Mills', 'Philadelphia Mills', 'shop', 'Аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии.', 'Northeast Philadelphia'],
   ];
+  // Official sites of the places (checked at every run; a dead link falls back to Google Maps)
+  const SITEOF = { 'Liberty_Bell': 'https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm', 'Independence_Hall': 'https://www.nps.gov/inde/planyourvisit/independencehall.htm',
+    "Elfreth's_Alley": 'https://www.elfrethsalley.org/', 'Museum_of_the_American_Revolution': 'https://www.amrevmuseum.org/', 'National_Constitution_Center': 'https://constitutioncenter.org/',
+    'Eastern_State_Penitentiary': 'https://www.easternstate.org/', 'Philadelphia_Museum_of_Art': 'https://philamuseum.org/', 'Franklin_Institute': 'https://fi.edu/',
+    'Barnes_Foundation': 'https://www.barnesfoundation.org/', 'Academy_of_Natural_Sciences_of_Drexel_University': 'https://ansp.org/', 'Philadelphia_Zoo': 'https://philadelphiazoo.org/',
+    'Please_Touch_Museum': 'https://www.pleasetouchmuseum.org/', 'Sesame_Place_Philadelphia': 'https://sesameplace.com/philadelphia/', 'Adventure_Aquarium': 'https://www.adventureaquarium.com/',
+    'Fairmount_Park': 'https://myphillypark.org/', 'Wissahickon_Valley_Park': 'https://fow.org/', 'Pennypack_Park': 'https://www.friendsofpennypackpark.org/', 'Boathouse_Row': 'https://boathouserow.org/',
+    'Longwood_Gardens': 'https://longwoodgardens.org/', 'Spruce_Street_Harbor_Park': 'https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park', 'Reading_Terminal_Market': 'https://readingterminalmarket.org/',
+    'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://ccdparks.org/dilworth-park/',
+    'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': 'https://www.simon.com/mall/philadelphia-mills' };
+  const live = {};
+  await Promise.all(Object.entries(SITEOF).map(async ([k, u]) => {
+    const ac = new AbortController(), t = setTimeout(() => ac.abort(), 10000);
+    const r = await fetch(u, { redirect: 'follow', signal: ac.signal, headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PhillyPulseBot/1.0; +https://phillypulse.app)' } }).catch(() => null); clearTimeout(t);
+    live[k] = !!(r && (r.ok || r.status === 403 || r.status === 401)); // 403: site blocks robots but works for people
+  }));
   const TAGS = [['all', 'Все'], ['history', 'История'], ['museum', 'Музеи'], ['kids', 'С детьми'], ['nature', 'Парки и природа'], ['free', 'Бесплатно'], ['food', 'Еда и рынки'], ['winter', 'Зимой'], ['shop', 'Шопинг']];
   const EMO = { history: '🏛', museum: '🖼', kids: '🧸', nature: '🌳', food: '🥨', winter: '⛸', shop: '🛍', free: '🎟' };
   const img = {};
@@ -223,21 +239,21 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
   const cards = G.map(([wk, name, tags, txt, where]) => {
     const t = tags.split(','), src = img[wk] || img[wk.replace(/%27/g, "'")];
     const pic = src ? `<img src="${esc(src)}" alt="${esc(name)}" loading="lazy">` : `<div class="gph">${EMO[t[0]] || '📍'}</div>`;
-    return `<article class="gc" data-tags="${t.join(' ')}">${pic}<div class="gb">${t.includes('free') ? '<span class="gfree">бесплатно</span>' : ''}<h3>${esc(name)}</h3><p>${esc(txt)}</p><div class="muted">📍 ${esc(where)} · <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(wk)}" rel="nofollow noopener">фото и подробности</a></div></div></article>`;
+    return `<article class="gc" data-tags="${t.join(' ')}">${pic}<div class="gb">${t.includes('free') ? '<span class="gfree">бесплатно</span>' : ''}<h3>${esc(name)}</h3><p>${esc(txt)}</p><div class="muted">📍 ${esc(where)} · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name.replace(/«|»/g, '') + ' ' + where)}" rel="nofollow noopener">карта</a></div>${SITEOF[wk] && live[wk] ? `<a class="gsite" href="${esc(SITEOF[wk])}" rel="noopener" target="_blank">Официальный сайт ›</a>` : `<a class="gsite" href="https://www.google.com/search?q=${encodeURIComponent(wk.replace(/_/g, ' ') + ' Philadelphia official site')}" rel="nofollow noopener" target="_blank">Найти сайт ›</a>`}</div></article>`;
   }).join('');
   const chips = TAGS.map(([k, n], i) => `<button type="button" class="gchip${i ? '' : ' on'}" data-t="${k}">${n} (${k === 'all' ? G.length : G.filter(g => g[2].split(',').includes(k)).length})</button>`).join('');
   const css = `<style>.gchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}.gchip{flex:none;border:1px solid #d6dbe4;background:#fff;border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer}.gchip.on{background:#1E5BD8;border-color:#1E5BD8;color:#fff}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.gc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}.gc img,.gph{width:100%;height:150px;object-fit:cover;display:block;background:linear-gradient(135deg,#1E5BD8,#0E8A5F)}
-.gph{display:grid;place-items:center;font-size:54px}.gb{padding:10px 12px 12px}.gb h3{margin:4px 0 4px;font-size:17px}.gb p{margin:0 0 8px;font-size:14px;line-height:1.4}.gfree{display:inline-block;background:#e6f6ee;color:#0b6e4c;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:700}.gc[hidden]{display:none}</style>`;
+.gph{display:grid;place-items:center;font-size:54px}.gb{padding:10px 12px 12px}.gb h3{margin:4px 0 4px;font-size:17px}.gb p{margin:0 0 8px;font-size:14px;line-height:1.4}.gfree{display:inline-block;background:#e6f6ee;color:#0b6e4c;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:700}.gc[hidden]{display:none}.gsite{display:inline-block;margin-top:8px;padding:7px 12px;border-radius:12px;background:#1E5BD8;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px}</style>`;
   const js = `<script>document.addEventListener('click',e=>{const b=e.target.closest('.gchip');if(!b)return;document.querySelectorAll('.gchip').forEach(x=>x.classList.toggle('on',x===b));const t=b.dataset.t;document.querySelectorAll('.gc').forEach(c=>c.hidden=!(t==='all'||c.dataset.tags.split(' ').includes(t)))})</script>`;
   const body = `${css}<div class="card"><h1>Чем заняться в Филадельфии</h1><p>Филадельфия — город, где родилась Америка: здесь Колокол Свободы и Индепенденс-холл, большие музеи, огромные парки и рынки с вкусной едой. Мы собрали ${G.length} мест, куда стоит сходить с семьёй и гостями, — от бесплатных прогулок до детских музеев. Часы работы и цены уточняйте на сайтах мест перед поездкой.</p>
 <p class="muted">Свежие концерты и праздники на русском — в <a href="${SITE}/e/">афише</a> и на странице <a href="${SITE}/e/vyhodnye/">«Куда пойти на выходных»</a>.</p></div>
-<div class="gchips">${chips}</div><div class="ggrid">${cards}</div><p class="muted" style="font-size:12px;margin-top:10px">Фото: Wikipedia / Wikimedia Commons, свободные лицензии.</p>${js}`;
+<div class="gchips">${chips}</div><div class="ggrid">${cards}</div><p class="muted" style="font-size:12px;margin-top:10px">Фото: Wikimedia Commons, свободные лицензии. Часы работы и цены — на официальных сайтах мест.</p>${js}`;
   const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Чем заняться в Филадельфии', itemListElement: G.map((g, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: g[1], description: g[3], address: g[4] + ', PA' } })) };
   await mkdir('pages/e/chem-zanyatsya', { recursive: true });
   await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — 26 мест: история, музеи, парки, с детьми | Philly Pulse',
     'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото и фильтрами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
-  urls.push(`${SITE}/e/chem-zanyatsya/`); console.log('pages: guide', G.length, 'photos', Object.keys(img).length);
+  urls.push(`${SITE}/e/chem-zanyatsya/`); console.log('pages: guide', G.length, 'photos', Object.keys(img).length, 'sites ok', Object.values(live).filter(Boolean).length, 'dead', Object.keys(live).filter(k => !live[k]).join(',') || '-');
 }
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
 
