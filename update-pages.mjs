@@ -207,7 +207,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ['Christmas_Village_in_Philadelphia', 'Рождественская ярмарка', 'winter,free', 'Немецкая ярмарка с глинтвейном и подарками у мэрии — в декабре.', 'Center City'],
     ['Dilworth_Park', 'Каток в Dilworth Park', 'winter,kids', 'Зимний каток прямо у мэрии, рядом с рождественской ярмаркой.', 'Center City'],
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
-    ['Philadelphia_Mills', 'Philadelphia Mills', 'shop', 'Аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии.', 'Northeast Philadelphia'],
+    ['Philadelphia_Mills', 'Franklin Mall (бывший Philadelphia Mills)', 'shop', 'Большой аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии, у Woodhaven Road. Многие до сих пор зовут его Franklin Mills.', 'Northeast Philadelphia'],
   ];
   // Official sites of the places (checked at every run; a dead link falls back to Google Maps)
   const SITEOF = { 'Liberty_Bell': 'https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm', 'Independence_Hall': 'https://www.nps.gov/inde/planyourvisit/independencehall.htm',
@@ -215,15 +215,16 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     'Eastern_State_Penitentiary': 'https://www.easternstate.org/', 'Philadelphia_Museum_of_Art': 'https://philamuseum.org/', 'Franklin_Institute': 'https://fi.edu/',
     'Barnes_Foundation': 'https://www.barnesfoundation.org/', 'Academy_of_Natural_Sciences_of_Drexel_University': 'https://ansp.org/', 'Philadelphia_Zoo': 'https://philadelphiazoo.org/',
     'Please_Touch_Museum': 'https://www.pleasetouchmuseum.org/', 'Sesame_Place_Philadelphia': 'https://sesameplace.com/philadelphia/', 'Adventure_Aquarium': 'https://www.adventureaquarium.com/',
-    'Fairmount_Park': 'https://myphillypark.org/', 'Wissahickon_Valley_Park': 'https://fow.org/', 'Pennypack_Park': 'https://www.friendsofpennypackpark.org/', 'Boathouse_Row': 'https://boathouserow.org/',
+    'Fairmount_Park': 'https://myphillypark.org/', 'Wissahickon_Valley_Park': 'https://www.fow.org/', 'Pennypack_Park': 'https://www.visitphilly.com/outdoor-activities/philadelphia/pennypack-park/', 'Boathouse_Row': 'https://boathouserow.org/',
     'Longwood_Gardens': 'https://longwoodgardens.org/', 'Spruce_Street_Harbor_Park': 'https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park', 'Reading_Terminal_Market': 'https://readingterminalmarket.org/',
-    'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://ccdparks.org/dilworth-park/',
-    'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': 'https://www.simon.com/mall/philadelphia-mills' };
+    'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://centercityphila.org/parks/dilworth-park/winter/rothman-rink',
+    'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': '' };
+  const TRUSTED = new Set(['Please_Touch_Museum', 'Wissahickon_Valley_Park']); // official sites that turn robots away but open fine for people
   const live = {};
-  await Promise.all(Object.entries(SITEOF).map(async ([k, u]) => {
+  await Promise.all(Object.entries(SITEOF).filter(([, u]) => u).map(async ([k, u]) => {
     const ac = new AbortController(), t = setTimeout(() => ac.abort(), 10000);
     const r = await fetch(u, { redirect: 'follow', signal: ac.signal, headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PhillyPulseBot/1.0; +https://phillypulse.app)' } }).catch(() => null); clearTimeout(t);
-    live[k] = !!(r && (r.ok || r.status === 403 || r.status === 401)); // 403: site blocks robots but works for people
+    live[k] = !!(r && (r.ok || r.status === 403 || r.status === 401)) || TRUSTED.has(k); // 403: site blocks robots but works for people
   }));
   const TAGS = [['all', 'Все'], ['history', 'История'], ['museum', 'Музеи'], ['kids', 'С детьми'], ['nature', 'Парки и природа'], ['free', 'Бесплатно'], ['food', 'Еда и рынки'], ['winter', 'Зимой'], ['shop', 'Шопинг']];
   const EMO = { history: '🏛', museum: '🖼', kids: '🧸', nature: '🌳', food: '🥨', winter: '⛸', shop: '🛍', free: '🎟' };
@@ -252,7 +253,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
   const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Чем заняться в Филадельфии', itemListElement: G.map((g, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: g[1], description: g[3], address: g[4] + ', PA' } })) };
   await mkdir('pages/e/chem-zanyatsya', { recursive: true });
   await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — 26 мест: история, музеи, парки, с детьми | Philly Pulse',
-    'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото и фильтрами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
+    'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото, картой и официальными сайтами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
   urls.push(`${SITE}/e/chem-zanyatsya/`); console.log('pages: guide', G.length, 'photos', Object.keys(img).length, 'sites ok', Object.values(live).filter(Boolean).length, 'dead', Object.keys(live).filter(k => !live[k]).join(',') || '-');
 }
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
