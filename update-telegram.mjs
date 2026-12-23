@@ -178,9 +178,18 @@ if (dow === 4 && hour >= 12 && state.weekend !== wk) {
   if (L.length && await send('🎉 <b>Куда пойти на выходных</b>\n\n' + L.join('\n') + '\n\nВсе события и «Пойду» — в Philly Pulse.', '🎭 Вся афиша', SITE + '/?from=tg-weekend#events')) { state.weekend = wk; console.log('Weekend post sent') }
   else if (!L.length) state.weekend = wk;
 }
+// Tuesday: "Скидки недели" — offers from businesses in the directory (businesses like to forward these to clients)
+if (dow === 2 && hour >= 12 && state.deals !== today) {
+  const offers = [];
+  for (const d of await list('deals').catch(() => [])) if (d.store && d.publishedAt && d.title && !(d.activeUntil && d.activeUntil < Date.now())) offers.push(d);
+  offers.sort((a, b) => (+b.publishedAt) - (+a.publishedAt));
+  const L = offers.slice(0, 8).map(d => '• <b>' + esc(d.store) + '</b> — ' + esc(cut(d.title, 90)) + (d.code ? ' 🎁' : ''));
+  if (!L.length) state.deals = today;
+  else if (await send('🏷 <b>Скидки недели у русскоговорящих бизнесов</b>\n\n' + L.join('\n') + '\n\n🎁 — есть промокод для пользователей Philly Pulse.\nВаш бизнес тоже может быть здесь — бесплатно.', '🏷 Все скидки', SITE + '/?from=tg-deals#deals')) { state.deals = today; console.log('Deals post sent') }
+}
 if (!stats.length || stats[stats.length - 1].d !== today) {
   const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/getChatMemberCount?chat_id=' + encodeURIComponent(CHANNEL)).then(r => r.json()).catch(() => null);
   if (r && r.ok) { stats.push({ d: today, members: r.result, posts: items.filter(i => i.id.startsWith('post:')).length, biz: items.filter(i => i.id.startsWith('biz:')).length }); console.log('Channel members:', r.result) }
 }
-await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000), welcome: state.welcome || 0, digest: state.digest || '', weekend: state.weekend || '', stats: stats.slice(-180) }));
+await writeFile('tg-state.json', JSON.stringify({ posted: [...done].slice(-5000), welcome: state.welcome || 0, digest: state.digest || '', weekend: state.weekend || '', deals: state.deals || '', stats: stats.slice(-180) }));
 console.log('Telegram: posted', sent, 'waiting', Math.max(0, all.length - sent));

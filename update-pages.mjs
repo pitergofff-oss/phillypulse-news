@@ -62,6 +62,7 @@ for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.stor
   const a = actName(d.activity) || 'Другое'; if (!byAct.has(a)) byAct.set(a, []); byAct.get(a).push(d);
 }
 const actSlug = new Map([...byAct.keys()].map(a => [a, slugify(a)]));
+const acts0 = [...byAct.entries()].sort((x, y) => y[1].length - x[1].length);
 
 // IndexNow (Bing, Yandex, Seznam, Naver): once a day tell the search engines which pages exist.
 // The key file f135a371438efdad5133691f5d804ce8.txt lies in the root of phillypulse.app (site zip).
@@ -91,13 +92,27 @@ ${tel ? `<a class="btn" href="tel:${esc(tel)}">Позвонить</a>` : ''}<a c
   urls.push(canon);
 }
 
+// How people actually search: "русский стоматолог в Филадельфии". One phrase per kind of business.
+const Q = { 'Риелтор': 'Русский риелтор', 'Ресторан': 'Русский ресторан', 'Семейный врач, терапевт': 'Русский врач-терапевт', 'Гастроном, продуктовый магазин': 'Русский магазин',
+  'Церковь, религиозная община': 'Русская церковь', 'Стоматология': 'Русский стоматолог', 'Психолог, психотерапевт': 'Русский психолог', 'Медицинский центр, клиника': 'Русская клиника',
+  'Гинеколог': 'Русский гинеколог', 'Хиропрактик': 'Русский хиропрактик', 'Туристическое агентство': 'Русское турагентство', 'Страхование': 'Русский страховой агент',
+  'Педиатр': 'Русский педиатр', 'Окулист и оптика': 'Русский окулист', 'Нотариус': 'Русский нотариус', 'Мастер на час': 'Русский мастер на час',
+  'Дневной центр для взрослых': 'Русский дневной центр для пожилых', 'Банкетный зал': 'Русский банкетный зал', 'Аптека': 'Русская аптека', 'Адвокат по травмам': 'Русский адвокат по травмам',
+  'Физиотерапия': 'Русская физиотерапия', 'Уход на дому': 'Русский уход на дому (home care)', 'Иммиграционный адвокат': 'Русский иммиграционный адвокат', 'Бухгалтер, налоги': 'Русский бухгалтер и налоги',
+  'Кардиолог': 'Русский кардиолог', 'Детский сад, присмотр за детьми': 'Русский детский сад', 'Автомастерская, ремонт двигателя': 'Русский автосервис', 'Пекарня': 'Русская пекарня',
+  'Мясной магазин': 'Русский мясной магазин', 'Адвокат по банкротству': 'Русский адвокат по банкротству', 'Подолог': 'Русский подолог', 'Дом престарелых, assisted living': 'Русский дом престарелых',
+  'Продажа автомобилей': 'Русский автодилер', 'Спа-салон': 'Русский спа-салон', 'Полы и плитка': 'Русские мастера: полы и плитка', 'Кухни и ванные': 'Русские мастера: кухни и ванные',
+  'Курсы и обучение профессии': 'Курсы на русском языке', 'Дизайн жилых и коммерческих интерьеров': 'Русский дизайнер интерьеров', 'Общественная организация': 'Русская община' };
 for (const [a, ds] of byAct) {
-  const s = actSlug.get(a), canon = `${SITE}/biz/c/${s}/`;
-  const title = `${a} в Филадельфии — говорят по-русски | Philly Pulse`;
-  const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a></p><h1>${esc(a)} — по-русски в Филадельфии</h1>
-<p class="muted">Русскоговорящие бизнесы из справочника Philly Pulse: ${ds.length}.</p><ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>`;
+  const s = actSlug.get(a), canon = `${SITE}/biz/c/${s}/`, q = Q[a] || (a + ' по-русски');
+  const title = `${q} в Филадельфии — ${ds.length} ${ds.length === 1 ? 'место' : ds.length < 5 ? 'места' : 'мест'}, говорят по-русски | Philly Pulse`;
+  const intro = `<p>${esc(q)} в Филадельфии и пригородах — Northeast Philadelphia, Bustleton, Somerton, Bucks и Montgomery County. Здесь собраны места из справочника Philly Pulse, где с вами поговорят по-русски: адреса, телефоны и скидки для наших пользователей.</p>`;
+  const others = acts0.filter(([b]) => b !== a).slice(0, 12).map(([b]) => `<a href="${SITE}/biz/c/${actSlug.get(b)}/">${esc(Q[b] || b)}</a>`).join('');
+  const ldList = { '@context': 'https://schema.org', '@type': 'ItemList', name: `${q} в Филадельфии`, itemListElement: ds.map((d, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/biz/${d.slug}/`, name: d.store })) };
+  const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a></p><h1>${esc(q)} в Филадельфии</h1>
+<p class="muted">${esc(a)} · говорят по-русски · ${ds.length} в справочнике Philly Pulse</p>${intro}<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>`;
   await mkdir('pages/biz/c/' + s, { recursive: true });
-  await writeFile(`pages/biz/c/${s}/index.html`, shell(title, `${a} в Филадельфии и пригородах, где говорят по-русски: ${ds.slice(0, 5).map(d => d.store).join(', ')}.`, canon, body));
+  await writeFile(`pages/biz/c/${s}/index.html`, shell(title, `${q} в Филадельфии и пригородах: ${ds.slice(0, 5).map(d => d.store).join(', ')}. Телефоны, адреса, скидки — всё по-русски.`.slice(0, 300), canon, body + `<div class="card"><h2>Ещё по-русски в Филадельфии</h2><div class="tags">${others}</div><p class="muted">Ваш бизнес говорит по-русски? <a href="${SITE}/?from=seo-cat#me">Добавьте его бесплатно</a>.</p></div>`, ldList));
   urls.push(canon);
 }
 
@@ -105,7 +120,7 @@ const acts = [...byAct.entries()].sort((x, y) => y[1].length - x[1].length);
 await writeFile('pages/biz/index.html', shell('Русскоговорящие бизнесы Филадельфии — справочник | Philly Pulse',
   `Справочник русскоговорящих бизнесов Филадельфии и пригородов: ${deals.length} компаний — врачи, юристы, ремонт, автосервис, красота и другое.`, `${SITE}/biz/`,
   `<div class="card"><h1>Русскоговорящие бизнесы Филадельфии</h1><p class="muted">${deals.length} компаний в справочнике Philly Pulse. Выберите, что ищете:</p>
-<div class="tags">${acts.map(([a, ds]) => `<a href="${SITE}/biz/c/${actSlug.get(a)}/">${esc(a)} (${ds.length})</a>`).join('')}</div></div>
+<div class="tags">${acts.map(([a, ds]) => `<a href="${SITE}/biz/c/${actSlug.get(a)}/">${esc(Q[a] || a)} (${ds.length})</a>`).join('')}</div></div>
 <div class="card"><h2>Все компании</h2><ul class="l">${deals.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(actName(d.activity))}${d.hood && HOOD[d.hood] ? ' · ' + HOOD[d.hood] : ''}</div></li>`).join('')}</ul></div>`));
 // Event pages with schema.org Event markup, so events can show in Google's event search
 // ("русский концерт Филадельфия", "куда пойти на выходных").
@@ -140,6 +155,21 @@ ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.l
   await writeFile('pages/e/index.html', shell('Афиша русской Филадельфии — концерты, спектакли, праздники | Philly Pulse', `Русскоязычные концерты, спектакли, стендап и праздники в Филадельфии и пригородах: ${evs.length} событий.`, `${SITE}/e/`,
     `<div class="card"><h1>Афиша русской Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul></div>`));
   urls.push(`${SITE}/e/`);
+  // "Куда пойти на выходных в Филадельфии": the coming Friday–Sunday (this one, if it is already the weekend)
+  { const dow = new Date(today + 'T12:00:00Z').getUTCDay(), add = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
+    const fri = dow === 5 || dow === 6 || dow === 0 ? add(dow === 0 ? -2 : 5 - dow) : add(5 - dow), sun = add((dow === 0 ? 0 : 7 - dow));
+    const wk = evs.filter(e => e.date >= (fri < today ? today : fri) && e.date <= sun);
+    const span = ruD(fri).split(' ')[0] + (fri.slice(5, 7) === sun.slice(5, 7) ? '–' + ruD(sun) : ' ' + ruD(fri).split(' ')[1] + ' – ' + ruD(sun));
+    const items = wk.map(e => { const t = String(e.title).replace(/^[^\p{L}\p{N}«"]+/u, '').trim(); return `<li><b>${esc(t)}</b><div class="muted">${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}${e.place ? ' · ' + esc(String(e.place).split(',')[0]) : ''}</div></li>` }).join('');
+    const upcoming = evs.filter(e => e.date > sun).slice(0, 6).map(e => `<li>${esc(String(e.title).replace(/^[^\p{L}\p{N}«"]+/u, '').trim())}<div class="muted">${ruD(e.date)}</div></li>`).join('');
+    await mkdir('pages/e/vyhodnye', { recursive: true });
+    await writeFile('pages/e/vyhodnye/index.html', shell(`Куда пойти на выходных в Филадельфии — ${span} | Philly Pulse`,
+      `Куда пойти на выходных ${span} в Филадельфии: русскоязычные концерты, спектакли, детские праздники и вечеринки${wk.length ? ' — ' + wk.length + ' событий' : ''}.`, `${SITE}/e/vyhodnye/`,
+      `<div class="card"><p class="muted">Афиша русскоязычной Филадельфии</p><h1>Куда пойти на выходных: ${span}</h1>
+<p>Русскоязычные концерты, спектакли, детские праздники и вечеринки в Филадельфии и пригородах на ближайшие выходные. Список обновляется каждый день.</p>
+${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выходные событий пока нет — загляните в общую афишу.</p>'}
+<a class="btn g" href="${SITE}/?from=seo-weekend#events">Вся афиша и «Пойду» — в Philly Pulse</a></div>${upcoming ? `<div class="card"><h2>Скоро</h2><ul class="l">${upcoming}</ul><p><a href="${SITE}/e/">Все события по датам</a></p></div>` : ''}`));
+    urls.push(`${SITE}/e/vyhodnye/`); console.log('pages: weekend', span, wk.length); }
   console.log('pages: events', evLinks.length);
 }
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
