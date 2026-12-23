@@ -173,6 +173,66 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     urls.push(`${SITE}/e/vyhodnye/`); console.log('pages: weekend', span, wk.length); }
   console.log('pages: events', evLinks.length);
 }
+// «Чем заняться в Филадельфии»: a guide with photos (Wikipedia/Wikimedia Commons, free licences), filters by kind.
+{
+  const G = [
+    ['Liberty_Bell', 'Колокол Свободы', 'history,free', 'Символ американской независимости с знаменитой трещиной. Вход свободный, очередь обычно движется быстро.', 'Old City'],
+    ['Independence_Hall', 'Индепенденс-холл', 'history', 'Здесь подписали Декларацию независимости и Конституцию США. Вход по билетам на время — бронируйте заранее.', 'Old City'],
+    ["Elfreth's_Alley", 'Улица Элфрет', 'history,free', 'Одна из старейших жилых улиц Америки: домики XVIII века, отличное место для фото.', 'Old City'],
+    ['Museum_of_the_American_Revolution', 'Музей Американской революции', 'history,museum', 'Интерактивный музей о войне за независимость, с палаткой Джорджа Вашингтона.', 'Old City'],
+    ['National_Constitution_Center', 'Центр Конституции', 'history,museum,kids', 'Музей о Конституции США, интересный и взрослым, и школьникам.', 'Old City'],
+    ['Eastern_State_Penitentiary', 'Тюрьма Истерн Стейт', 'history,museum', 'Заброшенная тюрьма-музей, где сидел Аль Капоне. Атмосферная аудиоэкскурсия.', 'Fairmount'],
+    ['Philadelphia_Museum_of_Art', 'Музей искусств и «лестница Рокки»', 'museum', 'Один из крупнейших художественных музеев США. Пробежать по ступенькам, как Рокки, можно бесплатно.', 'Fairmount'],
+    ['Franklin_Institute', 'Институт Франклина', 'museum,kids', 'Научный музей с гигантским сердцем, по которому можно пройти. Детям нравится.', 'Center City'],
+    ['Barnes_Foundation', 'Фонд Барнса', 'museum', 'Коллекция импрессионистов: Ренуар, Сезанн, Матисс — в необычной развеске.', 'Center City'],
+    ['Academy_of_Natural_Sciences_of_Drexel_University', 'Академия естественных наук', 'museum,kids', 'Скелеты динозавров, бабочки и живые животные — хороший музей для детей.', 'Center City'],
+    ['Philadelphia_Zoo', 'Филадельфийский зоопарк', 'kids', 'Первый зоопарк Америки. Летом животные гуляют по сетчатым переходам над головами посетителей.', 'West Philadelphia'],
+    ['Please_Touch_Museum', 'Музей «Трогай руками»', 'kids', 'Музей для малышей, где всё можно трогать. Внутри — старинная карусель.', 'Fairmount Park'],
+    ['Sesame_Place_Philadelphia', 'Sesame Place', 'kids', 'Парк развлечений «Улицы Сезам» с аквапарком летом и праздниками зимой.', 'Langhorne, Bucks County'],
+    ['Adventure_Aquarium', 'Аквариум Adventure', 'kids', 'Акулы, бегемоты и пингвины — на другом берегу реки, в Камдене.', 'Camden, NJ'],
+    ['Fairmount_Park', 'Фэрмаунт-парк', 'nature,free', 'Огромный городской парк вдоль реки Скулкилл: велодорожки, пикники, смотровые площадки.', 'Fairmount'],
+    ['Wissahickon_Valley_Park', 'Долина Виссахикон', 'nature,free', 'Лесные тропы, ручей и крытый мост — словно не в городе. Любимое место для прогулок.', 'Northwest Philadelphia'],
+    ['Pennypack_Park', 'Пеннипек-парк', 'nature,free', 'Лесной парк прямо в Северо-Восточной Филадельфии: тропы вдоль ручья, велосипеды, пикники.', 'Northeast Philadelphia'],
+    ['Boathouse_Row', 'Боутхаус-роу', 'nature,free', 'Старинные лодочные домики на реке — вечером они подсвечены огнями.', 'Fairmount'],
+    ['Longwood_Gardens', 'Сады Лонгвуд', 'nature', 'Знаменитые сады и оранжереи. Зимой — праздничная иллюминация.', 'Kennett Square'],
+    ['Spruce_Street_Harbor_Park', 'Spruce Street Harbor Park', 'nature,free', 'Гамаки, фонарики и еда у реки Делавэр — летом. Зимой рядом каток.', 'Penn\'s Landing'],
+    ['Reading_Terminal_Market', 'Рынок Reading Terminal', 'food,free', 'Крытый рынок с десятками прилавков: амишская выпечка, сэндвичи, сладости.', 'Center City'],
+    ['Italian_Market', 'Итальянский рынок', 'food,free', 'Старейший уличный рынок Америки: сыры, специи, кафе, мясные лавки.', 'South Philadelphia'],
+    ['Christmas_Village_in_Philadelphia', 'Рождественская ярмарка', 'winter,free', 'Немецкая ярмарка с глинтвейном и подарками у мэрии — в декабре.', 'Center City'],
+    ['Dilworth_Park', 'Каток в Dilworth Park', 'winter,kids', 'Зимний каток прямо у мэрии, рядом с рождественской ярмаркой.', 'Center City'],
+    ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
+    ['Philadelphia_Mills', 'Philadelphia Mills', 'shop', 'Аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии.', 'Northeast Philadelphia'],
+  ];
+  const TAGS = [['all', 'Все'], ['history', 'История'], ['museum', 'Музеи'], ['kids', 'С детьми'], ['nature', 'Парки и природа'], ['free', 'Бесплатно'], ['food', 'Еда и рынки'], ['winter', 'Зимой'], ['shop', 'Шопинг']];
+  const EMO = { history: '🏛', museum: '🖼', kids: '🧸', nature: '🌳', food: '🥨', winter: '⛸', shop: '🛍', free: '🎟' };
+  const img = {};
+  for (let i = 0; i < G.length; i += 20) {
+    const titles = G.slice(i, i + 20).map(g => g[0]).join('|');
+    const j = await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&format=json&pithumbsize=640&redirects=1&titles=' + encodeURIComponent(titles),
+      { headers: { 'User-Agent': 'PhillyPulseBot/1.0 (https://phillypulse.app)' } }).then(r => r.json()).catch(() => null);
+    const q = j && j.query; if (!q) continue;
+    const back = {}; for (const n of q.normalized || []) back[n.to] = n.from; for (const r of q.redirects || []) back[r.to] = back[r.from] || r.from;
+    for (const p of Object.values(q.pages || {})) if (p.thumbnail) { const k = (back[p.title] || p.title).replace(/ /g, '_'); img[k] = p.thumbnail.source; img[p.title.replace(/ /g, '_')] = p.thumbnail.source }
+  }
+  const cards = G.map(([wk, name, tags, txt, where]) => {
+    const t = tags.split(','), src = img[wk] || img[wk.replace(/%27/g, "'")];
+    const pic = src ? `<img src="${esc(src)}" alt="${esc(name)}" loading="lazy">` : `<div class="gph">${EMO[t[0]] || '📍'}</div>`;
+    return `<article class="gc" data-tags="${t.join(' ')}">${pic}<div class="gb">${t.includes('free') ? '<span class="gfree">бесплатно</span>' : ''}<h3>${esc(name)}</h3><p>${esc(txt)}</p><div class="muted">📍 ${esc(where)} · <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(wk)}" rel="nofollow noopener">фото и подробности</a></div></div></article>`;
+  }).join('');
+  const chips = TAGS.map(([k, n], i) => `<button type="button" class="gchip${i ? '' : ' on'}" data-t="${k}">${n} (${k === 'all' ? G.length : G.filter(g => g[2].split(',').includes(k)).length})</button>`).join('');
+  const css = `<style>.gchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}.gchip{flex:none;border:1px solid #d6dbe4;background:#fff;border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer}.gchip.on{background:#1E5BD8;border-color:#1E5BD8;color:#fff}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.gc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}.gc img,.gph{width:100%;height:150px;object-fit:cover;display:block;background:linear-gradient(135deg,#1E5BD8,#0E8A5F)}
+.gph{display:grid;place-items:center;font-size:54px}.gb{padding:10px 12px 12px}.gb h3{margin:4px 0 4px;font-size:17px}.gb p{margin:0 0 8px;font-size:14px;line-height:1.4}.gfree{display:inline-block;background:#e6f6ee;color:#0b6e4c;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:700}.gc[hidden]{display:none}</style>`;
+  const js = `<script>document.addEventListener('click',e=>{const b=e.target.closest('.gchip');if(!b)return;document.querySelectorAll('.gchip').forEach(x=>x.classList.toggle('on',x===b));const t=b.dataset.t;document.querySelectorAll('.gc').forEach(c=>c.hidden=!(t==='all'||c.dataset.tags.split(' ').includes(t)))})</script>`;
+  const body = `${css}<div class="card"><h1>Чем заняться в Филадельфии</h1><p>Филадельфия — город, где родилась Америка: здесь Колокол Свободы и Индепенденс-холл, большие музеи, огромные парки и рынки с вкусной едой. Мы собрали ${G.length} мест, куда стоит сходить с семьёй и гостями, — от бесплатных прогулок до детских музеев. Часы работы и цены уточняйте на сайтах мест перед поездкой.</p>
+<p class="muted">Свежие концерты и праздники на русском — в <a href="${SITE}/e/">афише</a> и на странице <a href="${SITE}/e/vyhodnye/">«Куда пойти на выходных»</a>.</p></div>
+<div class="gchips">${chips}</div><div class="ggrid">${cards}</div><p class="muted" style="font-size:12px;margin-top:10px">Фото: Wikipedia / Wikimedia Commons, свободные лицензии.</p>${js}`;
+  const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Чем заняться в Филадельфии', itemListElement: G.map((g, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: g[1], description: g[3], address: g[4] + ', PA' } })) };
+  await mkdir('pages/e/chem-zanyatsya', { recursive: true });
+  await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — 26 мест: история, музеи, парки, с детьми | Philly Pulse',
+    'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото и фильтрами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
+  urls.push(`${SITE}/e/chem-zanyatsya/`); console.log('pages: guide', G.length, 'photos', Object.keys(img).length);
+}
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
 
 const day = new Date().toISOString().slice(0, 10);
