@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23T22:48:10.809Z",
+ "updated": "2026-12-23T22:52:10.192Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Бобби Шанц, последний из ныне живущих игроков «Филадельфия Атлетикс», скончался в возрасте 101 года",
+   "s": "Бобби Шанц, леворукий питчер и уроженец Поттстауна, который в 1952 году стал самым ценным игроком Американской лиги в составе «Филадельфия Атлетикс», скончался на прошлой неделе в возрасте 101 года, сообщила его семья в среду. Шанц был последним из оставшихся в живых игроков «Филадельфия Атлетикс» и…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/bobby-shantz-dies-philadelphia-athletics-mlb-pitcher/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122326_Bobby_Shatntz.png",
+   "ts": 1798063332000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Схема состава «Филадельфия Иглз» на 2026 год",
    "s": "Последний прогноз состава «Иглз» на следующий сезон.",
@@ -129,16 +139,6 @@
    "link": "https://billypenn.com/2026/12/23/christmas-day-services-open-closed-philly/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2022/12/iceskating-cityhall-dilworth.jpg?fit=1024%2C768&ssl=1",
    "ts": 1798046201000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Фестиваль крылышек «Ешь, сколько сможешь» вернется в Атлантик-Сити с участием более 20 ресторанов",
-   "s": "6 февраля 2027 года в Golden Nugget снова пройдет фестиваль Atlantic City Wing Fest, где можно будет попробовать неограниченное количество куриных крылышек из более чем 20 ресторанов, послушать живую музыку и выпить крафтового пива.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/atlantic-city-wing-fest-2027-golden-nugget/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/wing_festival.png",
-   "ts": 1798046120000,
    "ru": true,
    "sumDone": true
   },
@@ -490,21 +490,21 @@
    "imgTried": true
   },
   {
-   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
-   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
    "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
+   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
    "ts": 1798020000000,
    "ru": true,
    "sumDone": true
