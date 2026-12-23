@@ -1168,20 +1168,23 @@ async function saveRooms(list){
   if(db&&S.uid){const next=Object.assign({},S.profile||{},{rooms:list});if(await write(()=>db.doc('data/users/'+S.uid+'/profile').set(next)))S.profile=next}
   closeSheet();refresh();toast('Готово! Ваши чаты: '+list.length);
 }
+// Write only when something really changed: rewriting the same menu every few seconds wiped Google's Ukrainian translation
+function setMemo(el,html){if(!el||el._ppHtml===html)return;el._ppHtml=html;el.innerHTML=html}
+function setTextMemo(el,t){if(!el||el._ppTxt===t)return;el._ppTxt=t;el.textContent=t}
 function renderList(){
-  $('#folders').innerHTML=[['all','Все'],['ch','Каналы'],['gr','Группы']].map(f=>'<button type="button" data-act="folder" data-v="'+f[0]+'" aria-pressed="'+(S.folder===f[0])+'">'+f[1]+'</button>').join('');
+  setMemo($('#folders'),[['all','Все'],['ch','Каналы'],['gr','Группы']].map(f=>'<button type="button" data-act="folder" data-v="'+f[0]+'" aria-pressed="'+(S.folder===f[0])+'">'+f[1]+'</button>').join(''));
   const q=S.q.toLowerCase();
   const list=chats().filter(c=>(S.folder==='all'||c.type===S.folder||c.type==='pin'&&S.folder==='all')&&(!q||c.name.toLowerCase().includes(q)||c.prev.toLowerCase().includes(q)));
   resolveNames(Object.values(S.roomLast).map(l=>l[0]&&l[0].author).concat(S.posts.slice(0,1).map(p=>p.author)));
-  $('#chatlist').innerHTML=list.length?list.map(c=>{
+  setMemo($('#chatlist'),list.length?list.map(c=>{
     const u=unread(c.id);
     const icon=c.type==='ch'?'<svg class="kind"><use href="#i-chan"/></svg>':(c.type==='gr'?'<svg class="kind"><use href="#i-group"/></svg>':'');
     const firstRoom=c.type==='gr'&&!list.slice(0,list.indexOf(c)).some(x=>x.type==='gr');const noRooms=c.id==='me'&&!list.some(x=>x.type==='gr');
     return ((firstRoom||noRooms)?roomsHdr():'')+(c.id==='me'?(list.some(x=>x.type==='gr')&&jGet('pp.roomsOpen',false)?'<button type="button" class="roomedit" data-act="rooms-pick">＋ Изменить мои интересы</button>':'')+'<div class="navhdr">Мой профиль</div>':'')+'<button type="button" class="ci" data-view="'+c.id+'"'+(S.view===c.id?' aria-current="page"':'')+'><div class="av" style="background:'+c.bg+'">'+c.av+'</div><div class="mid"><div class="l1"><span class="name">'+icon+'<span>'+esc(c.name)+'</span></span><span class="time">'+esc(listTime(c.ts))+'</span></div><div class="l2"><span class="prev">'+c.prev+'</span>'+(u?'<span class="badge'+(c.type==='gr'&&c.id!=='room-general'?' muted':'')+'">'+(u>99?'99+':u)+'</span>':'')+'</div></div></button>';
-  }).join(''):'<p class="hint" style="text-align:center">Ничего не найдено</p>';
+  }).join(''):'<p class="hint" style="text-align:center">Ничего не найдено</p>');
   $('#dot').className='dot'+(S.live?' live':'');
-  {const ab=$('#authbtn');if(ab)ab.textContent=S.uid?'Выйти':'Войти';const at=$('#authtop');if(at){at.textContent=S.uid?'Выйти':'Войти';at.classList.toggle('out',!!S.uid)}}
-  $('#conn').textContent=S.live?(S.canWrite===false?('Гость'+(S.online?' · онлайн: '+S.online:'')):('В сети'+(S.online?' · онлайн: '+S.online:''))):(S.loading?'Подключение…':'Войдите, чтобы видеть ленту');
+  {const ab=$('#authbtn');setTextMemo(ab,S.uid?'Выйти':'Войти');const at=$('#authtop');if(at){setTextMemo(at,S.uid?'Выйти':'Войти');at.classList.toggle('out',!!S.uid)}}
+  setTextMemo($('#conn'),S.live?(S.canWrite===false?('Гость'+(S.online?' · онлайн: '+S.online:'')):('В сети'+(S.online?' · онлайн: '+S.online:''))):(S.loading?'Подключение…':'Войдите, чтобы видеть ленту'));
 }
 
 /* ---------- pane ---------- */
