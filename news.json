@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:44:05.962Z",
+ "updated": "2026-12-23T22:48:10.809Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -490,21 +490,21 @@
    "imgTried": true
   },
   {
-   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
-   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
    "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
+   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
    "ts": 1798020000000,
    "ru": true,
    "sumDone": true
