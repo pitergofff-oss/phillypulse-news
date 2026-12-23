@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-23T22:08:40.056Z",
+ "updated": "2026-12-23T22:13:24.591Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
-  {
-   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
-   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
-   "ts": 1798062550000,
-   "ru": true,
-   "sumDone": true
-  },
   {
    "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
    "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
@@ -19,26 +9,6 @@
    "link": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/08-25-2025-k-paynter-SEPTA-cuts-reax-in-South-Philly-6-cropped.jpg",
    "ts": 1798062440000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о травмах игроков «Иглз» и «Тексанс» на 16-й неделе с анализом",
-   "s": "В своем первом отчете о травмах, опубликованном в понедельник перед матчем с «Хьюстон Тексанс», который состоится в канун Рождества, «Филадельфия Иглз» указали 20 игроков. Около десятка из них в настоящее время являются основными игроками, не говоря уже о многочисленных важных игроках, находящихся в списке травмированных…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T212104Z_700357457_MT1USATODAY30627867_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
-   "ts": 1798062251000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
-   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
-   "ts": 1798061442000,
    "ru": true,
    "sumDone": true
   },
@@ -169,6 +139,36 @@
    "link": "https://whyy.org/calendar/becoming-american-philadelphias-story-film-screening-and-paper-art-exhibition/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/247x164_Philadelphia-Story-12-26.jpg",
    "ts": 1798039692000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Филадельфийский оркестр даст бесплатный концерт в День Мартина Лютера Кинга в Центре Киммеля",
+   "s": "18 января 2027 года Филадельфийский оркестр даст бесплатный концерт, посвященный Дню Мартина Лютера Кинга, в Центре Киммеля. В программе — выступления студенческих хоров и мероприятия для всей семьи.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-orchestra-free-mlk-day-concert-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/mlk-concert-orchestra.png",
+   "ts": 1798039594000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Звезда «Чудаков» Бэм Марджера арестован на заправке во Флориде по подозрению в вождении в нетрезвом виде",
+   "s": "Звезда шоу «Чудаки» Бэм Марджера был арестован во вторник на заправочной станции во Флориде по подозрению в вождении в состоянии алкогольного опьянения. Это уже третий арест уроженца Уэст-Честера по обвинению в вождении в нетрезвом виде.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/bam-margera-florida-dui-arrest/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122326_Bam_Margera_DUI_Florida.jpg",
+   "ts": 1798038870000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
+   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
+   "ts": 1798038695000,
    "ru": true,
    "sumDone": true
   },
@@ -480,21 +480,21 @@
    "imgTried": true
   },
   {
-   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
-   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
    "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
+   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
    "ts": 1798020000000,
    "ru": true,
    "sumDone": true
