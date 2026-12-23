@@ -1119,6 +1119,7 @@ function chats(){
     {id:'feed',name:ADS_ONLY?'Объявления':'Лента района',type:'ch',av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',prev:lp?'<b>'+esc(nameOf(lp))+':</b> '+esc(lp.text):(S.demo?'Войдите, чтобы увидеть':'Напишите первый пост'),ts:lp&&lp.ts},
     {id:'deals',name:'Бизнесы и скидки',type:'ch',av:'<svg><use href="#i-tag"/></svg>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',prev:ld?'<b>'+esc(ld.store)+':</b> '+esc(ld.title):(S.demo?'Войдите, чтобы увидеть':'Скоро здесь будут скидки'),ts:0},
     false&&{id:'news',name:'Новости',type:'ch',av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)',prev:newsPrev(),ts:0},
+    {id:'guide',name:'Чем заняться в Филадельфии',type:'ch',av:'<span style="font-size:26px;line-height:1">🗽</span>',bg:'linear-gradient(180deg,#c39bff,#7b4fe0)',prev:'Музеи, парки, история, с детьми — 26 мест',ts:0},
     {id:'events',name:'События',type:'ch',av:'<svg><use href="#i-cal"/></svg>',bg:'linear-gradient(180deg,#a0de7e,#54cb68)',prev:le?'<b>'+(+le.date.split('-')[2])+' '+MONTHS[+le.date.split('-')[1]-1]+':</b> '+esc(le.title):(S.demo?'Войдите, чтобы увидеть':'Ближайших событий нет'),ts:0}
   ];
   const mr=myRooms(),openR=jGet('pp.roomsOpen',false);
@@ -2325,7 +2326,7 @@ addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(VIEW_IDS.in
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
 document.addEventListener('click',async e=>{
-  const nv=e.target.closest('[data-view]');if(nv){go(nv.dataset.view);return}
+  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='guide'){location.href='/e/chem-zanyatsya/';return}go(nv.dataset.view);return}
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
   if(a==='tg-x'){e.preventDefault();e.stopPropagation();try{localStorage.setItem('pp.tgx','1')}catch(err){}const c=b.closest('.tgc');if(c)c.remove();return}
