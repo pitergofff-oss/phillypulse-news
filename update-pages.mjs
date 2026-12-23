@@ -4,6 +4,7 @@
 // Pages go to the pages/ folder of this repository. GitHub Pages serves them, and
 // Netlify shows them under phillypulse.app/biz/ (see _redirects on the site).
 import { mkdir, writeFile, rm, readFile } from 'node:fs/promises';
+const evKey = e => e.date + ':' + String(e.title || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '').replace(/^(концерт|спектакль|шоу)/, '').slice(0, 18);
 
 const SITE = 'https://phillypulse.app';
 const FS = 'https://firestore.googleapis.com/v1/projects/phillypulseapp/databases/(default)/documents/';
@@ -127,9 +128,9 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
 {
   const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
   const evs = [], seenT = new Set();
-  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(String(e.title).trim().toLowerCase()); evs.push(e) }
+  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(evKey(e)); evs.push(e) }
   const ej = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({}));
-  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(String(e.title).trim().toLowerCase())) evs.push(e);
+  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(evKey(e))) { seenT.add(evKey(e)); evs.push(e) }
   evs.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
   const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
   const ruD = d => { const [, m, dd] = d.split('-').map(Number); return dd + ' ' + MON[m - 1] };

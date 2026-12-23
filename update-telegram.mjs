@@ -10,6 +10,7 @@
 //        variable TG_CHANNEL   = @your_channel_name
 // The first run only remembers what already exists and posts nothing.
 import { readFile, writeFile } from 'node:fs/promises';
+const evKey = e => e.date + ':' + String(e.title || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '').replace(/^(концерт|спектакль|шоу)/, '').slice(0, 18);
 
 const TOKEN = process.env.TG_BOT_TOKEN || '', CHANNEL = process.env.TG_CHANNEL || '';
 const SITE = 'https://phillypulse.app';
@@ -148,9 +149,9 @@ const short = d => { const [, m, dd] = String(d).split('-').map(Number); return 
 const addDays = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
 const evAll = [];
 { const seenT = new Set();
-  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(e.title.trim().toLowerCase()); evAll.push(e) }
+  for (const e of await list('events').catch(() => [])) if (e.title && e.date >= today) { seenT.add(evKey(e)); evAll.push(e) }
   const ej = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({}));
-  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(e.title.trim().toLowerCase())) evAll.push(e);
+  for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(evKey(e))) { seenT.add(evKey(e)); evAll.push(e) }
   evAll.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))); }
 const evLine = e => '• <b>' + short(e.date) + (e.time ? ', ' + esc(e.time) : '') + '</b> — ' + esc(cut(e.title, 80));
 const stats = state.stats || [];
