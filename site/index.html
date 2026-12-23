@@ -900,6 +900,7 @@ var ready=(async function(){
   U.onAuthStateChanged(auth,function(u){if(first){first=false;return}if((u&&u.uid)!==(cur&&cur.uid))location.reload()});
   if(cur){try{await F.setDoc(F.doc(fs,"users",cur.uid),{name:String(cur.displayName||"Сосед").split(" ")[0].slice(0,40)},{merge:true})}catch(e){}}
   if(cur&&!cur.displayName)window.__ppNeedName=1;
+  try{if(cur&&cur.metadata){var c0=Date.parse(cur.metadata.creationTime),l0=Date.parse(cur.metadata.lastSignInTime);if(Math.abs(l0-c0)<120000&&Date.now()-c0<600000&&!localStorage.getItem("pp.welcomed."+cur.uid))window.__ppNew=1}}catch(e){}
   return {A:A,F:F,U:U,fs:fs,auth:auth,cur:cur};
 })();
 function wrapDoc(d){return {id:d.id,exists:d.exists(),data:function(){return d.data()}}}
@@ -2914,7 +2915,8 @@ async function init(){
   curRoom=null;renderPane();
   if(window.__ppLinkErr)toast('Ссылка для входа устарела — запросите новую');
   if(S.uid&&window.__ppNeedName)setTimeout(()=>openSheet(nameSheet()),600);
-  else if(S.uid&&(()=>{try{return sessionStorage.getItem('ppWelcome')!==null}catch(_){return false}})()){const n=sessionStorage.getItem('ppWelcome');sessionStorage.removeItem('ppWelcome');setTimeout(()=>openSheet(welcomeSheet(n)),500)}
+  else if(S.uid&&window.__ppNew&&(()=>{try{return sessionStorage.getItem('ppWelcome')===null}catch(_){return true}})()){try{localStorage.setItem('pp.welcomed.'+S.uid,'1')}catch(_){}user.me&&user.me().then(m=>setTimeout(()=>openSheet(welcomeSheet(((m&&m.name)||'').split(' ')[0])),500)).catch(()=>setTimeout(()=>openSheet(welcomeSheet('')),500))}
+  else if(S.uid&&(()=>{try{return sessionStorage.getItem('ppWelcome')!==null}catch(_){return false}})()){const n=sessionStorage.getItem('ppWelcome');sessionStorage.removeItem('ppWelcome');try{localStorage.setItem('pp.welcomed.'+S.uid,'1')}catch(_){}setTimeout(()=>openSheet(welcomeSheet(n)),500)}
   else if(window.__ppJustIn)toast('Добро пожаловать! 🎉');
   if(!S.uid)setTimeout(showNudge,45000);
   {const PID=S.uid||lsGet('pp.pid')||(()=>{const v='g'+Math.random().toString(36).slice(2,14);lsSet('pp.pid',v);return v})();
