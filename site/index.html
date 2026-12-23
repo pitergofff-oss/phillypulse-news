@@ -1371,7 +1371,7 @@ function updGuide(){
   h+='<div class="ggrid2">'+L.map(x=>{
     const pic=okPic(x.img)?'<img src="'+esc(x.img)+'" alt="" loading="lazy">':'<span class="gc2-e">'+(GEMO[x.tags[0]]||'📍')+'</span>';
     return '<article class="gc2"><div class="gc2-ph">'+pic+(x.tags.includes('free')?'<span class="gc2-free">бесплатно</span>':'')+'</div><div class="gc2-b"><h3>'+esc(x.name)+'</h3><p>'+esc(x.txt)+'</p><div class="gc2-w">📍 '+esc(x.where)+'</div><div class="gc2-a">'+
-      (x.site?'<a class="gc2-site" href="'+esc(x.site)+'" target="_blank" rel="noopener">Официальный сайт</a>':'')+'<a class="gc2-map" href="'+esc(x.map)+'" target="_blank" rel="noopener">Карта</a></div></div></article>'}).join('')+'</div>';
+      (x.site?'<a class="gc2-site" href="'+esc(trLink(x.site))+'" target="_blank" rel="noopener">Официальный сайт</a>':'')+'<a class="gc2-map" href="'+esc(x.map)+'" target="_blank" rel="noopener">Карта</a></div></div></article>'}).join('')+'</div>';
   h+='<p class="hint" style="text-align:center;margin:14px 0 4px">Часы работы и цены — на официальных сайтах. Фото: Wikimedia Commons.</p>';
   paint(h);
 }
@@ -1432,7 +1432,7 @@ async function loadNews(force){
   newsBusy=true;try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/300000),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&(j.philly||j.us)){S.news=j;newsTs=Date.now();try{localStorage.setItem('pp.news',JSON.stringify(j))}catch(e){}}}}catch(e){}finally{newsBusy=false}
   refresh();
 }
-function trLink(u){return 'https://translate.google.com/translate?sl=en&tl=ru&hl=ru&u='+encodeURIComponent(u)}
+function trLink(u){const l=lsGet('pp.lang')==='uk'?'uk':'ru';return 'https://translate.google.com/translate?sl=en&tl='+l+'&hl='+l+'&u='+encodeURIComponent(u)}
 function homeGreet(){const h=new Date().getHours();return (h<5?'Доброй ночи':h<12?'Доброе утро':h<18?'Добрый день':'Добрый вечер')+' · '+new Date().getDate()+' '+MONTHS[new Date().getMonth()]}
 
 /* ---------- Сегодня: погода, шутка дня, английская фраза дня ---------- */
