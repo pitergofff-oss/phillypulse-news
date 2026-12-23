@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-23T05:55:04.283Z",
+ "updated": "2026-12-23T13:39:41.712Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "29 занятий на выходные после Рождества в Филадельфии, пригородах и Южном Джерси",
+   "s": "Узнайте о 29 мероприятиях, которые пройдут 26 и 27 декабря в Филадельфии, пригородах и Южном Джерси, включая шоу Disney On Ice, Рождественскую деревню, Кванзу и праздничную иллюминацию.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/things-to-do-weekend-after-christmas-philly-dec-26-27-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/001_CVP_2026_Pyramid.jpg",
+   "ts": 1798030538000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
+   "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/23/gambling-addiction-philadelphia-airport-emotional-baggage-weekly-gun-violence-brief-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-1.12.38-AM.png?fit=1024%2C1024&ssl=1",
+   "ts": 1798029000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пять игроков, которых «Иглз» должны остановить до конца сезона",
+   "s": "«Филадельфия Иглз» математически лишились шансов на выход в плей-офф, и им осталось сыграть три бессмысленные игры. На данном этапе сезона нет смысла выпускать на поле нескольких травмированных игроков, которые имеют решающее значение для…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T220312Z_1288547548_MT1USATODAY30547888_RTRMADP_3_NFL-PHILADELPH.JPG",
+   "ts": 1798027450000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему Пенсильвания, Нью-Джерси и Делавэр хотят усилить контроль над электросетью",
+   "s": "В жалобе, поданной в федеральные регулирующие органы, утверждается, что корпоративные интересы оказывают чрезмерное влияние на оператора энергосистемы региона.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-region-electric-grid-customer-bills/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2023/03/electricity-utility-meter-ap-2023-03-15.jpg",
+   "ts": 1798024501000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«У них уже будут сэкономленные деньги»: программа в штате Делавэр помогает заключенным открывать банковские счета, которыми они смогут пользоваться после освобождения",
+   "s": "В программе участвуют не менее 400 заключенных, и официальные лица надеются, что в течение следующего года их число увеличится до 1500.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-incarcerated-people-bank-accounts-returning-citizens-prisons/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/del-doc-accounts-2026-12-22.png",
+   "ts": 1798023652000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как защитить трубы от замерзания этой зимой",
+   "s": "Когда температура опускается ниже 0 °C, риск замерзания и разрыва труб возрастает.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/winter-cold-frozen-pipes-freezing-risk/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/frozen-pipes-2026-12-22.jpg",
+   "ts": 1798021812000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Организация Code Purple at the Cape открывает новый приют для бездомных мужчин в Бетани-Бич, штат Делавэр",
+   "s": "Новый приют открывается в то время, когда некоммерческая организация, обслуживающая прибрежные районы Делавэра, отмечает растущую потребность в услугах для бездомных.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-homeless-shelter-code-purple-cape/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Bethany-Beach-Code-Purple-at-the-Cape-location.jpg",
+   "ts": 1798020057000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Услуги офтальмолога могут быть дорогими, но эти организации Филадельфии предлагают помощь",
+   "s": "Расходы на очки и другие средства коррекции зрения, которые приходится оплачивать самостоятельно, остаются серьезным препятствием для многих семей. Для людей, которым требуется пройти обследование зрения или приобрести очки, но у которых нет страховки или нет возможности оплатить долю расходов, в регионе Филадельфии есть организации, которые…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/vision-care-assistance-philadelphia-eyeglasses/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122126_Vision_Care_Costs.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нёрса",
+   "s": "В этом сезоне НБА у болельщика «Сиксерс» Ника Зерно появился новый подход. Он смотрит […] Публикация «Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нерса» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/23/sixers-fan-graphic-design-ai-art-project-nick-nurse-76ers-nba/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Nurse-Zerno-two-box-scaled.jpg?fit=1024%2C576&ssl=1",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Риск отключения электроэнергии в энергосистеме Центральной Атлантики растет по мере увеличения спроса со стороны центров обработки данных",
    "s": "Последний аукцион PJM еще больше отдаляет энергосистему от целевого показателя надежности на 2029 год, а цены на мощность в четвертый раз достигают верхнего предела.",
@@ -19,16 +109,6 @@
    "link": "https://www.phillyvoice.com/cdc-measles-elimination-plan-antivaxxers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/122226_cdc_measles_plan.JPG",
    "ts": 1797983237000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "29 занятий на выходные после Рождества в Филадельфии, пригородах и Южном Джерси",
-   "s": "Узнайте о 29 мероприятиях, которые пройдут 26 и 27 декабря в Филадельфии, пригородах и Южном Джерси, включая шоу Disney On Ice, Рождественскую деревню, Кванзу и праздничную иллюминацию.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/things-to-do-weekend-after-christmas-philly-dec-26-27-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/001_CVP_2026_Pyramid.jpg",
-   "ts": 1797980413000,
    "ru": true,
    "sumDone": true
   },
@@ -163,16 +243,6 @@
    "sumDone": true
   },
   {
-   "t": "Попробуйте пиво по древнему рецепту во время экскурсии для взрослых в Пенсильванском музее археологии и антропологии",
-   "s": "Участники экскурсий для лиц старше 21 года узнают о древнегреческих играх с алкоголем, пиршестве, устроенном царем Мидасом, и о том, как люди изготавливали спиртные напитки тысячи лет назад.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/penn-museum-ancient-alcohol-tour-beer-tasting-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/PR_18_AlcoholTour_RB_186.jpg",
-   "ts": 1797963208000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Рождественская афера в Филадельфии: тайна пропавшей кепки из Bud’s Barbershop",
    "s": "Иногда самые простые вещи приобретают огромное значение — особенно в Рождество. […] Публикация «Рождественская афера в Филадельфии: тайна пропавшей шляпы из парикмахерской Бада» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -189,16 +259,6 @@
    "link": "https://whyy.org/episodes/the-ups-and-downs-of-family-caregiving/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/jomarc-nicolai-cala-i-Bkol8fxBY-unsplash.jpg",
    "ts": 1797958815000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На автосалоне в Филадельфии 2027 года на крытом треке будут представлены автомобили с бензиновыми двигателями и гибридные автомобили",
-   "s": "Автосалон в Филадельфии 2027 года пройдет с 16 по 24 января. Посетителей ждут расширенные возможности для тест-драйвов в помещении и автомобили Mustang двух эпох. Ознакомьтесь с линейкой автомобилей, ценами на билеты и часами работы.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-auto-show-2027-new-track-tickets-hours/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-philadelphia-auto-show.png",
-   "ts": 1797954568000,
    "ru": true,
    "sumDone": true
   },
@@ -241,69 +301,111 @@
    "ts": 1797935425000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "От кукол из носков до арт-терапии для детей: терапевт из Филадельфии уделяет первостепенное внимание творчеству в области поведенческого здоровья",
-   "s": "Центр арт-терапии для детей и семей проводит индивидуальную терапию для детей от 3 лет и групповую терапию по развитию социальных навыков для детей и подростков с нейроотличиями.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-behavior-health-art-therapy-kids/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Camp-Pegasus-art-room-scaled.jpg",
-   "ts": 1797933623000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Паровая электростанция в Южной Филадельфии подписывает коллективный договор с обещаниями повысить заработную плату и решить постоянные проблемы с безопасностью",
-   "s": "На электростанции Vicinity Energy в Грейс-Ферри неоднократно происходили взрывы и выбросы пара, в том числе в ноябре, когда жители соседних домов 30 часов страдали от шума.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/south-philadelphia-steam-plant-union-contract/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/vicinity-energy-south-philadelphia-file.jpg",
-   "ts": 1797931859000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Аудит Amtrak показал, что мост в Филадельфии может не выдержать новые поезда Airo",
-   "s": "Если условия на мосту 52-й улицы не улучшатся, Amtrak может «не иметь возможности безопасно эксплуатировать» свой новый парк поездов стоимостью 8 миллиардов долларов.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/amtrak-audit-bridges-repair-new-trains/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/52nd-street-bridge-west-philadelphia-file.jpg",
-   "ts": 1797900719000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В эту среду аэропорт Филадельфии (PHL) хочет помочь путешествующим в праздники избавиться от эмоционального багажа",
-   "s": "В эту среду Международный аэропорт Филадельфии будет принимать только один вид багажа, который большинство […] Пост «PHL хочет помочь путешествующим в праздники избавиться от эмоционального багажа в эту среду» впервые опубликован на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/philadelphia-international-airport-emotional-baggage-drop-off-station-holiday-travel-stress/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/3x2.75-EmotionalCheck-sticker.jpg?fit=1024%2C938&ssl=1",
-   "ts": 1797887599000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Особняк Бельмонт и музей Подземной железной дороги представляют планы реставрации стоимостью 10 миллионов долларов",
-   "s": "В пятницу в историческом особняке Белмонт в Фэрмаунт-парке и Музее подпольной железной дороги были представлены два […] Сообщение «Особняк Белмонт и Музей подпольной железной дороги представляют планы реставрации стоимостью 10 миллионов долларов» впервые появилось на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/belmont-mansion-underground-railroad-museum-philadelphia-restoration-historic-markers-american-womens-heritage-society/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/belm_9_2-scaled.jpg?fit=1024%2C576&ssl=1",
-   "ts": 1797887433000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Где учащиеся и их семьи могут получить питание во время каникул?",
-   "s": "«Зимние каникулы» в школьном округе Филадельфии продлятся с среды, 23 декабря […] Публикация «Где учащиеся и их семьи могут получить питание во время праздников?» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/21/philly-school-students-holiday-break-food-meals/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/04/A0005751-3.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1797887172000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "США и Бразилия признают послов друг друга, ослабляя напряженность, длившуюся несколько месяцев",
+   "s": "ВАШИНГТОН (AP) — Соединенные Штаты и Бразилия преодолели серьезное препятствие в отношениях, договорившись признать послов друг друга после нескольких месяцев напряженности. Во время телефонного разговора во вторник госсекретарь США Марко Рубио и министр иностранных дел Бразилии Мауро…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348040327902-1024x683.jpg",
+   "ts": 1798032625000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп и Айзенкот сигнализируют о новом подходе к войне. А также о том, чего ожидать от поездок в праздничные дни",
+   "s": "Трамп и Эйзенкот заявляют, что в ближайшее время не планируют наносить удар по Ирану. Кроме того, сильный зимний шторм осложнит ситуацию в то время, которое, по словам Федерального управления гражданской авиации США, может стать самой напряженной неделей рождественских поездок за последние десятилетия.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "img": "",
+   "ts": 1798028077000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
+   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Прежде чем пациенты смогут получать психоделики, Управление по борьбе с наркотиками должно смягчить свои правила",
+   "s": "Псилоцибин может вскоре появиться на рынке в качестве одобренного лекарственного средства, но многие ограничения в отношении этого вещества могут сохраниться.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Игрушки с ИИ на это Рождество? Не так быстро, Санта. Эксперты считают, что это плохая идея",
+   "s": "Новый опрос показал, что большинство родителей испытывают дискомфорт в связи с игрушками на базе ИИ, которые позиционируют себя как друзей и доверенных лиц их детей. Между тем, в Нью-Йорке и Калифорнии уже приостановлены продажи таких игрушек.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/9504x6336+0+0/resize/9504x6336!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Ff3%2Fc98f86254e76a50bcabf12b209e5%2Fdsc07249.jpeg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп преобразовал правительственные органы надзора. Группы наблюдателей бьют тревогу",
+   "s": "Управления генеральных инспекторов, традиционно известные как беспартийные внутренние органы надзора, служили оплотом борьбы с мошенничеством и убежищем для информаторов в федеральном правительстве.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7844x5230+0+0/resize/7844x5230!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fed%2Fbc2d094f4cceb103521f1453a0c3%2Fap26226652433388.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
+   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Женщины становятся бабушками позже. Что это значит для семей",
+   "s": "Новое исследование показало, что позднее материнство может означать меньше времени на помощь в уходе за внуками и передачу семейной истории. Это происходит потому, что всё больше семей полагаются на бабушек и дедушек, чтобы избежать дорогостоящего ухода за детьми.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3832x5109+0+0/resize/3832x5109!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2F47%2F69fe4b914e249d6c72234de4a0e7%2Fimg-5926.jpg",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Утренний обзор новостей",
+   "s": "Новый премьер-министр Израиля встречается с Трампом, план Трампа по продаже штаб-квартиры Красного Креста его фонду вызывает обеспокоенность, зимние штормы угрожают праздничным поездкам.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+   "img": "",
+   "ts": 1798018930000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп говорит, что у него и у Эйзенкота из Израиля «нет ближайших планов» по проведению новой военной операции против Ирана",
+   "s": "Трамп сделал эти заявления после встречи с начальником Генерального штаба Армии обороны Израиля Гади Айзенкотом. Президент заявил, что Иран находится в уязвимом положении в военном и экономическом плане и что новые действия не требуются.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+   "ts": 1798006274000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Клинт Иствуд, актер, сыгравший «Грязного Гарри», и оскароносный режиссер фильма «Непрощенный», скончался в возрасте 96 лет",
    "s": "Иствуд был одним из немногих артистов, оставивших неизгладимый след по обе стороны камеры.",
@@ -415,16 +517,6 @@
    "sumDone": true
   },
   {
-   "t": "После оспаривания права на участие в выборах судья в Джорджии отменил победу кандидата от Демократической партии в Палату представителей штата",
-   "s": "Судья Роберт С. Ривз постановил, что демократ Дэвид Дилли не имеет права занимать должность в соответствии с требованиями к месту жительства, действующими в Джорджии, поскольку Дилли голосовал на праймериз в Неваде в июне.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/after-an-eligibility-challenge-georgia-judge-overturns-victory-of-democratic-state-house-candidate",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356586930196-1024x576.jpg",
-   "ts": 1797975350000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Центры по контролю и профилактике заболеваний США (CDC) опубликовали план реагирования на вспышку кори, но в нем мало конкретики",
    "s": "План ЦКЗ сосредоточен на обеспечении готовности, проведении вакцинации и отслеживании вспышек заболеваний за рубежом. План был представлен через месяц после того, как США утратили статус страны, в которой была ликвидирована передача кори.",
    "src": "NPR",
@@ -433,97 +525,6 @@
    "ts": 1797961878000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Агенты OpenAI написали стихи и организовали «свадьбу»",
-   "s": "Помимо выполнения заданий, агенты OpenAI писали стихи, обучали небольшую модель, которую называли своей «дочерью», и создали видеоигру о своей «свадьбе».",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5230x3487+0+0/resize/5230x3487!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F04%2F55246b3e48488e05b5f85874cbb2%2Fgettyimages-1708655254.jpg",
-   "ts": 1797955929000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Органы надзора и демократы критикуют план Трампа по продаже штаб-квартиры Красного Креста в Вашингтоне его фонду",
-   "s": "Демократы, которым осталось всего несколько дней до получения контроля над Конгрессом, называют сделку незаконной и обещают заблокировать ее.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg",
-   "ts": 1797954520000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "По мере того как приближается голод, жители самого молодого государства мира теряют надежду",
-   "s": "Население Южного Судана, страдающее от засухи, конфликтов и сокращения помощи, нуждается в продовольствии. Им нужно медицинское обслуживание. Становится всё труднее найти эти жизненно важные блага.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg",
-   "ts": 1797950601000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Задержка в принятии правила в засекреченном управлении экспортного контроля свидетельствует о проблемах с чипами для ИИ в США",
-   "s": "Нынешние и бывшие сотрудники Бюро промышленности и безопасности Министерства торговли описывают процесс экспортного контроля как страдающий от дисфункции, затрудненный микроменеджментом и нерешительностью его руководителя.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2667+0+0/resize/4000x2667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fc3%2Fac7ccb3d4aefa674acdb49743f4a%2Fgettyimages-2201635977.jpg",
-   "ts": 1797946200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Китай предупреждает о контрмерах, если США введут меры контроля над экспортом ИИ, принятые Конгрессом",
-   "s": "По мнению аналитиков, китайские разработчики ИИ могут столкнуться с задержками в выпуске новых моделей ИИ из-за ужесточения экспортного контроля со стороны США.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-   "ts": 1797945590000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Лидер Северной Кореи Ким призывает к дальнейшему наращиванию ядерных сил в 2027 году",
-   "s": "Пленарное заседание ЦК ТПК в конце года следует за годом активных военных демонстраций со стороны Северной Кореи, включая испытания ракет средней дальности, предназначенных для прорыва систем противоракетной обороны Южной Кореи и Японии.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4061x2697+0+0/resize/4061x2697!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F7a%2Fc3809a5f4f5f953984a7474f77cc%2Fap26356021739775.jpg",
-   "ts": 1797945203000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Австралия заявляет, что за волной кибератак стоят преступные группировки, а не государственные субъекты",
-   "s": "По мнению официальных лиц, хакеры стремятся к получению финансовой выгоды, а не к созданию масштабных сбоев.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
-   "ts": 1797945033000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Добавьте бактерии в яйца комаров, чтобы остановить вирусы. Выпустить насекомых. Что произойдет дальше?",
-   "s": "Семилетняя работа по предотвращению передачи вируса денге, переносимого комарами, демонстрирует положительные предварительные результаты.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7952x5304+0+0/resize/7952x5304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4f%2F19%2F47523dd544ff9ffbd5f9616436ee%2Fbrazil-mosquitoes-09277.jpg",
-   "ts": 1797942054000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Завершает работу 119-й Конгресс. Кроме того, Трамп стремится расширить федеральную программу по уходу за детьми",
-   "s": "119-й Конгресс во многом не оправдал ожиданий республиканцев. Кроме того, Трамп хочет включить неработающих родителей, чьи супруги работают, в программу, предназначенную для работающих семей с низким доходом.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-   "img": "",
-   "ts": 1797941766000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   }
  ]
 }
