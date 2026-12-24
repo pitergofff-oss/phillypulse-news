@@ -1209,7 +1209,7 @@ function headInfo(){
   if(v==='feed'){const n=S.posts.filter(p=>inHood(p.hood)).length;return{t:ADS_ONLY?'Объявления':'Лента района',s:(S.online?'онлайн: '+S.online+' · ':'')+(innerWidth>760?HOOD[S.hood]+' · ':'')+n+' '+(ADS_ONLY?plural(n,'объявление','объявления','объявлений'):plural(n,'пост','поста','постов')),av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',hood:true}}
   if(v==='deals'){const ad=activeDeals().filter(d=>inHood(d.hood)),n=ad.length,k=ad.filter(d=>d.code).length;return{t:'Бизнесы',s:n+' '+plural(n,'компания','компании','компаний')+(k?' · '+k+' '+plural(k,'скидка','скидки','скидок'):''),av:'<svg><use href="#i-tag"/></svg>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',hood:true}}
   if(v==='home')return{t:'Philly Pulse',s:homeGreet(),av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',hood:true};
-  if(v==='news'){const N=S.news;return{t:'Новости',s:N&&N.updated?'Филадельфия и США · обновлено '+newsAgo(Date.parse(N.updated)):'Филадельфия и США на русском',av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)'}}
+  if(v==='news'){const N=S.news;return{t:'Новости',s:N&&N.updated?'Филадельфия и США · обновлено '+newsAgo(Date.parse(N.updated)):'Новости Филадельфии и США',av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)'}}
   if(v==='guide'){const n=(S.guide&&S.guide.items||[]).length;return{t:'Чем заняться',s:'гид по Филадельфии'+(n?' · '+n+' мест':''),av:'<span class="avem">🗽</span>',bg:'linear-gradient(180deg,#c39bff,#7b4fe0)'}}
   if(v==='events'){const n=upcoming().filter(e=>inHood(e.hood)).length;return{t:'События',s:'канал · '+n+' '+plural(n,'событие','события','событий'),av:'<svg><use href="#i-cal"/></svg>',bg:'linear-gradient(180deg,#a0de7e,#54cb68)',hood:true}}
   const r=v.slice(5);return{t:ROOM[r],s:'группа · '+S.msgs.length+' '+plural(S.msgs.length,'сообщение','сообщения','сообщений'),av:esc(initials(ROOM[r])),bg:grad(r)};
@@ -1535,7 +1535,7 @@ function updHome(){
   resolveNames(posts.map(p=>p.author));
   const ev=upcoming().slice(0,10);
   loadGuide();
-  const hero=(S.uid?'':'<section class="hsec hhero"><h2>Русская Филадельфия<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — бесплатно, по-русски и по-украински.</p>')+
+  const hero=(S.uid?'':'<section class="hsec hhero"><h2>Вся Филадельфия<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — бесплатно и на родном языке.</p>')+
     '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','📋','Объявления'],['events','📅','Афиша'],['deals','🏷️','Скидки и бизнесы'],['guide','🗽','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div>'+(S.uid?'':'</section>');
   let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>📰 Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
   h+=nws.length?nws.map(it=>'<a class="hnews'+(okPic(it.img)?' hn-pic':'')+'" href="'+esc(/^https:\/\//.test(it.link||'')?trLink(it.link):'#')+'" target="_blank" rel="noopener"><span class="hn-t"><span class="hn-src">'+esc(it.src)+' · '+esc(newsAgo(it.ts))+'</span><b>'+esc(it.t)+'</b></span>'+nimg(it,'hn-img')+'</a>').join(''):'<div class="hempty">'+(newsUrl()?'Загружаем новости…':'Новости скоро появятся.')+'</div>';
@@ -1552,7 +1552,7 @@ function updHome(){
   {const dl=activeDealsSafe().filter(d=>d.title||d.code).slice(0,12);
    if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>🏷️ Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   h+=installCard('home')+tgCard();
-  h+='<section class="hsec hinvite"><b>Расскажите друзьям о Philly Pulse</b><span>Родителям, соседям, коллегам — всем, кто говорит по-русски.</span>'+shareBtn('','', 'Поделиться')+'</section>';
+  h+='<section class="hsec hinvite"><b>Расскажите друзьям о Philly Pulse</b><span>Родителям, соседям, коллегам — всем своим в Филадельфии.</span>'+shareBtn('','', 'Поделиться')+'</section>';
   if(list.dataset.sig!==h){const st=sc?sc.scrollTop:0;list.innerHTML=h;list.dataset.sig=h;if(sc)sc.scrollTop=st}
 }
 /* ---------- install as an app ---------- */
@@ -1601,7 +1601,7 @@ function installWelcome(){
   if(!wantInstall)return;wantInstall=false;
   try{history.replaceState(null,'','/')}catch(e){}
   if(isStandalone())return;
-  openSheet('<div class="instw"><div class="hi-ic big"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div><h2>Philly Pulse</h2><p>Новости на русском, работа, события, врачи и чаты русскоязычной Филадельфии. Бесплатно.</p><button type="button" class="btn instbig" data-act="install">📲 Установить приложение</button><button type="button" class="ghost" data-act="close">Просто открыть сайт</button></div>');
+  openSheet('<div class="instw"><div class="hi-ic big"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div><h2>Philly Pulse</h2><p>Новости, работа, события, врачи и скидки — для своих в Филадельфии. Бесплатно.</p><button type="button" class="btn instbig" data-act="install">📲 Установить приложение</button><button type="button" class="ghost" data-act="close">Просто открыть сайт</button></div>');
 }
 setTimeout(installWelcome,700);
 function checkBadge(){
@@ -1638,7 +1638,7 @@ function tryDeep(){
 }
 function shareBtn(text,url,label,fb){return '<button type="button" class="shbtn" data-act="share" data-v="'+esc(url||APPURL)+'" data-t="'+esc(text||'')+'"'+(fb?' data-fb="'+esc(fb)+'"':'')+'><svg aria-hidden="true"><use href="#i-share"/></svg>'+(label===0?'':(label||'Поделиться'))+'</button>'}
 function openShare(text,url,fbUrl){
-  url=url||APPURL;text=text||'Philly Pulse — новости, события, работа и справочник для русскоязычной Филадельфии';
+  url=url||APPURL;text=text||'Philly Pulse — новости, события, работа и справочник для своих в Филадельфии';
   const msg=text+'\n\n'+url;
   const fb='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(fbUrl||url);
   const sms='sms:'+(/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent(msg);
@@ -1693,7 +1693,7 @@ function evTile(e,act){const k=evKind(e),d=(e.date||'').split('-');
 function evBrowse(list){
   const today=new Date(),iso=x=>x.toISOString().slice(0,10),wk=iso(new Date(today.getTime()+7*864e5)),mo=iso(new Date(today.getFullYear(),today.getMonth()+1,1));
   const a=list.filter(e=>e.date<=wk),b=list.filter(e=>e.date>wk&&e.date<mo),c=list.filter(e=>e.date>wk&&e.date>=mo);
-  let h='<div class="dhero ev"><span class="dh-n">'+list.length+' '+plural(list.length,'событие','события','событий')+'</span><h2>Афиша русской Филадельфии</h2><p>Концерты, спектакли, стендап и праздники. Нажмите на карточку — подробности и «Пойду».</p></div><a class="evguide" href="#guide" data-view="guide">🗽 <b>Чем заняться в Филадельфии</b><span>Гид: история, музеи, парки, с детьми — 26 мест с фото ›</span></a><button type="button" class="evadd" data-act="ev-suggest">＋ Добавить своё событие в афишу</button>';
+  let h='<div class="dhero ev"><span class="dh-n">'+list.length+' '+plural(list.length,'событие','события','событий')+'</span><h2>Афиша для своих</h2><p>Концерты, спектакли, стендап и праздники. Нажмите на карточку — подробности и «Пойду».</p></div><a class="evguide" href="#guide" data-view="guide">🗽 <b>Чем заняться в Филадельфии</b><span>Гид: история, музеи, парки, с детьми — 26 мест с фото ›</span></a><button type="button" class="evadd" data-act="ev-suggest">＋ Добавить своё событие в афишу</button>';
   h+=row('🔥 На этой неделе','',a.map(e=>evTile(e)).join(''));
   h+=row('📅 Позже в этом месяце','',b.map(e=>evTile(e)).join(''));
   h+=row('🗓 Дальше','',c.map(e=>evTile(e)).join(''));
@@ -1798,7 +1798,7 @@ function buildMe(){
 
 function bizPromo(){
   const go=S.uid?'<button type="button" class="bp-go" data-act="need-biz">Создать страницу бизнеса — бесплатно</button>':'<button type="button" class="bp-go" data-act="auth">Войти и создать страницу</button>';
-  return '<section class="bpromo"><h2>Лучший способ рассказать о своём бизнесе</h2><p>Бесплатная страница бизнеса — для русскоязычных клиентов Филадельфии, Bucks и Montgomery.</p>'+
+  return '<section class="bpromo"><h2>Лучший способ рассказать о своём бизнесе</h2><p>Бесплатная страница бизнеса — для русско- и украиноязычных клиентов Филадельфии, Bucks и Montgomery.</p>'+
    '<div class="bp-phone" aria-hidden="true"><div class="bp-st"><span>9:41</span><span>●●● ᯤ ▮</span></div><div class="bp-av">🥐</div><div class="bp-nm">Пекарня «Хлебница» <i>✓</i> <span style="font-size:11px;font-weight:700;color:#0b5a3a;background:#e7f6ee;border-radius:999px;padding:2px 7px">👍 24</span></div><div class="bp-cat">Пекарня · Bustleton</div><div class="bp-btns"><span>📞 Позвонить</span><span>👍 Рекомендую</span></div><div class="bp-box"><b>Свежий хлеб и выпечка</b> каждый день: бородинский, пирожки, торты на заказ. Скидка 10% по промокоду PULSE.<small>🏷 Пример карточки в Philly Pulse</small></div></div>'+
    '<b style="display:block;margin:0 0 10px;font-size:15.5px">Бизнесы в Philly Pulse могут:</b><ul class="bp-list"><li>Попасть в каталог: фото, телефон, сайт и кнопка «На карте»</li><li>Собирать «👍 Рекомендую» от довольных клиентов</li><li>Давать скидки и промокоды — во вкладке «Скидки»</li><li>Попасть в афишу и Telegram-канал со своими событиями — пришлите нам</li><li>Включить мини-баннер от $10 за 2 недели — когда захотите</li></ul>'+go+'<p class="bp-sm">Бесплатно навсегда. Платить — только за рекламу, если захотите.</p></section>';
 }
@@ -1921,7 +1921,7 @@ async function updMe(){
   $('#me-saved').innerHTML=saved.length?saved.map(d=>'<div class="mini"><span>'+esc(d.store)+': '+esc(d.title)+'</span><span class="code">'+esc(d.code)+'</span></div>').join(''):'<p class="hint">Сохраняйте купоны во вкладке «Скидки».</p>';
   const mine=upcoming().filter(e=>S.uid&&S.rsvpAll[S.uid]&&S.rsvpAll[S.uid][e.id]);
   $('#me-events').innerHTML=mine.length?mine.map(e=>{const p=e.date.split('-');return '<div class="mini"><span>'+esc(e.title)+'</span><span>'+(+p[2])+' '+MONTHS[+p[1]-1]+', '+esc(e.time)+'</span></div>'}).join(''):'<p class="hint">Отмечайтесь на событиях кнопкой «Пойду».</p>';
-  {const ms=$('#me-sub');if(ms){if(!S.uid||!db){ms.style.display='none'}else{ms.style.display='';setIf('me-sub',JSON.stringify([S.sub,S.email]),'<label class="subrow"><input type="checkbox" id="sub-cb"'+(S.sub?' checked':'')+'><span><b>Получать новости Philly Pulse на email</b><span class="hint" style="display:block;margin:2px 0 0">События, новые скидки и важное для русскоязычной Филадельфии. Отписаться можно здесь в любой момент.'+(S.email?' Ваш email: '+esc(S.email):'')+'</span></span></label>')}}}
+  {const ms=$('#me-sub');if(ms){if(!S.uid||!db){ms.style.display='none'}else{ms.style.display='';setIf('me-sub',JSON.stringify([S.sub,S.email]),'<label class="subrow"><input type="checkbox" id="sub-cb"'+(S.sub?' checked':'')+'><span><b>Получать новости Philly Pulse на email</b><span class="hint" style="display:block;margin:2px 0 0">События, новые скидки и важное для своих в Филадельфии. Отписаться можно здесь в любой момент.'+(S.email?' Ваш email: '+esc(S.email):'')+'</span></span></label>')}}}
   if(S.isOwner)updOwner();
 }
 function adsUrl(){const u=newsUrl();return u?u.replace(/news\.json(\?.*)?$/,'ads.json'):''}
