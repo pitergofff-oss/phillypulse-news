@@ -857,6 +857,23 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 @media (max-width:420px){.head{gap:8px;padding-left:10px;padding-right:8px}.head .av{width:36px;height:36px}.head .hlang{padding:6px 8px;margin-right:2px}.head .authtop{padding:8px 12px}}
 .hhd .hmore{white-space:nowrap;flex:none}.hhd h2{min-width:0}
 .hjoin{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:12px 0 0;border:0;border-radius:14px;padding:13px;background:#F5C542;color:#0F1B2D;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}.hjoin .g{width:24px;height:24px;border-radius:50%;background:#fff;color:#4285F4;display:grid;place-items:center;font-weight:900;font-size:15px}.hjoin-s{text-align:center;font-size:12.5px;opacity:.9;margin-top:7px}
+
+.ic{width:1em;height:1em;display:inline-block;vertical-align:-.15em;flex:none}
+.ci .av .ic,.chatcard .av .ic{width:23px;height:23px;color:#fff;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))}
+.ict{--c:#1E5BD8;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;flex:none;color:var(--c);background:color-mix(in srgb,var(--c) 13%,#fff)}
+.ict .ic{width:20px;height:20px}
+@media (prefers-color-scheme:dark){.ict{background:color-mix(in srgb,var(--c) 24%,#0f1726);color:color-mix(in srgb,var(--c) 55%,#fff)}}
+.hqk button{gap:10px}.hqk button .qt{line-height:1.2}
+.fidea-b{padding:6px 13px 6px 6px}.fidea-b .ict{width:30px;height:30px;border-radius:9px}.fidea-b .ict .ic{width:17px;height:17px}
+.pc .pc-e .ict{width:38px;height:38px}.pc .pc-e{font-size:inherit}
+.h2i{width:20px;height:20px;color:#1E5BD8;margin-right:8px;vertical-align:-3px}
+@media (prefers-color-scheme:dark){.h2i{color:#7aa7ff}}
+.hqk button .qt{font-size:15px}
+.dt-emo .dti{width:58px;height:58px;color:#fff;opacity:.92;stroke-width:1.7;filter:drop-shadow(0 2px 4px rgba(0,0,0,.18))}
+.drow-h h3 .h2i{width:18px;height:18px}
+.hwi{width:18px;height:18px;color:#1E5BD8;margin-right:8px;vertical-align:-3px}
+.dt-emo .dti{width:42px!important;height:42px!important}.dtile .dt-emo:has(.dti){top:22px!important}
+.hhero .ict{background:color-mix(in srgb,var(--c) 13%,#fff)!important;color:var(--c)!important}
 </style>
 </head>
 <body>
@@ -992,7 +1009,7 @@ const CATS=ADS_ONLY?ALLCATS.filter(c=>['job','svc','sell','free','food','kids','
 const ADC=new Set(CATS.map(c=>c[0]));
 const CATHINT={job:'Работа: кого ищете или что умеете, район, телефон',svc:'Ваша услуга: что делаете, район, цена, телефон',sell:'Что продаёте, цена, район, телефон',free:'Что отдаёте даром, где забрать, телефон',food:'Что готовите: торты, пельмени, выпечка — цена, телефон',kids:'Няня, кружок, репетитор или детские вещи — район, телефон',lost:'Что потерялось или нашлось, где и когда, телефон. Добавьте фото',ride:'Куда и когда еду, сколько мест, телефон',help:'Чем можете помочь или какая помощь нужна',home:'Сдаю / сниму: район, цена, телефон',realty:'Продажа / покупка: район, цена, телефон'};
 const CAT=Object.fromEntries(CATS);
-const CATCOL={q:'#3d72ed',tip:'#0fb297',job:'#fa790f',svc:'#0e7490',sell:'#895dd5',home:'#d54fbd',realty:'#0b8a5a',news:'#e0a000'};
+const CATCOL={q:'#3d72ed',tip:'#0fb297',job:'#fa790f',svc:'#0e7490',sell:'#895dd5',free:'#c2185b',food:'#d9480f',kids:'#0b7a8a',lost:'#8a5a2b',ride:'#1f7a4d',help:'#d6336c',home:'#d54fbd',realty:'#0b8a5a',news:'#e0a000'};
 const ROOMS=[['general','Общий чат'],['jobs','Работа'],['housing','Аренда жилья'],['realty','Недвижимость'],['moms','Мамы Филадельфии'],['auto','Авто'],['new','Новичкам']];
 const ROOM=Object.fromEntries(ROOMS);
 const ROOMICON={general:'💬',jobs:'💼',housing:'🏠',realty:'🏡',moms:'👶',auto:'🚗',new:'🧭'};
@@ -1153,16 +1170,43 @@ function markSeen(){
 }
 
 /* ---------- chat list ---------- */
+const ICP={home:'<path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/>',
+user:'<circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/>',
+mega:'<path d="m3 11 18-5v12L3 14z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+store:'<path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v9h14v-9"/><path d="M10 21v-5h4v5"/>',
+tag:'<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+compass:'<circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/>',
+ticket:'<path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M13 5v2M13 17v2M13 11v2"/>',
+brief:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+wrench:'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
+bag:'<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+pot:'<path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.9 6.8-.5-1.8a2 2 0 0 1 1.5-2.4l1.9-.5a2 2 0 0 1 2.4 1.5l.5 1.8"/>',
+baby:'<path d="M9 12h.01M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/>',
+paw:'<circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.8 1C6.5 17.5 4.5 16.8 4.5 16.8A3.5 3.5 0 0 1 5.5 10z"/>',
+car:'<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18.4 10.5 16 6.8A2 2 0 0 0 14.3 6H9.7a2 2 0 0 0-1.7.9L5.6 10.5 3.5 11.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+heart:'<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/>',
+key:'<circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/>',
+building:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/>',
+help:'<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/>',
+news:'<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>',
+bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
+spark:'<path d="M12 3l1.9 5.8L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.2z"/>',
+chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'};
+function ic(n,cls){return '<svg class="ic'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICP[n]||ICP.spark)+'</svg>'}
+const CATIC={job:'brief',svc:'wrench',sell:'bag',free:'gift',food:'pot',kids:'baby',lost:'paw',ride:'car',help:'heart',home:'key',realty:'building',q:'help',tip:'bulb',news:'news'};
+const icTile=(n,c)=>'<span class="ict" style="--c:'+c+'">'+ic(n)+'</span>';
 function chats(){
   const lp=S.posts[0],ld=activeDeals().filter(d=>!d.unclaimed)[0],le=upcoming()[0];
   const list=[
-    {id:'home',name:'Главная',type:'pin',av:'<span class="avem">🏠</span>',bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',prev:'Погода, новости и объявления',ts:0},
-    {id:'me',name:'Мой Pulse',type:'pin',av:'<span class="avem">🙋</span>',bg:'linear-gradient(180deg,#72d5fd,#2a9ef1)',prev:S.myReq?'<b>Бизнес:</b> '+esc(S.myReq.business):'Купоны, события, реклама бизнеса',ts:0},
-    {id:'feed',name:ADS_ONLY?'Объявления':'Лента района',type:'ch',av:'<span class="avem">📢</span>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',prev:lp?'<b>'+esc(nameOf(lp))+':</b> '+esc(lp.text):(S.demo?'Войдите, чтобы увидеть':'Напишите первый пост'),ts:lp&&lp.ts},
-    {id:'deals',name:'Бизнесы и скидки',type:'ch',av:'<span class="avem">🏷️</span>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',prev:ld?'<b>'+esc(ld.store)+':</b> '+esc(ld.title):(S.demo?'Войдите, чтобы увидеть':'Скоро здесь будут скидки'),ts:0},
+    {id:'home',name:'Главная',type:'pin',av:ic('home'),bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',prev:'Погода, новости и объявления',ts:0},
+    {id:'me',name:'Мой Pulse',type:'pin',av:ic('user'),bg:'linear-gradient(180deg,#72d5fd,#2a9ef1)',prev:S.myReq?'<b>Бизнес:</b> '+esc(S.myReq.business):'Купоны, события, реклама бизнеса',ts:0},
+    {id:'feed',name:ADS_ONLY?'Объявления':'Лента района',type:'ch',av:ic('mega'),bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',prev:lp?'<b>'+esc(nameOf(lp))+':</b> '+esc(lp.text):(S.demo?'Войдите, чтобы увидеть':'Напишите первый пост'),ts:lp&&lp.ts},
+    {id:'deals',name:'Бизнесы и скидки',type:'ch',av:ic('store'),bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',prev:ld?'<b>'+esc(ld.store)+':</b> '+esc(ld.title):(S.demo?'Войдите, чтобы увидеть':'Скоро здесь будут скидки'),ts:0},
     false&&{id:'news',name:'Новости',type:'ch',av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)',prev:newsPrev(),ts:0},
-    {id:'guide',name:'Чем заняться в Филадельфии',type:'ch',av:'<span class="avem">🗽</span>',bg:'linear-gradient(180deg,#c39bff,#7b4fe0)',prev:'Музеи, парки, история, с детьми — 26 мест',ts:0},
-    {id:'events',name:'События',type:'ch',av:'<span class="avem">🎭</span>',bg:'linear-gradient(180deg,#a0de7e,#54cb68)',prev:le?'<b>'+(+le.date.split('-')[2])+' '+MONTHS[+le.date.split('-')[1]-1]+':</b> '+esc(le.title):(S.demo?'Войдите, чтобы увидеть':'Ближайших событий нет'),ts:0}
+    {id:'guide',name:'Чем заняться в Филадельфии',type:'ch',av:ic('compass'),bg:'linear-gradient(180deg,#c39bff,#7b4fe0)',prev:'Музеи, парки, история, с детьми — 26 мест',ts:0},
+    {id:'events',name:'События',type:'ch',av:ic('ticket'),bg:'linear-gradient(180deg,#a0de7e,#54cb68)',prev:le?'<b>'+(+le.date.split('-')[2])+' '+MONTHS[+le.date.split('-')[1]-1]+':</b> '+esc(le.title):(S.demo?'Войдите, чтобы увидеть':'Ближайших событий нет'),ts:0}
   ];
   const mr=myRooms(),openR=jGet('pp.roomsOpen',false);
   if(!ADS_ONLY)ROOMS.forEach(r=>{const vis=S.q||S.view==='room-'+r[0]||(openR&&(!mr||mr.includes(r[0])));if(!vis)return;const l=S.roomLast[r[0]]||[],m=l[0];list.push({id:'room-'+r[0],name:r[1],type:'gr',av:ROOMICON[r[0]]||esc(initials(r[1])),bg:grad(r[0]),prev:m?'<b>'+esc(m.author===S.uid?'Вы':nameOf(m))+':</b> '+esc(m.text):(false&&DEMO.msgs[r[0]]?'<b>'+esc(DEMO.msgs[r[0]].slice(-1)[0].authorName)+':</b> '+esc(DEMO.msgs[r[0]].slice(-1)[0].text):(S.demo?'Войдите, чтобы читать':'Нет сообщений')),ts:m&&m.ts})});
@@ -1228,7 +1272,7 @@ function renderPane(){
   if(v==='deals'&&S.dmode==='deals')html+='<div class="topics" role="group" aria-label="Категории">'+DCATS.map(c=>'<button type="button" class="topic-chip" data-act="deal-cat" data-v="'+c[0]+'" aria-pressed="'+(S.dcat===c[0])+'">'+c[1]+'</button>').join('')+'</div>';
   html+='<div class="scroll" id="scroll"><div class="inner" id="inner">'+(S.demo?'<div class="banner" id="banner"></div>':'')+'<div id="list" style="display:contents"></div></div></div>';
   const ro=S.canWrite===false;
-  if(v==='feed')html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="post-choose">✍️ Войти и разместить объявление</button></div>':
+  if(v==='feed')html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="post-choose">Войти и разместить объявление</button></div>':
     '<div class="compose"><form id="composer"><div class="inbar">'+(S.cat==='all'?'<label for="post-cat" class="sr">Тема</label><select id="post-cat" required><option value="" selected disabled>Выберите тему…</option>'+CATS.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join('')+'</select>':'')+
     (S.hood==='all'?'<label for="post-hood" class="sr">Район</label><select id="post-hood">'+PICK.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('')+'</select>':'')+
     '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?(CATHINT[S.cat]||'Написать в «'+CAT[S.cat]+'»'):(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button></form></div>';
@@ -1513,7 +1557,7 @@ function alertsCard(){
     const tm=d&&d.temperature_2m_max?Math.round(d.temperature_2m_max[1]):null,tn=d&&d.temperature_2m_min?Math.round(d.temperature_2m_min[1]):null,ti=d&&d.weather_code?(WMO[d.weather_code[1]]||['',''])[0]:'';
     wx='<div class="al al-wx"><div class="wx-top"><span class="wx-ic">'+ic[0]+'</span><b>'+Math.round(c.temperature_2m)+'°F</b><small>'+fc(c.temperature_2m)+'°C · '+esc(ic[1])+'</small></div><span>'+(tm!==null?'Завтра '+ti+' '+tm+'°/'+tn+'°F · ':'')+'<em>'+esc(wxAdvice(c,d))+'</em></span></div>';}
   else wx='<div class="al al-wx"><span>🌡 Загружаем погоду…</span></div>';
-  return '<section class="hsec alerts"><div class="hhd"><h2>📢 Важно сегодня <span class="tdate">'+esc(new Date().toLocaleDateString('ru-RU',{day:'numeric',month:'long',timeZone:'America/New_York'}))+'</span></h2></div>'+wx+items.join('')+'</section>';
+  return '<section class="hsec alerts"><div class="hhd"><h2>'+ic('bell','h2i')+'Важно сегодня <span class="tdate">'+esc(new Date().toLocaleDateString('ru-RU',{day:'numeric',month:'long',timeZone:'America/New_York'}))+'</span></h2></div>'+wx+items.join('')+'</section>';
 }
 function dayCard(){
   loadWx();const n=dayNo(),jk=JOKES[n%JOKES.length],ph=PHRASES[(n*7+3)%PHRASES.length];
@@ -1537,21 +1581,21 @@ function updHome(){
   const ev=upcoming().slice(0,10);
   loadGuide();
   const hero=(S.uid?'':'<section class="hsec hhero"><h2>'+L('Русскоязычная Филадельфия','Вся Филадельфия')+'<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — '+L('бесплатно, на русском и украинском.','бесплатно и на родном языке.')+'</p><button type="button" class="hjoin" data-act="'+(INAPP?'auth':'login-g')+'"><span class="g">G</span>Войти через Google — 1 клик</button><div class="hjoin-s">Бесплатно: размещайте объявления, сохраняйте купоны, получайте новые скидки</div>')+
-    '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','📋','Объявления'],['events','📅','Афиша'],['deals','🏷️','Скидки и бизнесы'],['guide','🗽','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div>'+(S.uid?'':'</section>');
-  let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>📰 Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
+    '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','mega','#2f6fe0','Объявления'],['events','ticket','#2b9a4a','Афиша'],['deals','store','#e8890c','Скидки и бизнесы'],['guide','compass','#7b4fe0','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'">'+icTile(x[1],x[2])+'<span class="qt">'+x[3]+'</span></button>').join('')+'</div>'+(S.uid?'':'</section>');
+  let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>'+ic('news','h2i')+'Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
   h+=nws.length?nws.map(it=>'<a class="hnews'+(okPic(it.img)?' hn-pic':'')+'" href="'+esc(/^https:\/\//.test(it.link||'')?trLink(it.link):'#')+'" target="_blank" rel="noopener"><span class="hn-t"><span class="hn-src">'+esc(it.src)+' · '+esc(newsAgo(it.ts))+'</span><b>'+esc(it.t)+'</b></span>'+nimg(it,'hn-img')+'</a>').join(''):'<div class="hempty">'+(newsUrl()?'Загружаем новости…':'Новости скоро появятся.')+'</div>';
-  h+='</section><section class="hsec"><div class="hhd"><h2>'+(ADS_ONLY?'📋 Новые объявления':'💬 Лента района')+'</h2><button type="button" class="hmore" data-view="feed">'+(ADS_ONLY?'Все объявления ›':'Вся лента ›')+'</button></div>';
-  h+='<button type="button" class="hwrite" data-view="feed">'+(ADS_ONLY?'📢 Разместить объявление…':'✍️ Написать соседям…')+'</button>';
+  h+='</section><section class="hsec"><div class="hhd"><h2>'+(ADS_ONLY?ic('mega','h2i')+'Новые объявления':ic('chat','h2i')+'Лента района')+'</h2><button type="button" class="hmore" data-view="feed">'+(ADS_ONLY?'Все объявления ›':'Вся лента ›')+'</button></div>';
+  h+='<button type="button" class="hwrite" data-view="feed">'+(ADS_ONLY?ic('mega','hwi')+'Разместить объявление…':'Написать соседям…')+'</button>';
   h+=posts.length?'<div class="dscroll">'+posts.map(p=>postTile(p,'hpost')).join('')+'</div>':'<div class="hempty">'+(S.demo?'Войдите, чтобы увидеть объявления.':S.loading?'Загружаем объявления…':'Пока нет объявлений. Будьте первым!')+'</div>';
   h+='</section>';
   h+=adInline(0)+miniInline(0);
-  {h+='<section class="hsec"><div class="hhd"><h2>📅 Ближайшие события</h2><button type="button" class="hmore" data-view="events">Все события ›</button></div>'+(ev.length?'<div class="dscroll">'+ev.map(e=>evTile(e,'hev')).join('')+'</div>':'<div class="hempty">'+(S.loading?'Загружаем события…':'Ближайших событий пока нет.')+'</div>')+'</section>'}
+  {h+='<section class="hsec"><div class="hhd"><h2>'+ic('ticket','h2i')+'Ближайшие события</h2><button type="button" class="hmore" data-view="events">Все события ›</button></div>'+(ev.length?'<div class="dscroll">'+ev.map(e=>evTile(e,'hev')).join('')+'</div>':'<div class="hempty">'+(S.loading?'Загружаем события…':'Ближайших событий пока нет.')+'</div>')+'</section>'}
   {const bz=(typeof activeDeals==='function'?activeDeals():[]);const rb=recentBiz(),pick=rb.concat(bz.filter(d=>!rb.includes(d)&&bizImg(d.id))).concat(bz.filter(d=>!rb.includes(d))).filter((d,k,arr)=>arr.indexOf(d)===k).slice(0,12);
-   if(pick.length)h+='<section class="hsec"><div class="hhd"><h2>🏪 Бизнесы рядом</h2><button type="button" class="hmore" data-view="deals">Все бизнесы ›</button></div><div class="dscroll">'+pick.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),rb.includes(d)).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
+   if(pick.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('store','h2i')+'Бизнесы рядом</h2><button type="button" class="hmore" data-view="deals">Все бизнесы ›</button></div><div class="dscroll">'+pick.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),rb.includes(d)).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   {const G=(S.guide&&S.guide.items||[]).filter(x=>okPic(x.img)).slice(0,10);
-   if(G.length)h+='<section class="hsec"><div class="hhd"><h2>🗽 Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
+   if(G.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('compass','h2i')+'Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
   {const dl=activeDealsSafe().filter(d=>d.title||d.code).slice(0,12);
-   if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>🏷️ Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
+   if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('tag','h2i')+'Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   h+=installCard('home')+tgCard();
   h+='<section class="hsec hinvite"><b>Расскажите друзьям о Philly Pulse</b><span>Родителям, соседям, коллегам — '+L('всем, кто говорит по-русски.','всем своим в Филадельфии.')+'</span>'+shareBtn('','', 'Поделиться')+'</section>';
   if(list.dataset.sig!==h){const st=sc?sc.scrollTop:0;list.innerHTML=h;list.dataset.sig=h;if(sc)sc.scrollTop=st}
@@ -1704,14 +1748,14 @@ const CATEMO={job:'💼',svc:'🛠️',sell:'🛍️',free:'🎁',food:'🥧',ki
 const CATBG={job:'linear-gradient(160deg,#ffb86b,#e8590c)',svc:'linear-gradient(160deg,#38c6a6,#0b7a6b)',sell:'linear-gradient(160deg,#9b8cff,#5b3fd1)',home:'linear-gradient(160deg,#ff8fb1,#c2185b)',realty:'linear-gradient(160deg,#4fb3ff,#1565c0)'};
 function postImg1(p){if(!p.img)return '';const u=S.imgs[p.id];if(u===undefined)loadPostImg(p.id);return u||''}
 function postTile(p,act){const t=String(p.text||'').replace(/^[^\wА-Яа-яЁё]+/,'').split('\n')[0];
-  return tile({bg:CATBG[p.cat]||'linear-gradient(160deg,#7aa2ff,#3b5bdb)',img:postImg1(p),emo:CATEMO[p.cat]||'📌',tag:((isNewPost(p)||Date.now()-(p.ts||0)<864e5)?'<span class="dt-tag new">новое</span>':''),title:t.slice(0,70),sub:nameOf(p)+' · '+listTime(p.ts),act:act||'pjump',id:p.id})}
+  return tile({bg:CATBG[p.cat]||'linear-gradient(160deg,#7aa2ff,#3b5bdb)',img:postImg1(p),emo:CATIC[p.cat]?ic(CATIC[p.cat],'dti'):'📌',tag:((isNewPost(p)||Date.now()-(p.ts||0)<864e5)?'<span class="dt-tag new">новое</span>':''),title:t.slice(0,70),sub:nameOf(p)+' · '+listTime(p.ts),act:act||'pjump',id:p.id})}
 function feedBrowse(list){
   let h='<div class="dhero ads"><span class="dh-n">'+list.length+' '+plural(list.length,'объявление','объявления','объявлений')+'</span><h2>Объявления для своих</h2><p>Работа, услуги, отдам даром, домашняя еда, потерялось-нашлось. Разместить — бесплатно.</p></div>';
-  h+='<div class="fidea"><div class="fidea-h">Что можно разместить — бесплатно:</div><div class="fidea-s">'+[['free','🎁','Отдам даром'],['food','🥧','Домашняя выпечка'],['lost','🐾','Потерялось / нашлось'],['kids','🧸','Няня, кружки'],['ride','🚗','Подвезу'],['help','🤝','Помощь соседям'],['svc','🛠️','Мои услуги'],['job','💼','Работа'],['home','🏠','Сдам / сниму'],['sell','🛍️','Продам']].map(x=>'<button type="button" class="fidea-b" data-act="qa-post" data-v="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></div>';
-  h+=row('🆕 Самые новые','',list.slice(0,10).map(p=>postTile(p)).join(''));
+  h+='<div class="fidea"><div class="fidea-h">Что можно разместить — бесплатно:</div><div class="fidea-s">'+[['free','Отдам даром'],['food','Домашняя выпечка'],['lost','Потерялось / нашлось'],['kids','Няня, кружки'],['ride','Подвезу'],['help','Помощь соседям'],['svc','Мои услуги'],['job','Работа'],['home','Сдам / сниму'],['sell','Продам']].map(x=>'<button type="button" class="fidea-b" data-act="qa-post" data-v="'+x[0]+'">'+icTile(CATIC[x[0]],CATCOL[x[0]])+x[1]+'</button>').join('')+'</div></div>';
+  h+=row(ic('spark','h2i')+'Самые новые','',list.slice(0,10).map(p=>postTile(p)).join(''));
   CATS.forEach(c=>{const L=list.filter(p=>p.cat===c[0]);if(!L.length)return;
     const nn=L.filter(isNewPost).length;
-    h+=row((CATEMO[c[0]]||'')+' '+esc(c[1])+(nn?' <span class="tc-new">'+nn+' '+plural(nn,'новое','новых','новых')+'</span>':''),'<button type="button" data-act="feed-cat" data-v="'+c[0]+'">Все '+L.length+' ›</button>',L.slice(0,12).map(p=>postTile(p)).join(''))});
+    h+=row((CATIC[c[0]]?ic(CATIC[c[0]],'h2i'):'')+esc(c[1])+(nn?' <span class="tc-new">'+nn+' '+plural(nn,'новое','новых','новых')+'</span>':''),'<button type="button" data-act="feed-cat" data-v="'+c[0]+'">Все '+L.length+' ›</button>',L.slice(0,12).map(p=>postTile(p)).join(''))});
   return h+'<div class="dirhdr">Все объявления — сначала новые</div>';
 }
 function jumpTo(el){if(!el)return;el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.remove('hl-flash');void el.offsetWidth;el.classList.add('hl-flash')}
@@ -2208,7 +2252,7 @@ function whatsNew(){
   const {dU,eU,nU}=newStats(),fU=unread('feed'),chU=roomsShown().reduce((n,r)=>n+unread('room-'+r[0]),0);
   const L=[['news','📰','Новости',nU],['events','📅','События',eU],['deals','🏷️','Бизнесы и скидки',dU],['feed','📋','Объявления',fU]].concat(ADS_ONLY?[]:[['chats','👥','Чаты',chU]]).filter(x=>x[3]>0);
   if(!L.length)return '';
-  return '<section class="hsec hnew"><div class="hhd"><h2>✨ Что нового</h2></div><div class="hn-list">'+L.map(x=>'<button type="button" class="hn" data-view="'+x[0]+'"><span class="hn-i">'+x[1]+'</span><span class="hn-l">'+x[2]+'</span><span class="hn-c">+'+(x[3]>99?'99+':x[3])+'</span><span class="hn-go" aria-hidden="true">›</span></button>').join('')+'</div></section>';
+  return '<section class="hsec hnew"><div class="hhd"><h2>'+ic('spark','h2i')+'Что нового</h2></div><div class="hn-list">'+L.map(x=>'<button type="button" class="hn" data-view="'+x[0]+'"><span class="hn-i">'+x[1]+'</span><span class="hn-l">'+x[2]+'</span><span class="hn-c">+'+(x[3]>99?'99+':x[3])+'</span><span class="hn-go" aria-hidden="true">›</span></button>').join('')+'</div></section>';
 }
 function badgeCard(){
   if(!isStandalone()||!('setAppBadge' in navigator)||!('Notification' in window)||Notification.permission!=='default')return '';
@@ -2334,7 +2378,7 @@ function loginSheet(why){
 function needLogin(why){const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet(why))}
 function quickActs(){return '<div class="qa" style="margin-top:0"><button type="button" class="main" data-act="post-choose">✍️ Разместить объявление</button><button type="button" data-act="qa-go" data-v="feed">📋 Смотреть объявления</button><button type="button" data-act="qa-go" data-v="events">📅 Смотреть афишу</button><button type="button" data-act="qa-go" data-v="deals">🏷 Скидки и бизнесы</button><button type="button" data-act="qa-go" data-v="home">🏠 Главная</button></div>'}
 function postChooser(){
-  const it=(act,v,emo,t,sub)=>'<button type="button" class="pc-it" data-act="'+act+'" data-v="'+v+'"><span class="pc-e">'+emo+'</span><span><b>'+t+'</b><small>'+sub+'</small></span></button>';
+  const it=(act,v,emo,t,sub)=>'<button type="button" class="pc-it" data-act="'+act+'" data-v="'+v+'"><span class="pc-e">'+(CATIC[v]?icTile(CATIC[v],CATCOL[v]):emo)+'</span><span><b>'+t+'</b><small>'+sub+'</small></span></button>';
   return '<h2 style="font-size:20px">Что хотите разместить?</h2><p style="margin:4px 0 12px;color:var(--mute)">Бесплатно. Выберите, куда:</p><div class="pc">'+
     it('qa-post','job','💼','Работа','вакансия или ищу работу')+
     it('qa-post','svc','🛠️','Услуги','ремонт, красота, репетитор, перевозки')+
