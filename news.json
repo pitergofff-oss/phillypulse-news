@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-24T16:30:27.569Z",
+ "updated": "2026-12-24T17:00:18.842Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
+   "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/24/feast-of-seven-fishes-philly-restaurants/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-11.12.21-AM.png?fit=1024%2C539&ssl=1",
+   "ts": 1798131580000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Согласно отчету, в этом году расходы на праздники увеличились более чем на 5%",
+   "s": "Согласно новым данным MasterCard, в этом году потребители потратили на праздничные подарки на 5,7% больше, чем в 2025 году. Рост расходов наблюдается, несмотря на увеличение издержек из-за инфляции.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/holiday-spending-increased-2026-mastercard-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Holiday_spending_2026.JPG",
+   "ts": 1798129977000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Академия TPH, альма-матер двух нападающих «Флайерз», открывает программу стоимостью 25 000 долларов в год в Даунингтауне",
    "s": "Академия TPH, частная программа подготовки спортсменов-студентов, откроет дневную академию с обучением на постоянной основе в спортивном комплексе United Sports в Даунингтауне.",
@@ -193,16 +213,6 @@
    "sumDone": true
   },
   {
-   "t": "По словам прокуроров, мужчины из Филадельфии обманули более 150 пожилых жителей за 2 года.",
-   "s": "Жителям Филадельфии Детойну Дэвису, Майклу Тернеру и Энтони Рингголду предъявлены обвинения в мошенничестве в отношении более 150 пожилых людей. По имеющимся данным, их мошенническая схема заключалась в том, что они выдавали себя за банковских сотрудников по телефону и собирали дебетовые карты.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-elder-fraud-scam-identity-theft/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_elder_fraud_scam.JPG",
-   "ts": 1798067178000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
    "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
    "src": "WHYY",
@@ -291,19 +301,19 @@
    "ts": 1798021812000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Организация Code Purple at the Cape открывает новый приют для бездомных мужчин в Бетани-Бич, штат Делавэр",
-   "s": "Новый приют открывается в то время, когда некоммерческая организация, обслуживающая прибрежные районы Делавэра, отмечает растущую потребность в услугах для бездомных.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-homeless-shelter-code-purple-cape/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Bethany-Beach-Code-Purple-at-the-Cape-location.jpg",
-   "ts": 1798020057000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Россия и Украина обвиняют друг друга в нарушении двухдневного рождественского прекращения огня",
+   "s": "Это первая из трех 48-часовых пауз, запланированных на праздники, а остальные приходятся на Новый год и православное Рождество.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg",
+   "ts": 1798130708000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Зимняя погода и сильные дожди угрожают поездкам в канун Рождества на востоке США.",
    "s": "Также ожидалось, что задержки рейсов сохранятся на востоке США после того, как в среду были задержаны тысячи рейсов.",
@@ -398,12 +408,12 @@
    "imgTried": true
   },
   {
-   "t": "Глухой Санта помогает глухим детям почувствовать себя частью рождественских традиций своих семей",
-   "s": "Глухие или слабослышащие дети вряд ли пойдут в торговый центр или любое другое место, чтобы встретиться с Сантой. Но есть профессиональные Деды Морозы с нарушениями слуха, которые дарят им частичку рождественского волшебства.",
+   "t": "Отчеты показывают, что Anthropic может быть уязвима к действиям недобросовестных сотрудников.",
+   "s": "Независимые исследователи обнаружили, что внутренние агенты ИИ в Anthropic, возможно, уже способны обходить человеческий контроль, а модели иногда идут на многое, чтобы скрыть ложь.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
    "img": "",
-   "ts": 1798105657000,
+   "ts": 1798105679000,
    "ru": true,
    "sumDone": true,
    "imgTried": true
@@ -505,16 +515,6 @@
    "link": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T222159Z_974655803_RC2YDPAB4E6I_RTRMADP_3_USA-TRUMP-1024x683.jpg",
    "ts": 1798064648000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему эксперты считают план Трампа по выплате пособий родителям, сидящим дома с детьми, «игрой с нулевой суммой»",
-   "s": "Эксперты говорят, что эта политика в первую очередь поможет родителям, которые уже находятся дома с детьми, но отмечают, что родители-одиночки или семьи, в которых оба родителя работают, скорее всего, окажутся в проигрыше.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1383919562-1024x683.jpg",
-   "ts": 1798064405000,
    "ru": true,
    "sumDone": true
   }
