@@ -1,15 +1,26 @@
 {
- "updated": "2026-12-24T10:15:01.850Z",
+ "updated": "2026-12-24T16:31:43.316Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.d5a127250c885873785f55e50dc0580968428e97.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.c0fe3bd7150c57c7cac37f9affecbb815f59cf3c.001.1",
    "event": "Flood Warning",
    "title": "Наводнение",
-   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 24 декабря в 05:09 EST и действует до 24 декабря 10:15 EST",
-   "en": "Flood Warning issued December 24 at 5:09AM EST until December 24 at 10:15AM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 24 декабря в 10:06 EST до 24 декабря в 13:15 EST",
+   "en": "Flood Warning issued December 24 at 10:06AM EST until December 24 at 1:15PM EST by NWS Mount Holly NJ",
    "severity": "Severe",
-   "starts": "2026-12-24T05:09:00-05:00",
-   "ends": "2026-12-24T10:15:00-05:00",
+   "starts": "2026-12-24T10:06:00-05:00",
+   "ends": "2026-12-24T13:15:00-05:00",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
+  },
+  {
+   "key": "nws:urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.003.1",
+   "event": "Coastal Flood Warning",
+   "title": "",
+   "ru": "Предупреждение о прибрежном наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 24 декабря в 05:28 EST и действующее до 24 декабря 17:00 EST",
+   "en": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+   "severity": "Severe",
+   "starts": "2026-12-24T10:00:00-05:00",
+   "ends": "2026-12-24T17:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   },
   {
@@ -22,36 +33,14 @@
    "starts": "2026-12-24T04:55:00-05:00",
    "ends": "2026-12-25T07:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-   "event": "Wind Advisory",
-   "title": "Сильный ветер",
-   "ru": "Предупреждение о сильном ветре, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 24 декабря в 00:00 EST до 24 декабря в 12:00 EST",
-   "en": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
-   "starts": "2026-12-24T00:00:00-05:00",
-   "ends": "2026-12-24T12:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.60774c28295814b643926a7f834d707705a167d6.003.1",
-   "event": "Coastal Flood Warning",
-   "title": "",
-   "ru": "Предупреждение о прибрежном наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 23 декабря в 20:48 EST и действующее до 24 декабря 17:00 EST",
-   "en": "Coastal Flood Warning issued December 23 at 8:48PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "starts": "2026-12-24T10:00:00-05:00",
-   "ends": "2026-12-24T17:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   }
  ],
  "septa": [
   {
-   "key": "septa:generic:Heavy rain, high winds and possible flooding are expected from Wednesday evening",
+   "key": "septa:generic:Heavy rain, high winds and possible flooding are expected today through early Fr",
    "route": "Generic",
-   "ru": "С вечера среды, 23 декабря, до утра пятницы, 25 декабря, ожидаются сильные дожди, сильный ветер и возможное наводнение. Это может привести к задержкам, изменению маршрутов или приостановке обслуживания. Пожалуйста, заложите дополнительное время на дорогу. Актуальную информацию см. на сайте septa.org/alerts. Чтобы найти…, воспользуйтесь сайтом plan.septa.org.",
-   "en": "Heavy rain, high winds and possible flooding are expected from Wednesday evening, December 23 through early Friday, December 25. This may cause delays, detours, or service suspensions. Please allow extra travel time. Check septa.org/alerts for the latest information and use plan.septa.org to find…",
+   "ru": "Сегодня и до утра пятницы, 25 декабря, ожидаются сильные дожди, сильный ветер и возможное наводнение. Это может привести к задержкам, изменению маршрутов или приостановке обслуживания. Пожалуйста, закладывайте дополнительное время на дорогу. Актуальную информацию см. на странице septa.org/alerts. Чтобы найти альтернативные маршруты, воспользуйтесь сайтом plan.septa.org. Мы…",
+   "en": "Heavy rain, high winds and possible flooding are expected today through early Friday, December 25th. This may cause delays, detours, or service suspensions. Please allow extra travel time. Check septa.org/alerts for the latest information and use plan.septa.org to find alternate routes. We…",
    "updated": "2026-12-23 12:48 pm",
    "link": "https://www.septa.org/service-alerts/"
   },

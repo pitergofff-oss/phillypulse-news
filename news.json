@@ -1,7 +1,137 @@
 {
- "updated": "2026-12-24T10:13:50.716Z",
+ "updated": "2026-12-24T16:30:27.569Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Академия TPH, альма-матер двух нападающих «Флайерз», открывает программу стоимостью 25 000 долларов в год в Даунингтауне",
+   "s": "Академия TPH, частная программа подготовки спортсменов-студентов, откроет дневную академию с обучением на постоянной основе в спортивном комплексе United Sports в Даунингтауне.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/tph-academy-downingtown-united-sports-travis-konecny-cole-knuble/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/united-sports-aerial-downingtown.jpg",
+   "ts": 1798129007000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Книга Мормона» возвращается в Филадельфию на неделю в январе",
+   "s": "«Книга Мормона», мюзикл, удостоенный премии «Тони», от создателей «Южного парка», возвращается в филадельфийский театр «Форрест» с 26 по 31 января. Стоимость билетов — от 70,50 $.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/book-of-mormon-philadelphia-2027-forrest-theatre/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/BookofMormon.jpg",
+   "ts": 1798127170000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Листовка в Южной Филадельфии предупреждает «пирата с крыльца»: «Если я тебя увижу, я на тебя нападу»",
+   "s": "Забавная табличка в Южной Филадельфии предупреждает вора, крадущего посылки с крыльца: «Если я тебя увижу, я на тебя нападу».На листовке, замеченной на пересечении 9-й улицы и улицы Рид, изображена фотография предполагаемого вора посылок.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/porch-pirate-package-thief-funny-sign-south-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122326_package_thief_flyer.jpg",
+   "ts": 1798123976000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "6ABC берет на работу метеоролога из Детройта для утренних прогнозов погоды",
+   "s": "Метеоролог Майк Тейлор присоединился к команде Action News на канале 6ABC, где он будет вести утренние прогнозы погоды по выходным и в некоторые будние дни, сообщили на канале. Тейлор перешел из WXYZ-TV, филиала ABC в Детройте.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/6abc-meteorologist-mike-taylor-detroit-weather-reports/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122426_Mike_Taylor_6ABC.png",
+   "ts": 1798123869000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Нужны планы на канун Рождества в последнюю минуту? Крытые места на сегодняшнем матче «Иглз» стоят всего 20 $",
+   "s": "Нужны планы на канун Рождества в Филадельфии в последнюю минуту? Крытые места на сегодняшний матч «Иглз» — «Тексанс» на стадионе Lincoln Financial Field предлагаются всего за 20 $.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-christmas-eve-game-cheap-tickets-texans-covered-seats/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/0646_09132023_Phillies_Braves_Frese.original.jpg",
+   "ts": 1798123133000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "11 учащимся предъявлены обвинения после драки на баскетбольном матче между командами Pennridge и North Penn",
+   "s": "Отделение полиции округа Пенридж предъявило уголовные обвинения 11 ученикам школ Пенридж и Норт-Пенн, начиная от простого нападения и заканчивая хулиганством, после драки, произошедшей во время баскетбольного матча между двумя школами.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/students-charged-brawl-pennridge-north-penn-basketball/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/pennridge_charges.jpg",
+   "ts": 1798120780000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор матча «Иглз» — «Тексанс»: 5 вещей, на которые стоит обратить внимание",
+   "s": "«Филадельфия Иглз» и «Хьюстон Тексанс» сыграют бессмысленный футбольный матч под проливным дождем в канун Рождества на канале (Amazon Prime), за просмотр которого неместным жителям придется заплатить. Скажем так, не ожидается, что игра соберет сумасшедшие рейтинги. Вот наши…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-preview-5-things-watch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-26T231702Z_2022513596_MT1USATODAY30192491_RTRMADP_3_NFL-DALLAS-COW.JPG",
+   "ts": 1798119383000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Крупнейшая выставка экшен-фигурок» на Восточном побережье вернется в Кинг-оф-Пруссию с более чем 400 стендами продавцов",
+   "s": "Покупайте винтажные игрушки, экшен-фигурки, карты Pokémon и ретро-видеоигры на выставке ZOLOCON 2027 в Кинг-оф-Прушии с 26 по 28 февраля. Планируется более 400 торговых стендов.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/zolocon-2027-king-of-prussia-toy-show-action-figures/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/zoloconfloor_1.png",
+   "ts": 1798117261000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Статуя Билли Пенна обернута; Что открыто/закрыто в Рождество; Управление электросетью | Утренний обзор",
+   "s": "#BILLYPENNGRAM ДНЯ Праздничное настроение в Белла-Виста (Фото: @barbhmphilly) Итоги года Billy Penn: обзор 2026 года Мы дожили до конца 2026 года благодаря вам […] Публикация «Итоги года Billy Penn; Что открыто/закрыто в Рождество; Управление электросетью |…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/24/billy-penn-wrapped-christmas-day-philly-open-closed-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-1.13.49-AM.png?fit=1024%2C989&ssl=1",
+   "ts": 1798115400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В этом году спрос на NeeDoh резко вырос. Как и количество звонков в токсикологические центры, связанных с этими мягкими игрушками.",
+   "s": "В этом году резко возросла популярность мягких игрушек, особенно продукции NeeDoh. Токсикологические центры в Соединенных Штатах, включая центр при Детской больнице Филадельфии (CHOP), сообщают о резком увеличении количества звонков, связанных с этими игрушками. Дети получали ожоги, когда клали их в микроволновую печь. Другие…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/needoh-squishy-toys-dangers-poison-control-centers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Needoh_2.png",
+   "ts": 1798113609000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Рождественские угощения, шоу Disney On Ice, юбилей Splintered Sunlight, Cirque du Soleil, празднование Кванзы и многое другое в разделе «Чем заняться» на этой неделе.",
+   "s": "24–27 декабря: празднование Кванзаа в Делавэре, рождественский ужин в Южном Джерси и Splintered Sunlight в пригородах Филадельфии — вот некоторые из главных событий этой недели.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/things-to-do-december-2026-weekend-4/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2023/10/2023-09-27-e-lee-oaks-pa-expo-center-cirque-du-soleil-bazzar-trapeze.jpeg",
+   "ts": 1798111802000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Кванзаа, рожденный из пепла, отмечает свое 60-летие праздничными мероприятиями в Филадельфии",
+   "s": "Зимний фестиваль африканской культуры появился в Филадельфии вскоре после его создания в Окленде, штат Калифорния, в 1966 году.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/kwanzaa-celebrations-philadelphia/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/kwanzaa-kinara-philadelphia-2023.jpg",
+   "ts": 1798110024000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Я посетил Рождественскую деревню в Филадельфии на фоне сообщений о преступлениях и снижении продаж. Вот что я обнаружил.",
+   "s": "Когда 21 декабря я приехал на рождественский рынок в парке LOVE, […] Публикация «Я посетил рождественскую деревню в Филадельфии на фоне сообщений о преступлениях и снижении продаж. Вот что я узнал. Впервые опубликовано на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/24/philadelphia-christmas-village-love-park-sales-crime-crowds/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8814-scaled.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1798110000000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Данина Гарсия из Филадельфии названа Учителем года штата Пенсильвания. Она планирует использовать эту платформу, чтобы делиться радостью от преподавания",
    "s": "Учитель старшей школы по программе «Обучение в новом контексте» говорит, что счастье учащихся является одним из показателей успеха.",
@@ -73,102 +203,12 @@
    "sumDone": true
   },
   {
-   "t": "Бобби Шанц, последний из ныне живущих игроков «Филадельфия Атлетикс», скончался в возрасте 101 года",
-   "s": "Бобби Шанц, леворукий питчер и уроженец Поттстауна, который в 1952 году стал самым ценным игроком Американской лиги в составе «Филадельфия Атлетикс», скончался на прошлой неделе в возрасте 101 года, сообщила его семья в среду. Шанц был последним из оставшихся в живых игроков «Филадельфия Атлетикс» и…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/bobby-shantz-dies-philadelphia-athletics-mlb-pitcher/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_Bobby_Shatntz.png",
-   "ts": 1798063332000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
-   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
-   "ts": 1798062550000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
    "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/08-25-2025-k-paynter-SEPTA-cuts-reax-in-South-Philly-6-cropped.jpg",
    "ts": 1798062440000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» — «Тексанс»: прогнозы экспертов, коэффициенты ставок и многое другое для бессмысленного кануна Рождества",
-   "s": "По всем признакам, матч «Иглз» с «Тексанс» в канун Рождества обещает быть чем угодно, но только не обязательным к просмотру по телевизору.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
-   "ts": 1798061442000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» поместили раннинбека Сакуона Баркли, квотербека Джо Милтона и дефенсив-тэкла Байрона Янга в список травмированных игроков",
-   "s": "Список травмированных игроков «Иглз» увеличился втрое перед Рождеством.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-place-saquon-barkley-joe-milton-byron-young-injured-reserve/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-26T194625Z_882561253_MT1USATODAY30452424_RTRMADP_3_NFL-PHILADELP_X84G6Ry.JPG",
-   "ts": 1798061235000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пять игроков, которых «Иглз» должны остановить до конца сезона",
-   "s": "«Филадельфия Иглз» математически лишились шансов на выход в плей-офф, и им осталось сыграть три бессмысленные игры. На данном этапе сезона нет смысла выпускать на поле нескольких травмированных игроков, которые имеют решающее значение для…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T220312Z_1288547548_MT1USATODAY30547888_RTRMADP_3_NFL-PHILADELPH.JPG",
-   "ts": 1798059551000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Old Navy откроет магазин в Фэшн-Дистрикте после принятия решения о закрытии двух других магазинов в Филадельфии",
-   "s": "Old Navy планирует открыть новый магазин в Фэшн-Дистрикте осенью 2027 года. Это заявление было сделано после того, как ритейлер подал в органы штата уведомления о закрытии магазинов в Центр-Сити и торговом центре Franklin Mall.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/old-navy-relocate-fashion-district/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Old_Navy_CC.original.jpg",
-   "ts": 1798059248000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Наполните сумку винтажной одеждой всего за 10 $ на этой масштабной распродаже в Филадельфии",
-   "s": "Покопайтесь в более чем 1800 кг винтажной одежды и наполните сумку за 10 $ на временной распродаже в Филадельфии, которая пройдет 17 января в Groundfloor at Craft Hall.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-10-dollar-vintage-clothing-fill-a-bag-sale/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/pexels-neosiam-38909990.jpg",
-   "ts": 1798059092000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Садовый магазин Floral & Hardy в Скиппаке закрывается навсегда",
-   "s": "Садовый центр и магазин подарков Floral and Hardy в Скиппаке окончательно закроется 31 декабря 2026 года. Расположенное рядом кафе Blossom продолжит свою работу, а в освободившееся помещение переедет новое предприятие.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/floral-and-hardy-closing-skippack-gardening/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Floral_and_Hardy_closure.jpg",
-   "ts": 1798055013000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Листовка в Южной Филадельфии предупреждает «пирата с крыльца»: «Если я тебя увижу, я на тебя нападу»",
-   "s": "Забавная табличка в Южной Филадельфии предупреждает вора, крадущего посылки с крыльца: «Если я тебя увижу, я на тебя нападу».На листовке, замеченной на пересечении 9-й улицы и улицы Рид, изображена фотография предполагаемого вора посылок.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/porch-pirate-package-thief-funny-sign-south-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_package_thief_flyer.jpg",
-   "ts": 1798053526000,
    "ru": true,
    "sumDone": true
   },
@@ -261,49 +301,50 @@
    "ts": 1798020057000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нёрса",
-   "s": "В этом сезоне НБА у болельщика «Сиксерс» Ника Зерно появился новый подход. Он смотрит […] Публикация «Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нерса» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/sixers-fan-graphic-design-ai-art-project-nick-nurse-76ers-nba/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Nurse-Zerno-two-box-scaled.jpg?fit=1024%2C576&ssl=1",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Риск отключения электроэнергии в энергосистеме Центральной Атлантики растет по мере увеличения спроса со стороны центров обработки данных",
-   "s": "Последний аукцион PJM еще больше отдаляет энергосистему от целевого показателя надежности на 2029 год, а цены на мощность в четвертый раз достигают верхнего предела.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/mid-atlantic-electricity-grid-data-center-demand/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2024/03/heat-electric-utility-DOE-031924.jpeg",
-   "ts": 1797986001000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рождественский шторм может принести сильный дождь и ветер в Филадельфию",
-   "s": "Самый сильный дождь ожидается с ночи перед Рождеством до рождественского утра.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/christmas-rain-storm-philadelphia/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/11/2018-01-23-e-lee-philadelphia-skyline-rain-2.jpg",
-   "ts": 1797979426000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Конгресс-отель в Атлантик-Сити получает отсрочку в последнюю минуту, поскольку штат покрывает его убытки и обдумывает будущее объекта недвижимости",
-   "s": "Штат потратит до 1,6 млн долларов США в течение восьми месяцев, чтобы сохранить убыточный отель Sheraton открытым, и еще 750 000 долларов США на планирование его будущего.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/atlantic-city-sheraton-losses-future/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/atlantic-city-convention-center-sheraton-file.jpg",
-   "ts": 1797979095000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Зимняя погода и сильные дожди угрожают поездкам в канун Рождества на востоке США.",
+   "s": "Также ожидалось, что задержки рейсов сохранятся на востоке США после того, как в среду были задержаны тысячи рейсов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T174428Z_1777652184_RC2ODPAY729W_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL-1024x683.jpg",
+   "ts": 1798127480000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Россия и Украина обвиняют друг друга в нарушении рождественского прекращения огня",
+   "s": "Россия и Украина обвинили друг друга в нарушении двухдневного рождественского прекращения огня. Это первая из трех запланированных 48-часовых пауз в боевых действиях на праздники. Другие паузы запланированы на Новый год и православное Рождество.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "ts": 1798123234000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Путешествия в праздничные дни грозят большим хаосом. А в Украине и России начинается временное прекращение огня",
+   "s": "Тысячи рейсов были задержаны после того, как на Восточное побережье обрушился сильный зимний шторм. Кроме того, временное прекращение огня между Украиной и Россией наступило через день после того, как Россия начала смертоносные атаки.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "img": "",
+   "ts": 1798111818000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Террорист-смертник убил 27 человек и ранил около 20 на похоронах на северо-западе Пакистана",
+   "s": "По словам официальных лиц, террорист-смертник привел в действие свой пояс смертника среди скорбящих на похоронах местного жителя на северо-западе Пакистана. Это стало одним из самых смертоносных нападений в стране за последние годы.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
+   "ts": 1798110786000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Ночное небо сильно изменится, если SpaceX запустит 1 миллион центров обработки данных с ИИ",
    "s": "Учитывая, что на орбите уже находится 17 000 спутников, полосы, которые они оставляют на снимках, сделанных наземными телескопами, уже оказывают влияние на астрономию. Резкое увеличение числа космических центров обработки данных может значительно ухудшить ситуацию.",
@@ -313,17 +354,6 @@
    "ts": 1798106460000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Вспоминая Фрэнки Валли, фронтмена The Four Seasons с фальцетным голосом",
-   "s": "У Валли, который скончался 20 декабря, было множество хитов, входивших в топ-40 в 1960-х и 1970-х годах, включая «Sherry» и «Big Girls Don't Cry». Его жизнь легла в основу бродвейского хита «Парни из Джерси». Первоначально транслировалось в 2007 году.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-   "img": "",
-   "ts": 1798106400000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   },
   {
    "t": "ИИ угрожает безопасности в Интернете, но эти секретные передачи времен холодной войны остаются невзламываемыми",
@@ -346,6 +376,17 @@
    "sumDone": true
   },
   {
+   "t": "Вспоминая Фрэнки Валли, фронтмена The Four Seasons с фальцетным голосом",
+   "s": "У Валли, который скончался 20 декабря, было множество хитов, входивших в топ-40 в 1960-х и 1970-х годах, включая «Sherry» и «Big Girls Don't Cry». Его жизнь легла в основу бродвейского хита «Парни из Джерси». Первоначально транслировалось в 2007 году.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+   "img": "",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
    "t": "Утренний обзор новостей",
    "s": "Неблагоприятные погодные условия нарушают праздничные поездки в некоторых частях страны, как расходы американцев в 2026 году соотносятся с предыдущими годами, Украина отмечает Сочельник кратковременным прекращением огня с Россией.",
    "src": "NPR",
@@ -357,24 +398,15 @@
    "imgTried": true
   },
   {
-   "t": "Цена на дизельное топливо впервые за несколько месяцев опустилась ниже 5 долларов за галлон",
-   "s": "В сентябре цены на дизельное топливо достигли исторического максимума из-за войн в Иране и Украине. Что сейчас приводит к снижению цены?",
+   "t": "Глухой Санта помогает глухим детям почувствовать себя частью рождественских традиций своих семей",
+   "s": "Глухие или слабослышащие дети вряд ли пойдут в торговый центр или любое другое место, чтобы встретиться с Сантой. Но есть профессиональные Деды Морозы с нарушениями слуха, которые дарят им частичку рождественского волшебства.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg",
-   "ts": 1798101830000,
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+   "img": "",
+   "ts": 1798105657000,
    "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "США и Китай договорились продлить торговое перемирие на 6 месяцев",
-   "s": "Две крупнейшие экономики мира договорились поддерживать низкие тарифные ставки и ослабить экспортные ограничения, например, на редкоземельные элементы Китая, которые необходимы для производства продукции — от электромобилей до истребителей и ракет.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
-   "ts": 1798093985000,
-   "ru": true,
-   "sumDone": true
+   "sumDone": true,
+   "imgTried": true
   },
   {
    "t": "Россия бомбит Украину накануне рождественского перемирия",
@@ -485,37 +517,6 @@
    "ts": 1798064405000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Из-за буллинга эти семьи перешли на домашнее обучение. Уход из государственной школы был сопряжен с издержками",
-   "s": "В четвертом классе Джерин Брю — когда-то жизнерадостный ребенок — стала подавленной, тревожной и раздражительной.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/education/bullying-drove-these-families-to-homeschooling-leaving-public-school-came-at-a-cost",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343048065665-1024x683.jpg",
-   "ts": 1798063931000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Снег и сильные дожди мешают путешествиям в период рождественских праздников",
-   "s": "Неблагоприятные погодные условия осложняют поездки в праздничные дни: на Среднем Западе бушует метель, в Техасе пронесся смертоносный торнадо, а на Восточном побережье ожидаются сильные дожди.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8381x5587+0+0/resize/8381x5587!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F5a%2Ffcabaefc475b8eb6ecebf52a4b75%2Fap26357482051614.jpg",
-   "ts": 1798046389000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Журналист, который первым опубликовал историю Эпштейна, рассказывает о Законе о прозрачности материалов по делу Эпштейна II",
-   "s": "Публикации Джули К. Браун в Miami Herald привели к аресту Джеффри Эпштейна в 2019 году по обвинению в торговле людьми с целью сексуальной эксплуатации. Она говорит, что смерть Эпштейна в тюрьме и новые обвинения в адрес президента Трампа заслуживают дальнейшего расследования.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "img": "",
-   "ts": 1798038940000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   }
  ]
 }

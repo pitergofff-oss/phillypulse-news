@@ -1,18 +1,31 @@
 {
- "updated": "2026-12-24T10:15:02.088Z",
- "jobsUpdated": "2026-12-23T13:41:06.402Z",
+ "updated": "2026-12-24T16:31:43.528Z",
+ "jobsUpdated": "2026-12-24T16:31:43.528Z",
  "jobs": [
   {
-   "id": "jb--1414281977539109000",
+   "id": "jb--3543679146293573000",
+   "title": "Bilingual School Psychologist (Evaluations Only)",
+   "company": "Aspire Educational Services",
+   "place": "Philadelphia, PA",
+   "hood": "cc",
+   "desc": "...accredited college or university. Current Pennsylvania school psychologist certification from the board of education. Fluent in Ukrainian Proficiency in computer applications (e.g., Microsoft Office, IEP software, scoring programs) Have current (or be able to...",
+   "min": 0,
+   "max": 0,
+   "link": "https://jooble.org/jdp/-3543679146293573294",
+   "ts": 1798070400000,
+   "t": "Двуязычный школьный психолог (только оценки)"
+  },
+  {
+   "id": "jb--1163860791571614700",
    "title": "Tax Manager - Office Lead (Principal in Charge)",
    "company": "Toogeza",
    "place": "Philadelphia, PA",
    "hood": "cc",
-   "desc": "...Tax Manager – Office Lead (Principal in Charge)We are toogeza, a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking...",
+   "desc": "...Tax Manager – Office Lead (Principal in Charge) We are toogeza, a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking...",
    "min": 100000,
    "max": 200000,
-   "link": "https://jooble.org/jdp/-1414281977539109008",
-   "ts": 1797552000000,
+   "link": "https://jooble.org/jdp/-1163860791571614820",
+   "ts": 1797984000000,
    "t": "Налоговый менеджер — руководитель офиса (ответственный руководитель)"
   }
  ],
