@@ -367,7 +367,7 @@ h1,h2,h3,.name,.head .t b,.sender,.chname,.price,.card h2,.card h3{font-family:v
   body.hosted .pane{padding-bottom:calc(106px + env(safe-area-inset-bottom))}
   .back{display:none!important}
   .pane.room .back{display:grid!important}
-  .tabbar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -2px 14px rgba(15,27,45,.07)}
+  .tabbar{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -2px 14px rgba(15,27,45,.07)}
   body.hosted .tabbar{padding-bottom:calc(46px + env(safe-area-inset-bottom))}
   .tabbar button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11.5px;font-weight:600;color:var(--mute);padding:2px 0;min-height:50px}
   .tabbar button[aria-current="page"]{color:var(--accent)}
