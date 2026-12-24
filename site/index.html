@@ -874,6 +874,26 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 .hwi{width:18px;height:18px;color:#1E5BD8;margin-right:8px;vertical-align:-3px}
 .dt-emo .dti{width:42px!important;height:42px!important}.dtile .dt-emo:has(.dti){top:22px!important}
 .hhero .ict{background:color-mix(in srgb,var(--c) 13%,#fff)!important;color:var(--c)!important}
+
+/* hover: icons react */
+.ic,.ict,.ci .av,.dtile,.dt-emo,.hqk button,.fidea-b,.pc-it,.tabbar button .ti,.tabbar button svg{transition:transform .18s ease,background-color .18s ease,color .18s ease,box-shadow .18s ease,opacity .18s}
+@keyframes icwig{0%,100%{transform:rotate(0)}30%{transform:rotate(-12deg)}60%{transform:rotate(9deg)}}
+@media (hover:hover){
+ .ci:hover .av{transform:scale(1.08);box-shadow:0 6px 14px rgba(0,0,0,.18)!important}
+ .ci:hover .av .ic{animation:icwig .5s ease}
+ .hqk button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,40,120,.18)}
+ .hqk button:hover .ict,.fidea-b:hover .ict,.pc-it:hover .ict,.hhero .hqk button:hover .ict{background:var(--c)!important;color:#fff!important;transform:scale(1.06)}
+ .hqk button:hover .ict .ic,.fidea-b:hover .ict .ic,.pc-it:hover .ict .ic{animation:icwig .5s ease}
+ .fidea-b:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+ .pc-it:hover{transform:translateY(-1px)}
+ .dtile:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+ .dtile:hover .dt-emo{transform:scale(1.12) rotate(-4deg)}
+ .tabbar button:hover{color:var(--accent)}
+ .tabbar button:hover svg{transform:translateY(-2px) scale(1.08)}
+ .hmore:hover{text-decoration:underline}
+}
+.hqk button:focus-visible .ict,.fidea-b:focus-visible .ict,.pc-it:focus-visible .ict{background:var(--c)!important;color:#fff!important}
+@media (prefers-reduced-motion:reduce){.ic,.ict,.ci .av,.dtile,.dt-emo,.hqk button{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
