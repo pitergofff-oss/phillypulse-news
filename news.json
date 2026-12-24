@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-24T17:04:25.064Z",
+ "updated": "2026-12-24T18:41:53.146Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Прогнозы на 16-ю неделю НФЛ: рождественское издание",
+   "s": "Для любителей азартных игр представляю свои прогнозы на 16-ю неделю НФЛ, рождественский выпуск.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/week-16-nfl-picks-christmas-season-edition-2026-eagles-texans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T180000Z_892246200_MT1USATODAY30634854_RTRMADP_3_NFL-JACKSONVILL.JPG",
+   "ts": 1798136961000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сообщение: Джейлен Браун из «Сиксерс» подписал контракт на выпуск кроссовок с ANTA",
+   "s": "В дальнейшем бренд «741» Джейлена Брауна будет развиваться при поддержке ANTA.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-anta-741-nike-kevin-durant-lebron-james-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-17T223605Z_1698222451_MT1USATODAY30613561_RTRMADP_3_NBA-DALLAS-MAV.JPG",
+   "ts": 1798134331000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
    "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
@@ -183,32 +203,12 @@
    "sumDone": true
   },
   {
-   "t": "Тайриз Мэкси и Джейлен Браун не смогли проявить себя в матче «Сиксерс» против «Рокетс», который закончился поражением «Филадельфии».",
-   "s": "В отсутствие Джоэла Эмбиида и Леброна Джеймса «Сиксерс» было необходимо, чтобы хотя бы один из игроков — Джейлен Браун или Тайриз Макси — проявил себя. Но этого не произошло.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-vs-rockets-76ers-news-analysis-jaylen-brown-tyrese-maxey-nick-nurse-kevin-durant-nike-lebron-james-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-24T013831Z_1924225565_MT1USATODAY30657512_RTRMADP_3_NBA-HOUSTON-RO.JPG",
-   "ts": 1798081922000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Итоги года Билли Пенна: обзор 2026 года",
    "s": "935 статей — и это не предел Более 5000 новых подписчиков в Instagram 2061 новый подписчик в Bluesky 92 истории в разделе «Путеводитель по городу» 10 премий Billies Awards 3 временных новостных рассылки 1 временная редакция Мы сделали это […] Пост «Итоги года Billy Penn: обзор 2026 года» впервые опубликован на…",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/23/billy-penn-wrapped-a-2026-year-in-review/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2023/12/EOY-BP-Wrapped-banner.png?fit=1024%2C536&ssl=1",
    "ts": 1798071446000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о травмах игроков «Иглз» и «Тексанс» на 16-й неделе с анализом",
-   "s": "В своем первом отчете о травмах, опубликованном в понедельник перед матчем с «Хьюстон Тексанс», который состоится в канун Рождества, «Филадельфия Иглз» указали 20 игроков. Около десятка из них в настоящее время являются основными игроками, не говоря уже о многочисленных важных игроках, находящихся в списке травмированных…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-15-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T212104Z_700357457_MT1USATODAY30627867_RTRMADP_3_NFL-SEATTLE-SEA.JPG",
-   "ts": 1798068017000,
    "ru": true,
    "sumDone": true
   },
@@ -304,6 +304,26 @@
   }
  ],
  "us": [
+  {
+   "t": "Организация Объединенных Наций утверждает исполняющего обязанности Генерального секретаря после того, как впервые с 1961 года не смогла выбрать лидера",
+   "s": "Кэтрин Поллард, дипломат из Гайаны, станет первой женщиной, возглавившей ООН за всю ее 81-летнюю историю, пусть и ненадолго.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg",
+   "ts": 1798136623000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тысячи людей собрались на Рождество в Вифлееме",
+   "s": "Под высокой рождественской елкой, украшенной красными и золотыми игрушками, многие палестинцы говорят, что у них вновь появилась надежда на то, что самые ожесточенные боевые действия в Газе закончились.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T140906Z_158935296_RC2CEPAK1U6D_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH-1024x683.jpg",
+   "ts": 1798132445000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Россия и Украина обвиняют друг друга в нарушении двухдневного рождественского прекращения огня",
    "s": "Это первая из трех 48-часовых пауз, запланированных на праздники, а остальные приходятся на Новый год и православное Рождество.",
@@ -495,26 +515,6 @@
    "link": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-1-1024x588.jpg",
    "ts": 1798067736000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "СМОТРИТЕ: нравится вам это или нет, но мед из пятнистой фонарницы распространяется. Что нужно знать",
-   "s": "В Соединенных Штатах появляется новый вид меда: мед из пятнистой фонарницы. Этот сорт, производимый пчелами, которые контактировали с инвазивными пятнистыми фонарницами, распространяющимися по северо-востоку и среднеатлантическому региону, становится известным благодаря своему уникальному, несколько…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/science/watch-love-it-or-hate-it-spotted-lanternfly-honey-is-spreading-heres-what-to-know",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/SLF_HONEY_HORIZ.00_01_28_00.Still002-1024x576.jpg",
-   "ts": 1798066522000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Администрация Трампа заявляет, что США и Китай договорились продлить торговое перемирие на 6 месяцев",
-   "s": "Администрация Трампа объявила в среду, что США и Китай продлят свое торговое перемирие на шесть месяцев до 10 июля 2027 года. Это произошло примерно через неделю после того, как президент Дональд Трамп встретился с лидером Китая Си Цзиньпином в кулуарах саммита «Большой двадцатки» в…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T222159Z_974655803_RC2YDPAB4E6I_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798064648000,
    "ru": true,
    "sumDone": true
   }
