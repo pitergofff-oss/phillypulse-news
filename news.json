@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-24T01:24:46.127Z",
+ "updated": "2026-12-24T10:13:50.716Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Данина Гарсия из Филадельфии названа Учителем года штата Пенсильвания. Она планирует использовать эту платформу, чтобы делиться радостью от преподавания",
+   "s": "Учитель старшей школы по программе «Обучение в новом контексте» говорит, что счастье учащихся является одним из показателей успеха.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/pennsylvania-teacher-of-the-year-2027-philadelphia/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/danina-garcia-philadelphia-toy-122326.jpg",
+   "ts": 1798106443000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В эту субботу в Reading Terminal отмечают три первых блюда Филадельфии: чизстейки, водяной лед и жевательную резинку.",
+   "s": "На этой неделе Филадельфия отмечает свое последнее «первое». В рамках городской инициативы «52 недели […]» в эту субботу на рынке Reading Terminal отметят три первых блюда Филадельфии — чизстейки, фруктовый лед и жевательную резинку. Публикация впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/24/firstival-reading-terminal-philly-food-firsts-52-weeks-america-250/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2022/07/patssteaks-exterior-sign.jpg?fit=1024%2C576&ssl=1",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Филадельфию ждет еще один насыщенный год. Чего ожидать",
+   "s": "После года, в течение которого Филадельфия принимала чемпионат мира по футболу, Главная лига бейсбола […] Публикация «Филадельфию ждет еще один важный год. Вот чего ожидать» впервые опубликована на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/24/philadelphia-2027-events-new-year-what-to-expect-election-development/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2024/05/Screenshot-2024-05-17-at-4.30.58-PM.png?fit=1024%2C678&ssl=1",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тайриз Мэкси и Джейлен Браун не смогли проявить себя в матче «Сиксерс» против «Рокетс», который закончился поражением «Филадельфии».",
+   "s": "В отсутствие Джоэла Эмбиида и Леброна Джеймса «Сиксерс» было необходимо, чтобы хотя бы один из игроков — Джейлен Браун или Тайриз Макси — проявил себя. Но этого не произошло.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-vs-rockets-76ers-news-analysis-jaylen-brown-tyrese-maxey-nick-nurse-kevin-durant-nike-lebron-james-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-24T013831Z_1924225565_MT1USATODAY30657512_RTRMADP_3_NBA-HOUSTON-RO.JPG",
+   "ts": 1798081922000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Итоги года Билли Пенна: обзор 2026 года",
    "s": "935 статей — и это не предел Более 5000 новых подписчиков в Instagram 2061 новый подписчик в Bluesky 92 истории в разделе «Путеводитель по городу» 10 премий Billies Awards 3 временных новостных рассылки 1 временная редакция Мы сделали это […] Пост «Итоги года Billy Penn: обзор 2026 года» впервые опубликован на…",
@@ -129,16 +169,6 @@
    "link": "https://www.phillyvoice.com/porch-pirate-package-thief-funny-sign-south-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/122326_package_thief_flyer.jpg",
    "ts": 1798053526000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Этой зимой в Институте Франклина можно воссоздать сцену заморозки Хана Соло в карбоните",
-   "s": "Воссоздайте сцену заморозки Хана Соло в карбоните на выставке «Звездные войны» в Институте Франклина в Филадельфии, которая откроется 13 февраля 2027 года. Билеты на вечернее посещение стоят 25 $.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/franklin-institute-star-wars-han-solo-carbonite-experience/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/han_solo_carbonite_1.png",
-   "ts": 1798053040000,
    "ru": true,
    "sumDone": true
   },
@@ -271,39 +301,81 @@
    "ts": 1797979095000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену?",
-   "s": "Десять лет назад, когда Кайл Колбе посещал школы Филадельфии, чтобы обсудить опасности […] Статья «Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену?» впервые опубликована на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/22/pennsylvania-gambling-revenue-addiction-prevention-funding/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8774-scaled.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1797969600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Almanac и Ogawa Sushi & Kappo объявляют о закрытии",
-   "s": "Всего месяц назад Ogawa Sushi & Kappo и его подпольный бар Almanac […] Сообщение «Almanac и Ogawa Sushi & Kappo объявляют о закрытии» впервые появилось на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/22/almanac-ogawa-sushi-closure-announcement-philly/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-1.06.34-PM.png?fit=1020%2C950&ssl=1",
-   "ts": 1797963700000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рождественская афера в Филадельфии: тайна пропавшей кепки из Bud’s Barbershop",
-   "s": "Иногда самые простые вещи приобретают огромное значение — особенно в Рождество. […] Публикация «Рождественская афера в Филадельфии: тайна пропавшей шляпы из парикмахерской Бада» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/22/taco-heart-stolen-hat-philly-christmas-buds-barbershop/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/gjsf5bmx5q8i1.png?fit=1024%2C768&ssl=1",
-   "ts": 1797958942000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Ночное небо сильно изменится, если SpaceX запустит 1 миллион центров обработки данных с ИИ",
+   "s": "Учитывая, что на орбите уже находится 17 000 спутников, полосы, которые они оставляют на снимках, сделанных наземными телескопами, уже оказывают влияние на астрономию. Резкое увеличение числа космических центров обработки данных может значительно ухудшить ситуацию.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3601x3601+0+0/resize/3601x3601!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F8a%2Ff6200155418c9a51a8fe67941afd%2Frcywumxptj2gnqlot3dt-cover-nature.png",
+   "ts": 1798106460000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Вспоминая Фрэнки Валли, фронтмена The Four Seasons с фальцетным голосом",
+   "s": "У Валли, который скончался 20 декабря, было множество хитов, входивших в топ-40 в 1960-х и 1970-х годах, включая «Sherry» и «Big Girls Don't Cry». Его жизнь легла в основу бродвейского хита «Парни из Джерси». Первоначально транслировалось в 2007 году.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+   "img": "",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "ИИ угрожает безопасности в Интернете, но эти секретные передачи времен холодной войны остаются невзламываемыми",
+   "s": "По словам экспертов, расшифровать передачи «номерных радиостанций», которые транслируют закодированные сигналы по коротковолновому радио, невозможно.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Талибы только что отстранили от работы женщин, вакцинирующих от полиомиелита. Реакция одной женщины: «Я плакала несколько дней»",
+   "s": "Женщин-вакцинаторов приглашают в дома, а мужчин — нет. Теперь талибы постановили, что только мужчины могут быть вакцинаторами против полиомиелита. Мы взяли интервью у одной женщины, чтобы узнать ее мнение.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
+   "ts": 1798106400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Утренний обзор новостей",
+   "s": "Неблагоприятные погодные условия нарушают праздничные поездки в некоторых частях страны, как расходы американцев в 2026 году соотносятся с предыдущими годами, Украина отмечает Сочельник кратковременным прекращением огня с Россией.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+   "img": "",
+   "ts": 1798105693000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Цена на дизельное топливо впервые за несколько месяцев опустилась ниже 5 долларов за галлон",
+   "s": "В сентябре цены на дизельное топливо достигли исторического максимума из-за войн в Иране и Украине. Что сейчас приводит к снижению цены?",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg",
+   "ts": 1798101830000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "США и Китай договорились продлить торговое перемирие на 6 месяцев",
+   "s": "Две крупнейшие экономики мира договорились поддерживать низкие тарифные ставки и ослабить экспортные ограничения, например, на редкоземельные элементы Китая, которые необходимы для производства продукции — от электромобилей до истребителей и ракет.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+   "ts": 1798093985000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Россия бомбит Украину накануне рождественского перемирия",
    "s": "Похоже, что Россия и Украина начали кратковременное рождественское прекращение огня. Но это произошло только после того, как Москва несколькими часами ранее нанесла серию смертоносных ударов, в том числе по столице. В ночь на среду над городом пролетали беспилотники и баллистические ракеты. Несколько…",
@@ -444,90 +516,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Романист Уильям Кеннеди, сделавший Олбани своей музой, скончался в возрасте 98 лет",
-   "s": "За свою семидесятилетнюю карьеру Уильям Кеннеди внес свой родной город Олбани, штат Нью-Йорк, в литературную карту. Автор романов «Ноги» и «Железная трава» говорил, что сила его произведений коренится в его родном городе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-   "img": "",
-   "ts": 1798038407000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп и Айзенкот сигнализируют о новом подходе к войне. А также о том, чего ожидать от поездок в праздничные дни",
-   "s": "Трамп и Эйзенкот заявляют, что в ближайшее время не планируют наносить удар по Ирану. Кроме того, сильный зимний шторм осложнит ситуацию в то время, которое, по словам Федерального управления гражданской авиации США, может стать самой напряженной неделей рождественских поездок за последние десятилетия.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "img": "",
-   "ts": 1798028077000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Конгрессмен Рик Ларсен о том, смогут ли демократы остановить план Трампа по продаже штаб-квартиры Красного Креста",
-   "s": "Могут ли демократы помешать администрации Трампа продать первоклассный объект недвижимости в Вашингтоне фонду президентской библиотеки? Лейла Фадель задает этот вопрос члену Палаты представителей от Демократической партии Рику Ларсену из штата Вашингтон.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "img": "",
-   "ts": 1798026103000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Почему на платформе ACA, по-видимому, регистрируется меньше людей во время открытого периода регистрации",
-   "s": "Высокая стоимость медицинского страхования означает, что меньше людей регистрируются на сайте HealthCare.gov для участия в программах на 2027 год. Кибератаки и запутанные новые правила также создают проблемы.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-   "img": "",
-   "ts": 1798026094000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп перевернул систему образования в Америке. Что может сделать новый Конгресс?",
-   "s": "Вот что произошло с федеральной политикой в области образования за последние два года и что может — а в некоторых случаях не может — сделать в этой связи Конгресс, контролируемый демократами.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Демократы в Сенате просят надзорный орган проверить достоверность статистических данных США при Трампе",
-   "s": "Некоторые сенаторы-демократы просят Счетную палату США проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и другой статистики после того, как представители администрации Трампа сократили штат сотрудников и количество проводимых опросов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп преобразовал правительственные органы надзора. Группы наблюдателей бьют тревогу",
-   "s": "Управления генеральных инспекторов, традиционно известные как беспартийные внутренние органы надзора, служили оплотом борьбы с мошенничеством и убежищем для информаторов в федеральном правительстве.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7844x5230+0+0/resize/7844x5230!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fed%2Fbc2d094f4cceb103521f1453a0c3%2Fap26226652433388.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прежде чем пациенты смогут получать психоделики, Управление по борьбе с наркотиками должно смягчить свои правила",
-   "s": "Псилоцибин может вскоре появиться на рынке в качестве одобренного лекарственного средства, но многие ограничения в отношении этого вещества могут сохраниться.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }
