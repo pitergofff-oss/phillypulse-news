@@ -99,6 +99,17 @@ ${tel ? `<a class="btn" href="tel:${esc(tel)}">Позвонить</a>` : ''}<a c
   urls.push(canon);
 }
 
+// Ukrainian pages: Ukrainians search in Ukrainian ("стоматолог Філадельфія"). Native Ukrainian text, no machine translation.
+const UQ = { 'Риелтор': 'Ріелтор', 'Ресторан': 'Ресторан', 'Семейный врач, терапевт': 'Сімейний лікар', 'Гастроном, продуктовый магазин': 'Європейський продуктовий магазин',
+  'Церковь, религиозная община': 'Церква, релігійна громада', 'Стоматология': 'Стоматолог', 'Психолог, психотерапевт': 'Психолог', 'Медицинский центр, клиника': 'Медичний центр, клініка',
+  'Гинеколог': 'Гінеколог', 'Хиропрактик': 'Хіропрактик', 'Туристическое агентство': 'Туристичне агентство', 'Страхование': 'Страховий агент',
+  'Педиатр': 'Педіатр', 'Окулист и оптика': 'Окуліст і оптика', 'Нотариус': 'Нотаріус', 'Мастер на час': 'Майстер на годину',
+  'Дневной центр для взрослых': 'Денний центр для літніх людей', 'Банкетный зал': 'Банкетна зала', 'Аптека': 'Аптека', 'Адвокат по травмам': 'Адвокат у справах про травми',
+  'Физиотерапия': 'Фізіотерапія', 'Уход на дому': 'Догляд удома (home care)', 'Иммиграционный адвокат': 'Імміграційний адвокат', 'Бухгалтер, налоги': 'Бухгалтер і податки',
+  'Кардиолог': 'Кардіолог', 'Детский сад, присмотр за детьми': 'Дитячий садок', 'Автомастерская, ремонт двигателя': 'Автосервіс', 'Пекарня': 'Пекарня',
+  'Мясной магазин': "М'ясна крамниця", 'Адвокат по банкротству': 'Адвокат з банкрутства', 'Подолог': 'Подолог', 'Дом престарелых, assisted living': 'Будинок для літніх людей (assisted living)',
+  'Продажа автомобилей': 'Продаж автомобілів', 'Спа-салон': 'Спа-салон', 'Полы и плитка': 'Майстри: підлога і плитка', 'Кухни и ванные': 'Майстри: кухні та ванні',
+  'Курсы и обучение профессии': 'Курси та навчання професії', 'Дизайн жилых и коммерческих интерьеров': 'Дизайнер інтер\'єрів', 'Общественная организация': 'Громадська організація' };
 // How people actually search: "русский стоматолог в Филадельфии". One phrase per kind of business.
 const Q = { 'Риелтор': 'Русский риелтор', 'Ресторан': 'Русский ресторан', 'Семейный врач, терапевт': 'Русский врач-терапевт', 'Гастроном, продуктовый магазин': 'Русский магазин',
   'Церковь, религиозная община': 'Русская церковь', 'Стоматология': 'Русский стоматолог', 'Психолог, психотерапевт': 'Русский психолог', 'Медицинский центр, клиника': 'Русская клиника',
@@ -117,11 +128,39 @@ for (const [a, ds] of byAct) {
   const others = acts0.filter(([b]) => b !== a).slice(0, 12).map(([b]) => `<a href="${SITE}/biz/c/${actSlug.get(b)}/">${esc(Q[b] || b)}</a>`).join('');
   const ldList = { '@context': 'https://schema.org', '@type': 'ItemList', name: `${q} в Филадельфии`, itemListElement: ds.map((d, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/biz/${d.slug}/`, name: d.store })) };
   const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a></p><h1>${esc(q)} в Филадельфии</h1>
-<p class="muted">${esc(a)} · говорят по-русски · ${ds.length} в справочнике Philly Pulse</p>${intro}<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>`;
+<p class="muted">${esc(a)} · говорят по-русски · ${ds.length} в справочнике Philly Pulse${UQ[a] ? ` · <a href="${SITE}/biz/ua/${s}/" lang="uk">Українською</a>` : ''}</p>${intro}<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>`;
   await mkdir('pages/biz/c/' + s, { recursive: true });
   await writeFile(`pages/biz/c/${s}/index.html`, shell(title, `${q} в Филадельфии и пригородах: ${ds.slice(0, 5).map(d => d.store).join(', ')}. Телефоны, адреса, скидки — всё по-русски.`.slice(0, 300), canon, body + `<div class="card"><h2>Ещё по-русски в Филадельфии</h2><div class="tags">${others}</div><p class="muted">Ваш бизнес говорит по-русски? <a href="${SITE}/?from=seo-cat#me">Добавьте его бесплатно</a>.</p></div>`, ldList));
   urls.push(canon);
 }
+
+const UHOOD = { 'Northeast Philadelphia': 'Північно-Східна Філадельфія' };
+const shellUk = (title, desc, canon, ruUrl, body) => `<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
+<link rel="alternate" hreflang="uk" href="${canon}">${ruUrl ? `<link rel="alternate" hreflang="ru" href="${ruUrl}">` : ''}
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${SITE}/pics/og-v2.jpg">
+<link rel="icon" href="${SITE}/pics/favicon-64.png"><style>${CSS}</style></head>
+<body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px">· Вся Філадельфія в одному місці</span></header><main>${body}
+<div class="card"><h2>Philly Pulse — безкоштовний застосунок</h2><p class="muted" style="margin:0 0 6px">Оголошення, робота, афіша, знижки та довідник бізнесів Філадельфії. Перемикач 🇺🇦 UA — і все українською.</p><a class="btn" href="${SITE}/">Відкрити Philly Pulse</a></div></main>
+<footer>Philly Pulse · phillypulse.app · дані з довідника, перевіряйте телефон і адресу перед візитом</footer></body></html>`;
+const ukActs = [...byAct.entries()].filter(([a]) => UQ[a]).sort((x, y) => y[1].length - x[1].length);
+for (const [a, ds] of ukActs) {
+  const s = actSlug.get(a), canon = `${SITE}/biz/ua/${s}/`, q = UQ[a];
+  const title = `${q} у Філадельфії — без англійської | Philly Pulse`;
+  const others = ukActs.filter(([b]) => b !== a).slice(0, 14).map(([b]) => `<a href="${SITE}/biz/ua/${actSlug.get(b)}/">${esc(UQ[b])}</a>`).join('');
+  const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/ua/">Бізнеси</a></p><h1>${esc(q)} у Філадельфії</h1>
+<p>${esc(q)} у Філадельфії та передмістях — Північно-Східна Філадельфія, Bustleton, Somerton, округи Bucks і Montgomery. Тут зібрано місця з довідника Philly Pulse, де можна обійтися без англійської: адреси, телефони та знижки для наших користувачів.</p>
+<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || UHOOD[HOOD[d.hood]] || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>
+<div class="card"><h2>Ще у Філадельфії</h2><div class="tags">${others}</div></div>`;
+  await mkdir('pages/biz/ua/' + s, { recursive: true });
+  await writeFile(`pages/biz/ua/${s}/index.html`, shellUk(title, `${q} у Філадельфії та передмістях: ${ds.slice(0, 5).map(d => d.store).join(', ')}. Телефони, адреси, знижки — без англійської.`.slice(0, 300), canon, `${SITE}/biz/c/${s}/`, body));
+  urls.push(canon);
+}
+await mkdir('pages/biz/ua', { recursive: true });
+await writeFile('pages/biz/ua/index.html', shellUk('Бізнеси Філадельфії без англійської — довідник | Philly Pulse', `Довідник бізнесів Філадельфії та передмість, де можна обійтися без англійської: лікарі, юристи, ремонт, автосервіс і не тільки.`, `${SITE}/biz/ua/`, `${SITE}/biz/`,
+  `<div class="card"><h1>Бізнеси Філадельфії без англійської</h1><p class="muted">Оберіть, що шукаєте:</p><div class="tags">${ukActs.map(([a, ds]) => `<a href="${SITE}/biz/ua/${actSlug.get(a)}/">${esc(UQ[a])} (${ds.length})</a>`).join('')}</div></div>`));
+urls.push(`${SITE}/biz/ua/`);
+console.log('pages: ukrainian', ukActs.length);
 
 const acts = [...byAct.entries()].sort((x, y) => y[1].length - x[1].length);
 await writeFile('pages/biz/index.html', shell('Русскоговорящие бизнесы Филадельфии — справочник | Philly Pulse',
