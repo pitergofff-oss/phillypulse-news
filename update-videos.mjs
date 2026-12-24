@@ -18,8 +18,10 @@ try {
 } catch (e) { console.log('videos: feed failed', e.message); }
 const byId = new Map([...(old.items || []), ...feed].map(v => [v.id, v]));
 const items = [];
-for (const p of picks) { const id = idOf(p.url || p.id || p); if (!id) continue; const v = byId.get(id) || {}; items.push({ id, title: p.title || v.title || '', date: v.date || '', pin: true }); }
-for (const v of feed) if (!items.some(i => i.id === v.id)) items.push({ id: v.id, title: v.title, date: v.date, short: v.short || undefined });
-if (!feed.length && old.items) for (const v of old.items) if (!items.some(i => i.id === v.id)) items.push(v);
+for (const p of picks) { const id = idOf(p.url || p.id || p); if (!id) continue; const v = byId.get(id) || {}; items.push({ id, title: p.title || (v.title ? v.title.replace(/\s*#[^\s#]+/g, '').trim() : ''), date: v.date || '', pin: true }); }
+const PHL = /филадельф|філадельф|philly|philadelphia|phillypulse|northeast|bustleton|somerton|septa/i;
+const clean = t => t.replace(/\s*#[^\s#]+/g, '').trim();
+for (const v of feed) if (PHL.test(v.title) && !items.some(i => i.id === v.id)) items.push({ id: v.id, title: clean(v.title), date: v.date, short: v.short || undefined });
+if (!feed.length && old.items) for (const v of old.items) if (!v.pin && !items.some(i => i.id === v.id)) items.push(v);
 await writeFile('videos.json', JSON.stringify({ updated: new Date().toISOString(), items: items.slice(0, 24) }));
 console.log('videos:', items.length, 'picks', picks.length, 'feed', feed.length);
