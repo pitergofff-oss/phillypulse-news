@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:41:53.146Z",
+ "updated": "2026-12-24T19:14:06.602Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -8,7 +8,17 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/week-16-nfl-picks-christmas-season-edition-2026-eagles-texans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T180000Z_892246200_MT1USATODAY30634854_RTRMADP_3_NFL-JACKSONVILL.JPG",
-   "ts": 1798136961000,
+   "ts": 1798137577000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Некоторые билеты на концерт Eagles продаются по 20 долларов. Вот пять лучших способов для фанатов потратить свои деньги",
+   "s": "Некоторые билеты на матч «Иглз» — «Тексанс» продаются по 20 долларов. Вместо того чтобы тратить деньги на поход на игру, вот пять вещей, которые можно купить и которые могут помочь фанатам «Иглз» пережить провальный сезон, напоминающий о бесплодных попытках конца 90-х.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-texans-cheap-tickets-trinkets-2026-merchandise/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122426_Linc_Photo.jpg",
+   "ts": 1798137330000,
    "ru": true,
    "sumDone": true
   },
@@ -59,16 +69,6 @@
    "link": "https://www.phillyvoice.com/book-of-mormon-philadelphia-2027-forrest-theatre/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/BookofMormon.jpg",
    "ts": 1798127170000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Листовка в Южной Филадельфии предупреждает «пирата с крыльца»: «Если я тебя увижу, я на тебя нападу»",
-   "s": "Забавная табличка в Южной Филадельфии предупреждает вора, крадущего посылки с крыльца: «Если я тебя увижу, я на тебя нападу».На листовке, замеченной на пересечении 9-й улицы и улицы Рид, изображена фотография предполагаемого вора посылок.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/porch-pirate-package-thief-funny-sign-south-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_package_thief_flyer.jpg",
-   "ts": 1798123976000,
    "ru": true,
    "sumDone": true
   },
