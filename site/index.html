@@ -856,6 +856,7 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 .dtile .dt-pan b{max-height:3.6em!important}
 @media (max-width:420px){.head{gap:8px;padding-left:10px;padding-right:8px}.head .av{width:36px;height:36px}.head .hlang{padding:6px 8px;margin-right:2px}.head .authtop{padding:8px 12px}}
 .hhd .hmore{white-space:nowrap;flex:none}.hhd h2{min-width:0}
+.hjoin{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:12px 0 0;border:0;border-radius:14px;padding:13px;background:#F5C542;color:#0F1B2D;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}.hjoin .g{width:24px;height:24px;border-radius:50%;background:#fff;color:#4285F4;display:grid;place-items:center;font-weight:900;font-size:15px}.hjoin-s{text-align:center;font-size:12.5px;opacity:.9;margin-top:7px}
 </style>
 </head>
 <body>
@@ -1535,7 +1536,7 @@ function updHome(){
   resolveNames(posts.map(p=>p.author));
   const ev=upcoming().slice(0,10);
   loadGuide();
-  const hero=(S.uid?'':'<section class="hsec hhero"><h2>'+L('Русскоязычная Филадельфия','Вся Филадельфия')+'<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — '+L('бесплатно, на русском и украинском.','бесплатно и на родном языке.')+'</p>')+
+  const hero=(S.uid?'':'<section class="hsec hhero"><h2>'+L('Русскоязычная Филадельфия','Вся Филадельфия')+'<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — '+L('бесплатно, на русском и украинском.','бесплатно и на родном языке.')+'</p><button type="button" class="hjoin" data-act="'+(INAPP?'auth':'login-g')+'"><span class="g">G</span>Войти через Google — 1 клик</button><div class="hjoin-s">Бесплатно: размещайте объявления, сохраняйте купоны, получайте новые скидки</div>')+
     '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','📋','Объявления'],['events','📅','Афиша'],['deals','🏷️','Скидки и бизнесы'],['guide','🗽','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div>'+(S.uid?'':'</section>');
   let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>📰 Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
   h+=nws.length?nws.map(it=>'<a class="hnews'+(okPic(it.img)?' hn-pic':'')+'" href="'+esc(/^https:\/\//.test(it.link||'')?trLink(it.link):'#')+'" target="_blank" rel="noopener"><span class="hn-t"><span class="hn-src">'+esc(it.src)+' · '+esc(newsAgo(it.ts))+'</span><b>'+esc(it.t)+'</b></span>'+nimg(it,'hn-img')+'</a>').join(''):'<div class="hempty">'+(newsUrl()?'Загружаем новости…':'Новости скоро появятся.')+'</div>';
@@ -2388,7 +2389,7 @@ function nameSheet(){return '<h2 style="font-size:19px">Вы вошли! Как 
 function showNudge(){
   if(S.uid||!S.live||document.querySelector('.nudge')||lsGet('ppNudgeOff')===new Date().toDateString())return;
   if($('#sheet')&&$('#sheet').classList.contains('open'))return;
-  const d=document.createElement('div');d.className='nudge';d.innerHTML='<b>Вы с нами уже минуту 🙂 Присоединяйтесь — это бесплатно</b><button type="button" class="go" data-act="auth">Войти</button><button type="button" class="x" data-act="nudge-x" aria-label="Закрыть">×</button>';document.body.appendChild(d);
+  const d=document.createElement('div');d.className='nudge';d.innerHTML='<b>🎁 Сохраняйте купоны и узнавайте о скидках первыми</b><button type="button" class="go" data-act="'+(INAPP?'auth':'login-g')+'">Войти через Google</button><button type="button" class="x" data-act="nudge-x" aria-label="Закрыть">×</button>';document.body.appendChild(d);
 }
 function openSheet(html){$('#sheet-body').innerHTML=html;$('#sheet').classList.add('open');const f=$('#sheet-body textarea,#sheet-body input,#sheet-body button');if(f)f.focus()}
 function closeSheet(){$('#sheet').classList.remove('open');if(unsubReplies){unsubReplies();unsubReplies=null}}
@@ -2991,9 +2992,11 @@ async function init(){
   else if(S.uid&&window.__ppNew&&(()=>{try{return sessionStorage.getItem('ppWelcome')===null}catch(_){return true}})()){try{localStorage.setItem('pp.welcomed.'+S.uid,'1')}catch(_){}user.me&&user.me().then(m=>setTimeout(()=>openSheet(welcomeSheet(((m&&m.name)||'').split(' ')[0])),500)).catch(()=>setTimeout(()=>openSheet(welcomeSheet('')),500))}
   else if(S.uid&&(()=>{try{return sessionStorage.getItem('ppWelcome')!==null}catch(_){return false}})()){const n=sessionStorage.getItem('ppWelcome');sessionStorage.removeItem('ppWelcome');try{localStorage.setItem('pp.welcomed.'+S.uid,'1')}catch(_){}setTimeout(()=>openSheet(welcomeSheet(n)),500)}
   else if(window.__ppJustIn)toast('Добро пожаловать! 🎉');
-  if(!S.uid)setTimeout(showNudge,45000);
+  if(!S.uid)setTimeout(showNudge,20000);
   {const PID=S.uid||lsGet('pp.pid')||(()=>{const v='g'+Math.random().toString(36).slice(2,14);lsSet('pp.pid',v);return v})();
-   const beat=async()=>{if(document.hidden)return;try{await db.doc('presence/'+PID).set({ts:Date.now()})}catch(e){}};
+   const BOT=navigator.webdriver||/bot|crawl|spider|slurp|google|bing|yandex|baidu|duckduck|facebookexternalhit|meta-external|headless|lighthouse|preview|python|curl/i.test(navigator.userAgent);let human=false;
+   ['pointerdown','touchstart','scroll','keydown','wheel'].forEach(ev=>addEventListener(ev,()=>{if(!human){human=true;beat().then(countNow)}},{once:true,passive:true,capture:true}));
+   const beat=async()=>{if(document.hidden||BOT||!human||S.isOwner)return;try{await db.doc('presence/'+PID).set({ts:Date.now()})}catch(e){}};
    const countNow=async()=>{if(!db.count)return;try{S.online=Math.max(1,await db.count('presence','ts',Date.now()-5*60e3));S.members=await db.count('users');updHead();renderList();if(S.isOwner&&S.view==='me')updOwner()}catch(e){}};
    beat().then(countNow);setInterval(()=>{beat().then(countNow)},180000);
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)beat().then(countNow)});}
