@@ -849,6 +849,13 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 .fidea-b{flex:none;display:flex;align-items:center;gap:7px;border:1px solid var(--line,#dfe3ea);background:var(--card,#fff);color:var(--ink);border-radius:14px;padding:9px 13px;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap}
 .fidea-b span{font-size:20px}.fidea-b:hover{border-color:#1E5BD8}
 .pc{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}.pc .pc-it{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 11px;margin:0!important;min-width:0}.pc .pc-it b{font-size:14.5px;line-height:1.2}.pc .pc-it small{font-size:12px;line-height:1.25;display:block}.pc .pc-e{font-size:24px}
+
+.hhero{background:linear-gradient(150deg,#1E5BD8,#6a3fd8);color:#fff;border:0}.hhero h2{color:#fff;font-size:24px;line-height:1.15;margin:2px 0 8px}.hhero p{margin:0 0 14px;opacity:.92;font-size:15px;line-height:1.35}
+.hqk{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hqk button{display:flex;align-items:center;gap:9px;border:0;border-radius:14px;padding:12px;background:rgba(255,255,255,.95);color:#13203a;font-weight:700;font-size:15px;text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}.hqk button span{font-size:24px}
+.hqk.hsec{background:none;border:0;box-shadow:none;padding:0}.hqk.hsec button{background:var(--card,#fff);color:var(--ink);border:1px solid var(--line)}
+.dtile .dt-pan b{max-height:3.6em!important}
+@media (max-width:420px){.head{gap:8px;padding-left:10px;padding-right:8px}.head .av{width:36px;height:36px}.head .hlang{padding:6px 8px;margin-right:2px}.head .authtop{padding:8px 12px}}
+.hhd .hmore{white-space:nowrap;flex:none}.hhd h2{min-width:0}
 </style>
 </head>
 <body>
@@ -1369,7 +1376,7 @@ let guideBusy=false;
 async function loadGuide(){
   if(!S.guide){try{const c=JSON.parse(lsGet('pp.guide')||'null');if(c&&c.items)S.guide=c}catch(_){}}
   const u=guideUrl();if(!u||guideBusy||(S.guideTs&&Date.now()-S.guideTs<3600e3))return;guideBusy=true;
-  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/3600e3));if(r.ok){const j=await r.json();if(j&&j.items){S.guide=j;S.guideTs=Date.now();lsSet('pp.guide',JSON.stringify(j));if(S.view==='guide'){updGuide();updHead()}}}}catch(_){}
+  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/3600e3));if(r.ok){const j=await r.json();if(j&&j.items){S.guide=j;S.guideTs=Date.now();lsSet('pp.guide',JSON.stringify(j));if(S.view==='guide'){updGuide();updHead()}else if(S.view==='home')updHome()}}}catch(_){}
   guideBusy=false;
 }
 function updGuide(){
@@ -1527,17 +1534,25 @@ function updHome(){
   const posts=S.posts.slice(0,10);
   resolveNames(posts.map(p=>p.author));
   const ev=upcoming().slice(0,10);
-  let h=alertsCard()+installCard('home')+badgeCard()+wdCard()+tgCard()+'<section class="hsec"><div class="hhd"><h2>📰 Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
+  loadGuide();
+  const hero=(S.uid?'':'<section class="hsec hhero"><h2>Русская Филадельфия<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — бесплатно, по-русски и по-украински.</p>')+
+    '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','📋','Объявления'],['events','📅','Афиша'],['deals','🏷️','Скидки и бизнесы'],['guide','🗽','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div>'+(S.uid?'':'</section>');
+  let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>📰 Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
   h+=nws.length?nws.map(it=>'<a class="hnews'+(okPic(it.img)?' hn-pic':'')+'" href="'+esc(/^https:\/\//.test(it.link||'')?trLink(it.link):'#')+'" target="_blank" rel="noopener"><span class="hn-t"><span class="hn-src">'+esc(it.src)+' · '+esc(newsAgo(it.ts))+'</span><b>'+esc(it.t)+'</b></span>'+nimg(it,'hn-img')+'</a>').join(''):'<div class="hempty">'+(newsUrl()?'Загружаем новости…':'Новости скоро появятся.')+'</div>';
   h+='</section><section class="hsec"><div class="hhd"><h2>'+(ADS_ONLY?'📋 Новые объявления':'💬 Лента района')+'</h2><button type="button" class="hmore" data-view="feed">'+(ADS_ONLY?'Все объявления ›':'Вся лента ›')+'</button></div>';
   h+='<button type="button" class="hwrite" data-view="feed">'+(ADS_ONLY?'📢 Разместить объявление…':'✍️ Написать соседям…')+'</button>';
   h+=posts.length?'<div class="dscroll">'+posts.map(p=>postTile(p,'hpost')).join('')+'</div>':'<div class="hempty">'+(S.demo?'Войдите, чтобы увидеть объявления.':S.loading?'Загружаем объявления…':'Пока нет объявлений. Будьте первым!')+'</div>';
   h+='</section>';
   h+=adInline(0)+miniInline(0);
-  h+='<section class="hsec hinvite"><b>Расскажите друзьям о Philly Pulse</b><span>Родителям, соседям, коллегам — всем, кто говорит по-русски.</span>'+shareBtn('','', 'Поделиться')+'</section>';
   {h+='<section class="hsec"><div class="hhd"><h2>📅 Ближайшие события</h2><button type="button" class="hmore" data-view="events">Все события ›</button></div>'+(ev.length?'<div class="dscroll">'+ev.map(e=>evTile(e,'hev')).join('')+'</div>':'<div class="hempty">'+(S.loading?'Загружаем события…':'Ближайших событий пока нет.')+'</div>')+'</section>'}
   {const bz=(typeof activeDeals==='function'?activeDeals():[]);const rb=recentBiz(),pick=rb.concat(bz.filter(d=>!rb.includes(d)&&bizImg(d.id))).concat(bz.filter(d=>!rb.includes(d))).filter((d,k,arr)=>arr.indexOf(d)===k).slice(0,12);
    if(pick.length)h+='<section class="hsec"><div class="hhd"><h2>🏪 Бизнесы рядом</h2><button type="button" class="hmore" data-view="deals">Все бизнесы ›</button></div><div class="dscroll">'+pick.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),rb.includes(d)).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
+  {const G=(S.guide&&S.guide.items||[]).filter(x=>okPic(x.img)).slice(0,10);
+   if(G.length)h+='<section class="hsec"><div class="hhd"><h2>🗽 Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
+  {const dl=activeDealsSafe().filter(d=>d.title||d.code).slice(0,12);
+   if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>🏷️ Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
+  h+=installCard('home')+tgCard();
+  h+='<section class="hsec hinvite"><b>Расскажите друзьям о Philly Pulse</b><span>Родителям, соседям, коллегам — всем, кто говорит по-русски.</span>'+shareBtn('','', 'Поделиться')+'</section>';
   if(list.dataset.sig!==h){const st=sc?sc.scrollTop:0;list.innerHTML=h;list.dataset.sig=h;if(sc)sc.scrollTop=st}
 }
 /* ---------- install as an app ---------- */
@@ -2519,6 +2534,7 @@ document.addEventListener('click',async e=>{
   if(a==='pjump'){const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')));return}
   if(a==='hev'){go('events');setTimeout(()=>jumpTo(document.getElementById('ev-'+id)),350);return}
   if(a==='hpost'){S.cat='all';go('feed');setTimeout(()=>{const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')))},400);return}
+  if(a==='hguide'){go('guide');return}
   if(a==='hbiz'){const d=S.deals.find(x=>x.id===id);S.dmode='dir';S.dgrp='';S.dact='';S.dq=(d&&d.store)||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq},60);return}
   if(a==='biz-photo'){if(!S.myReq||!S.bizId)return;if(!S.myReq.published){toast('Фото появится, когда карточку опубликуют в справочнике. Можно загрузить уже сейчас.')}pickBizPhoto(S.bizId);return}
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
