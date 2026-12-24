@@ -894,6 +894,16 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 }
 .hqk button:focus-visible .ict,.fidea-b:focus-visible .ict,.pc-it:focus-visible .ict{background:var(--c)!important;color:#fff!important}
 @media (prefers-reduced-motion:reduce){.ic,.ict,.ci .av,.dtile,.dt-emo,.hqk button{transition:none!important;animation:none!important}}
+.vtile{flex:none;width:240px;border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--ink)}
+.vthumb{position:relative;display:block;width:240px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1b2436;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.vplay{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:rgba(15,27,45,.72);color:#fff;display:grid;place-items:center;transition:transform .18s,background-color .18s}
+.vplay svg{width:24px;height:24px;margin-left:3px}
+.vtile b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.3;margin-top:7px}
+@media (hover:hover){.vtile:hover .vthumb img{transform:scale(1.05)}.vtile:hover .vplay{background:#e62117;transform:scale(1.1)}}
+@media(max-width:760px){.vtile,.vthumb{width:210px}}
+.vframe{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sheet-row{display:flex;flex-wrap:wrap;gap:8px}
 </style>
 </head>
 <body>
@@ -1213,7 +1223,7 @@ bulb:'<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1
 news:'<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>',
 bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
 spark:'<path d="M12 3l1.9 5.8L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.2z"/>',
-chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'};
+chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',play:'<rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/>'};
 function ic(n,cls){return '<svg class="ic'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICP[n]||ICP.spark)+'</svg>'}
 const CATIC={job:'brief',svc:'wrench',sell:'bag',free:'gift',food:'pot',kids:'baby',lost:'paw',ride:'car',help:'heart',home:'key',realty:'building',q:'help',tip:'bulb',news:'news'};
 const icTile=(n,c)=>'<span class="ict" style="--c:'+c+'">'+ic(n)+'</span>';
@@ -1438,6 +1448,16 @@ const GTAGS=[['all','Все'],['history','🏛 История'],['museum','🖼 
 const GEMO={history:'🏛',museum:'🖼',kids:'🧸',nature:'🌳',food:'🥨',winter:'⛸',shop:'🛍',free:'🎟'};
 function guideUrl(){const u=newsUrl();return u?u.replace(/news\.json(\?.*)?$/,'guide.json'):''}
 let guideBusy=false;
+let vidBusy=false;
+async function loadVideos(){
+  if(!S.videos){try{const c=JSON.parse(lsGet('pp.videos')||'null');if(c&&c.items)S.videos=c}catch(_){}}
+  const u=guideUrl().replace('guide.json','videos.json');if(!u||vidBusy||(S.vidTs&&Date.now()-S.vidTs<3600e3))return;vidBusy=true;
+  try{const r=await fetch(u+'?t='+Math.floor(Date.now()/3600e3));if(r.ok){const j=await r.json();if(j&&j.items){S.videos=j;S.vidTs=Date.now();lsSet('pp.videos',JSON.stringify(j));if(S.view==='home')updHome()}}}catch(_){}
+  vidBusy=false;
+}
+function vidTile(v){return '<button type="button" class="vtile" data-act="vplay" data-id="'+esc(v.id)+'" aria-label="'+esc(v.title)+'"><span class="vthumb"><img alt="" loading="lazy" onerror="this.style.opacity=0" src="https://i.ytimg.com/vi/'+esc(v.id)+'/mqdefault.jpg"><span class="vplay">'+'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span><b>'+esc(v.title)+'</b></button>'}
+function vidSheet(id){const v=((S.videos&&S.videos.items)||[]).find(x=>x.id===id)||{};
+  return '<div class="vsheet"><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&playsinline=1" title="'+esc(v.title||'Видео')+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><h2 style="font-size:17px;margin:12px 0 6px">'+esc(v.title||'')+'</h2><div class="sheet-row"><a class="btn" href="https://www.youtube.com/watch?v='+encodeURIComponent(id)+'" target="_blank" rel="noopener">Открыть в YouTube ↗</a><a class="ghost" href="https://www.youtube.com/@PhillyPulse?sub_confirmation=1" target="_blank" rel="noopener">Подписаться на канал</a><button type="button" class="ghost" data-act="close">Закрыть</button></div></div>'}
 async function loadGuide(){
   if(!S.guide){try{const c=JSON.parse(lsGet('pp.guide')||'null');if(c&&c.items)S.guide=c}catch(_){}}
   const u=guideUrl();if(!u||guideBusy||(S.guideTs&&Date.now()-S.guideTs<3600e3))return;guideBusy=true;
@@ -1614,6 +1634,8 @@ function updHome(){
    if(pick.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('store','h2i')+'Бизнесы рядом</h2><button type="button" class="hmore" data-view="deals">Все бизнесы ›</button></div><div class="dscroll">'+pick.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),rb.includes(d)).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   {const G=(S.guide&&S.guide.items||[]).filter(x=>okPic(x.img)).slice(0,10);
    if(G.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('compass','h2i')+'Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
+  loadVideos();{const V=(S.videos&&S.videos.items||[]).slice(0,12);
+   if(V.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('play','h2i')+'Видео о Филадельфии</h2><a class="hmore" href="https://www.youtube.com/@PhillyPulse" target="_blank" rel="noopener">Канал ›</a></div><div class="dscroll">'+V.map(vidTile).join('')+'</div></section>'}
   {const dl=activeDealsSafe().filter(d=>d.title||d.code).slice(0,12);
    if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('tag','h2i')+'Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   h+=installCard('home')+tgCard();
@@ -2456,7 +2478,7 @@ function showNudge(){
   const d=document.createElement('div');d.className='nudge';d.innerHTML='<b>🎁 Сохраняйте купоны и узнавайте о скидках первыми</b><button type="button" class="go" data-act="'+(INAPP?'auth':'login-g')+'">Войти через Google</button><button type="button" class="x" data-act="nudge-x" aria-label="Закрыть">×</button>';document.body.appendChild(d);
 }
 function openSheet(html){$('#sheet-body').innerHTML=html;$('#sheet').classList.add('open');const f=$('#sheet-body textarea,#sheet-body input,#sheet-body button');if(f)f.focus()}
-function closeSheet(){$('#sheet').classList.remove('open');if(unsubReplies){unsubReplies();unsubReplies=null}}
+function closeSheet(){$('#sheet').classList.remove('open');{const f=$('#sheet-body iframe');if(f)f.remove()}if(unsubReplies){unsubReplies();unsubReplies=null}}
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet'||e.target.closest('[data-act="close"]'))closeSheet()});
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 function openReplies(id){
@@ -2601,6 +2623,7 @@ document.addEventListener('click',async e=>{
   if(a==='hev'){go('events');setTimeout(()=>jumpTo(document.getElementById('ev-'+id)),350);return}
   if(a==='hpost'){S.cat='all';go('feed');setTimeout(()=>{const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')))},400);return}
   if(a==='hguide'){go('guide');return}
+  if(a==='vplay'){openSheet(vidSheet(b.dataset.id));return}
   if(a==='hbiz'){const d=S.deals.find(x=>x.id===id);S.dmode='dir';S.dgrp='';S.dact='';S.dq=(d&&d.store)||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq},60);return}
   if(a==='biz-photo'){if(!S.myReq||!S.bizId)return;if(!S.myReq.published){toast('Фото появится, когда карточку опубликуют в справочнике. Можно загрузить уже сейчас.')}pickBizPhoto(S.bizId);return}
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
