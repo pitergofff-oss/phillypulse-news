@@ -57,8 +57,8 @@ const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${SITE}/pics/og-v2.jpg">
 <link rel="icon" href="${SITE}/pics/favicon-64.png">${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}<style>${CSS}</style></head>
-<body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px">· русскоязычная Филадельфия</span><button type="button" id="langbtn" class="notranslate" translate="no" onclick="ppLang()" style="float:right;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:14px;padding:4px 10px;font-weight:700;font-size:13px;cursor:pointer">🇺🇦 UA</button></header><div id="gt" style="display:none"></div>${LANGJS}<main>${body}
-<div class="card"><h2>Philly Pulse — приложение русскоязычной Филадельфии</h2><p class="muted" style="margin:0 0 6px">Справочник русскоговорящих бизнесов, объявления, работа, события и новости Филадельфии на русском. Бесплатно.</p>
+<body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px">· Филадельфия на родном языке</span><button type="button" id="langbtn" class="notranslate" translate="no" onclick="ppLang()" style="float:right;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:14px;padding:4px 10px;font-weight:700;font-size:13px;cursor:pointer">🇺🇦 UA</button></header><div id="gt" style="display:none"></div>${LANGJS}<main>${body}
+<div class="card"><h2>Philly Pulse — вся Филадельфия в одном месте</h2><p class="muted" style="margin:0 0 6px">Бизнесы, где говорят по-русски и по-украински, объявления, работа, события и новости Филадельфии. Бесплатно.</p>
 <a class="btn" href="${SITE}/">Открыть приложение</a><a class="btn g" href="${SITE}/biz/">Все бизнесы</a></div></main>
 <footer>© Philly Pulse · <a href="${SITE}/">phillypulse.app</a></footer></body></html>`;
 
@@ -151,7 +151,7 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
       location: { '@type': 'Place', name: (pname || 'Philadelphia').trim(), address: { '@type': 'PostalAddress', streetAddress: paddr.join(',').trim() || place || 'Philadelphia, PA', addressLocality: 'Philadelphia', addressRegion: 'PA', addressCountry: 'US' } },
       description: String(e.details || title).slice(0, 300), image: [`${SITE}/pics/og-v2.jpg`] };
     if (e.link && /^https:\/\//.test(e.link)) ld.offers = { '@type': 'Offer', url: e.link, availability: 'https://schema.org/InStock', validFrom: today };
-    const body = `<div class="card"><p class="muted">Афиша русскоязычной Филадельфии</p><h1>${esc(title)}</h1>
+    const body = `<div class="card"><p class="muted">Афиша Philly Pulse</p><h1>${esc(title)}</h1>
 <div class="row">📅 <b>${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}</b></div>${place ? `<div class="row">📍 ${esc(place)}</div>` : ''}
 ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.link) ? `<a class="btn" href="${esc(e.link)}" rel="nofollow noopener">Билеты и подробности</a>` : ''}<a class="btn g" href="${SITE}/?from=seo-event#events">Вся афиша в Philly Pulse</a></div>`;
     await mkdir('pages/e/' + sl, { recursive: true });
@@ -159,8 +159,8 @@ ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.l
     urls.push(canon); evLinks.push(`<li><a href="${canon}"><b>${esc(title)}</b></a><div class="muted">${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}${place ? ' · ' + esc(pname.trim()) : ''}</div></li>`);
   }
   await mkdir('pages/e', { recursive: true });
-  await writeFile('pages/e/index.html', shell('Афиша русской Филадельфии — концерты, спектакли, праздники | Philly Pulse', `Русскоязычные концерты, спектакли, стендап и праздники в Филадельфии и пригородах: ${evs.length} событий.`, `${SITE}/e/`,
-    `<div class="card"><h1>Афиша русской Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul></div>`));
+  await writeFile('pages/e/index.html', shell('Афиша Филадельфии на русском и украинском — концерты, спектакли, праздники | Philly Pulse', `Концерты на русском и украинском, спектакли, стендап и праздники в Филадельфии и пригородах: ${evs.length} событий.`, `${SITE}/e/`,
+    `<div class="card"><h1>Афиша для своих в Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul></div>`));
   urls.push(`${SITE}/e/`);
   // "Куда пойти на выходных в Филадельфии": the coming Friday–Sunday (this one, if it is already the weekend)
   { const dow = new Date(today + 'T12:00:00Z').getUTCDay(), add = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
@@ -172,7 +172,7 @@ ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.l
     await mkdir('pages/e/vyhodnye', { recursive: true });
     await writeFile('pages/e/vyhodnye/index.html', shell(`Куда пойти на выходных в Филадельфии — ${span} | Philly Pulse`,
       `Куда пойти на выходных ${span} в Филадельфии: русскоязычные концерты, спектакли, детские праздники и вечеринки${wk.length ? ' — ' + wk.length + ' событий' : ''}.`, `${SITE}/e/vyhodnye/`,
-      `<div class="card"><p class="muted">Афиша русскоязычной Филадельфии</p><h1>Куда пойти на выходных: ${span}</h1>
+      `<div class="card"><p class="muted">Афиша Philly Pulse</p><h1>Куда пойти на выходных: ${span}</h1>
 <p>Русскоязычные концерты, спектакли, детские праздники и вечеринки в Филадельфии и пригородах на ближайшие выходные. Список обновляется каждый день.</p>
 ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выходные событий пока нет — загляните в общую афишу.</p>'}
 <a class="btn g" href="${SITE}/?from=seo-weekend#events">Вся афиша и «Пойду» — в Philly Pulse</a></div>${upcoming ? `<div class="card"><h2>Скоро</h2><ul class="l">${upcoming}</ul><p><a href="${SITE}/e/">Все события по датам</a></p></div>` : ''}`));
