@@ -39,7 +39,7 @@ const slugify = s => String(s || '').toLowerCase().split('').map(c => TR[c] ?? c
 const HOOD = { ne: 'Northeast Philadelphia', cc: 'Center City', south: 'South Philly', fishtown: 'Fishtown', mont: 'Montgomery County', bucks: 'Bucks County', nj: 'New Jersey' };
 const actName = a => String(a || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 
-const CSS = `*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#111827;background:#f3f5f9}
+const CSS = `.owner summary{cursor:pointer;font-weight:700;color:#1E5BD8}.owner[open] summary{margin-bottom:8px}*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#111827;background:#f3f5f9}
 a{color:#1E5BD8}header{background:#1E5BD8;color:#fff;padding:14px 18px}header a{color:#fff;text-decoration:none;font-weight:800;font-size:19px}
 main{max-width:760px;margin:0 auto;padding:18px}.card{background:#fff;border-radius:16px;padding:18px;margin:0 0 14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 h1{font-size:26px;line-height:1.2;margin:0 0 6px}h2{font-size:18px;margin:0 0 8px}.muted{color:#6b7280;font-size:14px}.row{margin:6px 0}
@@ -93,7 +93,13 @@ ${d.title ? `<div class="row" style="font-weight:700">${esc(d.title)}</div>` : '
 <div class="row">📍 ${esc(where)}${d.address ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(d.address)}" rel="nofollow">карта</a>` : ''}</div>
 ${d.phone ? `<div class="row">📞 <a href="tel:${esc(tel)}">${esc(d.phone)}</a></div>` : ''}${site ? `<div class="row">🌐 <a href="${esc(site)}" rel="nofollow noopener">${esc(String(d.site).replace(/^https?:\/\//, ''))}</a></div>` : ''}
 ${d.code ? `<div class="row">🎁 Скидка для пользователей Philly Pulse — код в приложении</div>` : ''}
-${tel ? `<a class="btn" href="tel:${esc(tel)}">Позвонить</a>` : ''}<a class="btn g" href="${SITE}/#deals">Смотреть в приложении</a></div>`;
+${tel ? `<a class="btn" href="tel:${esc(tel)}">Позвонить</a>` : ''}<a class="btn g" href="${SITE}/#deals">Смотреть в приложении</a></div>
+<details class="card owner"><summary>Это ваш бизнес? Значок «Мы в Philly Pulse» для вашего сайта</summary>
+<p class="muted">Поставьте значок на свой сайт или в Facebook — клиенты увидят, что вас можно найти в Philly Pulse, а ваша страница поднимется в Google. Бесплатно.</p>
+<p><img src="${SITE}/pics/badge-ru.png" alt="Мы в Philly Pulse" width="186" height="56"> <img src="${SITE}/pics/badge-ru-dark.png" alt="Мы в Philly Pulse" width="186" height="56"></p>
+<p class="muted" style="margin-bottom:4px">Скопируйте код и вставьте на свой сайт:</p>
+<textarea readonly onclick="this.select()" style="width:100%;height:84px;font:13px monospace;border:1px solid #d5deee;border-radius:10px;padding:8px">${esc(`<a href="${canon}?from=badge" target="_blank" rel="noopener"><img src="${SITE}/pics/badge-ru.png" alt="Мы в Philly Pulse" width="186" height="56"></a>`)}</textarea>
+<p class="muted">Ссылка для Facebook и Instagram: <a href="${canon}">${canon}</a></p></details>`;
   await mkdir('pages/biz/' + d.slug, { recursive: true });
   await writeFile(`pages/biz/${d.slug}/index.html`, shell(title, desc, canon, body, ld));
   urls.push(canon);
