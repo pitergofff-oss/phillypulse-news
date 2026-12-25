@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25T18:41:16.140Z",
+ "updated": "2026-12-25T18:59:09.722Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Для ресторанов Чайна-тауна в Филадельфии Рождество — это как Супербоул",
+   "s": "В то время как большая часть Филадельфии затихает в Рождество, рестораны Чайна-тауна принимают тысячи посетителей после нескольких дней подготовки.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-chinatown-restaurants-christmas-super-bowl/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/chinatown-christmas-philadelphia-cs-122526-07.jpg",
+   "ts": 1798224545000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "10 главных спортивных событий Филадельфии в 2026 году",
    "s": "Какие воспоминания об уходящем годе останутся с нами и, возможно, повлияют на спорт в городе в ближайшие годы?",
@@ -283,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "Краска",
-   "s": "Гай Пирс и режиссер Дэнни Бойл рассказывают о реальной истории молодого Руперта Мердока.",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/ink/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/flicks_ink.jpg",
-   "ts": 1798045080000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
    "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
    "src": "Billy Penn",
@@ -304,6 +304,16 @@
   }
  ],
  "us": [
+  {
+   "t": "Штормы продолжают мешать путешествиям, поскольку праздники не приносят передышки от зимней непогоды",
+   "s": "Штормы, которые привели к задержкам и отменам сотен рейсов и нарушили планы тысяч путешественников на праздничные поездки, продолжаются и в длинные выходные.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+   "ts": 1798224632000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "В своей рождественской речи король Карл III призвал к состраданию в эпоху стремительного технического прогресса",
    "s": "Хотя в своей речи он прямо не упомянул искусственный интеллект, Чарльз сделал регулирование ИИ одним из своих приоритетных направлений в этом году.",
@@ -516,16 +526,6 @@
    "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
    "ts": 1798155651000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Привет из «аэропорта» Мачакос в Найроби — центра праздничных поездок",
-   "s": "В Найроби праздничные поездки связаны с организованным хаосом на автовокзале Мачакос. Здесь нет самолетов, но автовокзал настолько оживлен, что его называют «аэропортом» Мачакоса.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
-   "ts": 1798147644000,
    "ru": true,
    "sumDone": true
   }
