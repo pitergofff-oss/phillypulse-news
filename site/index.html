@@ -1122,7 +1122,7 @@ function buildPosts(){
   const J=(S.ads&&Array.isArray(S.ads.jobs))?S.ads.jobs:[],hid=new Set(S.adHide||[]);
   for(const j of J){if(!j||!j.id||hid.has(j.id)||!/^https:\/\//.test(j.link||''))continue;const id='robot~'+j.id,likes={};for(const lu in L){if(L[lu]&&L[lu][id])likes[lu]=true}
     const sal=j.min||j.max?'💵 '+(j.min&&j.max&&j.min!==j.max?'$'+j.min.toLocaleString('en-US')+'–$'+j.max.toLocaleString('en-US'):'$'+(j.max||j.min).toLocaleString('en-US'))+((j.max||j.min)>1000?' в год':' в час')+'\n':'';
-    out.push({id,pid:j.id,author:'robot',bot:true,biz:'',edited:0,text:'💼 '+(j.t||j.title)+(j.t&&j.t!==j.title?'\n('+j.title+')':'')+'\n📍 '+(j.place||'Philadelphia')+'\n'+sal+(j.desc?'\n'+j.desc:''),cat:'job',hood:j.hood||'cc',ts:Math.min(+j.ts||0,Date.now()),likes,img:false,org:j.company||'Работодатель',link:j.link,src:'Jooble',note:'Вакансия с сайта поиска работы (Jooble): нужен русский или украинский. Проверяйте актуальность по ссылке.',tel:'',imgs:0})}
+    out.push({id,pid:j.id,author:'robot',bot:true,biz:'',edited:0,text:'💼 '+(j.t||j.title)+(j.t&&j.t!==j.title?'\n('+j.title+')':'')+'\n📍 '+(j.place||'Philadelphia')+'\n'+sal+(j.desc?'\n'+j.desc:''),cat:'job',hood:j.hood||'cc',ts:Math.min(+j.ts||0,Date.now()),likes,img:false,org:j.company||'Работодатель',link:j.link,src:j.src||'Jooble',note:j.note||'Вакансия с сайта поиска работы (Jooble): нужен русский или украинский. Проверяйте актуальность по ссылке.',tel:'',imgs:0})}
   out.sort((a,b)=>b.ts-a.ts);S.posts=out.slice(0,200);
 }
 function buildMsgs(){

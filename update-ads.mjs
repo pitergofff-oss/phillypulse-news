@@ -122,6 +122,11 @@ async function boards() {
 
 let jobs = old.jobs || [], jobsUpdated = old.jobsUpdated || '';
 if (JKEY) { const r = await jooble(); jobs = r.jobs; jobsUpdated = r.at } else console.log('No JOOBLE_KEY secret yet — no vacancies.');
+// Vacancies that Claude adds by hand: manual-jobs.json (an array, same fields as Jooble jobs + until, src, note).
+const manualJobs = await readFile('manual-jobs.json', 'utf8').then(JSON.parse).catch(() => []);
+const todayJ = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+jobs = [...manualJobs.filter(j => !j.until || j.until >= todayJ), ...jobs.filter(j => !String(j.id).startsWith('mj-'))];
+console.log('manual-jobs.json:', manualJobs.length);
 const cands = await boards();
 await writeFile('ads.json', JSON.stringify({ updated: now, jobsUpdated, jobs, cands }, null, 1));
 console.log('ads.json: jobs', jobs.length, 'candidates', cands.length);
