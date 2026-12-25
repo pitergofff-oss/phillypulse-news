@@ -1509,7 +1509,7 @@ function dirBrowse(all){
   const sky='<svg viewBox="0 0 560 160" aria-hidden="true"><path fill="#fff" d="M0 160V118h30v-20h18v20h22V84h26v34h20V60l14-14 14 14v58h18V92h30v26h16V40h10V20h8v20h10v78h22V70h34v48h20V100h24v18h18V54h12l6-14 6 14h12v64h26V88h28v30h24V76h30v42h22v42z"/></svg>';
   let h='<div class="dhero">'+sky+'<span class="dh-n">'+all.length+' '+(n=>n%10===1&&n%100!==11?'бизнес':n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'бизнеса':'бизнесов')(all.length)+' рядом</span><h2>Свои бизнесы рядом</h2><p>Врачи, мастера, магазины и рестораны Филадельфии, где говорят по-русски.</p></div>';
   h+='<div class="dchips">'+DGRPS.filter(g=>G[g[0]]).map(g=>'<button type="button" class="dchip" data-act="dgrp" data-v="'+g[0]+'" aria-pressed="false"><span aria-hidden="true">'+g[1]+'</span>'+esc(g[2])+'</button>').join('')+'</div>';
-  const rec=all.filter(d=>fresh.has(d.id));
+  const rec=all.filter(d=>fresh.has(d.id)).sort((x,y)=>(y.publishedAt||0)-(x.publishedAt||0));
   if(rec.length)h+='<section class="drow"><div class="drow-h"><h3>🆕 Новые в каталоге</h3></div><div class="dscroll">'+rec.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),true)).join('')+'</div></section>';
   const top=all.filter(d=>recN(d.id)>0).sort((a,b)=>recN(b.id)-recN(a.id)).slice(0,12);
   h+='<section class="drow drec"><div class="drow-h"><h3>👍 Рекомендуют соседи</h3></div>'+(top.length?'<div class="dscroll">'+top.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d)),fresh.has(d.id))).join('')+'</div>':'<div class="drec-empty"><span class="drec-ic">👍</span><div><b>Станьте первым!</b><span>Откройте бизнес, которому доверяете, и нажмите «👍 Рекомендую» — он появится здесь, и соседи его увидят.</span></div></div>')+'</section>';
