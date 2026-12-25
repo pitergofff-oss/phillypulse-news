@@ -1,51 +1,136 @@
 {
- "updated": "2026-12-25T10:23:10.820Z",
+ "updated": "2026-12-25T13:35:18.756Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Handing out 10 awards from the Eagles-Texans game",
-   "s": "The Philadelphia Eagles and Houston Texans played one of the ugliest games of the 2026 NFL season on Christmas Eve in front of a light crowd at Lincoln Financial Field. The Texans won, and well, so did the Eagles, by losing. As always, win or lose, or winning…",
+   "t": "Поклонники Гарри Поттера могут создать свой собственный Хогвартс в историческом поместье Филадельфии",
+   "s": "Поклонники Гарри Поттера смогут создать собственные миниатюрные замки Хогвартс на художественном мастер-классе для взрослых, который пройдет 21 января в историческом особняке Глен-Фёрд в Филадельфии. Стоимость участия — 55 $.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/harry-potter-fans-can-create-their-own-hogwarts-historic-philadelphia-estate/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/harry-potter-night-glen-foerd_1.png",
+   "ts": 1798203099000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Подросток из Нью-Джерси создает организацию по расширению экономических прав и возможностей в борьбе за сокращение разрыва в уровне благосостояния",
+   "s": "Таниси Сахай также хочет, чтобы законодатели сделали изучение финансовой грамотности в старших классах обязательным условием для получения аттестата.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/new-jersey-financial-literacy-organization-tanisi-sahai-high-school/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Tanisi.jpg",
+   "ts": 1798198257000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как наука и изобретательность создали раннюю Америку",
+   "s": "Двести пятьдесят лет назад Филадельфия была не только центром политической революции, но и центром научных открытий. Для отцов-основателей Америки наука была больше, чем просто увлечением — это был способ познания мира и законов природы, которые формировали…",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/how-science-and-ingenuity-built-early-america-2/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/06/IMG_6246-1.png",
+   "ts": 1798196455000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пешеходный мост в парке Пеннипак в северо-восточной части Филадельфии будет отремонтирован и модернизирован за 1 миллион долларов.",
+   "s": "Пешеходный мост на Пайн-Роуд закрыт как минимум с августа. Теперь он должен открыться после инвестиций города и штата.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/pennypack-park-philadelphia-footbridge-repairs-1-million/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/10/birding-jd-101626-04.jpg",
+   "ts": 1798196418000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Публичное искусство — это гражданская инфраструктура»: как проекты Rebuild в Филадельфии изменили подход города к строительству",
+   "s": "Публичное искусство в центрах отдыха Филадельфии демонстрирует вклад сообщества в проекты развития.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-rebuild-public-art-buildings/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-14-e-lee-philadelphia-francis-j-myers-recreation-center-rebuild-percent-for-art-clay-hands.jpeg",
+   "ts": 1798194619000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сотрудники PhillyVoice выбирают любимые телешоу 2026 года",
+   "s": "Чтобы подвести итоги телевизионного года, мы составили рейтинг наших любимых сериалов 2026 года. От напряженного хоррора «Залив вдов» до мрачной комедии «DTF Сент-Луис» — в этих рекомендациях каждый найдет что-то для себя.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/best-tv-2026-widows-bay-dtf-st-louis-industry-furious-diplomat/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122326_staff_picks_the_diplomat.jpg",
+   "ts": 1798192800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Наиболее серьезные проблемы со здоровьем у мужчин сохраняются на протяжении многих лет. Новые инструменты и рекомендации дают надежду на прогресс",
+   "s": "В 2027 году мужчины по-прежнему будут сталкиваться с заболеваниями и проблемами со здоровьем, с которыми они борются уже много лет. Биологические угрозы, такие как сердечно-сосудистые заболевания, рак и нарушение обмена веществ, остаются основными причинами смертности среди мужчин старше 50 лет, как и раньше…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/mens-health-challenges-heart-disease-obesity-prostate-cancer-guidelines/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122326_Doctors_Visit_Mens_Health_Challenges.jpg",
+   "ts": 1798192800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Самые странные истории Филадельфии 2026 года: от контроля рождаемости крыс до противостояния с роботом Uber Eats",
+   "s": "Вот список некоторых из самых странных историй, о которых PhillyVoice писала в 2026 году: от призыва PETA к городу использовать средства контроля рождаемости крыс до ареста профессора Пенсильванского университета в отставке за конфликт на тротуаре с роботом Uber Eats.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philly-weirdest-stories-2026-rat-birth-control-uber-robot/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/102926_ubereats_robot.original.jpg",
+   "ts": 1798192800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "10 наград по итогам матча «Иглз» — «Тексанс»",
+   "s": "«Филадельфия Иглз» и «Хьюстон Тексанс» сыграли один из самых уродливых матчей сезона НФЛ 2026 года в канун Рождества перед немногочисленными зрителями на стадионе «Линкольн Файненшиал Филд». «Тексанс» выиграли, и, что ж, «Иглз» тоже выиграли — проиграв. Как всегда, победа или поражение, или победа…",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-texans-game-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T030545Z_676378380_MT1USATODAY30660244_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
    "ts": 1798179194000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Eagles 2027 first-round draft pick position tracker",
-   "s": "Where will the Eagles be picking in the 2027 NFL Draft? We'll track that here.",
+   "t": "Отслеживание позиции «Иглз» в первом раунде драфта 2027 года",
+   "s": "Какой номер драфта НФЛ 2027 года получат «Иглз»? Мы будем отслеживать это здесь.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-2027-first-round-draft-pick-position-tracker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-05T025038Z_776059413_MT1USATODAY30002882_RTRMADP_3_NFL-LOS-ANGELES.JPG",
    "ts": 1798176091000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Even when the Eagles are bad, Philly fans can still throw a party",
-   "s": "The Eagles lost again, but on a miserable Christmas Eve, when there was no reason to care, Philly fans still found their joy.",
+   "t": "Даже когда у «Иглз» дела идут плохо, фанаты «Филли» всё равно могут устроить вечеринку",
+   "s": "«Иглз» снова проиграли, но в этот унылый канун Рождества, когда не было причин расстраиваться, фанаты «Филли» всё равно нашли повод для радости.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-are-bad-but-philly-fans-are-still-awesome-christmas-eve-game/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T031950Z_383974358_MT1USATODAY30660178_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
    "ts": 1798173540000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Eagles-Texans Week 16 report card: Two big plays hurt Birds' bid for a win",
-   "s": "In the driving rain, on Christmas Eve and with lots of fans at the Linc dressed up as empty seats, the Eagles and Texans engaged in an attempt to play entertaining football.",
+   "t": "Отчет о матче 16-й недели между «Иглз» и «Тексанс»: две яркие игры помешали «Орлам» одержать победу",
+   "s": "Под проливным дождем, в канун Рождества, когда на стадионе «Линкольн-файнел-филд» было множество болельщиков, заполнивших пустые места, «Иглз» и «Тексанс» попытались показать зрелищный футбол.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-texans-week-16-report-card-grades-recap-observations-tanner-mckee-cj-stroud/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020811Z_1181007325_MT1USATODAY30660115_RTRMADP_3_NFL-HOUSTON-TE.JPG",
    "ts": 1798172683000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Week 16 stock watch: Eagles play hard, win by losing to Texans",
-   "s": "Optimist, pessimist, it doesn't really matter as the Eagles' season effectively is over. They're playing for pride, draft positioning and they hope valuable experience for players who'll play key roles the next time Philly competes for a Super Bowl — whenever…",
+   "t": "Обзор 16-й недели: «Иглз» играют жестко, выигрывают, проиграв «Тексанс»",
+   "s": "Оптимист, пессимист — это не имеет особого значения, поскольку сезон «Иглз» фактически закончился. Они играют ради престижа, позиции на драфте и, как они надеются, ради ценного опыта для игроков, которые будут играть ключевую роль, когда «Филадельфия» в следующий раз будет бороться за Суперкубок — когда бы это ни случилось…",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-week-16-stock-watch-tanner-mckee-texans-nfl-draft-positioning-tank-bigsby/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020434Z_127338596_MT1USATODAY30660110_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
    "ts": 1798172556000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "«Иглз» против «Тексанс», 16-я неделя: новости в режиме реального времени и открытая дискуссия",
@@ -58,13 +143,14 @@
    "sumDone": true
   },
   {
-   "t": "Full injury reports for Sixers-Lakers on Friday",
-   "s": "Up first on the Sixers' five-game road swing: LeBron James' return to Los Angeles.",
+   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Лейкерс» в пятницу",
+   "s": "Первая из пяти выездных игр «Сиксерс»: возвращение Леброна Джеймса в Лос-Анджелес.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-76ers-news-injury-report-vs-lakers-luka-doncic-injury-video-joel-embiid-status-lebron-james-return-nba-christmas/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-04-25T035303Z_1523731480_MT1USATODAY28806529_RTRMADP_3_NBA-PLAYOFFS-L.JPG",
    "ts": 1798161066000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Список неактивных игроков на матч «Иглз» — «Тексанс» в 16-й неделе с анализом",
@@ -73,46 +159,6 @@
    "link": "https://www.phillyvoice.com/eagles-texans-week-16-inactives-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-10-11T145525Z_559465395_MT1USATODAY30056782_RTRMADP_3_NFL-PHILADELPHI.JPG",
    "ts": 1798156546000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Нужны планы на канун Рождества в последнюю минуту? Крытые места на сегодняшнем матче «Иглз» стоят всего 20 $",
-   "s": "Нужны планы на канун Рождества в Филадельфии в последнюю минуту? Крытые места на сегодняшний матч «Иглз» — «Тексанс» на стадионе Lincoln Financial Field предлагаются всего за 20 $.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-christmas-eve-game-cheap-tickets-texans-covered-seats/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/0646_09132023_Phillies_Braves_Frese.original.jpg",
-   "ts": 1798149131000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Откуда взялся Праздник семи рыб и как он связан с Филадельфией?",
-   "s": "Праздник семи рыб — это традиция в канун Рождества, которая насчитывает десятилетия в истории многих семей Филадельфии. В 1983 году ресторан в Центр-Сити опубликовал в газете Inquirer рекламу о том, что он подает блюда из нескольких перемен за 19 долларов.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/feast-of-the-seven-fishes-philadelphia-history/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-03-19T192645Z_16950123_MT1USATODAY28538444_RTRMADP_3_THE-WILD-CLAMS-A.JPG",
-   "ts": 1798141017000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прогнозы на 16-ю неделю НФЛ: рождественское издание",
-   "s": "Для любителей азартных игр представляю свои прогнозы на 16-ю неделю НФЛ, рождественский выпуск.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/week-16-nfl-picks-christmas-season-edition-2026-eagles-texans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T180000Z_892246200_MT1USATODAY30634854_RTRMADP_3_NFL-JACKSONVILL.JPG",
-   "ts": 1798137577000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Некоторые билеты на концерт Eagles продаются по 20 долларов. Вот пять лучших способов для фанатов потратить свои деньги",
-   "s": "Некоторые билеты на матч «Иглз» — «Тексанс» продаются по 20 долларов. Вместо того чтобы тратить деньги на поход на игру, вот пять вещей, которые можно купить и которые могут помочь фанатам «Иглз» пережить провальный сезон, напоминающий о бесплодных попытках конца 90-х.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-cheap-tickets-trinkets-2026-merchandise/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122426_Linc_Photo.jpg",
-   "ts": 1798137330000,
    "ru": true,
    "sumDone": true
   },
@@ -247,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "«Стать американцем: история Филадельфии». Показ фильма и выставка бумажного искусства",
-   "s": "Приглашаем на бесплатный показ фильма и выставку произведений из бумаги, посвященные роли Филадельфии в основании США и непрекращающейся борьбе за свободу и равенство.",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/becoming-american-philadelphias-story-film-screening-and-paper-art-exhibition/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/247x164_Philadelphia-Story-12-26.jpg",
-   "ts": 1798039692000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
    "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
    "src": "Billy Penn",
@@ -265,66 +301,81 @@
    "ts": 1798029000000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Почему Пенсильвания, Нью-Джерси и Делавэр хотят усилить контроль над электросетью",
-   "s": "В жалобе, поданной в федеральные регулирующие органы, утверждается, что корпоративные интересы оказывают чрезмерное влияние на оператора энергосистемы региона.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-region-electric-grid-customer-bills/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2023/03/electricity-utility-meter-ap-2023-03-15.jpg",
-   "ts": 1798024501000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«У них уже будут сэкономленные деньги»: программа в штате Делавэр помогает заключенным открывать банковские счета, которыми они смогут пользоваться после освобождения",
-   "s": "В программе участвуют не менее 400 заключенных, и официальные лица надеются, что в течение следующего года их число увеличится до 1500.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-incarcerated-people-bank-accounts-returning-citizens-prisons/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/del-doc-accounts-2026-12-22.png",
-   "ts": 1798023652000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одному Нику Нерсу за раз",
-   "s": "В этом сезоне НБА у фаната «Сиксерс» Ника Зерно появился новый подход. Он смотрит […] Публикация «Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нерса» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/sixers-fan-graphic-design-ai-art-project-nick-nurse-76ers-nba/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Nurse-Zerno-two-box-scaled.jpg?fit=1024%2C576&ssl=1",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "How 'love thy neighbor' became a political rallying cry",
-   "s": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+   "t": "Папа Римский Лев XIV выразил сожаление по поводу страданий детей в Украине, Газе и Судане в своем рождественском послании",
+   "s": "Папа Римский Лев XIV в своем традиционном рождественском послании призвал пробудить совесть мира, выразив сожаление по поводу «тьмы и холода», от которых страдают дети в Украине, Газе и Судане.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
+   "ts": 1798201297000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как компании, работающие в сфере ИИ, могут избежать уплаты своей справедливой доли налогов",
+   "s": "Индустрия ИИ находится в уникальном положении, позволяющем ей избегать уплаты своей справедливой доли налогов в США. В новом документе описаны девять способов, с помощью которых компании могут использовать налоговую систему в своих интересах.",
+   "src": "NPR",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+   "img": "",
+   "ts": 1798200000000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп заявляет, что подпишет законопроект, ограничивающий доступ Китая к передовым компьютерным чипам США",
+   "s": "Президент Трамп заявил, что подпишет закон, который ограничит доступ Китая к компьютерным чипам, но также воспользуется правом президента, предусмотренным законопроектом, чтобы решать, какие чипы продавать.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+   "ts": 1798196202000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как фраза «Возлюби ближнего своего» стала политическим лозунгом",
+   "s": "Эта заповедь известна как «величайшая заповедь» Иисуса, в которой он говорит христианам: «Возлюби ближнего твоего, как самого себя». В 2026 году идея любви к ближнему также переплелась с политическими посланиями.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F04%2F744254944f35af29179ea3a5e3a7%2Fap26023858892576.jpg",
    "ts": 1798192800000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Morning news brief",
-   "s": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+   "t": "Утренний обзор новостей",
+   "s": "Штормы нарушают праздничные поездки в некоторых частях страны, США и Китай продлевают торговое перемирие на шесть месяцев, распространяются три зимних вируса.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
    "img": "",
    "ts": 1798192056000,
-   "ru": false,
+   "ru": true,
+   "sumDone": true,
    "imgTried": true
   },
   {
-   "t": "California encourages Colorado River states to follow its lead",
-   "s": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+   "t": "Женщина вспоминает, как стала донором органов для ребенка",
+   "s": "В это рождественское утро — история о женщине, которая сделала незнакомцу необыкновенный подарок.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+   "img": "",
+   "ts": 1798191992000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Калифорния призывает штаты бассейна реки Колорадо последовать ее примеру",
+   "s": "Калифорния заявляет, что может покрыть огромный дефицит воды для семи штатов, спорящих из-за реки Колорадо, — по крайней мере, на пару лет. Может ли ее долгосрочная стратегия сработать выше по течению?",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
    "ts": 1798174860000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Обзор новостей: Террорист-смертник убил 27 человек на похоронах в Пакистане",
@@ -474,47 +525,6 @@
    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
    "ts": 1798123234000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Путешествия в праздничные дни грозят большим хаосом. А в Украине и России начинается временное прекращение огня",
-   "s": "Тысячи рейсов были задержаны после того, как на Восточное побережье обрушился сильный зимний шторм. Кроме того, временное прекращение огня между Украиной и Россией наступило через день после того, как Россия начала смертоносные атаки.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "img": "",
-   "ts": 1798111818000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Террорист-смертник убил 27 человек и ранил около 20 на похоронах на северо-западе Пакистана",
-   "s": "По словам официальных лиц, террорист-смертник привел в действие свой пояс смертника среди скорбящих на похоронах местного жителя на северо-западе Пакистана. Это стало одним из самых смертоносных нападений в стране за последние годы.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
-   "ts": 1798110786000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ночное небо сильно изменится, если SpaceX запустит 1 миллион центров обработки данных с ИИ",
-   "s": "Учитывая, что на орбите уже находится 17 000 спутников, полосы, которые они оставляют на снимках, сделанных наземными телескопами, уже оказывают влияние на астрономию. Резкое увеличение числа космических центров обработки данных может значительно ухудшить ситуацию.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3601x3601+0+0/resize/3601x3601!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F8a%2Ff6200155418c9a51a8fe67941afd%2Frcywumxptj2gnqlot3dt-cover-nature.png",
-   "ts": 1798106460000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Талибы только что отстранили от работы женщин, вакцинирующих от полиомиелита. Реакция одной женщины: «Я плакала несколько дней»",
-   "s": "Женщин-вакцинаторов приглашают в дома, а мужчин — нет. Теперь талибы постановили, что только мужчины могут быть вакцинаторами против полиомиелита. Мы взяли интервью у одной женщины, чтобы узнать ее мнение.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
-   "ts": 1798106400000,
    "ru": true,
    "sumDone": true
   }

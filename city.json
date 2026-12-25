@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-25T10:23:42.625Z",
- "weather": [
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.c9febcbff5fa4f0984af5207d2bda81eac76ae1e.002.1",
-   "event": "Flood Watch",
-   "title": "Возможно наводнение",
-   "ru": "",
-   "en": "Flood Watch issued December 24 at 11:12PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "starts": "2026-12-24T23:12:00-05:00",
-   "ends": "2026-12-25T07:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  }
- ],
+ "updated": "2026-12-25T13:36:36.600Z",
+ "weather": [],
  "septa": [
-  {
-   "key": "septa:generic:Heavy rain, high winds and possible flooding are expected today through early Fr",
-   "route": "Generic",
-   "ru": "Сегодня и до утра пятницы, 25 декабря, ожидаются сильные дожди, сильный ветер и возможное наводнение. Это может привести к задержкам, изменению маршрутов или приостановке обслуживания. Пожалуйста, закладывайте дополнительное время на дорогу. Актуальную информацию см. на странице septa.org/alerts. Чтобы найти альтернативные маршруты, воспользуйтесь сайтом plan.septa.org. Мы…",
-   "en": "Heavy rain, high winds and possible flooding are expected today through early Friday, December 25th. This may cause delays, detours, or service suspensions. Please allow extra travel time. Check septa.org/alerts for the latest information and use plan.septa.org to find alternate routes. We…",
-   "updated": "2026-12-23 12:48 pm",
-   "link": "https://www.septa.org/service-alerts/"
-  },
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
    "route": "1",
@@ -84,6 +64,14 @@
    "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, на которых не предусмотрено движение по воскресным расписаниям, не обслуживаются.",
    "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
    "updated": "2023-05-28 01:18 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_24:Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes op",
+   "route": "24",
+   "ru": "В Рождество действует расписание воскресных рейсов В Рождество все автобусные маршруты работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for Christmas Day On Christmas Day , all bus routes operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate .",
+   "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
   },
   {
