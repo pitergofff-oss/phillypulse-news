@@ -2,7 +2,7 @@
  {
   "id": "melodie-de-fleur",
   "store": "Mélodie De Fleur",
-  "activity": "Цветочная студия: авторские букеты, доставка, мастер-классы, зал для событий (Florist)",
+  "activity": "Цветы (Florist)",
   "hood": "bucks",
   "address": "606B Second Street Pike, Southampton, PA 18966",
   "phone": "215-680-8769",
@@ -13,6 +13,8 @@
   "bannerDays": 30,
   "link": "https://phillypulse.app/biz/melodie-de-fleur/",
   "bannerUntil": "2027-01-24",
-  "added": "2026-12-25"
+  "added": "2026-12-25",
+  "grp": "gifts",
+  "details": "Цветочная студия: авторские букеты с доставкой, мастер-классы, зал для событий."
  }
 ]
