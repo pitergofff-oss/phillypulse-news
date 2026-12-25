@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-25T20:29:52.053Z",
+ "updated": "2026-12-25T22:47:26.649Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Free Christmas dinner at Restoration Community Church in Sussex County, Del., ‘just one of our ways to give back’",
+   "s": "The Seaford church welcomed everyone from the community to enjoy the meal and offered care packages to those in need.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/sussex-county-delaware-christmas-dinner-restoration-church/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/restoration-community-church-sg-122526-04.jpg",
+   "ts": 1798234145000,
+   "ru": false
+  },
   {
    "t": "Фестиваль шоколада, вина и виски с неограниченными дегустациями пройдет в пригородах Филадельфии",
    "s": "23 января в Oaks снова пройдет Филадельфийский фестиваль шоколада, вина и виски с неограниченными дегустациями, шоколадным фондю и алкогольными молочными коктейлями для посетителей старше 21 года.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/philly-chocolate-wine-whiskey-festival-2027-oaks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/chocolate-whiskey-fest.png",
-   "ts": 1798227842000,
+   "ts": 1798231658000,
    "ru": true,
    "sumDone": true
+  },
+  {
+   "t": "10 events to look forward to this January in Philly and around the region",
+   "s": "Find 10 things to do in Philly, the suburbs and South Jersey in January 2027, including fire shows at Peddler's Village, the Auto Show and Restaurant Week.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/things-to-do-philadelphia-january-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/fire_show_at_peddlers.png",
+   "ts": 1798231501000,
+   "ru": false
   },
   {
    "t": "Для ресторанов Чайна-тауна в Филадельфии Рождество — это как Супербоул",
@@ -163,16 +181,6 @@
    "sumDone": true
   },
   {
-   "t": "«Иглз» против «Тексанс», 16-я неделя: новости в режиме реального времени и открытая дискуссия",
-   "s": "Следите за игрой «Иглз» — «Тексанс» в канун Рождества и обсуждайте ее в чате.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-vs-texans-week-16-live-updates-and-open-thread/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-24T232857Z_2090292487_MT1USATODAY30659887_RTRMADP_3_NFL-HOUSTON-TE.JPG",
-   "ts": 1798170910000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
    "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -283,16 +291,6 @@
    "sumDone": true
   },
   {
-   "t": "Викторина «Итоги года» и праздничная вечеринка",
-   "s": "Соревнование в стиле телевикторины на тему новостей и поп-культуры 2026 года, записанное перед живой аудиторией в аудитории Линкольна в WHYY.",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/year-in-review-quiz-show-and-holiday-party/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Studio-2_2026-Year-in-Review_125-scaled.jpeg",
-   "ts": 1798045223000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
    "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
    "src": "Billy Penn",
@@ -304,6 +302,51 @@
   }
  ],
  "us": [
+  {
+   "t": "Faith leaders warn AI personhood would harm society",
+   "s": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x915+0+0/resize/1372x915!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
+   "ts": 1798237400000,
+   "ru": false
+  },
+  {
+   "t": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+   "s": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
+   "ts": 1798236550000,
+   "ru": false
+  },
+  {
+   "t": "Incoming Democrats &mdash; Muslims, Sikhs, Jains and more &mdash; raise religious diversity at all levels U.S. politics",
+   "s": "Elected representatives from diverse faiths say their beliefs will guide their policies and governance.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-04T080734Z_283777655_RC2UGOATXW04_RTRMADP_3_USA-ELECTION-MICHIGAN-1024x713.jpg",
+   "ts": 1798235804000,
+   "ru": false
+  },
+  {
+   "t": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+   "s": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2023/07/Panmunjom-DMZ-NK-SK-1024x682.jpg",
+   "ts": 1798231805000,
+   "ru": false
+  },
+  {
+   "t": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
+   "s": "The trend involves actions like sending emails late at night and highlighting personal achievements in meetings.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2022/10/GettyImages-1180183363-1024x725-1024x725.jpeg",
+   "ts": 1798230927000,
+   "ru": false
+  },
   {
    "t": "Кубинцам почти нечего праздновать, поскольку трудности, связанные с санкциями и энергетической блокадой со стороны США, только усугубляются.",
    "s": "Кубинцы завершают один из самых трудных годов за последние десятилетия, обремененные масштабной энергетической блокадой со стороны США, которая затрагивает все аспекты их жизни, и сталкивающиеся с растущим количеством вопросов о возможной военной интервенции США.",
@@ -406,46 +449,6 @@
    "sumDone": true
   },
   {
-   "t": "Штормы нарушают планы рождественских поездок, приводя к отмене рейсов и оставляя многих без электричества",
-   "s": "Из-за штормов путешественники оказались в затруднительном положении, были отменены рейсы, а тысячам автомобилистов пришлось объезжать затопленные дороги.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T223744Z_1653317690_RC2LEPA7XOP1_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL-1024x683.jpg",
-   "ts": 1798217103000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "По меньшей мере 115 человек погибли в Конго в результате наводнений в Киншасе, продолжавшихся несколько дней",
-   "s": "Наводнение, вызванное сильными дождями, началось в понедельник и продолжалось до четверга.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358424606724-1024x683.jpg",
-   "ts": 1798216893000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "СМОТРИТЕ: Трамп принимает звонки от детей и военнослужащих в канун Рождества",
-   "s": "Президент Дональд Трамп заверил малышей, что Санта уже в пути и скоро спустится по их дымоходам, а заодно упомянул о своей собственной марке часов и эпизодической роли в фильме «Один дома 2».",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358819759659-1024x683.jpg",
-   "ts": 1798216112000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп говорит, что ему нравится Джон МакЭнти, но сомневается в позиции потенциального кандидата от Республиканской партии на выборах 2028 года по Ирану",
-   "s": "МакЭнти, в обязанности которого входил перенос сумок Трампа во время его первого срока, раскритиковал войну с Ираном на недавней конференции Turning Point USA.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26353041043114-1024x683.jpg",
-   "ts": 1798210659000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Папа Римский Лев XIV выразил сожаление по поводу страданий детей в Украине, Газе и Судане в своем рождественском послании",
    "s": "Папа Римский Лев XIV в своем традиционном рождественском послании призвал пробудить совесть мира, выразив сожаление по поводу «тьмы и холода», от которых страдают дети в Украине, Газе и Судане.",
    "src": "NPR",
@@ -518,16 +521,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Калифорния призывает штаты бассейна реки Колорадо последовать ее примеру",
-   "s": "Калифорния заявляет, что может покрыть огромный дефицит воды для семи штатов, спорящих из-за реки Колорадо, — по крайней мере, на пару лет. Может ли ее долгосрочная стратегия сработать выше по течению?",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
-   "ts": 1798174860000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }
