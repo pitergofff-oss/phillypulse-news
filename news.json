@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:59:09.722Z",
+ "updated": "2026-12-25T19:50:13.745Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,33 @@
  ],
  "us": [
   {
+   "t": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+   "s": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/01/2024-03-18T054719Z_721540636_RC23O6AEIVAS_RTRMADP_3_JAPAN-ECONOMY-BOJ-1024x732.jpg",
+   "ts": 1798226403000,
+   "ru": false
+  },
+  {
+   "t": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+   "s": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
+   "ts": 1798225730000,
+   "ru": false
+  },
+  {
+   "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+   "s": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+   "ts": 1798224826000,
+   "ru": false
+  },
+  {
    "t": "Штормы продолжают мешать путешествиям, поскольку праздники не приносят передышки от зимней непогоды",
    "s": "Штормы, которые привели к задержкам и отменам сотен рейсов и нарушили планы тысяч путешественников на праздничные поездки, продолжаются и в длинные выходные.",
    "src": "NPR",
@@ -496,36 +523,6 @@
    "link": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-8-1024x683.jpg",
    "ts": 1798156522000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пока действует рождественское перемирие, давайте посмотрим, на каком этапе находится война в Украине",
-   "s": "Официальные лица в Киеве и Москве заявляют, что двухдневное рождественское прекращение огня в целом соблюдается. Однако президент России Путин и президент Украины Зеленский также обвинили друг друга в нарушении перемирия. Чтобы обсудить хрупкое перемирие, Уильям Брэнгем поговорил с…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/russia-1-1024x683.jpg",
-   "ts": 1798156241000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Известный врач из Газы, которого Израиль удерживает под стражей в течение 2 лет, испытывает ухудшение состояния здоровья",
-   "s": "С тех пор как более трех лет назад началась война в Газе, Израиль задержал более 400 медицинских работников из Газы. Десятки из них до сих пор находятся под стражей в Израиле, в том числе не менее 14 врачей, содержащихся под стражей без предъявления обвинений. Одним из самых известных является доктор Хусам Абу Сафия, которого задержали два года назад…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/doctor-1024x576.jpg",
-   "ts": 1798155920000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Федеральный запрет на содержание ТГК в конопле ставит под угрозу популярные продукты и предприятия",
-   "s": "В этом месяце вступил в силу новый федеральный запрет на продукцию из конопли, в результате чего многие напитки, жевательные конфеты, вейпы с содержанием ТГК, а также некоторые масла и лосьоны с КБД стали незаконными. Стефани Сай рассказывает о последствиях этой политики, которые могут привести к закрытию многих предприятий в этой…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
-   "ts": 1798155651000,
    "ru": true,
    "sumDone": true
   }
