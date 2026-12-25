@@ -904,6 +904,11 @@ body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:n
 @media(max-width:760px){.vtile,.vthumb{width:210px}}
 .vframe{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .sheet-row{display:flex;flex-wrap:wrap;gap:8px}
+.telrow{flex:0 0 100%;max-width:100%;box-sizing:border-box;display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:var(--mute)}.telrow label{white-space:nowrap}.telrow input{flex:1;width:0;min-width:0;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:15px;background:var(--card,#fff);color:var(--ink)}
+#composer{flex-wrap:wrap}
+.cbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 2px}.cb{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card,#fff);color:var(--ink);border-radius:999px;padding:7px 12px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+.cb.main{background:#1E5BD8;border-color:#1E5BD8;color:#fff}.cb.wa{background:#25D366;border-color:#25D366;color:#fff}.cnum{font-size:13px;color:var(--mute);margin-left:4px}
+@media (hover:hover){.cb:hover{transform:translateY(-1px);box-shadow:0 3px 10px rgba(0,0,0,.12)}}
 </style>
 </head>
 <body>
@@ -1305,7 +1310,7 @@ function renderPane(){
   if(v==='feed')html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="post-choose">Войти и разместить объявление</button></div>':
     '<div class="compose"><form id="composer"><div class="inbar">'+(S.cat==='all'?'<label for="post-cat" class="sr">Тема</label><select id="post-cat" required><option value="" selected disabled>Выберите тему…</option>'+CATS.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join('')+'</select>':'')+
     (S.hood==='all'?'<label for="post-hood" class="sr">Район</label><select id="post-hood">'+PICK.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('')+'</select>':'')+
-    '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?(CATHINT[S.cat]||'Написать в «'+CAT[S.cat]+'»'):(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button></form></div>';
+    '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?(CATHINT[S.cat]||'Написать в «'+CAT[S.cat]+'»'):(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button><div class="telrow"><label for="post-tel">📞 Как с вами связаться:</label><input id="post-tel" type="text" inputmode="tel" maxlength="40" autocomplete="tel" placeholder="телефон или @telegram" value="'+esc(lsGet('pp.tel')||'')+'"></div></form></div>';
   else if(v.startsWith('room-'))html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="auth">✍️ Войти и написать объявление</button></div>':
     '<div class="compose"><form id="chat-form"><div class="inbar"><label class="attach" for="chat-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="chat-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="chat-input" class="sr">Сообщение</label><textarea id="chat-input" rows="1" maxlength="500" placeholder="Сообщение"></textarea></div><button class="send" type="submit" aria-label="Отправить"><svg><use href="#i-send"/></svg></button></form></div>';
   else if(v==='deals')html+='<div class="chanbar"><button type="button" data-act="ad-form">Добавить свой бизнес</button></div>';
@@ -1348,6 +1353,23 @@ function videoCard(t){const L=String(t||'').match(URL_RE)||[];
   for(const raw of L){const u=cleanUrl(raw),v=videoInfo(u);if(!v)continue;
     return '<a class="vcard" href="'+esc(u)+'" target="_blank" rel="noopener nofollow ugc"><span class="vth">'+(v.thumb?'<img alt="" src="'+esc(v.thumb)+'" loading="lazy" referrerpolicy="no-referrer">':'')+'<span class="vplay" aria-hidden="true">▶</span></span><span class="vt"><b>Смотреть видео</b><small>'+v.src+' · откроется в новом окне</small></span></a>'}
   return ''}
+// Contact the seller: phone from the post's own field, or a number written in its text, or a @telegram handle
+function postContact(p){
+  let t=String(p.tel||'').trim();
+  if(!t){const m=String(p.text||'').match(/(?:\+?1[\s.-]?)?\(?\b\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}\b/);if(m)t=m[0]}
+  if(!t){const m=String(p.text||'').match(/(?:^|\s)@([A-Za-z0-9_]{5,32})\b/);if(m)t='@'+m[1]}
+  if(!t)return null;
+  if(/^@?[A-Za-z][A-Za-z0-9_]{4,31}$/.test(t))return {tg:t.replace(/^@/,'')};
+  const d=t.replace(/[^0-9]/g,'');if(d.length<10||d.length>15)return null;
+  const us=d.length===10?'1'+d:d;return {tel:'+'+us,show:t};
+}
+function contactBar(p){
+  const c=postContact(p);if(!c)return '';
+  if(!S.uid)return '<div class="cbar"><button type="button" class="cb main" data-act="contact-login">📞 Показать контакт продавца</button></div>';
+  if(c.tg)return '<div class="cbar"><a class="cb main" href="https://t.me/'+esc(c.tg)+'" target="_blank" rel="noopener">✈️ Написать в Telegram</a></div>';
+  const msg=encodeURIComponent('Здравствуйте! Я по вашему объявлению в Philly Pulse: '+String(p.text||'').split('\n')[0].slice(0,80));
+  return '<div class="cbar"><a class="cb main" href="tel:'+esc(c.tel)+'">📞 Позвонить</a><a class="cb wa" href="https://wa.me/'+esc(c.tel.slice(1))+'?text='+msg+'" target="_blank" rel="noopener">💬 WhatsApp</a><a class="cb" href="sms:'+esc(c.tel)+'?&body='+msg+'">✉️ SMS</a><span class="cnum">'+esc(c.show||c.tel)+'</span></div>';
+}
 function bubbleMsg(o,opts){
   const out=!!(S.uid&&o.author===S.uid&&!o.org),n=nameOf(o),key=o.org||o.author||n;
   let h='<div class="m'+(out?' out':'')+(opts.cont?' cont':'')+'">'+(out?'':'<div class="av" style="background:'+grad(key)+'">'+esc(initials(n))+'</div>')+'<div class="bub">';
@@ -1370,7 +1392,7 @@ function updFeed(){
     html+=bubbleMsg(p,{cont,cat:true,media:p.img?galleryHtml(p.id,p.imgs):'',
       foot:'<button type="button" class="react'+(liked?' on':'')+'" data-act="like" data-id="'+esc(p.id)+'" aria-pressed="'+liked+'" aria-label="Нравится"><svg><use href="#i-heart"/></svg>'+(lc||'')+'</button>'+shareBtn(postShareText(p),APPURL+'?p='+encodeURIComponent(p.id),''),
       meta:(isNewPost(p)?'<span class="tc-new" style="margin:0 6px 0 0">новое</span>':'')+esc(HOOD[p.hood]||'')+(p.edited?' · изменено':'')+' · '+modTools('post',p),
-      after:'<button type="button" class="cmt" data-act="replies" data-id="'+esc(p.id)+'"><svg><use href="#i-cmt"/></svg>Комментарии<svg class="arr"><use href="#i-arr"/></svg></button>'});
+      after:(p.org?'':contactBar(p))+'<button type="button" class="cmt" data-act="replies" data-id="'+esc(p.id)+'"><svg><use href="#i-cmt"/></svg>'+(p.org?'Комментарии':'Написать продавцу в комментариях')+'<svg class="arr"><use href="#i-arr"/></svg></button>'});
     prev=p;
   });
   paint(html||'<div class="empty">'+(S.demo?'Войдите, чтобы увидеть посты соседей.':S.loading?'Загружаем ленту…':(S.cat!=='all'?'В теме «'+esc(CAT[S.cat])+'» пока нет постов'+(S.hood!=='all'?' в районе «'+esc(HOOD[S.hood])+'»':'')+'. Напишите первый!':'Здесь пока тихо. Напишите первый пост для района «'+esc(HOOD[S.hood])+'».'))+'</div>');
@@ -2769,6 +2791,7 @@ document.addEventListener('click',async e=>{
     }
   }
   else if(a==='replies')openReplies(id);
+  else if(a==='contact-login')needLogin('Войдите, чтобы увидеть телефон продавца — это бесплатно и займёт 1 клик.');
   else if(a==='like'){
     const p=S.posts.find(x=>x.id===id);if(!p)return;
     if(!db){toast('Демо-режим: лайки не сохраняются');return}
@@ -2787,7 +2810,7 @@ document.addEventListener('click',async e=>{
       fld('Текст','<textarea id="pe-text" rows="7" maxlength="2000" required>'+esc(raw.text||'')+'</textarea>')+
       fld('Раздел','<select id="pe-cat">'+CATS.map(c=>'<option value="'+c[0]+'"'+(c[0]===raw.cat?' selected':'')+'>'+esc(c[1])+'</option>').join('')+'</select>')+
       fld('Район','<select id="pe-hood">'+PICK.map(h=>'<option value="'+h[0]+'"'+(h[0]===hgrp(raw.hood)?' selected':'')+'>'+esc(h[1])+'</option>').join('')+'</select>')+
-      (S.isOwner||raw.tel||raw.link||raw.note?fld('Телефон','<input id="pe-tel" type="tel" maxlength="30" value="'+esc(raw.tel||'')+'">')+fld('Ссылка (https://…)','<input id="pe-link" maxlength="300" value="'+esc(raw.link||'')+'">')+fld('Примечание','<input id="pe-note" maxlength="160" value="'+esc(raw.note||'')+'">'):'')+
+      fld('📞 Как с вами связаться (телефон или @telegram)','<input id="pe-tel" type="text" inputmode="tel" maxlength="40" value="'+esc(raw.tel||lsGet('pp.tel')||'')+'">')+(S.isOwner||raw.link||raw.note?fld('Ссылка (https://…)','<input id="pe-link" maxlength="300" value="'+esc(raw.link||'')+'">')+fld('Примечание','<input id="pe-note" maxlength="160" value="'+esc(raw.note||'')+'">'):'')+
       '<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px"><button type="button" class="ghost" data-act="close">Отмена</button><button class="btn" type="submit">Сохранить</button></div></form>');
     return}
   else if(a==='del-post'){
@@ -2871,10 +2894,10 @@ document.addEventListener('submit',async e=>{
     if(!S.uid&&db){needLogin('Войдите, чтобы опубликовать объявление — это бесплатно.');return}
     const btn=f.querySelector('button[type=submit]');btn.disabled=true;
     const hood=S.hood!=='all'?S.hood:$('#post-hood').value;
-    const pid=newId(),pimg=S.pimg;
+    const pid=newId(),pimg=S.pimg,ptel=(($('#post-tel')||{}).value||'').trim().slice(0,40);if(ptel)lsSet('pp.tel',ptel);
     if(pimg&&!(await write(()=>db.doc('postImages/'+S.uid+'~'+pid).set({author:S.uid,img:pimg,ts:Date.now()})))){btn.disabled=false;return}
     if(pimg)S.imgs[S.uid+'~'+pid]=pimg;
-    const myP=capMap(Object.assign({},(S.rawPosts||{})[S.uid]||{},{[pid]:Object.assign({text,cat:(S.cat!=='all'?S.cat:$('#post-cat').value),hood,ts:Date.now()},pimg?{img:true}:{})}),50);
+    const myP=capMap(Object.assign({},(S.rawPosts||{})[S.uid]||{},{[pid]:Object.assign({text,cat:(S.cat!=='all'?S.cat:$('#post-cat').value),hood,ts:Date.now()},pimg?{img:true}:{},ptel?{tel:ptel}:{})}),50);
     const ok=await write(()=>db.doc('userPosts/'+S.uid).set({posts:myP}));
     btn.disabled=false;if(ok){ta.value='';ta.style.height='48px';S.pimg=null;const pp=$('#photo-prev');if(pp)pp.innerHTML='';const pf=$('#post-photo');if(pf)pf.value='';firstScroll=true;updFeed()}
   }
@@ -2925,7 +2948,8 @@ document.addEventListener('submit',async e=>{
     const link=v('pe-link');if(link&&!/^https:\/\//.test(link)){toast('Ссылка должна начинаться с https://');return}
     const nu=Object.assign({},old,{text,cat:v('pe-cat'),hood:v('pe-hood'),edited:Date.now()});
     if(v('pe-org')!==null)nu.org=v('pe-org')||old.org;
-    if(link!==null){nu.link=link;nu.tel=v('pe-tel');nu.note=v('pe-note')}
+    if(link!==null){nu.link=link;nu.note=v('pe-note')}
+    if(v('pe-tel')!==null){const t=v('pe-tel').slice(0,40);if(t){nu.tel=t;lsSet('pp.tel',t)}else delete nu.tel}
     cur[pid]=nu;
     const btn=f.querySelector('button[type=submit]');btn.disabled=true;
     const ok=await write(()=>db.doc('userPosts/'+S.uid).set({posts:cur}));btn.disabled=false;
