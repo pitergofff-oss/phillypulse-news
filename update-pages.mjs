@@ -63,6 +63,10 @@ const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru">
 <footer>© Philly Pulse · <a href="${SITE}/">phillypulse.app</a></footer></body></html>`;
 
 const deals = (await list('deals')).filter(d => d.store && !(d.activeUntil && d.activeUntil < Date.now()));
+// Businesses Claude added from banners (site/manual-biz.json) get pages too, even before they are in Firestore.
+for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).catch(() => [])) {
+  if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
+}
 const used = new Set(), byAct = new Map(), urls = [];
 for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.store), 'ru'))) {
   let s = slugify(d.store); if (used.has(s)) s += '-' + slugify(d.id).slice(-6); used.add(s); d.slug = s;

@@ -3100,6 +3100,20 @@ document.addEventListener('change',async e=>{
 });
 
 /* ---------- data ---------- */
+/* manual-biz.json is also shown to every visitor directly (no login needed): businesses join the directory, banners go on top until bannerUntil. */
+let MB=null;
+fetch('manual-biz.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(L=>{MB=Array.isArray(L)?L:[];mbMerge();try{refresh()}catch(e){}}).catch(()=>{MB=[]});
+function mbMerge(){
+  if(!MB||!MB.length)return;const far=Date.UTC(2027,11,31,5);
+  S.deals=S.deals||[];S.topAds=S.topAds||[];
+  for(const x of MB){
+    if(!x||!/^[a-z0-9-]{2,60}$/.test(x.id||'')||!x.store)continue;
+    if(!S.deals.some(d=>d.id==='pub-'+x.id))S.deals.push({id:'pub-'+x.id,store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual',publishedAt:x.added?Date.parse(x.added):0});
+    const bu=x.bannerUntil?Date.parse(x.bannerUntil+'T23:59:00-05:00'):0;
+    if(x.banner&&/^pics\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(x.banner)&&bu>Date.now()&&!S.topAds.some(a=>a.uid==='mb-'+x.id))
+      S.topAds.push({uid:'mb-'+x.id,business:x.store,headline:x.headline||'',sub:'',image:x.banner,link:x.link||'',until:bu});
+  }
+}
 /* Businesses Claude adds from banners/profiles (site/manual-biz.json): the owner's browser publishes each one once.
    Done ids are remembered, so a business or banner the owner removes is not put back. */
 let mbBusy=false;
@@ -3153,13 +3167,13 @@ async function init(){
   db.collection('likes').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).posts||{}});S.rawLikes=m;buildPosts();refresh()},()=>{});
   db.collection('userMsgs').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).items||{}});S.rawMsgs=m;buildMsgs();refresh()},()=>{});
   db.collection('bizRecs').onSnapshot(s=>{const m={},c={};s.docs.forEach(d=>{const b=(d.data()||{}).biz||{};m[d.id]=b;Object.keys(b).forEach(k=>{if(b[k])c[k]=(c[k]||0)+1})});S.recs=m;S.recN=c;refresh()},()=>{});
-  db.collection('deals').onSnapshot(s=>{S.deals=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh();setTimeout(newBizPop,2500);syncManualBiz()},fail);
+  db.collection('deals').onSnapshot(s=>{S.deals=s.docs.map(d=>Object.assign({id:d.id},d.data()));mbMerge();refresh();setTimeout(newBizPop,2500);syncManualBiz()},fail);
   db.collection('events').onSnapshot(s=>{S.events=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh()},fail);
   db.collection('rsvp').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).events||{}});S.rsvpAll=m;refresh()},fail);
   db.doc('config/payments').onSnapshot(d=>{S.cfg=d.exists?d.data():{};refresh()},()=>{});
   db.doc('config/news').onSnapshot(d=>{S.newsCfg=d.exists?d.data():{};loadNews(true);loadAds(true)},()=>{});
   db.doc('config/adhide').onSnapshot(d=>{const x=d.exists?d.data():{};S.adHide=Array.isArray(x.ids)?x.ids:[];buildPosts();refresh()},()=>{});
-  db.collection('topAds').onSnapshot(s=>{S.topAds=s.docs.map(d=>Object.assign({},d.data(),{uid:d.id}));refresh()},()=>{});
+  db.collection('topAds').onSnapshot(s=>{S.topAds=s.docs.map(d=>Object.assign({},d.data(),{uid:d.id}));mbMerge();refresh()},()=>{});
   if(S.uid){
     db.doc('data/users/'+S.uid+'/profile').onSnapshot(d=>{S.profile=d.exists?(d.data()||{}):{};refresh()},()=>{});
     S.bizId=S.bizId&&S.bizId.indexOf(S.uid)===0?S.bizId:S.uid;S.reqs={};S.bills={};
