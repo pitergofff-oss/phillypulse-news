@@ -3100,6 +3100,27 @@ document.addEventListener('change',async e=>{
 });
 
 /* ---------- data ---------- */
+/* Businesses Claude adds from banners/profiles (site/manual-biz.json): the owner's browser publishes each one once.
+   Done ids are remembered, so a business or banner the owner removes is not put back. */
+let mbBusy=false;
+async function syncManualBiz(){
+  if(!S.isOwner||!db||mbBusy||S.demo)return;mbBusy=true;
+  try{
+    const L=await fetch('manual-biz.json?'+Math.floor(Date.now()/36e5),{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+    let done=[];try{done=JSON.parse(lsGet('pp.mbdone')||'[]')}catch(e){}
+    const far=Date.UTC(2027,11,31,5);let nb=0,na=0;
+    for(const x of (Array.isArray(L)?L:[])){
+      if(!x||!/^[a-z0-9-]{2,60}$/.test(x.id||'')||!x.store)continue;
+      if(!done.includes('b:'+x.id)){
+        if(!S.deals.some(d=>d.id==='pub-'+x.id)){const ok=await write(()=>db.doc('deals/pub-'+x.id).set({store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual'}));if(!ok)break;nb++}
+        done.push('b:'+x.id)}
+      if(x.banner&&/^pics\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(x.banner)&&!done.includes('a:'+x.id)){
+        const ok=await write(()=>db.doc('topAds/mb-'+x.id).set({business:x.store,headline:x.headline||'',sub:'',image:x.banner,link:x.link||'#d-pub-'+x.id,until:Date.now()+(x.bannerDays||30)*864e5}));if(!ok)break;na++;done.push('a:'+x.id)}
+    }
+    lsSet('pp.mbdone',JSON.stringify(done));
+    if(nb||na)toast('Добавлено: бизнесов '+nb+', баннеров '+na);
+  }finally{mbBusy=false}
+}
 function useDemo(){S.demo=true;S.live=false;S.posts=[];S.deals=[];S.events=[];S.rsvpAll={};S.roomLast={};S.msgs=[];curRoom=null}
 async function init(){
   renderPane();
@@ -3132,7 +3153,7 @@ async function init(){
   db.collection('likes').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).posts||{}});S.rawLikes=m;buildPosts();refresh()},()=>{});
   db.collection('userMsgs').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).items||{}});S.rawMsgs=m;buildMsgs();refresh()},()=>{});
   db.collection('bizRecs').onSnapshot(s=>{const m={},c={};s.docs.forEach(d=>{const b=(d.data()||{}).biz||{};m[d.id]=b;Object.keys(b).forEach(k=>{if(b[k])c[k]=(c[k]||0)+1})});S.recs=m;S.recN=c;refresh()},()=>{});
-  db.collection('deals').onSnapshot(s=>{S.deals=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh();setTimeout(newBizPop,2500)},fail);
+  db.collection('deals').onSnapshot(s=>{S.deals=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh();setTimeout(newBizPop,2500);syncManualBiz()},fail);
   db.collection('events').onSnapshot(s=>{S.events=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh()},fail);
   db.collection('rsvp').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).events||{}});S.rsvpAll=m;refresh()},fail);
   db.doc('config/payments').onSnapshot(d=>{S.cfg=d.exists?d.data():{};refresh()},()=>{});
