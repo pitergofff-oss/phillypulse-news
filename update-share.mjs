@@ -45,7 +45,7 @@ for (const u of users) {
     const app = SITE + '/?p=' + encodeURIComponent(u.id + '~' + pid);
     await writeFile(dir + '/index.html', `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} — ${esc(cat)} | Philly Pulse</title><meta name="description" content="${esc(desc)}"><meta name="robots" content="noindex">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Philly Pulse"><meta property="og:title" content="${esc(cat + ': ' + title)}"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Philly Pulse"><meta property="og:title" content="${esc(title.toLowerCase().startsWith(cat.toLowerCase().split(' ')[0]) ? title : cat + ': ' + title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${SITE}/p/${slug}/"><meta property="og:image" content="${img}">${w ? `<meta property="og:image:width" content="${w}"><meta property="og:image:height" content="${h}">` : ''}<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="${app}"><meta http-equiv="refresh" content="0;url=${app}"><script>location.replace(${JSON.stringify(app)})</script></head>
 <body style="font-family:system-ui;padding:24px"><p><a href="${app}">Открыть объявление в Philly Pulse</a></p></body></html>`);
