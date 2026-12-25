@@ -1390,7 +1390,7 @@ function updFeed(){
     const cont=prev&&sameDay(prev.ts||0,p.ts||0)&&(prev.author||prev.authorName)===(p.author||p.authorName)&&Math.abs(p.ts-prev.ts)<36e5;
     const liked=!!(S.uid&&p.likes&&p.likes[S.uid]),lc=likeCount(p),mine=S.uid&&p.author===S.uid;
     html+=bubbleMsg(p,{cont,cat:true,media:p.img?galleryHtml(p.id,p.imgs):'',
-      foot:'<button type="button" class="react'+(liked?' on':'')+'" data-act="like" data-id="'+esc(p.id)+'" aria-pressed="'+liked+'" aria-label="Нравится"><svg><use href="#i-heart"/></svg>'+(lc||'')+'</button>'+shareBtn(postShareText(p),APPURL+'?p='+encodeURIComponent(p.id),''),
+      foot:'<button type="button" class="react'+(liked?' on':'')+'" data-act="like" data-id="'+esc(p.id)+'" aria-pressed="'+liked+'" aria-label="Нравится"><svg><use href="#i-heart"/></svg>'+(lc||'')+'</button>'+shareBtn(postShareText(p),postUrl(p),''),
       meta:(isNewPost(p)?'<span class="tc-new" style="margin:0 6px 0 0">новое</span>':'')+esc(HOOD[p.hood]||'')+(p.edited?' · изменено':'')+' · '+modTools('post',p),
       after:(p.org?'':contactBar(p))+'<button type="button" class="cmt" data-act="replies" data-id="'+esc(p.id)+'"><svg><use href="#i-cmt"/></svg>'+(p.org?'Комментарии':'Написать продавцу в комментариях')+'<svg class="arr"><use href="#i-arr"/></svg></button>'});
     prev=p;
@@ -1733,14 +1733,16 @@ function postShareText(p){return (p.cat&&CAT[p.cat]?'📌 '+CAT[p.cat]+'\n':'')+
 function eventShareText(e){const d=(e.date||'').split('-');return '📅 '+e.title+'\n'+(+d[2])+' '+MONTHS[+d[1]-1]+(e.time?', '+e.time:'')+(e.place?'\n📍 '+e.place:'')+(e.details?'\n\n'+e.details:'')+(/^https:\/\//.test(e.link||'')?'\n🎟 Билеты: '+e.link:'')}
 /* deep links: #post-<id>, #event-<id> open that item */
 let deep=(()=>{try{const q=new URLSearchParams(location.search);if(q.get('e'))return{k:'event',id:q.get('e')};if(q.get('p'))return{k:'post',id:q.get('p')}}catch(e){}
+  const pm=location.pathname.match(/^\/p\/([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)\/?/);if(pm){try{history.replaceState(null,'','/')}catch(e){}return{k:'post',id:pm[1]+'~'+pm[2]}}
   const m=location.hash.match(/^#(post|event)-(.+)$/);return m?{k:m[1],id:decodeURIComponent(m[2])}:null})();
+function postUrl(p){return p&&p.author&&!p.bot&&/^[^~]+~[^~]+$/.test(p.id)?APPURL+'p/'+p.id.replace(/[^A-Za-z0-9~_-]/g,'').replace('~','.')+'/':APPURL+'?p='+encodeURIComponent(p.id)}
 function deepDone(v){try{history.replaceState(null,'',location.pathname+'#'+v)}catch(e){}}
 function tryDeep(){
   if(!deep||S.loading)return;
   const d=deep;
   if(d.k==='post'){const p=S.posts.find(x=>x.id===d.id);if(!p){if(S.live&&S.posts.length){deep=null;toast('Этот пост уже удалён')}return}
     deep=null;deepDone('feed');resolveNames([p.author]);
-    openSheet('<div class="dpost" data-post="'+esc(p.id)+'"><div class="hp-top"><b class="dname">'+esc(nameOf(p))+'</b><span>'+(p.cat&&CAT[p.cat]?esc(CAT[p.cat])+' · ':'')+esc(listTime(p.ts))+'</span></div>'+(p.img?postImgHtml(p.id):'')+'<div class="dtxt">'+esc(p.text||'')+'</div><div class="hp-foot">'+esc(HOOD[p.hood]||'')+'</div></div><div class="row">'+shareBtn(postShareText(p),APPURL+'?p='+encodeURIComponent(p.id),'')+'<button type="button" class="btn" data-act="close-go" data-v="feed">Открыть ленту</button></div>');}
+    openSheet('<div class="dpost" data-post="'+esc(p.id)+'"><div class="hp-top"><b class="dname">'+esc(nameOf(p))+'</b><span>'+(p.cat&&CAT[p.cat]?esc(CAT[p.cat])+' · ':'')+esc(listTime(p.ts))+'</span></div>'+(p.img?postImgHtml(p.id):'')+'<div class="dtxt">'+esc(p.text||'')+'</div><div class="hp-foot">'+esc(HOOD[p.hood]||'')+'</div></div><div class="row">'+shareBtn(postShareText(p),postUrl(p),'')+'<button type="button" class="btn" data-act="close-go" data-v="feed">Открыть ленту</button></div>');}
   else{const e=S.events.find(x=>x.id===d.id);if(!e){if(S.live&&S.events.length){deep=null;toast('Это событие уже прошло')}return}
     deep=null;deepDone('events');const p=(e.date||'').split('-');
     openSheet('<div class="dpost">'+(okPic(e.img)?'<img class="evimg" src="'+esc(e.img)+'" alt="">':e.imgId?postImgHtml(e.imgId):'')+'<h2>'+esc(e.title)+'</h2><div class="dmeta">'+(+p[2])+' '+MONTHS[+p[1]-1]+(e.time?', '+esc(e.time):'')+(e.place?' · '+esc(e.place):'')+'</div><div class="dtxt">'+esc(e.details||'')+'</div>'+(/^https:\/\//.test(e.link||'')?'<a class="evlink" href="'+esc(e.link)+'" target="_blank" rel="noopener">🎟 Билеты и подробности ↗</a>':'')+'</div><div class="row">'+shareBtn(eventShareText(e),APPURL+'?e='+encodeURIComponent(e.id),'')+'<button type="button" class="btn" data-act="close-go" data-v="events">Все события</button></div>');}

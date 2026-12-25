@@ -1,0 +1,32 @@
+# Share previews for new ads: every 10 minutes makes phillypulse.app/p/<id>/ pages with the ad's photo.
+name: Share pages
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: share
+  cancel-in-progress: false
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node update-share.mjs
+      - name: Save
+        run: |
+          git config user.name "phillypulse-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A pages/p
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Share pages" -q
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run site.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

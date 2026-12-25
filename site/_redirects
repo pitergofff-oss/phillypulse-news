@@ -1,3 +1,8 @@
+/biz/ua/:kind/  https://pitergofff-oss.github.io/phillypulse-news/pages/biz/ua/:kind/index.html  200
+/biz/ua/:kind   https://pitergofff-oss.github.io/phillypulse-news/pages/biz/ua/:kind/index.html  200
+/p/:id/:file   https://pitergofff-oss.github.io/phillypulse-news/pages/p/:id/:file  200
+/p/:id/        https://pitergofff-oss.github.io/phillypulse-news/pages/p/:id/index.html  200
+/p/:id         https://pitergofff-oss.github.io/phillypulse-news/pages/p/:id/index.html  200
 /biz/c/:kind/  https://pitergofff-oss.github.io/phillypulse-news/pages/biz/c/:kind/index.html  200
 /biz/c/:kind   https://pitergofff-oss.github.io/phillypulse-news/pages/biz/c/:kind/index.html  200
 /biz/:slug/    https://pitergofff-oss.github.io/phillypulse-news/pages/biz/:slug/index.html  200
