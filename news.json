@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:50:13.745Z",
+ "updated": "2026-12-25T20:02:45.813Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,15 @@
  ],
  "us": [
   {
+   "t": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+   "s": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357701591926-1024x683.jpg",
+   "ts": 1798228051000,
+   "ru": false
+  },
+  {
    "t": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
    "s": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
    "src": "PBS NewsHour",
@@ -513,16 +522,6 @@
    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
    "ts": 1798174860000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: Террорист-смертник убил 27 человек на похоронах в Пакистане",
-   "s": "В нашем новостном обзоре за четверг: в результате взрыва бомбы смертником на похоронах на северо-западе Пакистана погибли по меньшей мере 27 человек; мощный зимний шторм принес дождливую погоду на восток США; прокуратура Сингапура предъявит уголовные обвинения…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-8-1024x683.jpg",
-   "ts": 1798156522000,
    "ru": true,
    "sumDone": true
   }
