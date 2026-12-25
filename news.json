@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:11:27.847Z",
+ "updated": "2026-12-25T20:18:15.316Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -163,13 +163,14 @@
    "sumDone": true
   },
   {
-   "t": "Full injury reports for Sixers-Lakers on Friday",
-   "s": "Up first on the Sixers' five-game road swing: LeBron James' return to Los Angeles.",
+   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Лейкерс» в пятницу",
+   "s": "Первая игра в серии из пяти выездных матчей «Сиксерс»: возвращение Леброна Джеймса в Лос-Анджелес.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-76ers-news-injury-report-vs-lakers-luka-doncic-injury-video-joel-embiid-status-lebron-james-return-nba-christmas/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-04-25T035303Z_1523731480_MT1USATODAY28806529_RTRMADP_3_NBA-PLAYOFFS-L.JPG",
    "ts": 1798161066000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",

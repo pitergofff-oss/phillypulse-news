@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-25T20:11:52.037Z",
+ "updated": "2026-12-25T20:18:55.033Z",
  "jobsUpdated": "2026-12-25T14:33:15.947Z",
  "jobs": [
+  {
+   "id": "mj-bells-apply",
+   "title": "Bell's Market — job application",
+   "t": "Bell's Market принимает заявки на работу",
+   "company": "Bell's Market",
+   "place": "8330 Bustleton Ave, Philadelphia, PA 19152 и 1055 Bustleton Pike, Feasterville",
+   "hood": "ne",
+   "desc": "Анкета на сайте магазина. Должности: кассир, пекарня, deli, молочный отдел (работник и менеджер), бакалея, овощи, мясник, приготовление еды, ввод данных (офис и склад), координатор сканирования. Конкретных открытых вакансий и зарплат на сайте не указано — заполняете анкету, магазин связывается сам.",
+   "min": 0,
+   "max": 0,
+   "link": "https://bellsmarket.net/european-market-philadelphia-pa-careers/",
+   "ts": 1798229881142,
+   "until": "2027-02-28",
+   "src": "Bell's Market",
+   "note": "Анкета с официального сайта Bell's Market. Это общий приём заявок, а не конкретная вакансия."
+  },
   {
    "id": "mj-netcost-546680",
    "title": "Produce Associate",
