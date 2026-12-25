@@ -213,9 +213,39 @@ async function eventcartel() {
   if (!ok) console.log('Event Cartel answers:\n  ' + ecLog.slice(0, 8).join('\n  '));
 }
 
+
+// ---- Public iCalendar feeds of community organisations (allowed: they publish them for calendars) ----
+const ICAL = [['https://www.razomforukraine.org/events.ics', 'Razom for Ukraine']];
+const NEAR = /philadelphia|jenkintown|horsham|north wales|glenside|bensalem|huntingdon valley|elkins park|abington|cherry hill|warminster|feasterville|langhorne|,\s*PA\b/i;
+export function icalParse(txt) {
+  const out = [], un = String(txt || '').replace(/\r?\n[ \t]/g, '');
+  for (const b of un.split('BEGIN:VEVENT').slice(1)) {
+    const g = k => { const m = b.match(new RegExp('^' + k + '(?:;[^:\\n]*)?:(.*)$', 'm')); return m ? m[1].trim().replace(/\\([,;\\])/g, '$1').replace(/\\n/gi, ' ') : '' };
+    const d = g('DTSTART').match(/^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?/);
+    if (!d) continue;
+    out.push({ title: g('SUMMARY'), date: d[1] + '-' + d[2] + '-' + d[3], time: d[4] ? d[4] + ':' + d[5] : '', place: g('LOCATION'), link: g('URL'), text: g('DESCRIPTION') });
+  }
+  return out;
+}
+async function icalFeeds() {
+  for (const [u, name] of ICAL) {
+    let txt = '';
+    try { const r = await fetch(u, { headers: { 'User-Agent': 'PhillyPulse events robot (https://phillypulse.app)' } }); txt = r.ok ? await r.text() : ''; console.log(name + ' iCal:', r.status); } catch (e) { console.log(name + ' iCal failed', e.message) }
+    let n = 0;
+    for (const e of icalParse(txt)) {
+      if (!NEAR.test(e.place + ' ' + e.text.slice(0, 600))) continue;
+      const zip = (e.place.match(/\b(0[78]\d{3}|19\d{3})\b/) || [])[1] || '';
+      add({ title: e.title, date: e.date, time: e.time, place: e.place || 'Philadelphia', link: /^https:\/\//.test(e.link) ? e.link : '', src: name, hood: hood(/philadelphia/i.test(e.place) ? 'philadelphia' : e.place.split(',')[1] || '', zip, /\bNJ\b/.test(e.place) ? 'NJ' : 'PA'), why: 'календарь ' + name });
+      n++;
+    }
+    console.log(name + ': events near Philadelphia', n);
+  }
+}
+
 if (!TM && !SG) console.log('No TM_API_KEY or SEATGEEK_CLIENT_ID secret yet — keeping the old list.');
 if (TM) await ticketmaster().catch(e => console.log('Ticketmaster failed', e.message));
 if (SG) await seatgeek().catch(e => console.log('SeatGeek failed', e.message));
+await icalFeeds().catch(e => console.log('iCal feeds failed', e.message));
 // Event Cartel closes its site to robots (answers 403), so its shows come from a list
 // that Claude prepares by hand: manual-events.json (an array of events). Upload a new one any time.
 const manual = await readFile('manual-events.json', 'utf8').then(JSON.parse).catch(() => []);
