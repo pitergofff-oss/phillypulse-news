@@ -68,6 +68,17 @@ for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.stor
   let s = slugify(d.store); if (used.has(s)) s += '-' + slugify(d.id).slice(-6); used.add(s); d.slug = s;
   const a = actName(d.activity) || 'Другое'; if (!byAct.has(a)) byAct.set(a, []); byAct.get(a).push(d);
 }
+// English names: people search "russian speaking psychotherapy philadelphia" in English
+const EQ = { 'Риелтор': 'realtor', 'Ресторан': 'restaurant', 'Семейный врач, терапевт': 'family doctor', 'Гастроном, продуктовый магазин': 'grocery store',
+  'Церковь, религиозная община': 'church', 'Стоматология': 'dentist', 'Психолог, психотерапевт': 'psychologist & psychotherapist', 'Медицинский центр, клиника': 'medical clinic',
+  'Гинеколог': 'gynecologist (OB/GYN)', 'Хиропрактик': 'chiropractor', 'Туристическое агентство': 'travel agency', 'Страхование': 'insurance agent',
+  'Педиатр': 'pediatrician', 'Окулист и оптика': 'eye doctor & optician', 'Нотариус': 'notary', 'Мастер на час': 'handyman',
+  'Дневной центр для взрослых': 'adult day care', 'Банкетный зал': 'banquet hall', 'Аптека': 'pharmacy', 'Адвокат по травмам': 'personal injury lawyer',
+  'Физиотерапия': 'physical therapy', 'Уход на дому': 'home care', 'Иммиграционный адвокат': 'immigration lawyer', 'Бухгалтер, налоги': 'accountant & tax preparer',
+  'Кардиолог': 'cardiologist', 'Детский сад, присмотр за детьми': 'daycare', 'Автомастерская, ремонт двигателя': 'auto repair', 'Пекарня': 'bakery',
+  'Мясной магазин': 'butcher shop', 'Адвокат по банкротству': 'bankruptcy lawyer', 'Подолог': 'podiatrist', 'Дом престарелых, assisted living': 'assisted living',
+  'Продажа автомобилей': 'car dealer', 'Спа-салон': 'spa', 'Полы и плитка': 'flooring & tile contractor', 'Кухни и ванные': 'kitchen & bathroom remodeling',
+  'Курсы и обучение профессии': 'training courses', 'Дизайн жилых и коммерческих интерьеров': 'interior designer', 'Общественная организация': 'community organization' };
 const actSlug = new Map([...byAct.keys()].map(a => [a, slugify(a)]));
 const acts0 = [...byAct.entries()].sort((x, y) => y[1].length - x[1].length);
 
@@ -81,14 +92,14 @@ await mkdir('pages/biz', { recursive: true });
 for (const d of deals) {
   const a = actName(d.activity), where = d.address || HOOD[d.hood] || 'Philadelphia';
   const canon = `${SITE}/biz/${d.slug}/`;
-  const title = `${d.store}${a ? ' — ' + a : ''} | Philadelphia, по-русски | Philly Pulse`;
-  const desc = `${d.store}${a ? ': ' + a.toLowerCase() : ''}. Говорим по-русски. ${where}.${d.phone ? ' Тел. ' + d.phone + '.' : ''} ${d.title || ''}`.slice(0, 300);
+  const title = EQ[a] ? `${d.store} — Russian-speaking ${EQ[a]} in Philadelphia | Philly Pulse` : `${d.store}${a ? ' — ' + a : ''} | Philadelphia, по-русски | Philly Pulse`;
+  const desc = `${d.store}${EQ[a] ? ' — Russian-speaking ' + EQ[a] + ' in Philadelphia' : ''}${a ? '. ' + a : ''}. Говорим по-русски. ${where}.${d.phone ? ' Тел. ' + d.phone + '.' : ''} ${d.title || ''}`.slice(0, 300);
   const tel = d.phone ? String(d.phone).replace(/[^0-9+]/g, '') : '';
   const site = /^https?:\/\//.test(d.site || '') ? d.site : (d.site ? 'https://' + d.site : '');
   const ld = { '@context': 'https://schema.org', '@type': 'LocalBusiness', name: d.store, description: [a, d.title, d.details].filter(Boolean).join('. '), url: canon, knowsLanguage: ['ru', 'en'], areaServed: 'Philadelphia, PA' };
   if (d.phone) ld.telephone = d.phone; if (d.address) ld.address = d.address; if (site) ld.sameAs = [site];
   const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a>${a ? ` › <a href="${SITE}/biz/c/${actSlug.get(a)}/">${esc(a)}</a>` : ''}</p>
-<h1>${esc(d.store)}</h1>${a ? `<div class="muted">${esc(d.activity)}</div>` : ''}<div class="row">🗣 Говорим по-русски</div>
+<h1>${esc(d.store)}</h1>${a ? `<div class="muted">${esc(d.activity)}${EQ[a] ? ` · <span lang="en">Russian-speaking ${esc(EQ[a])}</span>` : ''}</div>` : ''}<div class="row">🗣 Говорим по-русски</div>
 ${d.title ? `<div class="row" style="font-weight:700">${esc(d.title)}</div>` : ''}${d.details ? `<p style="white-space:pre-wrap">${esc(d.details)}</p>` : ''}
 <div class="row">📍 ${esc(where)}${d.address ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(d.address)}" rel="nofollow">карта</a>` : ''}</div>
 ${d.phone ? `<div class="row">📞 <a href="tel:${esc(tel)}">${esc(d.phone)}</a></div>` : ''}${site ? `<div class="row">🌐 <a href="${esc(site)}" rel="nofollow noopener">${esc(String(d.site).replace(/^https?:\/\//, ''))}</a></div>` : ''}
@@ -129,14 +140,15 @@ const Q = { 'Риелтор': 'Русский риелтор', 'Ресторан
   'Курсы и обучение профессии': 'Курсы на русском языке', 'Дизайн жилых и коммерческих интерьеров': 'Русский дизайнер интерьеров', 'Общественная организация': 'Русская община' };
 for (const [a, ds] of byAct) {
   const s = actSlug.get(a), canon = `${SITE}/biz/c/${s}/`, q = Q[a] || (a + ' по-русски');
-  const title = `${q} в Филадельфии — ${ds.length} ${ds.length === 1 ? 'место' : ds.length < 5 ? 'места' : 'мест'}, говорят по-русски | Philly Pulse`;
+  const en = EQ[a];
+  const title = en ? `Russian-speaking ${en} in Philadelphia — ${q} | Philly Pulse` : `${q} в Филадельфии — ${ds.length} ${ds.length === 1 ? 'место' : ds.length < 5 ? 'места' : 'мест'}, говорят по-русски | Philly Pulse`;
   const intro = `<p>${esc(q)} в Филадельфии и пригородах — Northeast Philadelphia, Bustleton, Somerton, Bucks и Montgomery County. Здесь собраны места из справочника Philly Pulse, где с вами поговорят по-русски: адреса, телефоны и скидки для наших пользователей.</p>`;
   const others = acts0.filter(([b]) => b !== a).slice(0, 12).map(([b]) => `<a href="${SITE}/biz/c/${actSlug.get(b)}/">${esc(Q[b] || b)}</a>`).join('');
   const ldList = { '@context': 'https://schema.org', '@type': 'ItemList', name: `${q} в Филадельфии`, itemListElement: ds.map((d, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/biz/${d.slug}/`, name: d.store })) };
-  const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a></p><h1>${esc(q)} в Филадельфии</h1>
+  const body = `<div class="card"><p class="muted" style="margin:0 0 4px"><a href="${SITE}/biz/">Бизнесы</a></p><h1>${esc(q)} в Филадельфии</h1>${en ? `<p class="muted" lang="en" style="margin:2px 0 6px">Russian-speaking ${esc(en)} in Philadelphia, PA — ${ds.length} ${ds.length === 1 ? 'listing' : 'listings'} with addresses and phone numbers</p>` : ''}
 <p class="muted">${esc(a)} · говорят по-русски · ${ds.length} в справочнике Philly Pulse${UQ[a] ? ` · <a href="${SITE}/biz/ua/${s}/" lang="uk">Українською</a>` : ''}</p>${intro}<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul></div>`;
   await mkdir('pages/biz/c/' + s, { recursive: true });
-  await writeFile(`pages/biz/c/${s}/index.html`, shell(title, `${q} в Филадельфии и пригородах: ${ds.slice(0, 5).map(d => d.store).join(', ')}. Телефоны, адреса, скидки — всё по-русски.`.slice(0, 300), canon, body + `<div class="card"><h2>Ещё по-русски в Филадельфии</h2><div class="tags">${others}</div><p class="muted">Ваш бизнес говорит по-русски? <a href="${SITE}/?from=seo-cat#me">Добавьте его бесплатно</a>.</p></div>`, ldList));
+  await writeFile(`pages/biz/c/${s}/index.html`, shell(title, `${en ? `Russian-speaking ${en} in Philadelphia: ${ds.slice(0, 4).map(d => d.store).join(', ')}. ` : ''}${q} в Филадельфии и пригородах — телефоны, адреса, скидки, всё по-русски.`.slice(0, 300), canon, body + `<div class="card"><h2>Ещё по-русски в Филадельфии</h2><div class="tags">${others}</div><p class="muted">Ваш бизнес говорит по-русски? <a href="${SITE}/?from=seo-cat#me">Добавьте его бесплатно</a>.</p></div>`, ldList));
   urls.push(canon);
 }
 
