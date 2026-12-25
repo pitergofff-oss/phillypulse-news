@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25T14:17:19.338Z",
+ "updated": "2026-12-25T14:32:36.810Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "10 главных спортивных событий Филадельфии в 2026 году",
+   "s": "Какие воспоминания об уходящем годе останутся с нами и, возможно, повлияют на спорт в городе в ближайшие годы?",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/top-10-philly-sports-moments-2026-lebron-james-eagles-cowboys-flyers-penguins-phillies-news-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T001624Z_1521532692_MT1USATODAY30644700_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1798208018000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Поклонники Гарри Поттера могут создать свой собственный Хогвартс в историческом поместье Филадельфии",
    "s": "Поклонники Гарри Поттера смогут создать собственные миниатюрные замки Хогвартс на художественном мастер-классе для взрослых, который пройдет 21 января в историческом особняке Глен-Фёрд в Филадельфии. Стоимость участия — 55 $.",
@@ -149,16 +159,6 @@
    "link": "https://www.phillyvoice.com/sixers-76ers-news-injury-report-vs-lakers-luka-doncic-injury-video-joel-embiid-status-lebron-james-return-nba-christmas/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-04-25T035303Z_1523731480_MT1USATODAY28806529_RTRMADP_3_NBA-PLAYOFFS-L.JPG",
    "ts": 1798161066000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Список неактивных игроков на матч «Иглз» — «Тексанс» в 16-й неделе с анализом",
-   "s": "У «Иглз» будет мало игроков на позициях раннинбека и корнербека.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-inactives-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-11T145525Z_559465395_MT1USATODAY30056782_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798156546000,
    "ru": true,
    "sumDone": true
   },
