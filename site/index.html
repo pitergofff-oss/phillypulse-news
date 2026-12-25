@@ -1418,16 +1418,18 @@ const DGRPS=[
  ['auto','🚗','Авто','linear-gradient(160deg,#8d99ae,#2b2d42)'],
  ['beauty','💅','Красота','linear-gradient(160deg,#ff8fb1,#c2185b)'],
  ['kids','🧸','Дети и семья','linear-gradient(160deg,#ffb86b,#e8590c)'],
- ['other','✨','Другие услуги','linear-gradient(160deg,#7aa2ff,#3b5bdb)']];
+ ['other','✨','Другие услуги','linear-gradient(160deg,#7aa2ff,#3b5bdb)'],
+ ['gifts','💐','Цветы и подарки','linear-gradient(160deg,#f7a1c4,#b83b6e)']];
 function dgrpOf(d){
   const a=String(d.activity||'').toLowerCase(),c=d.cat;
+  if(/цветоч|цветы|букет|флорист|florist|flower|подарк/.test(a))return 'gifts';
   if(c==='food'||/ресторан|кафе|пекарн|магазин|гастроном|мясн|кейтер|банкет|restaurant|bakery|grocery|market/.test(a))return 'food';
   if(/уход на дому|дневной центр|престарел|assisted|home care|adult day/.test(a))return 'care';
   if(/детск|ребен|ребён|школ|репетит|child|kids/.test(a))return 'kids';
   if(/врач|стомат|клиник|аптек|кардиол|гинек|хиропр|психол|терап|медиц|dentist|pharmacy|doctor|окулист|педиатр|физио/.test(a))return 'health';
   if(/адвокат|юрист|нотари|налог|бухгалт|страхов|перевод|notary|tax|insurance|law/.test(a))return 'law';
   if(/риелтор|риэлтор|недвиж|real estate|ипотек|mortgage/.test(a))return 'realty';
-  if(c==='auto'||/авто|машин|шин|car |auto|tire/.test(a))return 'auto';
+  if(c==='auto'||/авто(?!р)|машин|шин|car |auto|tire/.test(a))return 'auto';
   if(/салон|парикмах|маникюр|космет|красот|массаж|beauty|nail|barber|spa/.test(a))return 'beauty';
   if(/ремонт|мастер|кухни|дизайн|сантех|электр|кровл|handyman|plumb|interior|строит|уборк|clean/.test(a))return 'home';
   return 'other';
