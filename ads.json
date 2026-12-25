@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:03:09.593Z",
+ "updated": "2026-12-25T20:09:08.438Z",
  "jobsUpdated": "2026-12-25T14:33:15.947Z",
  "jobs": [
   {
@@ -13,7 +13,7 @@
    "min": 0,
    "max": 16,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=546680&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1797854400000,
+   "ts": 1798229290369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -29,7 +29,7 @@
    "min": 16,
    "max": 19,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=546334&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1796904000000,
+   "ts": 1798229230369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -45,7 +45,7 @@
    "min": 0,
    "max": 16,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=545394&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1794916800000,
+   "ts": 1798229170369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -61,7 +61,7 @@
    "min": 0,
    "max": 12,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=544901&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1794225600000,
+   "ts": 1798229110369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -77,7 +77,7 @@
    "min": 0,
    "max": 16,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=544756&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1793707200000,
+   "ts": 1798229050369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -93,7 +93,7 @@
    "min": 44928,
    "max": 62400,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=542659&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1789732800000,
+   "ts": 1798228990369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -109,7 +109,7 @@
    "min": 50000,
    "max": 60000,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=539980&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1784548800000,
+   "ts": 1798228930369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -125,7 +125,7 @@
    "min": 0,
    "max": 16,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=539399&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1783339200000,
+   "ts": 1798228870369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
@@ -141,7 +141,7 @@
    "min": 49920,
    "max": 66300,
    "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56ba9089-bf8b-4b00-b8a9-58c6091b1af1&ccId=19000101_000003&jobId=530009&jwId=SYS:JW:001&lang=en_US",
-   "ts": 1762862400000,
+   "ts": 1798228810369,
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."

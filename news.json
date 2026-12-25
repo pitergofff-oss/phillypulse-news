@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25T20:02:45.813Z",
+ "updated": "2026-12-25T20:08:24.802Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Фестиваль шоколада, вина и виски с неограниченными дегустациями пройдет в пригородах Филадельфии",
+   "s": "23 января в Oaks снова пройдет Филадельфийский фестиваль шоколада, вина и виски с неограниченными дегустациями, шоколадным фондю и алкогольными молочными коктейлями для посетителей от 21 года.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philly-chocolate-wine-whiskey-festival-2027-oaks/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/chocolate-whiskey-fest.png",
+   "ts": 1798227842000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Для ресторанов Чайна-тауна в Филадельфии Рождество — это как Супербоул",
    "s": "В то время как большая часть Филадельфии затихает в Рождество, рестораны Чайна-тауна принимают тысячи посетителей после нескольких дней подготовки.",
@@ -163,16 +173,6 @@
    "sumDone": true
   },
   {
-   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Лейкерс» в пятницу",
-   "s": "Первая из пяти выездных игр «Сиксерс»: возвращение Леброна Джеймса в Лос-Анджелес.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-76ers-news-injury-report-vs-lakers-luka-doncic-injury-video-joel-embiid-status-lebron-james-return-nba-christmas/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-04-25T035303Z_1523731480_MT1USATODAY28806529_RTRMADP_3_NBA-PLAYOFFS-L.JPG",
-   "ts": 1798161066000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
    "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -305,40 +305,44 @@
  ],
  "us": [
   {
-   "t": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-   "s": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+   "t": "Кубинцам почти нечего праздновать, поскольку трудности, связанные с санкциями и энергетической блокадой со стороны США, только усугубляются.",
+   "s": "Кубинцы завершают один из самых трудных годов за последние десятилетия, обремененные масштабной энергетической блокадой со стороны США, которая затрагивает все аспекты их жизни, и сталкивающиеся с растущим количеством вопросов о возможной военной интервенции США.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357701591926-1024x683.jpg",
    "ts": 1798228051000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
-   "s": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
+   "t": "Япония утвердила рекордный оборонный бюджет в размере 82,8 миллиарда долларов, увеличив расходы на беспилотники и технологии малозаметности",
+   "s": "Япония планирует потратить 66,3 триллиона иен в течение следующих пяти лет на укрепление военного потенциала в ответ на растущую военно-морскую активность Китая.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/01/2024-03-18T054719Z_721540636_RC23O6AEIVAS_RTRMADP_3_JAPAN-ECONOMY-BOJ-1024x732.jpg",
    "ts": 1798226403000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
-   "s": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants.",
+   "t": "ООН продлевает мандат миротворческой миссии Африканского союза в Сомали, несмотря на сохраняющиеся сомнения относительно финансирования",
+   "s": "Решение, принятое в среду, было принято на фоне неопределенности с финансированием и запланированного вывода войск, что вызвало обеспокоенность по поводу способности Сомали продолжать борьбу с боевиками, связанными с «Аль-Каидой».",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
    "ts": 1798225730000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-   "s": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day.",
+   "t": "В результате российского нападения погибли два человека, а Москва и Киев обмениваются обвинениями в нарушении рождественского прекращения огня",
+   "s": "Прекращение огня было запланировано со среды по пятницу, Рождество.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
    "ts": 1798224826000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Штормы продолжают мешать путешествиям, поскольку праздники не приносят передышки от зимней непогоды",
