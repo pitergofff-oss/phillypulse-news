@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T01:18:28.605Z",
+ "updated": "2026-12-25T10:23:42.625Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.7d811fb2db9589329544cf4634ddb2d91176b276.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.c9febcbff5fa4f0984af5207d2bda81eac76ae1e.002.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 24 декабря в 13:36 EST и действует до 25 декабря 07:00 EST",
-   "en": "Flood Watch issued December 24 at 1:36PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+   "ru": "",
+   "en": "Flood Watch issued December 24 at 11:12PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
-   "starts": "2026-12-24T13:36:00-05:00",
+   "starts": "2026-12-24T23:12:00-05:00",
    "ends": "2026-12-25T07:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   }
@@ -116,7 +116,7 @@
    "key": "hol:2026-12-25",
    "src": "holiday",
    "en": "",
-   "ru": "Завтра — Рождество: почта, банки и госучреждения закрыты.",
+   "ru": "Сегодня — Рождество: почта, банки и госучреждения закрыты.",
    "link": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
    "ts": 1798156800000
   },
