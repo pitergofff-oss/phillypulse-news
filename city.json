@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-24T19:14:54.372Z",
+ "updated": "2026-12-25T01:18:28.605Z",
  "weather": [
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.af14fb4b50c91ef5c57ffad1b1c79283aadd4030.002.1",
-   "event": "Coastal Flood Warning",
-   "title": "",
-   "ru": "Предупреждение о прибрежном наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 24 декабря в 13:53 EST до 24 декабря 17:00 EST",
-   "en": "Coastal Flood Warning issued December 24 at 1:53PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "starts": "2026-12-24T13:53:00-05:00",
-   "ends": "2026-12-24T17:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
   {
    "key": "nws:urn:oid:2.49.0.1.840.0.7d811fb2db9589329544cf4634ddb2d91176b276.001.1",
    "event": "Flood Watch",
@@ -21,17 +10,6 @@
    "severity": "Severe",
    "starts": "2026-12-24T13:36:00-05:00",
    "ends": "2026-12-25T07:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.2bc5ce24afb90135af883a9fe71bee614d435c6c.001.1",
-   "event": "Flood Warning",
-   "title": "Наводнение",
-   "ru": "Предупреждение о наводнении, объявленное Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 24 декабря в 13:01 EST до 24 декабря 17:00 EST",
-   "en": "Flood Warning issued December 24 at 1:01PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "starts": "2026-12-24T13:01:00-05:00",
-   "ends": "2026-12-24T17:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   }
  ],
@@ -149,6 +127,14 @@
    "ru": "Министерство финансов и Налоговое управление США предоставляют рекомендации по налоговому вычету за свободу образования",
    "link": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit",
    "ts": 1797984000000
+  },
+  {
+   "key": "school:A Holiday Message from Dr. Watlington",
+   "src": "school",
+   "en": "A Holiday Message from Dr. Watlington",
+   "ru": "Праздничное послание от доктора Уотлингтона",
+   "link": "https://www.philasd.org/blog/2026/12/22/holiday-message-2026/",
+   "ts": 1797966023000
   },
   {
    "key": "irs:Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal al",
