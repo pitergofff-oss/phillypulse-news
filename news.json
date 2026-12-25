@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-25T22:47:26.649Z",
+ "updated": "2026-12-25T22:54:44.399Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Free Christmas dinner at Restoration Community Church in Sussex County, Del., ‘just one of our ways to give back’",
-   "s": "The Seaford church welcomed everyone from the community to enjoy the meal and offered care packages to those in need.",
+   "t": "Бесплатный рождественский ужин в церкви Restoration Community Church в округе Сассекс, штат Делавэр, — «всего лишь один из способов отблагодарить людей»",
+   "s": "Церковь Сифорда пригласила всех жителей общины разделить трапезу и предложила продуктовые наборы нуждающимся.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/sussex-county-delaware-christmas-dinner-restoration-church/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/restoration-community-church-sg-122526-04.jpg",
    "ts": 1798234145000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Фестиваль шоколада, вина и виски с неограниченными дегустациями пройдет в пригородах Филадельфии",
@@ -22,13 +23,14 @@
    "sumDone": true
   },
   {
-   "t": "10 events to look forward to this January in Philly and around the region",
-   "s": "Find 10 things to do in Philly, the suburbs and South Jersey in January 2027, including fire shows at Peddler's Village, the Auto Show and Restaurant Week.",
+   "t": "10 мероприятий, которые стоит посетить в Филадельфии и ее окрестностях в январе",
+   "s": "Узнайте о 10 мероприятиях, которые пройдут в Филадельфии, пригородах и Южном Джерси в январе 2027 года, включая огненные шоу в Peddler's Village, автосалон и Неделю ресторанов.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/things-to-do-philadelphia-january-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/fire_show_at_peddlers.png",
    "ts": 1798231501000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Для ресторанов Чайна-тауна в Филадельфии Рождество — это как Супербоул",
@@ -303,49 +305,54 @@
  ],
  "us": [
   {
-   "t": "Faith leaders warn AI personhood would harm society",
-   "s": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "t": "Религиозные лидеры предупреждают, что наделение ИИ статусом личности нанесет вред обществу",
+   "s": "Лидеры различных конфессий и политических течений предупреждают, что наделение искусственного интеллекта юридическими правами нанесет вред обществу. «На карту поставлены человеческая идентичность и судьба человечества», — пишут они в открытом письме.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x915+0+0/resize/1372x915!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
    "ts": 1798237400000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
-   "s": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act.",
+   "t": "Сотрудники природоохранных органов США были поставлены перед фактом, когда Трамп отменил Закон об исчезающих видах.",
+   "s": "С тех пор изменение было окончательно оформлено и может принести пользу застройщикам, нефтегазовым компаниям и другим отраслям, препятствуя применению закона об охране видов 1973 года.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
    "ts": 1798236550000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Incoming Democrats &mdash; Muslims, Sikhs, Jains and more &mdash; raise religious diversity at all levels U.S. politics",
-   "s": "Elected representatives from diverse faiths say their beliefs will guide their policies and governance.",
+   "t": "Прибывающие демократы — мусульмане, сикхи, джайны и другие — повышают религиозное разнообразие на всех уровнях политической жизни США",
+   "s": "Избранные представители различных конфессий заявляют, что их убеждения будут определять их политику и управление.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-04T080734Z_283777655_RC2UGOATXW04_RTRMADP_3_USA-ELECTION-MICHIGAN-1024x713.jpg",
    "ts": 1798235804000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
-   "s": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea.",
+   "t": "Несмотря на жесткие меры против перебежчиков, эти северокорейцы рискнули всем, чтобы попасть в Южную Корею",
+   "s": "Агентство Associated Press поговорило с двумя перебежчиками о том, почему они выбрали столь опасные пути, чтобы начать новую жизнь в Южной Корее.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2023/07/Panmunjom-DMZ-NK-SK-1024x682.jpg",
    "ts": 1798231805000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
-   "s": "The trend involves actions like sending emails late at night and highlighting personal achievements in meetings.",
+   "t": "Это время коллективной тревоги по поводу карьеры. Некоторые сотрудники прибегают к «шумной работе»",
+   "s": "Эта тенденция включает в себя такие действия, как отправка электронных писем поздно ночью и демонстрация личных достижений на совещаниях.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2022/10/GettyImages-1180183363-1024x725-1024x725.jpeg",
    "ts": 1798230927000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Кубинцам почти нечего праздновать, поскольку трудности, связанные с санкциями и энергетической блокадой со стороны США, только усугубляются.",
