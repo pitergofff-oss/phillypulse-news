@@ -3111,7 +3111,9 @@ function mbMerge(){
   S.deals=S.deals||[];S.topAds=S.topAds||[];
   for(const x of MB){
     if(!x||!/^[a-z0-9-]{2,60}$/.test(x.id||'')||!x.store)continue;
-    if(!S.deals.some(d=>d.id==='pub-'+x.id))S.deals.push({id:'pub-'+x.id,store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual',grp:x.grp||'',publishedAt:x.added?Date.parse(x.added):0});
+    {const ex=S.deals.find(d=>d.id==='pub-'+x.id);
+     if(ex&&ex.source==='manual'){Object.assign(ex,{store:x.store,activity:x.activity||ex.activity,hood:x.hood||ex.hood,address:x.address||ex.address,phone:x.phone||ex.phone,cat:x.cat||ex.cat,details:x.details||ex.details||'',site:x.site||ex.site||'',grp:x.grp||'',publishedAt:x.added?Date.parse(x.added):(ex.publishedAt||0)});continue}}
+    if(!S.deals.some(d=>d.id==='pub-'+x.id))S.deals.push({id:'pub-'+x.id,store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual',_local:true,grp:x.grp||'',publishedAt:x.added?Date.parse(x.added):0});
     const bu=x.bannerUntil?Date.parse(x.bannerUntil+'T23:59:00-05:00'):0;
     if(x.banner&&/^pics\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(x.banner)&&bu>Date.now()&&!S.topAds.some(a=>a.uid==='mb-'+x.id))
       S.topAds.push({uid:'mb-'+x.id,business:x.store,headline:x.headline||'',sub:'',image:x.banner,link:x.link||'',until:bu});
@@ -3129,8 +3131,10 @@ async function syncManualBiz(){
     for(const x of (Array.isArray(L)?L:[])){
       if(!x||!/^[a-z0-9-]{2,60}$/.test(x.id||'')||!x.store)continue;
       if(!done.includes('b:'+x.id)){
-        if(!S.deals.some(d=>d.id==='pub-'+x.id)){const ok=await write(()=>db.doc('deals/pub-'+x.id).set({store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual'}));if(!ok)break;nb++}
+        if(!S.deals.some(d=>d.id==='pub-'+x.id)){const ok=await write(()=>db.doc('deals/pub-'+x.id).set({publishedAt:x.added?Date.parse(x.added):Date.now(),grp:x.grp||'',store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',title:'',details:x.details||'',code:'',site:x.site||'',until:'2027-12-31',activeUntil:far,hue:hash(x.store)%360,unclaimed:true,source:'manual'}));if(!ok)break;nb++}
         done.push('b:'+x.id)}
+      {const uk='u:'+x.id+':'+(x.added||'')+':'+(x.activity||'');
+       const fx=S.deals.find(d=>d.id==='pub-'+x.id);if(fx&&!fx._local&&!done.includes(uk)){const ok=await write(()=>db.doc('deals/pub-'+x.id).set({store:x.store,activity:x.activity||'',hood:x.hood||'ne',address:x.address||'',phone:x.phone||'',cat:x.cat||'shop',details:x.details||'',site:x.site||'',grp:x.grp||'',publishedAt:x.added?Date.parse(x.added):Date.now()},{merge:true}));if(ok)done.push(uk)}}
       if(x.banner&&/^pics\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(x.banner)&&!done.includes('a:'+x.id)){
         const ok=await write(()=>db.doc('topAds/mb-'+x.id).set({business:x.store,headline:x.headline||'',sub:'',image:x.banner,link:x.link||'#d-pub-'+x.id,until:Date.now()+(x.bannerDays||30)*864e5}));if(!ok)break;na++;done.push('a:'+x.id)}
     }
