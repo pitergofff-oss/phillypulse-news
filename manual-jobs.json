@@ -1,8 +1,8 @@
 [
  {
   "id": "mj-netcost-546680",
-  "title": "Produce Associate — NetCost Market",
-  "t": "Работник овощного отдела — NetCost Market",
+  "title": "Produce Associate",
+  "t": "Работник овощного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19114",
   "hood": "ne",
@@ -17,8 +17,8 @@
  },
  {
   "id": "mj-netcost-546334",
-  "title": "Assistant Produce Manager — NetCost Market",
-  "t": "Помощник менеджера овощного отдела — NetCost Market",
+  "title": "Assistant Produce Manager",
+  "t": "Помощник менеджера овощного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19114",
   "hood": "ne",
@@ -33,8 +33,8 @@
  },
  {
   "id": "mj-netcost-545394",
-  "title": "Front End Manager — NetCost Market",
-  "t": "Менеджер кассового зала — NetCost Market",
+  "title": "Front End Manager",
+  "t": "Менеджер кассового зала",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19116",
   "hood": "ne",
@@ -49,8 +49,8 @@
  },
  {
   "id": "mj-netcost-544901",
-  "title": "Cashier — NetCost Market",
-  "t": "Кассир — NetCost Market",
+  "title": "Cashier",
+  "t": "Кассир",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19116",
   "hood": "ne",
@@ -65,8 +65,8 @@
  },
  {
   "id": "mj-netcost-544756",
-  "title": "Stock Associate — NetCost Market",
-  "t": "Работник склада / выкладка товара — NetCost Market",
+  "title": "Stock Associate",
+  "t": "Работник склада / выкладка товара",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19114",
   "hood": "ne",
@@ -81,8 +81,8 @@
  },
  {
   "id": "mj-netcost-542659",
-  "title": "Grocery Department Manager — NetCost Market",
-  "t": "Менеджер бакалейного отдела — NetCost Market",
+  "title": "Grocery Department Manager",
+  "t": "Менеджер бакалейного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19114",
   "hood": "ne",
@@ -97,8 +97,8 @@
  },
  {
   "id": "mj-netcost-539980",
-  "title": "Assistant Produce Manager — NetCost Market",
-  "t": "Помощник менеджера овощного отдела — NetCost Market",
+  "title": "Assistant Produce Manager",
+  "t": "Помощник менеджера овощного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19116",
   "hood": "ne",
@@ -113,8 +113,8 @@
  },
  {
   "id": "mj-netcost-539399",
-  "title": "Produce Associate — NetCost Market",
-  "t": "Работник овощного отдела — NetCost Market",
+  "title": "Produce Associate",
+  "t": "Работник овощного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19116",
   "hood": "ne",
@@ -129,8 +129,8 @@
  },
  {
   "id": "mj-netcost-530009",
-  "title": "Fresh Meat Manager — NetCost Market",
-  "t": "Менеджер мясного отдела — NetCost Market",
+  "title": "Fresh Meat Manager",
+  "t": "Менеджер мясного отдела",
   "company": "NetCost Market",
   "place": "Philadelphia, PA 19114",
   "hood": "ne",
