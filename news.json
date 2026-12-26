@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:54:44.399Z",
+ "updated": "2026-12-26T01:07:36.673Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -273,16 +273,6 @@
    "sumDone": true
   },
   {
-   "t": "В феврале SEPTA запускает услугу общественного транспорта по запросу в округе Честер",
-   "s": "В рамках модернизации автобусной сети SEPTA пассажиры смогут заказывать совместные поездки между определенными остановками через приложение SEPTA Access & Go за $2,90.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/08-25-2025-k-paynter-SEPTA-cuts-reax-in-South-Philly-6-cropped.jpg",
-   "ts": 1798062440000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Что открыто и что закрыто в Рождество?",
    "s": "Рождество в Филадельфии выглядит немного иначе, и это включает в себя изменения […] Публикация «Что работает и что закрыто в Рождество?» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -301,9 +291,80 @@
    "ts": 1798029000000,
    "ru": true,
    "sumDone": true
+  },
+  {
+   "t": "Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нерса",
+   "s": "В этом сезоне НБА у фаната «Сиксерс» Ника Зерно появился новый подход. Он смотрит […] Публикация «Доверьтесь процессу: один фанат «Сиксерс» считает победы, по одной на каждого Ника Нерса» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/23/sixers-fan-graphic-design-ai-art-project-nick-nurse-76ers-nba/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Nurse-Zerno-two-box-scaled.jpg?fit=1024%2C576&ssl=1",
+   "ts": 1798020000000,
+   "ru": true,
+   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Тринидад и Тобаго отзывает дипломатов из Кубы на фоне растущих опасений по поводу военного вмешательства США",
+   "s": "Согласно заявлению, сделанному в четверг вечером, понижение уровня отношений вступило в силу немедленно.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26359689156091-1024x683.jpg",
+   "ts": 1798243062000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Христиане Западного берега реки Иордан празднуют Рождество на фоне нападений на дома и церкви",
+   "s": "На этой неделе в Вифлееме тысячи людей собрались на площади Рождества, чтобы отпраздновать в месте, где, по верованиям христиан, родился Иисус. Но для небольшой христианской общины, проживающей на Западном берегу, последние несколько лет были отмечены нападениями со стороны евреев…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/westbankxmas-1024x683.jpg",
+   "ts": 1798242004000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Брукс и Кейпхарт о том, чего ожидать от Конгресса, Трампа и ИИ в 2027 году",
+   "s": "Дэвид Брукс из The Atlantic и Джонатан Кейпхарт из MS NOW присоединяются к Уильяму Брэнгэму, чтобы обсудить политические события недели, в том числе то, чего достиг 119-й Конгресс, чего ожидать от приходящего к власти большинства демократов, акцент президента Трампа на внешней политике…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooksandcapehartxmasep-1024x576.jpg",
+   "ts": 1798241753000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему «Эта замечательная жизнь» до сих пор актуальна спустя 80 лет",
+   "s": "Рождественская классика «Эта прекрасная жизнь» в этом году отмечает свое 80-летие. Культовый фильм Фрэнка Капры был повторно выпущен в прокат в этом месяце и продолжает привлекать новую аудиторию. Старший корреспондент по вопросам искусства Джеффри Браун расскажет об этом для нашей…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/wonderful5-1024x760.jpeg",
+   "ts": 1798241113000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как продажа новогодних елок объединяет пожарных и местное сообщество",
+   "s": "Пока миллионы американцев празднуют Рождество, мы расскажем о продаже елок с благородной целью. Пожарная часть в Мэриленде объединяет местное сообщество со своими пожарными, а также собирает жизненно важные средства для станции. Сантьяго Кампос из PBS News Student…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/how-a-christmas-tree-sale-connects-firefighters-with-their-community",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trees-1024x576.jpg",
+   "ts": 1798240845000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: Финляндия заявляет, что сбитый в ее воздушном пространстве объект, скорее всего, был российской ракетой",
+   "s": "В нашем новостном обзоре за пятницу: Финляндия заявляет, что снаряд, сбитый в ее воздушном пространстве в начале этой недели, предположительно был российской крылатой ракетой; в результате многодневного наводнения в Демократической Республике Конго погибли по меньшей мере 115 человек; Папа Римский Лев призвал…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/assets/images/social-share.jpg",
+   "ts": 1798239645000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
   {
    "t": "Религиозные лидеры предупреждают, что наделение ИИ статусом личности нанесет вред обществу",
    "s": "Лидеры различных конфессий и политических течений предупреждают, что наделение искусственного интеллекта юридическими правами нанесет вред обществу. «На карту поставлены человеческая идентичность и судьба человечества», — пишут они в открытом письме.",
@@ -375,52 +436,12 @@
    "sumDone": true
   },
   {
-   "t": "ООН продлевает мандат миротворческой миссии Африканского союза в Сомали, несмотря на сохраняющиеся сомнения относительно финансирования",
-   "s": "Решение, принятое в среду, было принято на фоне неопределенности с финансированием и запланированного вывода войск, что вызвало обеспокоенность по поводу способности Сомали продолжать борьбу с боевиками, связанными с «Аль-Каидой».",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T121206Z_2064644565_RC282PA0AKRF_RTRMADP_3_SOMALIA-SECURITY-1024x659.jpg",
-   "ts": 1798225730000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В результате российского нападения погибли два человека, а Москва и Киев обмениваются обвинениями в нарушении рождественского прекращения огня",
-   "s": "Прекращение огня было запланировано со среды по пятницу, Рождество.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
-   "ts": 1798224826000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Штормы продолжают мешать путешествиям, поскольку праздники не приносят передышки от зимней непогоды",
    "s": "Штормы, которые привели к задержкам и отменам сотен рейсов и нарушили планы тысяч путешественников на праздничные поездки, продолжаются и в длинные выходные.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
    "ts": 1798224632000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В своей рождественской речи король Карл III призвал к состраданию в эпоху стремительного технического прогресса",
-   "s": "Хотя в своей речи он прямо не упомянул искусственный интеллект, Чарльз сделал регулирование ИИ одним из своих приоритетных направлений в этом году.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1024x683.jpg",
-   "ts": 1798223476000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В своем рождественском послании Папа Римский Лев XIV осудил страдания детей в Украине, Газе и Судане",
-   "s": "Традиционное послание было не столько перечислением геополитических кризисов, сколько напоминанием о том, в чем человечество терпит неудачу.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T112805Z_3042660_RC2ZEPA0OL0L_RTRMADP_3_CHRISTMAS-SEASON-POPE-1024x683.jpg",
-   "ts": 1798220450000,
    "ru": true,
    "sumDone": true
   },
@@ -434,26 +455,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Ханна планирует предложить «Новый курс» XXI века, рассматривая возможность выдвижения своей кандидатуры на пост президента США",
-   "s": "Предложения представителя Калифорнии включают в себя налогообложение состояний миллиардеров, расширение прав трудящихся на объединение и более чем троекратное повышение минимальной заработной платы.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T182705Z_2116247206_RC2DJLAVBJAZ_RTRMADP_3_USA-ELECTION-KHANNA-HEALTHCARE-1024x683.jpg",
-   "ts": 1798218914000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Президент Финляндии заявил, что «весьма вероятно», что сбитый объект был российской крылатой ракетой",
-   "s": "Президент Финляндии Александр Стубб определил ракету как Х-101 — оружие, используемое Россией при нападениях на Украину.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
-   "ts": 1798218767000,
-   "ru": true,
-   "sumDone": true
   },
   {
    "t": "Папа Римский Лев XIV выразил сожаление по поводу страданий детей в Украине, Газе и Судане в своем рождественском послании",
