@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-26T09:50:19.954Z",
+ "updated": "2026-12-26T13:44:11.280Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Philadelphia’s Arabic immigrants give their oral histories to Al-Bustan",
+   "s": "The “Hikayat” exhibition traces the history of communities and businesses created by Arabic immigrants into Philadelphia.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-arabic-immigrants-hikayat-exhibition/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-18-p-crimmins-philadelphia-al-bustan-seeds-of-culture-thobes.jpeg",
+   "ts": 1798282859000,
+   "ru": false
+  },
+  {
+   "t": "How can foster care youth in Philly get essential documents?",
+   "s": "Having spent years in foster care, Richette Walton found it wasn’t always easy […] The post How can foster care youth in Philly get essential documents? appeared first on Billy Penn at WHYY .",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/26/foster-care-youth-philadelphia-important-documents-birth-certificate/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/2019-04-04-e-lee-philadelphia-city-hall-city-id-2-768x512-1.jpg?fit=768%2C512&ssl=1",
+   "ts": 1798282800000,
+   "ru": false
+  },
+  {
+   "t": "Where to donate, repair and recycle your used items in Philadelphia",
+   "s": "Repairing, donating and recycling unwanted items can reduce your impact on the environment and help you save money.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-donate-repair-recycle-used/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/12-23-2026-K-Paynter-circular-philadelphia-4.jpg",
+   "ts": 1798279226000,
+   "ru": false
+  },
+  {
+   "t": "What education issues will Pa. lawmakers consider in 2027?",
+   "s": "Lawmakers and education advocates say the new political landscape could bring significant changes to how Pennsylvania funds its schools, teaches students to read, and regulates school choice.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/education-issues-pennsylvania-lawmakers-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2021-10-04T140759Z_739704083_MT1USATODAY16889796_RTRMADP_3_THE-PENNSYLVANI.JPG",
+   "ts": 1798279200000,
+   "ru": false
+  },
+  {
+   "t": "Americans with job-based health insurance aren't insulated from rising medical costs",
+   "s": "Employer health plans cover more than half of all Americans under age 65, and a much larger proportion of higher-income people. Yet these workers have faced years of increasing premiums, deductibles, and copays. Over the past 25 years, health costs have risen…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/health-insurance-job-based-rising-medical-costs/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122226_Job-Based_Health_Insurance_Costs.jpg",
+   "ts": 1798279200000,
+   "ru": false
+  },
+  {
+   "t": "Your Philly New Year’s Eve guide: How to ring in 2027",
+   "s": "2026 was a monumental year for Philly – from the MLB All-Star Week and FIFA Fan Fest (and World Cup games) to America 250 celebrations and new business investments, there […] The post Your Philly New Year’s Eve guide: How to ring in 2027 appeared first on…",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/26/new-years-eve-2027-events-philly/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/05/Screenshot-2026-05-21-at-2.56.46-PM.png?fit=1024%2C683&ssl=1",
+   "ts": 1798279200000,
+   "ru": false
+  },
   {
    "t": "LeBron and Tyrese Maxey lead Sixers' Christmas win in James' return to Los Angeles",
    "s": "LeBron James picked his former team apart and Tyrese Maxey looked like his best self in a resounding Christmas Day Sixers win.",
@@ -162,26 +216,6 @@
    "sumDone": true
   },
   {
-   "t": "Даже когда у «Иглз» дела идут плохо, фанаты «Филли» всё равно могут устроить вечеринку",
-   "s": "«Иглз» снова проиграли, но в этот унылый канун Рождества, когда не было причин расстраиваться, фанаты «Филли» всё равно нашли повод для радости.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-are-bad-but-philly-fans-are-still-awesome-christmas-eve-game/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T031950Z_383974358_MT1USATODAY30660178_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
-   "ts": 1798173540000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о матче 16-й недели между «Иглз» и «Тексанс»: две яркие игры помешали «Орлам» одержать победу",
-   "s": "Под проливным дождем, в канун Рождества, когда на стадионе «Линкольн-файнел-филд» было множество болельщиков, заполнивших пустые места, «Иглз» и «Тексанс» попытались показать зрелищный футбол.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-texans-week-16-report-card-grades-recap-observations-tanner-mckee-cj-stroud/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020811Z_1181007325_MT1USATODAY30660115_RTRMADP_3_NFL-HOUSTON-TE.JPG",
-   "ts": 1798172683000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
    "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -232,16 +266,6 @@
    "sumDone": true
   },
   {
-   "t": "Данина Гарсия из Филадельфии названа Учителем года штата Пенсильвания. Она планирует использовать эту платформу, чтобы делиться радостью от преподавания",
-   "s": "Учитель старшей школы по программе «Обучение в новом контексте» говорит, что счастье учащихся является одним из показателей успеха.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/pennsylvania-teacher-of-the-year-2027-philadelphia/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/danina-garcia-philadelphia-toy-122326.jpg",
-   "ts": 1798106443000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "В эту субботу в Reading Terminal отмечают три первых блюда Филадельфии: чизстейки, водяной лед и жевательную резинку.",
    "s": "На этой неделе Филадельфия отмечает свое последнее «первое». В рамках городской инициативы «52 недели […]» в эту субботу на рынке Reading Terminal отметят три первых блюда Филадельфии — чизстейки, фруктовый лед и жевательную резинку. Публикация впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -270,39 +294,45 @@
    "ts": 1798071446000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Что открыто и что закрыто в Рождество?",
-   "s": "Рождество в Филадельфии выглядит немного иначе, и это включает в себя изменения […] Публикация «Что работает и что закрыто в Рождество?» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/christmas-day-services-open-closed-philly/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2022/12/iceskating-cityhall-dilworth.jpg?fit=1024%2C768&ssl=1",
-   "ts": 1798046201000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Последствия игровой зависимости; Филиппины признают эмоциональный груз; Еженедельный обзор случаев насилия с применением огнестрельного оружия | Утренний дайджест",
-   "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Место для курения (Фото: @phrankied) Филадельфия зарабатывает миллионы на азартных играх. Кто платит за это цену? В то время как Пенсильвания собирает рекордные налоговые поступления от азартных игр, защитники общественного здоровья ставят под сомнение […] Публикация «Влияние игровой зависимости…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/gambling-addiction-philadelphia-airport-emotional-baggage-weekly-gun-violence-brief-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-1.12.38-AM.png?fit=1024%2C1024&ssl=1",
-   "ts": 1798029000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Доверьтесь процессу: один болельщик «Сиксерс» считает победы, по одной на каждого Ника Нерса",
-   "s": "В этом сезоне НБА у фаната «Сиксерс» Ника Зерно появился новый подход. Он смотрит […] Публикация «Доверьтесь процессу: один фанат «Сиксерс» считает победы, по одной на каждого Ника Нерса» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/sixers-fan-graphic-design-ai-art-project-nick-nurse-76ers-nba/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Nurse-Zerno-two-box-scaled.jpg?fit=1024%2C576&ssl=1",
-   "ts": 1798020000000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Perspective: Another year, another chat with the man in the big red suit",
+   "s": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/640x481+0+0/resize/640x481!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fc0%2Fe5caf691407ebb8294d232a91f88%2Fss-xmas-essay.jpg",
+   "ts": 1798290000000,
+   "ru": false
+  },
+  {
+   "t": "Boko Haram attack kills dozens of Chadian soldiers",
+   "s": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "ts": 1798284723000,
+   "ru": false
+  },
+  {
+   "t": "Ahead of 2028, Vance navigates the VP trap",
+   "s": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+   "ts": 1798279200000,
+   "ru": false
+  },
+  {
+   "t": "How one family went from auto shop owners to environmental campaigners",
+   "s": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
+   "ts": 1798279200000,
+   "ru": false
+  },
   {
    "t": "Russia hits Kyiv with missiles after Christmas truce ends",
    "s": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
@@ -481,48 +511,6 @@
    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
    "img": "",
    "ts": 1798200000000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп заявляет, что подпишет законопроект, ограничивающий доступ Китая к передовым компьютерным чипам США",
-   "s": "Президент Трамп заявил, что подпишет закон, который ограничит доступ Китая к компьютерным чипам, но также воспользуется правом президента, предусмотренным законопроектом, чтобы решать, какие чипы продавать.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-   "ts": 1798196202000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как фраза «Возлюби ближнего своего» стала политическим лозунгом",
-   "s": "Эта заповедь известна как «величайшая заповедь» Иисуса, в которой он говорит христианам: «Возлюби ближнего твоего, как самого себя». В 2026 году идея любви к ближнему также переплелась с политическими посланиями.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F04%2F744254944f35af29179ea3a5e3a7%2Fap26023858892576.jpg",
-   "ts": 1798192800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Утренний обзор новостей",
-   "s": "Штормы нарушают праздничные поездки в некоторых частях страны, США и Китай продлевают торговое перемирие на шесть месяцев, распространяются три зимних вируса.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-   "img": "",
-   "ts": 1798192056000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Ресторан в Филадельфии подает традиционные блюда пенсильванских голландцев",
-   "s": "Рестораны, предлагающие региональную кухню, углубляются в местную историю, чтобы подавать блюда с гиперлокальными корнями. Репортер Джастин Крамон посещает один из таких ресторанов в Филадельфии, где подают уникальные блюда, отражающие традиции пенсильванских голландцев.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-   "img": "",
-   "ts": 1798192027000,
    "ru": true,
    "sumDone": true,
    "imgTried": true
