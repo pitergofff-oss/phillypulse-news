@@ -71,7 +71,9 @@ for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).
 }
 // Official sites Claude found (site/biz-sites.json): fill in only where a business has none.
 { const BS = await readFile('site/biz-sites.json', 'utf8').then(JSON.parse).catch(() => ({}));
-  for (const d of deals) { const u = BS[d.id]; if (typeof u === 'string' && /^https:\/\//.test(u) && !d.site) d.site = u; } }
+  const P = BS._phones || {}, F = BS._fix || {}, C = new Set(BS._closed || []);
+  for (const d of deals) { const u = BS[d.id]; if (typeof u === 'string' && /^https?:\/\//.test(u) && !d.site) d.site = u; if (P[d.id] && !d.phone) d.phone = P[d.id]; if (F[d.id]) Object.assign(d, F[d.id]); }
+  for (let i = deals.length - 1; i >= 0; i--) if (C.has(deals[i].id)) deals.splice(i, 1); }
 const used = new Set(), byAct = new Map(), urls = [];
 for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.store), 'ru'))) {
   let s = slugify(d.store); if (used.has(s)) s += '-' + slugify(d.id).slice(-6); used.add(s); d.slug = s;

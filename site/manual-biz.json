@@ -7,7 +7,7 @@
   "address": "606B Second Street Pike, Southampton, PA 18966",
   "phone": "215-680-8769",
   "cat": "shop",
-  "site": "",
+  "site": "https://melodiedefleur.com/",
   "banner": "pics/melodie-de-fleur.jpg",
   "headline": "Авторские букеты с доставкой",
   "bannerDays": 30,
@@ -91,7 +91,7 @@
   "address": "15100 Bustleton Ave, Philadelphia, PA 19116",
   "phone": "215-677-1332",
   "cat": "other",
-  "site": "",
+  "site": "https://littlewonders7.webnode.page/",
   "details": "Детский сад: ясли, младшие группы, Pre-K и Kindergarten. Говорят по-русски.",
   "added": "2026-12-26T20:15:00Z"
  },
@@ -117,7 +117,7 @@
   "address": "500 Red Lion Rd, Philadelphia, PA 19115",
   "phone": "215-464-8623",
   "cat": "other",
-  "site": "",
+  "site": "https://www.bambidaycc.com/",
   "details": "Русскоязычный детский сад.",
   "added": "2026-12-26T20:17:00Z"
  },
@@ -130,7 +130,7 @@
   "address": "12029 Bustleton Ave, Philadelphia, PA 19116",
   "phone": "215-613-6493",
   "cat": "other",
-  "site": "",
+  "site": "http://brightsla.com/",
   "details": "Русскоязычный детский сад.",
   "added": "2026-12-26T20:18:00Z"
  },
@@ -195,7 +195,7 @@
   "address": "515 S Olds Blvd, Fairless Hills, PA 19030",
   "phone": "267-202-6126",
   "cat": "other",
-  "site": "",
+  "site": "https://kidscastlehill.square.site/",
   "details": "Русскоязычный детский сад.",
   "added": "2026-12-26T20:23:00Z"
  },
@@ -208,7 +208,7 @@
   "address": "621 Kutcher Rd, Southampton, PA 18966",
   "phone": "215-364-3426",
   "cat": "other",
-  "site": "",
+  "site": "http://www.alphabetchild.com/",
   "details": "Русскоязычный детский сад в Bucks County.",
   "added": "2026-12-26T20:24:00Z"
  },
@@ -221,7 +221,7 @@
   "address": "131 2nd Street Pike, Southampton, PA 18966",
   "phone": "267-304-9091",
   "cat": "other",
-  "site": "",
+  "site": "http://alphabetgardenchild.com/",
   "details": "Русскоязычный детский сад в Bucks County.",
   "added": "2026-12-26T20:25:00Z"
  },
@@ -247,7 +247,7 @@
   "address": "520 Street Rd, Southampton, PA 18966",
   "phone": "215-396-6600",
   "cat": "other",
-  "site": "",
+  "site": "http://www.firstchildrensacademy.com/",
   "details": "Русскоязычный детский сад в Bucks County.",
   "added": "2026-12-26T20:27:00Z"
  },
@@ -273,7 +273,7 @@
   "address": "832 Easton Rd, Warrington, PA 18976",
   "phone": "215-962-6173",
   "cat": "other",
-  "site": "",
+  "site": "http://www.cbchildrensacademy.com/",
   "details": "Русскоязычный детский сад в Bucks County.",
   "added": "2026-12-26T20:29:00Z"
  },
@@ -285,7 +285,7 @@
   "hood": "ne",
   "address": "9610 Northeast Ave, Philadelphia, PA 19115",
   "phone": "215-677-7772",
-  "site": "",
+  "site": "http://1stuebc.org/",
   "details": "Украинская евангельская баптистская церковь. Служения на украинском и русском, помогает новоприбывшим беженцам из Украины. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
   "cat": "other",
   "added": "2026-12-26T21:10:00Z"
@@ -336,9 +336,9 @@
   "grp": "faith",
   "hood": "somerton",
   "address": "500 Somerton Ave, Philadelphia, PA 19116",
-  "phone": "",
-  "site": "",
-  "details": "Православная миссия (Православная церковь в Америке) для русскоязычных, служит с 2010 года. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
+  "phone": "646-491-2926",
+  "site": "http://www.life-giving-spring.com/",
+  "details": "Православная миссия (Православная церковь в Америке) для русскоязычных, служит с 2010 года. На сайте миссии указан и адрес 9230 Old Bustleton Ave — уточните, где сейчас проходят службы. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
   "cat": "other",
   "added": "2026-12-26T21:14:00Z"
  },
@@ -388,8 +388,8 @@
   "grp": "faith",
   "hood": "ne",
   "address": "6740 N 5th St, Philadelphia, PA 19126",
-  "phone": "",
-  "site": "",
+  "phone": "215-927-2287",
+  "site": "http://www.stvladimirsphila.org/",
   "details": "Украинская православная церковь. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
   "cat": "other",
   "added": "2026-12-26T21:18:00Z"
@@ -401,8 +401,8 @@
   "grp": "faith",
   "hood": "somerton",
   "address": "198 Tomlinson Rd, Philadelphia, PA 19116",
-  "phone": "",
-  "site": "",
+  "phone": "215-671-1981",
+  "site": "https://www.cbscommunitycenter.com/",
   "details": "Ортодоксальная синагога (с 1969). Много лет помогает иммигрантам из бывшего СССР, есть программы для русскоязычных евреев. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
   "cat": "other",
   "added": "2026-12-26T21:19:00Z"
@@ -479,8 +479,8 @@
   "grp": "community",
   "hood": "cc",
   "address": "800 N 23rd St, Philadelphia, PA 19130",
-  "phone": "",
-  "site": "",
+  "phone": "215-684-2180",
+  "site": "https://ukrainianleague.com/",
   "details": "Одна из старейших украинских общественных организаций Филадельфии (1917): культурные события, встречи общины. Данные из открытых источников — расписание уточняйте по телефону или на сайте.",
   "cat": "other",
   "added": "2026-12-26T21:25:00Z"

@@ -1,5 +1,5 @@
 {
- "_note": "Official websites found by Claude for directory businesses (deal id -> URL). Applied only when a business has no site of its own. Checked 2026-12-26.",
+ "_note": "Official websites/phones Claude verified on the businesses own sites (deal id -> URL). _phones fill empty phones, _fix overrides fields, _closed hides permanently closed businesses. Checked 2026-12-26.",
  "pub-ann-kids-jamison": "https://www.annkids.com/",
  "pub-ann-kids-palmetto": "https://www.annkids.com/",
  "pub-golden-gates": "https://www.goldengatesrestaurant.com/",
@@ -18,5 +18,55 @@
  "pub-asr-food-market": "https://asrfoodmarket.com/",
  "pub-egors-garage": "https://egorsgarage.com",
  "pub-st-michael-roc": "https://saintmichaelsroc.org/",
- "pub-holy-assumption": "https://holyassumptionphilly.org/"
+ "pub-holy-assumption": "https://holyassumptionphilly.org/",
+ "pub-suburban-pharmacy": "https://suburbanpharmacy.com/",
+ "pub-emperor-restaurant": "https://www.emperorrestaurantphilly.com/",
+ "pub-gamarjoba": "https://www.gamarjoba.us/",
+ "pub-georgian-bread": "https://philygeorgianbread.com/",
+ "pub-uzbekistan-restaurant": "https://uzbekistan-restaurant.com/",
+ "pub-kebab-usa": "https://kebabusa.restaurant/",
+ "pub-eastern-approach": "https://easternapproach.us/",
+ "pub-kidology": "https://kidologyinc.com/",
+ "pub-northeast-adult-day-care": "http://www.northeastadc.com/",
+ "pub-azbuka-day-care": "https://www.azbukachild.com/",
+ "pub-new-world-association": "http://russworld.us/",
+ "pub-gt-motors": "http://www.gtmotorspa.com/",
+ "od-mxnyk5dzkko15": "https://www.planetautotags.com/",
+ "pub-millennium-obgyn": "https://www.redeemerhealth.org/millennium",
+ "pub-our-lady-roc": "https://www.churchofourlady.org/",
+ "pub-home-by-raiya": "http://homebyraiya.com/",
+ "pub-dr-leka": "https://www.lekafootandankle.com/",
+ "pub-new-life-chs": "http://www.nlchs.net/",
+ "pub-active-day-northeast": "https://www.activeday.com/",
+ "_phones": {
+  "pub-suburban-pharmacy": "215-673-0994",
+  "pub-emperor-restaurant": "215-677-7675",
+  "pub-gamarjoba": "215-677-6070",
+  "pub-georgian-bread": "267-481-1971",
+  "pub-uzbekistan-restaurant": "215-671-1990",
+  "pub-eastern-approach": "215-676-3870",
+  "pub-kidology": "215-330-4116",
+  "pub-northeast-adult-day-care": "215-671-0200",
+  "pub-azbuka-day-care": "215-464-0702",
+  "pub-new-world-association": "215-856-7314",
+  "pub-gt-motors": "215-929-8080",
+  "od-mxnyk5dzkko15": "215-941-8584",
+  "pub-millennium-obgyn": "215-676-2200",
+  "pub-our-lady-roc": "215-718-4794",
+  "pub-home-by-raiya": "267-471-2364",
+  "pub-dr-leka": "215-608-6104",
+  "pub-new-life-chs": "215-708-1645"
+ },
+ "_fix": {
+  "pub-eastern-approach": {
+   "address": "10100 Jamison Ave #222, Philadelphia, PA 19116"
+  },
+  "pub-kidology": {
+   "address": "2810 Southampton Rd, Philadelphia, PA 19154 (и 928 Jaymor Rd, Southampton)"
+  }
+ },
+ "_closed": [
+  "pub-shish-kabob-palace",
+  "pub-stepansky-dentistry"
+ ]
 }
