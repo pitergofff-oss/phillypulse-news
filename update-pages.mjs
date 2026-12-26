@@ -302,6 +302,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
   const TAGS = [['all', 'Все'], ['history', 'История'], ['museum', 'Музеи'], ['kids', 'С детьми'], ['nature', 'Парки и природа'], ['free', 'Бесплатно'], ['food', 'Еда и рынки'], ['winter', 'Зимой'], ['shop', 'Шопинг']];
   const EMO = { history: '🏛', museum: '🖼', kids: '🧸', nature: '🌳', food: '🥨', winter: '⛸', shop: '🛍', free: '🎟' };
   const img = {};
+  const LOCALIMG = { "Penn's_Landing": `${SITE}/pics/guide-riverrink.jpg` }; // photos sent by the site owner
   for (let i = 0; i < G.length; i += 20) {
     const titles = G.slice(i, i + 20).map(g => g[0]).join('|');
     const j = await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&format=json&pithumbsize=640&redirects=1&titles=' + encodeURIComponent(titles),
@@ -315,6 +316,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     const pic = src ? `<img src="${esc(src)}" alt="${esc(name)}" loading="lazy">` : `<div class="gph">${EMO[t[0]] || '📍'}</div>`;
     return `<article class="gc" data-tags="${t.join(' ')}">${pic}<div class="gb">${t.includes('free') ? '<span class="gfree">бесплатно</span>' : ''}<h3>${esc(name)}</h3><p>${esc(txt)}</p><div class="muted">📍 ${esc(where)} · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(wk.replace(/_/g, ' ').replace(/\(mall\)/, 'Mall').replace('Philadelphia_Mills', 'Franklin Mall') + ', ' + where + ', PA')}" rel="nofollow noopener">карта</a></div>${SITEOF[wk] && live[wk] ? `<a class="gsite" href="https://translate.google.com/translate?sl=en&tl=ru&hl=ru&u=${encodeURIComponent(SITEOF[wk])}" data-u="${esc(SITEOF[wk])}" rel="noopener" target="_blank">Официальный сайт ›</a>` : `<a class="gsite" href="https://www.google.com/search?q=${encodeURIComponent(wk.replace(/_/g, ' ') + ' Philadelphia official site')}" rel="nofollow noopener" target="_blank">Найти сайт ›</a>`}</div></article>`;
   }).join('');
+  Object.assign(img, LOCALIMG);
   const chips = TAGS.map(([k, n], i) => `<button type="button" class="gchip${i ? '' : ' on'}" data-t="${k}">${n} (${k === 'all' ? G.length : G.filter(g => g[2].split(',').includes(k)).length})</button>`).join('');
   const css = `<style>.gchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}.gchip{flex:none;border:1px solid #d6dbe4;background:#fff;border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer}.gchip.on{background:#1E5BD8;border-color:#1E5BD8;color:#fff}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.gc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}.gc img,.gph{width:100%;height:150px;object-fit:cover;display:block;background:linear-gradient(135deg,#1E5BD8,#0E8A5F)}
