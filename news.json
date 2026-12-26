@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:50:11.838Z",
+ "updated": "2026-12-26T17:59:44.603Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "20 женщин погибли во время второй давки в Нигерии при раздаче рождественской еды",
+   "s": "Это уже вторая давка, связанная с раздачей рождественской еды в Нигерии, после того как в пятницу 19 человек погибли в давке на рождественском благотворительном мероприятии в южном городе Калабар.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T131553Z_1784145376_RC2PFPABFGKR_RTRMADP_3_NIGERIA-CRUSH-2-1024x683.jpg",
+   "ts": 1798307354000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Уходящий специалист Конгресса по бюджетному учету ожидает, что США найдут выход из бюджетного тупика. Просто неясно, когда именно это произойдет",
    "s": "«Мы по-прежнему объединяемся как нация и решаем проблемы», — сказал Филлип Свагел, который покинет Бюджетное управление Конгресса в следующем месяце после более чем семи лет руководства этим ведомством. «Возможно, мы делаем это немного позже, чем было бы наиболее желательно, но мы…",
    "src": "PBS NewsHour",
@@ -385,21 +395,21 @@
    "sumDone": true
   },
   {
-   "t": "До 2028 года Вэнсу предстоит пройти через ловушку вице-президентства",
-   "s": "Стало ясно, что должность второго лица в администрации президента Трампа никоим образом не открыла Вэнсу путь к президентству в 2028 году.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
-   "ts": 1798279200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Как одна семья из владельцев автосервиса превратилась в борцов за экологию",
    "s": "Владельцы местного автомагазина в юго-восточной Вирджинии стали ярыми сторонниками сбора дождевой воды и даже помогли изменить закон штата.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
+   "ts": 1798279200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "До 2028 года Вэнсу предстоит пройти через ловушку вице-президентства",
+   "s": "Стало ясно, что должность второго лица в администрации президента Трампа никоим образом не открыла Вэнсу путь к президентству в 2028 году.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
    "ts": 1798279200000,
    "ru": true,
    "sumDone": true
@@ -492,16 +502,6 @@
    "link": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
    "ts": 1798236550000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прибывающие демократы — мусульмане, сикхи, джайны и другие — повышают религиозное разнообразие на всех уровнях политической жизни США",
-   "s": "Избранные представители различных конфессий заявляют, что их убеждения будут определять их политику и управление.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-04T080734Z_283777655_RC2UGOATXW04_RTRMADP_3_USA-ELECTION-MICHIGAN-1024x713.jpg",
-   "ts": 1798235804000,
    "ru": true,
    "sumDone": true
   },
