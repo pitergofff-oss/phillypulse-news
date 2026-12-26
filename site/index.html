@@ -1534,6 +1534,7 @@ function updDir(){
   let html='',last=null;
   if(S.dact){const d0=list[0]||activeDeals().find(d=>d.activity===S.dact);const gk=S.dgrp||(d0?dgrpOf(d0):'');const g=DGRPS.find(x=>x[0]===gk);
     html+='<div class="crumbs"><button type="button" data-act="dcrumb" data-v="">‹ Весь каталог</button>'+(g?'<span class="sep">›</span><button type="button" data-act="dcrumb" data-v="'+g[0]+'">'+g[1]+' '+esc(g[2])+'</button>':'')+'<span class="sep">›</span><b>'+esc(S.dact)+' ('+list.length+')</b></div>'}
+  else if(q&&!S.dgrp)html+='<div class="crumbs"><button type="button" data-act="dcrumb" data-v="">‹ Весь каталог</button><span class="sep">›</span><b>'+esc(S.dq)+'</b></div>';
   else if(S.dgrp){const g=DGRPS.find(x=>x[0]===S.dgrp)||DGRPS[9];html+='<div class="dchips">'+'<button type="button" class="dchip" data-act="dgrp" data-v="">‹ Все категории</button>'+DGRPS.map(x=>'<button type="button" class="dchip" data-act="dgrp" data-v="'+x[0]+'" aria-pressed="'+(x[0]===S.dgrp)+'"><span aria-hidden="true">'+x[1]+'</span>'+esc(x[2])+'</button>').join('')+'</div>'}
   const rec=!S.dact&&!q&&!S.dgrp?recentBiz():[];
   if(rec.length)html+='<div class="recent"><div class="dirhdr rec-h">🆕 Недавно зарегистрировались</div>'+rec.map(d=>dirCardHtml(d).replace('<div class="dircard">','<div class="dircard fresh"><span class="newtag">'+'новый · '+esc(newsAgo(d.publishedAt))+'</span>')).join('')+'</div><div class="dirhdr rec-all">Все бизнесы</div>';
@@ -2679,7 +2680,7 @@ document.addEventListener('click',async e=>{
   if(a==='hbiz'){const d=S.deals.find(x=>x.id===id);S.dmode='dir';S.dgrp='';S.dact='';S.dq=(d&&d.store)||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq},60);return}
   if(a==='biz-photo'){if(!S.myReq||!S.bizId)return;if(!S.myReq.published){toast('Фото появится, когда карточку опубликуют в справочнике. Можно загрузить уже сейчас.')}pickBizPhoto(S.bizId);return}
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
-  if(a==='dact'||a==='dcrumb'){if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
+  if(a==='dact'||a==='dcrumb'){S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
   if(a==='dgrp'){S.dgrp=v||'';S.dact='';const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
@@ -3087,7 +3088,7 @@ document.addEventListener('submit',async e=>{
   }
 });
 document.addEventListener('change',async e=>{
-  if(e.target.id==='dir-act'){S.dact=e.target.value;const sc=$('#scroll');if(sc)sc.scrollTop=0;updDeals();return}
+  if(e.target.id==='dir-act'){S.dact=e.target.value;S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}const sc=$('#scroll');if(sc)sc.scrollTop=0;updDeals();return}
   if(e.target.id==='hood'){S.hood=e.target.value;lsSet('pp.hood',S.hood);renderPane();return}
   if(e.target.id==='sub-cb'){const on=e.target.checked;if(!db||!S.uid||!S.email){e.target.checked=false;needLogin('Войдите, чтобы подписаться.');return}
     const ok=await write(()=>on?db.doc('subscribers/'+S.uid).set({email:S.email,name:S.myName||'',ts:Date.now()}):db.doc('subscribers/'+S.uid).delete());
