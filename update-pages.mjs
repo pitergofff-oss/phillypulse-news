@@ -271,11 +271,12 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ['Italian_Market', 'Итальянский рынок', 'food,free', 'Старейший уличный рынок Америки: сыры, специи, кафе, мясные лавки.', 'South Philadelphia'],
     ['Christmas_Village_in_Philadelphia', 'Рождественская ярмарка', 'winter,free', 'Немецкая ярмарка с глинтвейном и подарками у мэрии — в декабре.', 'Center City'],
     ['Dilworth_Park', 'Каток в Dilworth Park', 'winter,kids', 'Зимний каток прямо у мэрии, рядом с рождественской ярмаркой.', 'Center City'],
+    ["Penn's_Landing", 'Каток RiverRink Winterfest', 'winter,kids,free', 'Зимний городок на набережной Делавэра: каток, домики с обогревом, костры, еда. Вход бесплатный, коньки и катание отдельно.', "Penn's Landing, 101 S Columbus Blvd"],
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
     ['Philadelphia_Mills', 'Franklin Mall (бывший Philadelphia Mills)', 'shop', 'Большой аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии, у Woodhaven Road. Многие до сих пор зовут его Franklin Mills.', 'Northeast Philadelphia'],
   ];
   // Seasonal places are shown only in their season (MM-DD from–to, Philadelphia time)
-  const SEASON = { Christmas_Village_in_Philadelphia: ['11-15', '12-27'], Dilworth_Park: ['11-10', '02-28'], Spruce_Street_Harbor_Park: ['05-15', '09-30'] };
+  const SEASON = { Christmas_Village_in_Philadelphia: ['11-15', '12-27'], Dilworth_Park: ['11-10', '02-28'], "Penn's_Landing": ['11-27', '02-28'], Spruce_Street_Harbor_Park: ['05-15', '09-30'] };
   { const md = new Date(Date.now() - 5 * 3600e3).toISOString().slice(5, 10);
     const inS = ([a, b]) => a <= b ? md >= a && md <= b : md >= a || md <= b;
     const hid = G.filter(g => SEASON[g[0]] && !inS(SEASON[g[0]])).map(g => g[0]);
@@ -289,7 +290,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     'Please_Touch_Museum': 'https://www.pleasetouchmuseum.org/', 'Sesame_Place_Philadelphia': 'https://sesameplace.com/philadelphia/', 'Adventure_Aquarium': 'https://www.adventureaquarium.com/',
     'Fairmount_Park': 'https://myphillypark.org/', 'Wissahickon_Valley_Park': 'https://www.fow.org/', 'Pennypack_Park': 'https://www.visitphilly.com/outdoor-activities/philadelphia/pennypack-park/', 'Boathouse_Row': 'https://boathouserow.org/',
     'Longwood_Gardens': 'https://longwoodgardens.org/', 'Spruce_Street_Harbor_Park': 'https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park', 'Reading_Terminal_Market': 'https://readingterminalmarket.org/',
-    'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://centercityphila.org/parks/dilworth-park/winter/rothman-rink',
+    'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://centercityphila.org/parks/dilworth-park/winter/rothman-rink', "Penn's_Landing": 'https://www.delawareriverwaterfront.com/where-to-go/blue-cross-riverrink-winterfest',
     'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': '' };
   const TRUSTED = new Set(['Please_Touch_Museum', 'Wissahickon_Valley_Park', 'King_of_Prussia_(mall)']); // official sites that turn robots away but open fine for people
   const live = {};
