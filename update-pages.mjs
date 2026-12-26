@@ -65,7 +65,9 @@ const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru">
 const deals = (await list('deals')).filter(d => d.store && !(d.activeUntil && d.activeUntil < Date.now()));
 // Businesses Claude added from banners (site/manual-biz.json) get pages too, even before they are in Firestore.
 for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).catch(() => [])) {
-  if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
+  const ex = x && deals.find(d => d.id === 'pub-' + x.id && d.source === 'manual');
+  if (ex) Object.assign(ex, { activity: x.activity || ex.activity, details: x.details || ex.details || '', publishedAt: x.added ? Date.parse(x.added) : ex.publishedAt });
+  if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ publishedAt: x.added ? Date.parse(x.added) : 0, id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
 }
 const used = new Set(), byAct = new Map(), urls = [];
 for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.store), 'ru'))) {
@@ -199,6 +201,7 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
   const ej = await readFile('events.json', 'utf8').then(JSON.parse).catch(() => ({}));
   for (const e of ej.items || []) if (e.title && e.date >= today && !seenT.has(evKey(e))) { seenT.add(evKey(e)); evs.push(e) }
   evs.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+  globalThis.EVS = evs;
   const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
   const ruD = d => { const [, m, dd] = d.split('-').map(Number); return dd + ' ' + MON[m - 1] };
   const t24 = t => { const m = String(t || '').match(/(\d{1,2}):(\d{2})\s*(am|pm)?/i); if (!m) return ''; let h = +m[1]; if (m[3]) { h = h % 12 + (/pm/i.test(m[3]) ? 12 : 0) } return String(h).padStart(2, '0') + ':' + m[2] };
@@ -207,6 +210,7 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
     const title = String(e.title).replace(/^[^\p{L}\p{N}«"]+/u, '').trim() || String(e.title);
     let sl = slugify(title).slice(0, 50) + '-' + e.date; if (evUsed.has(sl)) sl += '-' + evUsed.size; evUsed.add(sl);
     const canon = `${SITE}/e/${sl}/`, tm = t24(e.time);
+    (globalThis.EVURL ||= new Map()).set(evKey(e), canon);
     const place = String(e.place || '').trim(), [pname, ...paddr] = place.split(',');
     const ld = { '@context': 'https://schema.org', '@type': 'Event', name: title, startDate: e.date + (tm ? 'T' + tm + ':00-05:00' : ''), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', inLanguage: 'ru',
       location: { '@type': 'Place', name: (pname || 'Philadelphia').trim(), address: { '@type': 'PostalAddress', streetAddress: paddr.join(',').trim() || place || 'Philadelphia, PA', addressLocality: 'Philadelphia', addressRegion: 'PA', addressCountry: 'US' } },
@@ -221,7 +225,7 @@ ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.l
   }
   await mkdir('pages/e', { recursive: true });
   await writeFile('pages/e/index.html', shell('Афиша Филадельфии на русском и украинском — концерты, спектакли, праздники | Philly Pulse', `Концерты на русском и украинском, спектакли, стендап и праздники в Филадельфии и пригородах: ${evs.length} событий.`, `${SITE}/e/`,
-    `<div class="card"><h1 data-uk="Афиша для своих в Филадельфии">Афиша русскоязычной Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul></div>`));
+    `<div class="card"><h1 data-uk="Афиша для своих в Филадельфии">Афиша русскоязычной Филадельфии</h1><p class="muted">Концерты, спектакли, стендап и праздники на русском и украинском.</p><ul class="l">${evLinks.join('')}</ul><p><a href="${SITE}/w/">📰 Обзор недели: афиша, новые бизнесы и вакансии</a></p></div>`));
   urls.push(`${SITE}/e/`);
   // "Куда пойти на выходных в Филадельфии": the coming Friday–Sunday (this one, if it is already the weekend)
   { const dow = new Date(today + 'T12:00:00Z').getUTCDay(), add = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10);
@@ -323,6 +327,52 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
 }
 urls.unshift(`${SITE}/`, `${SITE}/biz/`);
 
+
+// ---- Weekly article "Неделя в русскоязычной Филадельфии": one issue per week (Monday–Sunday, Philadelphia time).
+// The current week is rebuilt on every run; finished weeks stay as they were (kept in weekly/*.json).
+try {
+  const { readdir } = await import('node:fs/promises');
+  const MONW = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  const DOW = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+  const rd = d => { const [y, m, dd] = d.split('-').map(Number); return dd + ' ' + MONW[m - 1] };
+  const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+  const dw = new Date(today + 'T12:00:00Z').getUTCDay(), plus = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+  const mon = plus(today, -((dw + 6) % 7)), sun = plus(mon, 6);
+  const span = rd(mon).split(' ')[0] + (mon.slice(5, 7) === sun.slice(5, 7) ? '–' + rd(sun) : ' ' + rd(mon).split(' ')[1] + ' – ' + rd(sun)) + ' ' + sun.slice(0, 4);
+  const clean = t => String(t || '').replace(/^[^\p{L}\p{N}«"]+/u, '').trim();
+  const evs = (globalThis.EVS || []).filter(e => e.date >= today && e.date <= sun);
+  const byDay = new Map(); for (const e of evs) { if (!byDay.has(e.date)) byDay.set(e.date, []); byDay.get(e.date).push(e) }
+  const evHtml = [...byDay.entries()].map(([d, L]) => `<h3>${DOW[new Date(d + 'T12:00:00Z').getUTCDay()]}, ${rd(d)}</h3><ul class="l">${L.map(e => { const u = (globalThis.EVURL || new Map()).get(evKey(e)); const t = esc(clean(e.title)); return `<li>${u ? `<a href="${u}"><b>${t}</b></a>` : `<b>${t}</b>`}<div class="muted">${e.time ? esc(e.time) + ' · ' : ''}${esc(String(e.place || 'Philadelphia').split(',')[0])}</div></li>` }).join('')}</ul>`).join('');
+  const weekAgo = Date.now() - 7 * 864e5;
+  const nb = deals.filter(d => d.publishedAt && d.publishedAt > weekAgo && d.slug).sort((a, b) => b.publishedAt - a.publishedAt).slice(0, 12);
+  const nbHtml = nb.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(actName(d.activity))}${d.hood && HOOD[d.hood] ? ' · ' + esc(HOOD[d.hood]) : ''}</div></li>`).join('');
+  const ads = await readFile('ads.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  const jobs = (ads.jobs || []).slice(0, 10);
+  const pay = j => j.max ? (j.max > 1000 ? `до $${Math.round(j.max / 1000)} тыс. в год` : `до $${j.max} в час`) : '';
+  const jbHtml = jobs.map(j => `<li><b>${esc(j.t || j.title)}</b><div class="muted">${esc(j.company || '')}${j.place ? ' · ' + esc(String(j.place).split(',')[0]) : ''}${pay(j) ? ' · ' + pay(j) : ''}</div>${/^https:\/\//.test(j.link || '') ? `<a href="${esc(j.link)}" rel="nofollow noopener">Подробнее и отклик</a>` : ''}</li>`).join('');
+  const parts = [evs.length ? `${evs.length} ${evs.length % 10 === 1 && evs.length % 100 !== 11 ? 'событие' : 'событий'} в афише` : '', nb.length ? `${nb.length} новых бизнесов в каталоге` : '', jobs.length ? `${jobs.length} свежих вакансий` : ''].filter(Boolean);
+  const title = `Неделя в русскоязычной Филадельфии: ${span}`;
+  const intro = `Что происходит в русско- и украиноязычной Филадельфии на этой неделе: ${parts.join(', ') || 'афиша, новые бизнесы и вакансии'}. Обзор собирается из афиши, каталога бизнесов и раздела «Работа» Philly Pulse и обновляется каждый день до воскресенья.`;
+  const body = `<div class="card"><p class="muted">Обзор недели · Philly Pulse</p><h1>${esc(title)}</h1><p>${esc(intro)}</p></div>
+${evHtml ? `<div class="card"><h2>Куда пойти</h2>${evHtml}<p><a href="${SITE}/e/">Вся афиша по датам</a></p></div>` : ''}
+${nbHtml ? `<div class="card"><h2>Новые в каталоге</h2><ul class="l">${nbHtml}</ul><p><a href="${SITE}/biz/">Весь справочник бизнесов</a></p></div>` : ''}
+${jbHtml ? `<div class="card"><h2>Работа</h2><ul class="l">${jbHtml}</ul><p class="muted">Вакансии с сайтов работодателей и поиска работы. Проверяйте актуальность по ссылке.</p></div>` : ''}
+<div class="card"><h2>Ваш бизнес или событие — бесплатно</h2><p>Добавьте бизнес в справочник или событие в афишу Philly Pulse, и оно попадёт в следующий обзор.</p><a class="btn" href="${SITE}/?from=seo-weekly#deals">Добавить бесплатно</a> <a class="btn g" href="${SITE}/w/">Все выпуски</a></div>`;
+  await mkdir('weekly', { recursive: true });
+  await writeFile(`weekly/${mon}.json`, JSON.stringify({ mon, sun, title, intro, body, updated: new Date().toISOString() }));
+  const issues = [];
+  for (const f of (await readdir('weekly')).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse()) {
+    const w = JSON.parse(await readFile('weekly/' + f, 'utf8')); const canon = `${SITE}/w/${w.mon}/`;
+    const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: w.title, datePublished: w.mon, dateModified: w.updated.slice(0, 10), inLanguage: 'ru', author: { '@type': 'Organization', name: 'Philly Pulse' }, publisher: { '@type': 'Organization', name: 'Philly Pulse', url: SITE }, image: [`${SITE}/pics/og-v2.jpg`], mainEntityOfPage: canon };
+    await mkdir('pages/w/' + w.mon, { recursive: true });
+    await writeFile(`pages/w/${w.mon}/index.html`, shell(`${w.title} | Philly Pulse`, w.intro.slice(0, 300), canon, w.body, ld));
+    urls.push(canon); issues.push(`<li><a href="${canon}"><b>${esc(w.title)}</b></a></li>`);
+  }
+  await writeFile('pages/w/index.html', shell('Обзор недели в русскоязычной Филадельфии — все выпуски | Philly Pulse', 'Еженедельный обзор: куда пойти, новые русскоязычные бизнесы и свежие вакансии в Филадельфии.', `${SITE}/w/`,
+    `<div class="card"><h1>Обзор недели в русскоязычной Филадельфии</h1><p class="muted">Каждую неделю: афиша, новые бизнесы в каталоге и вакансии.</p><ul class="l">${issues.join('')}</ul></div>`));
+  urls.push(`${SITE}/w/`);
+  console.log('pages: weekly', mon, 'events', evs.length, 'new biz', nb.length, 'jobs', jobs.length);
+} catch (e) { console.log('weekly failed', e.message) }
 const day = new Date().toISOString().slice(0, 10);
 await writeFile('pages/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages: businesses', deals.length, 'kinds', byAct.size);
