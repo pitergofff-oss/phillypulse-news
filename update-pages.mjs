@@ -274,6 +274,13 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
     ['Philadelphia_Mills', 'Franklin Mall (бывший Philadelphia Mills)', 'shop', 'Большой аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии, у Woodhaven Road. Многие до сих пор зовут его Franklin Mills.', 'Northeast Philadelphia'],
   ];
+  // Seasonal places are shown only in their season (MM-DD from–to, Philadelphia time)
+  const SEASON = { Christmas_Village_in_Philadelphia: ['11-15', '12-27'], Dilworth_Park: ['11-10', '02-28'], Spruce_Street_Harbor_Park: ['05-15', '09-30'] };
+  { const md = new Date(Date.now() - 5 * 3600e3).toISOString().slice(5, 10);
+    const inS = ([a, b]) => a <= b ? md >= a && md <= b : md >= a || md <= b;
+    const hid = G.filter(g => SEASON[g[0]] && !inS(SEASON[g[0]])).map(g => g[0]);
+    G.splice(0, G.length, ...G.filter(g => !hid.includes(g[0])));
+    if (hid.length) console.log('pages: guide out of season', hid.join(',')); }
   // Official sites of the places (checked at every run; a dead link falls back to Google Maps)
   const SITEOF = { 'Liberty_Bell': 'https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm', 'Independence_Hall': 'https://www.nps.gov/inde/planyourvisit/independencehall.htm',
     "Elfreth's_Alley": 'https://www.elfrethsalley.org/', 'Museum_of_the_American_Revolution': 'https://www.amrevmuseum.org/', 'National_Constitution_Center': 'https://constitutioncenter.org/',
@@ -284,7 +291,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     'Longwood_Gardens': 'https://longwoodgardens.org/', 'Spruce_Street_Harbor_Park': 'https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park', 'Reading_Terminal_Market': 'https://readingterminalmarket.org/',
     'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://centercityphila.org/parks/dilworth-park/winter/rothman-rink',
     'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': '' };
-  const TRUSTED = new Set(['Please_Touch_Museum', 'Wissahickon_Valley_Park']); // official sites that turn robots away but open fine for people
+  const TRUSTED = new Set(['Please_Touch_Museum', 'Wissahickon_Valley_Park', 'King_of_Prussia_(mall)']); // official sites that turn robots away but open fine for people
   const live = {};
   await Promise.all(Object.entries(SITEOF).filter(([, u]) => u).map(async ([k, u]) => {
     const ac = new AbortController(), t = setTimeout(() => ac.abort(), 10000);
@@ -317,7 +324,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
 <div class="gchips">${chips}</div><div class="ggrid">${cards}</div><p class="muted" style="font-size:12px;margin-top:10px">Фото: Wikimedia Commons, свободные лицензии. Часы работы и цены — на официальных сайтах мест.</p>${js}`;
   const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Чем заняться в Филадельфии', itemListElement: G.map((g, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: g[1], description: g[3], address: g[4] + ', PA' } })) };
   await mkdir('pages/e/chem-zanyatsya', { recursive: true });
-  await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — 26 мест: история, музеи, парки, с детьми | Philly Pulse',
+  await writeFile('pages/e/chem-zanyatsya/index.html', shell('Чем заняться в Филадельфии — ' + G.length + ' мест: история, музеи, парки, с детьми | Philly Pulse',
     'Чем заняться в Филадельфии: Колокол Свободы, музеи, парки, зоопарк, рынки и места для детей — гид на русском с фото, картой и официальными сайтами.', `${SITE}/e/chem-zanyatsya/`, body, ld));
   // The same guide as data for the app's own «Чем заняться» section
   await writeFile('guide.json', JSON.stringify({ updated: new Date().toISOString(), tags: TAGS, items: G.map(([wk, name, tags, txt, where]) => ({
