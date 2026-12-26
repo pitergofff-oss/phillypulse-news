@@ -3133,7 +3133,9 @@ document.addEventListener('change',async e=>{
 /* manual-biz.json is also shown to every visitor directly (no login needed): businesses join the directory, banners go on top until bannerUntil. */
 let MB=null;
 fetch('manual-biz.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(L=>{MB=Array.isArray(L)?L:[];mbMerge();try{refresh()}catch(e){}}).catch(()=>{MB=[]});
-function mbMerge(){
+let BS={};fetch('biz-sites.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(o=>{BS=o&&typeof o==='object'?o:{};bsMerge();try{refresh()}catch(e){}}).catch(()=>{});
+function bsMerge(){for(const d of S.deals||[]){const u=BS[d.id];if(u&&/^https:\/\//.test(u)&&!/^https?:\/\//.test(d.site||''))d.site=u}}
+function mbMerge(){bsMerge();
   if(!MB||!MB.length)return;const far=Date.UTC(2027,11,31,5);
   S.deals=S.deals||[];S.topAds=S.topAds||[];
   for(const x of MB){

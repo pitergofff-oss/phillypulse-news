@@ -69,6 +69,9 @@ for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).
   if (ex) Object.assign(ex, { activity: x.activity || ex.activity, details: x.details || ex.details || '', publishedAt: x.added ? Date.parse(x.added) : ex.publishedAt });
   if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ publishedAt: x.added ? Date.parse(x.added) : 0, id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
 }
+// Official sites Claude found (site/biz-sites.json): fill in only where a business has none.
+{ const BS = await readFile('site/biz-sites.json', 'utf8').then(JSON.parse).catch(() => ({}));
+  for (const d of deals) { const u = BS[d.id]; if (typeof u === 'string' && /^https:\/\//.test(u) && !d.site) d.site = u; } }
 const used = new Set(), byAct = new Map(), urls = [];
 for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.store), 'ru'))) {
   let s = slugify(d.store); if (used.has(s)) s += '-' + slugify(d.id).slice(-6); used.add(s); d.slug = s;
