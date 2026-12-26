@@ -2668,7 +2668,7 @@ document.addEventListener('click',async e=>{
   if(a==='ev-photo-del'){const ev=S.events.find(x=>x.id===id);if(ev&&S.isOwner){const d=Object.assign({},ev);delete d.id;delete d.imgId;if(await write(()=>db.doc('events/'+id).set(d))){try{await db.doc('postImages/'+S.uid+'~ev-'+id).delete()}catch(e){}toast('Фото убрано')}}return}
   if(a==='pimg'&&b.dataset.all){const ids=b.dataset.all.split(',');openSheet('<div class="pall">'+ids.map(x=>S.imgs[x]?'<img alt="Фото к посту" src="'+esc(S.imgs[x])+'">':'').join('')+'</div><div class="row"><button type="button" class="btn" data-act="close">Закрыть</button></div>');setTimeout(()=>{const el=document.querySelectorAll('.pall img')[ids.indexOf(id)];if(el)el.scrollIntoView({block:'start'})},60);return}
   if(a==='pimg'){const u=S.imgs[id];if(u)openSheet('<img alt="Фото к посту" src="'+esc(u)+'" style="display:block;width:100%;border-radius:12px"><div class="row"><button type="button" class="btn" data-act="close">Закрыть</button></div>');return}
-  if(a==='dmode'){S.dmode=v;renderPane();return}
+  if(a==='dmode'){S.dmode=v;if(v==='dir'){S.dq='';S.dact='';S.dgrp=''}renderPane();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='brec'){if(!S.uid||!db){needLogin('Войдите, чтобы рекомендовать этот бизнес соседям.');return}if(b.dataset.busy)return;b.dataset.busy='1';const mine=Object.assign({},(S.recs||{})[S.uid]||{});if(mine[id])delete mine[id];else mine[id]=true;if(await write(()=>db.doc('bizRecs/'+S.uid).set({biz:mine}))&&mine[id])toast('Спасибо! Ваша рекомендация помогает соседям 👍');delete b.dataset.busy;return}
   if(a==='biz-promo'){S.bizOpen=true;go('me');setTimeout(()=>{const b=document.querySelector('.bpromo')||$('#b-name');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})},350);return}
   if(a==='evjump'){jumpTo(document.getElementById('ev-'+id));return}
@@ -2680,7 +2680,7 @@ document.addEventListener('click',async e=>{
   if(a==='hbiz'){const d=S.deals.find(x=>x.id===id);S.dmode='dir';S.dgrp='';S.dact='';S.dq=(d&&d.store)||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq},60);return}
   if(a==='biz-photo'){if(!S.myReq||!S.bizId)return;if(!S.myReq.published){toast('Фото появится, когда карточку опубликуют в справочнике. Можно загрузить уже сейчас.')}pickBizPhoto(S.bizId);return}
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
-  if(a==='dact'||a==='dcrumb'){S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
+  if(a==='dact'||a==='dcrumb'){const hadQ=!!S.dq;S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}if(hadQ){renderPane()}else{const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}updDir()}const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='dgrp'){S.dgrp=v||'';S.dact='';const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
@@ -3088,7 +3088,7 @@ document.addEventListener('submit',async e=>{
   }
 });
 document.addEventListener('change',async e=>{
-  if(e.target.id==='dir-act'){S.dact=e.target.value;S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}const sc=$('#scroll');if(sc)sc.scrollTop=0;updDeals();return}
+  if(e.target.id==='dir-act'){S.dact=e.target.value;if(S.dq){S.dq='';renderPane();return}const sc=$('#scroll');if(sc)sc.scrollTop=0;updDeals();return}
   if(e.target.id==='hood'){S.hood=e.target.value;lsSet('pp.hood',S.hood);renderPane();return}
   if(e.target.id==='sub-cb'){const on=e.target.checked;if(!db||!S.uid||!S.email){e.target.checked=false;needLogin('Войдите, чтобы подписаться.');return}
     const ok=await write(()=>on?db.doc('subscribers/'+S.uid).set({email:S.email,name:S.myName||'',ts:Date.now()}):db.doc('subscribers/'+S.uid).delete());
