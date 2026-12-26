@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:30:52.465Z",
+ "updated": "2026-12-26T20:32:03.952Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "Источники AP: европейский орган по безопасности преодолел тупиковую ситуацию в руководстве, которая угрожала его наблюдательной роли в Украине",
+   "s": "Руководящий совет Организации по безопасности и сотрудничеству в Европе единогласно утвердил страны, которые будут председательствовать в этом органе по безопасности в течение следующих четырех лет, сообщили дипломаты в субботу.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-02-15T125330Z_1465058307_RC2CKS9917AN_RTRMADP_3_UKRAINE-CRISIS-OSCE-2-1024x677.jpg",
+   "ts": 1798316700000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Израильский лидер предупреждает о «непосредственной угрозе» в связи с началом очередных антиправительственных протестов",
    "s": "Демонстрации против правительства премьер-министра Гади Айзенкота, иногда принимавшие насильственный характер, были отмечены сильными антиарабскими настроениями, поскольку предыдущий премьер-министр Биньямин Нетаньяху и его союзники стремились представить палестинских граждан Израиля как внутреннюю угрозу.",
    "src": "PBS NewsHour",
@@ -481,16 +491,6 @@
    "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooksandcapehartxmasep-1024x576.jpg",
    "ts": 1798241753000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему «Эта замечательная жизнь» до сих пор актуальна спустя 80 лет",
-   "s": "Рождественская классика «Эта прекрасная жизнь» в этом году отмечает свое 80-летие. Культовый фильм Фрэнка Капры был повторно выпущен в прокат в этом месяце и продолжает привлекать новую аудиторию. Старший корреспондент по вопросам искусства Джеффри Браун расскажет об этом для нашей…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/wonderful5-1024x760.jpeg",
-   "ts": 1798241113000,
    "ru": true,
    "sumDone": true
   },
