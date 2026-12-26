@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26T01:07:36.673Z",
+ "updated": "2026-12-26T09:50:19.954Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "LeBron and Tyrese Maxey lead Sixers' Christmas win in James' return to Los Angeles",
+   "s": "LeBron James picked his former team apart and Tyrese Maxey looked like his best self in a resounding Christmas Day Sixers win.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-lakers-score-lebron-james-bronny-tyrese-maxey-jaylen-brown-quentin-grimes/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T213248Z_1884910607_MT1USATODAY30661990_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1798248200000,
+   "ru": false
+  },
   {
    "t": "Бесплатный рождественский ужин в церкви Restoration Community Church в округе Сассекс, штат Делавэр, — «всего лишь один из способов отблагодарить людей»",
    "s": "Церковь Сифорда пригласила всех жителей общины разделить трапезу и предложила продуктовые наборы нуждающимся.",
@@ -173,16 +182,6 @@
    "sumDone": true
   },
   {
-   "t": "Обзор 16-й недели: «Иглз» играют жестко, выигрывают, проиграв «Тексанс»",
-   "s": "Оптимист, пессимист — это не имеет особого значения, поскольку сезон «Иглз» фактически закончился. Они играют ради престижа, позиции на драфте и, как они надеются, ради ценного опыта для игроков, которые будут играть ключевую роль, когда «Филадельфия» в следующий раз будет бороться за Суперкубок — когда бы это ни случилось…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-week-16-stock-watch-tanner-mckee-texans-nfl-draft-positioning-tank-bigsby/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020434Z_127338596_MT1USATODAY30660110_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
-   "ts": 1798172556000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Почему рестораны Филадельфии проводят Праздник семи рыб",
    "s": "Сегодня канун Рождества. Это значит, что американцы итальянского происхождения по всей Филадельфии готовятся […] Публикация «Почему рестораны Филадельфии поддерживают традицию Праздника семи рыб» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -304,6 +303,15 @@
   }
  ],
  "us": [
+  {
+   "t": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "s": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "ts": 1798276197000,
+   "ru": false
+  },
   {
    "t": "Тринидад и Тобаго отзывает дипломатов из Кубы на фоне растущих опасений по поводу военного вмешательства США",
    "s": "Согласно заявлению, сделанному в четверг вечером, понижение уровня отношений вступило в силу немедленно.",
@@ -515,17 +523,6 @@
    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
    "img": "",
    "ts": 1798192027000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Женщина вспоминает, как стала донором органов для ребенка",
-   "s": "В это рождественское утро — история о женщине, которая сделала незнакомцу необыкновенный подарок.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-   "img": "",
-   "ts": 1798191992000,
    "ru": true,
    "sumDone": true,
    "imgTried": true
