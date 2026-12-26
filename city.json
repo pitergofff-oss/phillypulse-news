@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T13:44:35.713Z",
+ "updated": "2026-12-26T13:47:45.981Z",
  "weather": [
   {
    "key": "nws:urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "",
+   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 26 декабря в 01:34 EST и действует до 29 декабря 01:00 EST",
    "en": "Flood Watch issued December 26 at 1:34AM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
    "starts": "2026-12-27T19:00:00-05:00",
@@ -25,7 +25,7 @@
   {
    "key": "septa:bus_route_19:24/7 until 12/31/27, ( Algon Ave Trips ), NB via Algon Ave, Left on Rhawn St, Ri",
    "route": "19",
-   "ru": "",
+   "ru": "Круглосуточно и без выходных до 31.12.27, (поездки по Algon Ave), NB через Algon Ave, налево на Rhawn St, направо на Verree Rd, направо на Bloomfield Ave, налево на Krewstown Rd, Reg Rt",
    "en": "24/7 until 12/31/27, ( Algon Ave Trips ), NB via Algon Ave, Left on Rhawn St, Right on Verree Rd, Right on Bloomfield Ave, Left on Krewstown Rd, Reg Rt",
    "updated": "2023-05-11 09:18 am",
    "link": "https://www.septa.org/service-alerts/"
@@ -33,7 +33,7 @@
   {
    "key": "septa:bus_route_19:24/7 until 12/31/27, ( Algon Ave Trips ), SB via Krewstown Rd, Right on Bloomfie",
    "route": "19",
-   "ru": "",
+   "ru": "Круглосуточно и без выходных до 31.12.27 (рейсы по Алгон-авеню), на юг по Крустаун-роуд, направо на Блумфилд-авеню, налево на Верри-роуд, налево на Роун-стрит, направо на Алгон-авеню, обычный маршрут",
    "en": "24/7 until 12/31/27, ( Algon Ave Trips ), SB via Krewstown Rd, Right on Bloomfield Ave, Left on Verree Rd, Left on Rhawn St, Right on Algon Ave, Reg Rt",
    "updated": "2023-05-11 09:18 am",
    "link": "https://www.septa.org/service-alerts/"
@@ -41,7 +41,7 @@
   {
    "key": "septa:bus_route_19:24/7 until 12/31/27, ( Dungan Rd Trips ), NB via Dungan Rd, Left on Rhawn St, Ri",
    "route": "19",
-   "ru": "",
+   "ru": "Круглосуточно и без выходных до 31.12.27 (рейсы по Данган-роуд), на север по Данган-роуд, налево на Роун-стрит, направо на Верри-роуд, направо на Блумфилд-авеню, налево на Крюстаун-роуд, направо на Рег-роуд",
    "en": "24/7 until 12/31/27, ( Dungan Rd Trips ), NB via Dungan Rd, Left on Rhawn St, Right on Verree Rd, Right on Bloomfield Ave, Left on Krewstown Rd, Reg Rt",
    "updated": "2023-05-11 09:18 am",
    "link": "https://www.septa.org/service-alerts/"
@@ -49,7 +49,7 @@
   {
    "key": "septa:bus_route_19:24/7 until 12/31/27, ( Dungan Rd Trips ), SB via Krewstown Rd, Right on Bloomfie",
    "route": "19",
-   "ru": "",
+   "ru": "Круглосуточно и без выходных до 31.12.27 (поездки по Данган-роуд), на юг по Креустаун-роуд, направо на Блумфилд-авеню, налево на Верри-роуд, налево на Роун-стрит, направо на Данган-роуд, обычный маршрут",
    "en": "24/7 until 12/31/27, ( Dungan Rd Trips ), SB via Krewstown Rd, Right on Bloomfield Ave, Left on Verree Rd, Left on Rhawn St, Right on Dungan Rd, Reg Rt",
    "updated": "2023-05-11 09:18 am",
    "link": "https://www.septa.org/service-alerts/"
@@ -57,7 +57,7 @@
   {
    "key": "septa:bus_route_24:Until 12/31/27 at 4pm, Gloria Dei Tower/Manor, Trips Only, NB Via Gloria Dei, Ri",
    "route": "24",
-   "ru": "",
+   "ru": "До 16:00 31.12.27, Gloria Dei Tower/Manor, только поездки, NB через Gloria Dei, направо на Welsh, направо на Huntingdon, парковка, повернуть направо на Holy, Redeemer DR, вернуться на NB на Huntingdon, парковка напротив Holy Red, Hsp (RT 88 STAND)",
    "en": "Until 12/31/27 at 4pm, Gloria Dei Tower/Manor, Trips Only, NB Via Gloria Dei, Right on Welsh, Right on Huntingdon, Pike, Turn Right Into Holy, Redeemer DR, Recover NB On Huntingdon, pk Across From Holy Red, Hsp(RT 88 STAND)",
    "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -65,7 +65,7 @@
   {
    "key": "septa:bus_route_24:Until 12/31/27 at 4pm, Gloria Dei Tower/Manor, Trips Only/ Leave 5min, Before Ti",
    "route": "24",
-   "ru": "",
+   "ru": "До 16:00 31.12.27, Gloria Dei Tower/Manor, только поездки/выходить за 5 минут до времени отправления, через Huntingdon Pke, налево на Welsh, налево на Gloria Dei, правый маршрут",
    "en": "Until 12/31/27 at 4pm, Gloria Dei Tower/Manor, Trips Only/ Leave 5min, Before Time, Via Huntingdon Pke, Left on Welsh, Left on Gloria Dei, Reg Rt",
    "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -73,7 +73,7 @@
   {
    "key": "septa:bus_route_24:Weekdays, 7am - 5pm until 01-29-2027, SB via - Oxford Ave, Right on Loretto, Rig",
    "route": "24",
-   "ru": "",
+   "ru": "По будням с 7:00 до 17:00 до 29.01.2027, в южном направлении по Оксфорд-авеню, направо на Лоретто, направо на Сангер, налево на Саммердейл, затем направо на",
    "en": "Weekdays, 7am - 5pm until 01-29-2027, SB via - Oxford Ave, Right on Loretto, Right on Sanger, Left on Summerdale, Reg Rt.",
    "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -81,7 +81,7 @@
   {
    "key": "septa:bus_route_24:Weekdays, 7am - 5pm until 01-29-2027, NB via Summerdale Ave, Right on Sanger, Le",
    "route": "24",
-   "ru": "",
+   "ru": "По будням с 07:00 до 17:00 до 29.01.2027, на север по Summerdale Ave, направо на Sanger, налево на Loretto, налево на Oxford Ave, обычный маршрут",
    "en": "Weekdays, 7am - 5pm until 01-29-2027, NB via Summerdale Ave, Right on Sanger, Left on Loretto, Left on Oxford Ave, Reg Rt.",
    "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -89,7 +89,7 @@
   {
    "key": "septa:bus_route_26:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
    "route": "26",
-   "ru": "",
+   "ru": "Изменение расписания автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов некоторые автобусные маршруты будут курсировать по измененному расписанию с ноября 2026 года по февраль 2027 года.",
    "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027.",
    "updated": "2023-05-28 09:08 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -97,7 +97,7 @@
   {
    "key": "septa:bus_route_26:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
    "route": "26",
-   "ru": "",
+   "ru": "Изменение расписания автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов некоторые автобусные маршруты будут курсировать по измененному расписанию с ноября 2026 года по февраль 2027 года.",
    "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027.",
    "updated": "2023-05-28 09:08 pm",
    "link": "https://www.septa.org/service-alerts/"
@@ -105,7 +105,7 @@
   {
    "key": "septa:bus_route_59:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
    "route": "59",
-   "ru": "",
+   "ru": "Изменение расписания автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов на некоторых автобусных маршрутах с ноября 2026 года по февраль 2027 года будет действовать измененное расписание.",
    "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027.",
    "updated": "2023-05-14 02:10 am",
    "link": "https://www.septa.org/service-alerts/"
