@@ -392,9 +392,14 @@ ${jbHtml ? `<div class="card"><h2>Работа</h2><ul class="l">${jbHtml}</ul><
 const day = new Date().toISOString().slice(0, 10);
 await writeFile('pages/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages: businesses', deals.length, 'kinds', byAct.size);
-if (lastPing.day !== day) {
+// Once a day: all pages. In between: only pages that appeared since the last ping (new businesses show up in Bing/Yandex within hours).
+const sent = new Set(Array.isArray(lastPing.sent) ? lastPing.sent : []);
+const fresh = urls.filter(u => !sent.has(u));
+const pingList = lastPing.day !== day ? urls : fresh;
+if (pingList.length) {
   const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host: 'phillypulse.app', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: urls.slice(0, 10000) }) }).catch(e => ({ status: 'error ' + e.message }));
-  console.log('IndexNow: sent', urls.length, 'pages, answer', r.status);
-  await writeFile('pages/indexnow.json', JSON.stringify({ day: (r.status === 200 || r.status === 202) ? day : lastPing.day || '', status: r.status, n: urls.length }));
+    body: JSON.stringify({ host: 'phillypulse.app', key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: pingList.slice(0, 10000) }) }).catch(e => ({ status: 'error ' + e.message }));
+  const ok = r.status === 200 || r.status === 202;
+  console.log('IndexNow: sent', pingList.length, lastPing.day !== day ? '(all)' : '(new)', 'pages, answer', r.status);
+  await writeFile('pages/indexnow.json', JSON.stringify({ day: ok && lastPing.day !== day ? day : lastPing.day || '', status: r.status, n: pingList.length, sent: ok ? urls : [...sent] }));
 } else await writeFile('pages/indexnow.json', JSON.stringify(lastPing));
