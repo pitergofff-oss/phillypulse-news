@@ -449,6 +449,7 @@ h1,h2,h3,.name,.head .t b,.sender,.chname,.price,.card h2,.card h3{font-family:v
 .dirbar select,.dirbar input{flex:1 1 220px;min-width:0;background:var(--hover);border:2px solid transparent;border-radius:12px;padding:9px 10px;color:var(--ink);font-size:14px;outline:none}
 .dirbar select:focus,.dirbar input:focus{border-color:var(--accent)}
 .dirhdr{font-family:var(--head);font-weight:700;font-size:13px;color:var(--accent);margin:10px 4px 0;max-width:680px;width:100%;align-self:center}
+.telsheet{text-align:center;padding:8px 4px 4px}.telsheet .ts-ic{font-size:34px}.telsheet .ts-n{font-family:var(--head);font-weight:700;font-size:18px;margin-top:6px}.telsheet .ts-l{opacity:.7;margin-top:8px;font-size:14px}.telsheet .ts-num{font-family:var(--head);font-weight:800;font-size:34px;letter-spacing:.5px;margin-top:4px;user-select:all;color:var(--accent)}.telsheet .ts-h{font-size:12px;opacity:.6;margin-top:14px}
 button.dirhdr{background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;display:block}button.dirhdr:hover{text-decoration:underline}button.dirhdr .dcnt{font-weight:600;color:var(--muted,#6b7280);font-size:12px}button.dirhdr .dgo{font-size:12px;font-weight:600;white-space:nowrap;margin-left:6px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;max-width:680px;width:100%;align-self:center;margin:8px 4px 2px;font-size:14px}.crumbs button{background:var(--card,#fff);border:1px solid rgba(127,127,127,.25);border-radius:999px;padding:6px 12px;font:inherit;font-weight:600;color:var(--accent);cursor:pointer}.crumbs button:hover{background:rgba(30,91,216,.08)}.crumbs .sep{opacity:.5}.crumbs b{padding:6px 2px;font-weight:700}
 .settings .svc{align-self:center}
@@ -2530,6 +2531,17 @@ function showNudge(){
   if($('#sheet')&&$('#sheet').classList.contains('open'))return;
   const d=document.createElement('div');d.className='nudge';d.innerHTML='<b>🎁 Сохраняйте купоны и узнавайте о скидках первыми</b><button type="button" class="go" data-act="'+(INAPP?'auth':'login-g')+'">Войти через Google</button><button type="button" class="x" data-act="nudge-x" aria-label="Закрыть">×</button>';document.body.appendChild(d);
 }
+/* On a computer a tel: link opens an app picker. There, show the number to dial instead (phones keep calling directly). */
+const DESKTOP=()=>{try{return matchMedia('(hover:hover) and (pointer:fine)').matches&&!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)}catch(e){return false}};
+function fmtPhone(t){const d=String(t).replace(/[^0-9]/g,'');const n=d.length===11&&d[0]==='1'?d.slice(1):d;return n.length===10?'('+n.slice(0,3)+') '+n.slice(3,6)+'-'+n.slice(6):String(t)}
+document.addEventListener('click',e=>{
+  const l=e.target.closest&&e.target.closest('a[href^="tel:"]');if(!l||l.dataset.telDirect||!DESKTOP())return;
+  e.preventDefault();e.stopPropagation();
+  const raw=decodeURIComponent(l.getAttribute('href').slice(4)),show=fmtPhone(raw);
+  const card=l.closest('.dircard,.dtile,.post,.bub,.orgl,.sheet-body,#sheet-body');let name='';
+  if(card){const n=card.querySelector('.dname,.dn,h3,b');if(n)name=n.textContent.trim().slice(0,80)}
+  openSheet('<div class="telsheet"><div class="ts-ic">📞</div>'+(name?'<div class="ts-n">'+esc(name)+'</div>':'')+'<div class="ts-l">Позвоните с телефона по номеру</div><div class="ts-num">'+esc(show)+'</div><div class="row" style="justify-content:center;gap:8px;margin-top:14px"><button type="button" class="btn" data-act="tel-copy" data-v="'+esc(show)+'">Скопировать номер</button><a class="ghost" style="text-decoration:none" href="tel:'+esc(raw)+'" data-tel-direct="1">Звонить с компьютера</a></div><div class="ts-h">Номер можно набрать на телефоне или позвонить через Skype, FaceTime или Google Voice на компьютере.</div></div>');
+},true);
 function openSheet(html){$('#sheet-body').innerHTML=html;$('#sheet').classList.add('open');const f=$('#sheet-body textarea,#sheet-body input,#sheet-body button');if(f)f.focus()}
 function closeSheet(){$('#sheet').classList.remove('open');{const f=$('#sheet-body iframe');if(f)f.remove()}if(unsubReplies){unsubReplies();unsubReplies=null}}
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet'||e.target.closest('[data-act="close"]'))closeSheet()});
@@ -2627,6 +2639,7 @@ document.addEventListener('click',async e=>{
   if(a==='wd-open'){if(GAMES_ON)wdOpen();return}
   if(a==='badge-on'){try{const p=await Notification.requestPermission();if(p==='granted'){lastBadge=-1;renderTabs();toast('Готово! Число новых будет на значке')}else toast('Разрешение не дано. Можно включить в Настройках телефона → Уведомления → Philly Pulse')}catch(err){}updHome&&updHome();return}
   if(a==='badge-hide'){try{localStorage.setItem('pp.badgeHide','1')}catch(err){}const c=document.querySelector('.hbadge');if(c)c.remove();return}
+  if(a==='tel-copy'){try{await navigator.clipboard.writeText(v);toast('Номер скопирован: '+v)}catch(e){toast(v)}return}
   if(a==='dq-clear'){S.dq='';renderPane();return}
   if(a==='biz-post'){if(!S.myReq)return;bizPostForm(S.myReq);return}
   if(a==='biz-myposts'){S.cat='all';go('feed');setTimeout(()=>{const el=document.querySelector('[data-act=edit-post]');if(el)el.scrollIntoView({block:'center'})},500);return}
