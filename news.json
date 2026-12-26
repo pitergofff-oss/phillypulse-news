@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-26T17:59:44.603Z",
+ "updated": "2026-12-26T19:58:15.481Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Наблюдение за «Иглз» в 2026 году: неделя 16",
+   "s": "Если бы сезон закончился сегодня (а он не закончится), «Иглз» получили бы право выбора одного из пяти лучших игроков на драфте НФЛ 2027 года. Что касается игр в остальной части лиги, болельщикам «Иглз» следует сосредоточиться на том, какие результаты будут наилучшими с точки зрения позиций на драфте.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-16-colts-titans-saints-chargers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T181332Z_1537206544_MT1USATODAY30123666_RTRMADP_3_NFL-NEW-ORLEAN.JPG",
+   "ts": 1798311507000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Ситуация с Заком Эртцем — это оскорбление для всех",
+   "s": "«Иглз» могли легко обеспечить Заку Эртцу еще один прием, чтобы он установил рекорд франшизы по количеству приемов мяча за всю историю перед домашней публикой. Ник Сирианни упустил этот шанс.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-zach-ertz-situation-insult-to-everyone-receptions-record-nick-sirianni-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T021430Z_684240974_MT1USATODAY30660123_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
+   "ts": 1798310179000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Кардинал Джастин Ригали, бывший архиепископ Филадельфии, скончался в возрасте 91 года",
+   "s": "В 1985 году он стал архиепископом, в 1994 году был назначен архиепископом Сент-Луиса, а в 2003 году — архиепископом Филадельфии.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/cardinal-justin-rigali-philadelphia-archbishop-dead/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/justin-regali.jpg",
+   "ts": 1798308421000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Танцевальная вечеринка, посвященная Дэвиду Боуи и Принсу, вернется в Underground Arts в Филадельфии в январе",
    "s": "Танцевальная вечеринка Riot Nerd, посвященная Дэвиду Боуи и Принсу, снова пройдет в Underground Arts в Филадельфии 9 января 2027 года. Гостей ждут тематические напитки и возможность сделать пожертвования в пользу Детской больницы Филадельфии (CHOP).",
@@ -163,26 +193,6 @@
    "sumDone": true
   },
   {
-   "t": "10 главных спортивных событий Филадельфии в 2026 году",
-   "s": "Какие воспоминания об уходящем годе останутся с нами и, возможно, повлияют на спорт в городе в ближайшие годы?",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/top-10-philly-sports-moments-2026-lebron-james-eagles-cowboys-flyers-penguins-phillies-news-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-22T001624Z_1521532692_MT1USATODAY30644700_RTRMADP_3_NBA-PHILADELPH.JPG",
-   "ts": 1798208018000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Поклонники Гарри Поттера могут создать свой собственный Хогвартс в историческом поместье Филадельфии",
-   "s": "Поклонники Гарри Поттера смогут создать собственные миниатюрные замки Хогвартс на художественном мастер-классе для взрослых, который пройдет 21 января в историческом особняке Глен-Фёрд в Филадельфии. Стоимость участия — 55 $.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/harry-potter-fans-can-create-their-own-hogwarts-historic-philadelphia-estate/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/harry-potter-night-glen-foerd_1.png",
-   "ts": 1798203099000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Подросток из Нью-Джерси создает организацию по расширению экономических прав и возможностей в борьбе за сокращение разрыва в уровне благосостояния",
    "s": "Таниси Сахай также хочет, чтобы законодатели сделали изучение финансовой грамотности в старших классах обязательным условием для получения аттестата.",
    "src": "WHYY",
@@ -291,19 +301,29 @@
    "ts": 1798071446000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Что открыто и что закрыто в Рождество?",
-   "s": "Рождество в Филадельфии выглядит немного иначе, и это включает в себя изменения […] Пост «Что открыто и что закрыто в Рождество?» впервые опубликован на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/23/christmas-day-services-open-closed-philly/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2022/12/iceskating-cityhall-dilworth.jpg?fit=1024%2C768&ssl=1",
-   "ts": 1798046201000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Россия нанесла ракетный удар по Киеву после окончания рождественского перемирия, в результате чего погиб один человек",
+   "s": "48-часовое перемирие, первое из трех, запланированных при поддержке США на праздники, официально закончилось в пятницу в 21:01 по Гринвичу. Мэр Виталий Кличко сообщил об атаке на Киев через час.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
+   "ts": 1798312447000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему в последние годы счета за электроэнергию так сильно выросли",
+   "s": "По данным Управления энергетической информации США, средние национальные розничные цены на электроэнергию для бытовых потребителей с 2024 по 2026 год вырастут на 10,9%.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-07T144958Z_1489364320_RC2D2GA91A31_RTRMADP_3_USA-ENERGY-1024x683.jpg",
+   "ts": 1798309352000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "20 женщин погибли во время второй давки в Нигерии при раздаче рождественской еды",
    "s": "Это уже вторая давка, связанная с раздачей рождественской еды в Нигерии, после того как в пятницу 19 человек погибли в давке на рождественском благотворительном мероприятии в южном городе Калабар.",
@@ -395,21 +415,21 @@
    "sumDone": true
   },
   {
-   "t": "Как одна семья из владельцев автосервиса превратилась в борцов за экологию",
-   "s": "Владельцы местного автомагазина в юго-восточной Вирджинии стали ярыми сторонниками сбора дождевой воды и даже помогли изменить закон штата.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
-   "ts": 1798279200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "До 2028 года Вэнсу предстоит пройти через ловушку вице-президентства",
    "s": "Стало ясно, что должность второго лица в администрации президента Трампа никоим образом не открыла Вэнсу путь к президентству в 2028 году.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+   "ts": 1798279200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как одна семья из владельцев автосервиса превратилась в борцов за экологию",
+   "s": "Владельцы местного автомагазина в юго-восточной Вирджинии стали ярыми сторонниками сбора дождевой воды и даже помогли изменить закон штата.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
    "ts": 1798279200000,
    "ru": true,
    "sumDone": true
@@ -475,33 +495,12 @@
    "sumDone": true
   },
   {
-   "t": "Обзор новостей: Финляндия заявляет, что сбитый в ее воздушном пространстве объект, скорее всего, был российской ракетой",
-   "s": "В нашем новостном обзоре за пятницу: Финляндия заявляет, что снаряд, сбитый в ее воздушном пространстве в начале этой недели, предположительно был российской крылатой ракетой; в результате многодневного наводнения в Демократической Республике Конго погибли по меньшей мере 115 человек; Папа Римский Лев призвал…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/assets/images/social-share.jpg",
-   "ts": 1798239645000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
    "t": "Религиозные лидеры предупреждают, что наделение ИИ статусом личности нанесет вред обществу",
    "s": "Лидеры различных конфессий и политических течений предупреждают, что наделение искусственного интеллекта юридическими правами нанесет вред обществу. «На карту поставлены человеческая идентичность и судьба человечества», — пишут они в открытом письме.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x915+0+0/resize/1372x915!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
    "ts": 1798237400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сотрудники природоохранных органов США были поставлены перед фактом, когда Трамп отменил Закон об исчезающих видах.",
-   "s": "С тех пор изменение было окончательно оформлено и может принести пользу застройщикам, нефтегазовым компаниям и другим отраслям, препятствуя применению закона об охране видов 1973 года.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
-   "ts": 1798236550000,
    "ru": true,
    "sumDone": true
   },
