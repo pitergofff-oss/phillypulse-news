@@ -337,7 +337,8 @@ try {
   const rd = d => { const [y, m, dd] = d.split('-').map(Number); return dd + ' ' + MONW[m - 1] };
   const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
   const dw = new Date(today + 'T12:00:00Z').getUTCDay(), plus = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
-  const mon = plus(today, -((dw + 6) % 7)), sun = plus(mon, 6);
+  // From Saturday on, the issue for the coming week is written (it also lists this weekend's events).
+  const mon = dw === 6 || dw === 0 ? plus(today, dw === 6 ? 2 : 1) : plus(today, -((dw + 6) % 7)), sun = plus(mon, 6);
   const span = rd(mon).split(' ')[0] + (mon.slice(5, 7) === sun.slice(5, 7) ? '–' + rd(sun) : ' ' + rd(mon).split(' ')[1] + ' – ' + rd(sun)) + ' ' + sun.slice(0, 4);
   const clean = t => String(t || '').replace(/^[^\p{L}\p{N}«"]+/u, '').trim();
   const evs = (globalThis.EVS || []).filter(e => e.date >= today && e.date <= sun);
