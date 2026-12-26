@@ -449,6 +449,8 @@ h1,h2,h3,.name,.head .t b,.sender,.chname,.price,.card h2,.card h3{font-family:v
 .dirbar select,.dirbar input{flex:1 1 220px;min-width:0;background:var(--hover);border:2px solid transparent;border-radius:12px;padding:9px 10px;color:var(--ink);font-size:14px;outline:none}
 .dirbar select:focus,.dirbar input:focus{border-color:var(--accent)}
 .dirhdr{font-family:var(--head);font-weight:700;font-size:13px;color:var(--accent);margin:10px 4px 0;max-width:680px;width:100%;align-self:center}
+button.dirhdr{background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;display:block}button.dirhdr:hover{text-decoration:underline}button.dirhdr .dcnt{font-weight:600;color:var(--muted,#6b7280);font-size:12px}button.dirhdr .dgo{font-size:12px;font-weight:600;white-space:nowrap;margin-left:6px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;max-width:680px;width:100%;align-self:center;margin:8px 4px 2px;font-size:14px}.crumbs button{background:var(--card,#fff);border:1px solid rgba(127,127,127,.25);border-radius:999px;padding:6px 12px;font:inherit;font-weight:600;color:var(--accent);cursor:pointer}.crumbs button:hover{background:rgba(30,91,216,.08)}.crumbs .sep{opacity:.5}.crumbs b{padding:6px 2px;font-weight:700}
 .settings .svc{align-self:center}
 .dircard{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow);max-width:680px;width:100%;align-self:center;margin-top:6px}
 .dircard .mid{display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -1530,11 +1532,13 @@ function updDir(){
   const list=activeDeals().filter(d=>inHood(d.hood)&&(!S.dact||d.activity===S.dact)&&(!S.dgrp||dgrpOf(d)===S.dgrp)&&(!q||String(d.store).toLowerCase().includes(q)||String(d.activity||'').toLowerCase().includes(q))).sort((a,b)=>String(a.activity||'я').localeCompare(String(b.activity||'я'),'ru')||String(a.store).localeCompare(String(b.store),'ru'));
   if(!S.dact&&!q&&!S.dgrp&&list.length){const sc=$('#scroll'),keep=sc?sc.scrollTop:0;paint(dirBrowse(list));if(sc)sc.scrollTop=keep;return}
   let html='',last=null;
-  if(S.dgrp){const g=DGRPS.find(x=>x[0]===S.dgrp)||DGRPS[9];html+='<div class="dchips">'+'<button type="button" class="dchip" data-act="dgrp" data-v="">‹ Все категории</button>'+DGRPS.map(x=>'<button type="button" class="dchip" data-act="dgrp" data-v="'+x[0]+'" aria-pressed="'+(x[0]===S.dgrp)+'"><span aria-hidden="true">'+x[1]+'</span>'+esc(x[2])+'</button>').join('')+'</div>'}
+  if(S.dact){const d0=list[0]||activeDeals().find(d=>d.activity===S.dact);const gk=S.dgrp||(d0?dgrpOf(d0):'');const g=DGRPS.find(x=>x[0]===gk);
+    html+='<div class="crumbs"><button type="button" data-act="dcrumb" data-v="">‹ Весь каталог</button>'+(g?'<span class="sep">›</span><button type="button" data-act="dcrumb" data-v="'+g[0]+'">'+g[1]+' '+esc(g[2])+'</button>':'')+'<span class="sep">›</span><b>'+esc(S.dact)+' ('+list.length+')</b></div>'}
+  else if(S.dgrp){const g=DGRPS.find(x=>x[0]===S.dgrp)||DGRPS[9];html+='<div class="dchips">'+'<button type="button" class="dchip" data-act="dgrp" data-v="">‹ Все категории</button>'+DGRPS.map(x=>'<button type="button" class="dchip" data-act="dgrp" data-v="'+x[0]+'" aria-pressed="'+(x[0]===S.dgrp)+'"><span aria-hidden="true">'+x[1]+'</span>'+esc(x[2])+'</button>').join('')+'</div>'}
   const rec=!S.dact&&!q&&!S.dgrp?recentBiz():[];
   if(rec.length)html+='<div class="recent"><div class="dirhdr rec-h">🆕 Недавно зарегистрировались</div>'+rec.map(d=>dirCardHtml(d).replace('<div class="dircard">','<div class="dircard fresh"><span class="newtag">'+'новый · '+esc(newsAgo(d.publishedAt))+'</span>')).join('')+'</div><div class="dirhdr rec-all">Все бизнесы</div>';
   if((S.dact||q)&&list.length&&list.length<4)html+=miniInline(0);
-  list.forEach((d,ix)=>{if(ix>0&&ix%6===0)html+=adInline(ix/6-1);if(ix%6===3)html+=miniInline((ix-3)/6);const act=d.activity||'Без категории';if(act!==last){html+='<div class="dirhdr">'+esc(act)+'</div>';last=act}
+  list.forEach((d,ix)=>{if(ix>0&&ix%6===0)html+=adInline(ix/6-1);if(ix%6===3)html+=miniInline((ix-3)/6);const act=d.activity||'Без категории';if(act!==last){const n=list.filter(x=>(x.activity||'Без категории')===act).length;html+=S.dact?'':!d.activity?'<div class="dirhdr">'+esc(act)+'</div>':'<button type="button" class="dirhdr" data-act="dact" data-v="'+esc(act)+'">'+esc(act)+'&nbsp;<span class="dcnt">('+n+')</span><span class="dgo">Все&nbsp;›</span></button>';last=act}
     html+=dirCardHtml(d)});
   if(!list.length)html+='<div class="empty">'+(S.demo?'Войдите, чтобы увидеть справочник.':S.loading?'Загружаем…':(S.dact||q?'По этому запросу пока никого нет. Попробуйте другой вид деятельности.':'Здесь появятся местные бизнесы. Владелец бизнеса может добавить себя кнопкой внизу.'))+'</div>';
   const sc=$('#scroll'),keep=sc?sc.scrollTop:0;paint(html);if(sc)sc.scrollTop=keep;
@@ -2675,6 +2679,7 @@ document.addEventListener('click',async e=>{
   if(a==='hbiz'){const d=S.deals.find(x=>x.id===id);S.dmode='dir';S.dgrp='';S.dact='';S.dq=(d&&d.store)||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq},60);return}
   if(a==='biz-photo'){if(!S.myReq||!S.bizId)return;if(!S.myReq.published){toast('Фото появится, когда карточку опубликуют в справочнике. Можно загрузить уже сейчас.')}pickBizPhoto(S.bizId);return}
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
+  if(a==='dact'||a==='dcrumb'){if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
   if(a==='dgrp'){S.dgrp=v||'';S.dact='';const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
