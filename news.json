@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-26T21:10:08.695Z",
+ "updated": "2026-12-26T21:44:31.190Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
-  {
-   "t": "Самые большие разочарования в спорте Филадельфии в 2026 году",
-   "s": "«Филлис» попытались повторить успех, но потерпели неудачу. «Иглз» потерпели крах. А «Флайерз» потерпели сокрушительное поражение.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-sports-biggest-disappointments-2026-eagles-crumble-phillies-flyers-sixers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T041702Z_921856893_MT1USATODAY30660224_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
-   "ts": 1798319058000,
-   "ru": true,
-   "sumDone": true
-  },
   {
    "t": "Наблюдение за «Иглз» в 2026 году: неделя 16",
    "s": "Если бы сезон закончился сегодня (а он не закончится), «Иглз» получили бы право выбора одного из пяти лучших игроков на драфте НФЛ 2027 года. Что касается игр в остальной части лиги, болельщикам «Иглз» следует сосредоточиться на том, какие результаты будут наилучшими с точки зрения позиций на драфте.",
@@ -183,6 +173,16 @@
    "sumDone": true
   },
   {
+   "t": "10 мероприятий, которые стоит посетить в Филадельфии и регионе в январе",
+   "s": "Узнайте о 10 мероприятиях, которые пройдут в Филадельфии, пригородах и Южном Джерси в январе 2027 года, включая огненные шоу в Peddler's Village, автосалон и Неделю ресторанов.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/things-to-do-philadelphia-january-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/fire_show_at_peddlers.png",
+   "ts": 1798231501000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Для ресторанов Чайна-тауна в Филадельфии Рождество — это как Супербоул",
    "s": "В то время как большая часть Филадельфии затихает в Рождество, рестораны Чайна-тауна принимают тысячи посетителей после нескольких дней подготовки.",
    "src": "WHYY",
@@ -304,6 +304,16 @@
   }
  ],
  "us": [
+  {
+   "t": "Израиль заявляет, что в ходе первого за несколько месяцев удара вблизи столицы Ливана был поражен представитель «Хезболлы»",
+   "s": "Израильский удар произошел на фоне усиливающихся внутренних волнений в Ливане, где «Хезболла» ведет обостряющуюся борьбу за власть с правительством.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
+   "ts": 1798319358000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Источники AP: европейский орган по безопасности преодолел тупиковую ситуацию в руководстве, которая угрожала его наблюдательной деятельности в Украине",
    "s": "Руководящий совет Организации по безопасности и сотрудничеству в Европе единогласно утвердил страны, которые будут председательствовать в этом органе безопасности в течение следующих четырех лет, сообщили дипломаты в субботу.",
@@ -481,16 +491,6 @@
    "link": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/westbankxmas-1024x683.jpg",
    "ts": 1798242004000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Брукс и Кейпхарт о том, чего ожидать от Конгресса, Трампа и ИИ в 2027 году",
-   "s": "Дэвид Брукс из The Atlantic и Джонатан Кейпхарт из MS NOW присоединяются к Уильяму Брэнгэму, чтобы обсудить политические события недели, в том числе то, чего достиг 119-й Конгресс, чего ожидать от приходящего к власти большинства демократов, акцент президента Трампа на внешней политике…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooksandcapehartxmasep-1024x576.jpg",
-   "ts": 1798241753000,
    "ru": true,
    "sumDone": true
   },
