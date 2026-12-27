@@ -636,6 +636,7 @@ button.dirhdr{background:none;border:0;padding:6px 0;text-align:left;cursor:poin
 .minad .mi-ph{flex:none;background:#0b8a3e;color:#fff;font-weight:800;font-size:13.5px;border-radius:999px;padding:5px 10px;white-space:nowrap}
 .minad small{position:absolute;top:-8px;right:10px;font-size:9.5px;color:#a07a10;background:#fffbea;padding:0 4px;border-radius:4px}
 .minad .mi-go{font-size:24px;color:var(--accent);line-height:1}
+.minad .mi-main{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;height:100%}.minad a.mi-ph{text-decoration:none}
 @media (prefers-reduced-motion:reduce){.minad{opacity:1;transform:none;transition:none}}
 .bizact{background:#f3f7ff;border:1.5px solid #cfe0ff;border-radius:16px;padding:12px;margin:0 0 14px}
 .bizact h3{font-size:15px;margin:0 0 8px}
@@ -2214,14 +2215,17 @@ function activeTopAds(){const now=Date.now();return (S.topAds||[]).filter(x=>x&&
 function activeMiniAds(){const now=Date.now();return (S.topAds||[]).filter(x=>x&&x.until>now&&x.kind==='mini').sort((x,y)=>String(x.uid).localeCompare(String(y.uid)))}
 const MINI_DAYS=14;
 function miniPrice(){return 10}
+function miniDeal(a){const nm=t=>String(t||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,''),ok=x=>x&&x.activeUntil!==1,k=String(a.uid||'').replace(/^mini-/,'');
+  return [S.deals.find(x=>x.id===a.ownerUid),S.deals.find(x=>x.id===k),nm(a.business)?S.deals.find(x=>nm(x.store)===nm(a.business)):null].find(ok)||null}
 function miniInline(k){
   const L=activeMiniAds();if(!L.length)return '';
   const a=L[((S.adIdx||0)+k)%L.length];
   const inLink=/^#[a-z-]+$/.test(a.link||''),link=/^(https:\/\/|tel:)/.test(a.link||'')||inLink?a.link:'';
   const img=/^data:image\/(jpeg|png|webp);base64,/.test(a.image||'')||/^pics\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(a.image||'')?a.image:'';
-  const tel=String(a.phone||'').replace(/[^0-9+]/g,''),href=tel?'tel:'+tel:link;
-  const inner=(img?'<img alt="" src="'+esc(img)+'" loading="lazy">':'')+'<b class="mi-t">'+esc(a.business)+'</b>'+(a.phone?'<span class="mi-ph">📞 '+esc(a.phone)+'</span>':(link?'<span class="mi-go" aria-hidden="true">›</span>':''))+'<small>Реклама</small>';
-  return '<div class="minad">'+(href?'<a href="'+esc(href)+'"'+(tel||inLink?'':' target="_blank" rel="noopener sponsored"')+' aria-label="'+esc(a.business+(a.phone?', позвонить '+a.phone:''))+'">'+inner+'</a>':'<div>'+inner+'</div>')+'</div>';
+  const tel=String(a.phone||'').replace(/[^0-9+]/g,''),d=miniDeal(a),site=link||(d&&/^https?:\/\//.test(d.site||'')?d.site:'');
+  const main=(img?'<img alt="" src="'+esc(img)+'" loading="lazy">':'')+'<b class="mi-t">'+esc(a.business)+'</b>'+((d||site)?'<span class="mi-go" aria-hidden="true">›</span>':'');
+  /* Tap on the banner: the business card in the directory if it is there, else its website; the phone is its own button. */
+  return '<div class="minad"><div>'+((d||site)?'<button type="button" class="mi-main" data-act="mini-open" data-id="'+esc(a.uid)+'" aria-label="'+esc(a.business+(d?' — открыть в справочнике':' — открыть сайт'))+'">'+main+'</button>':'<span class="mi-main">'+main+'</span>')+(tel?'<a class="mi-ph" href="tel:'+esc(tel)+'" aria-label="Позвонить '+esc(a.phone)+'">📞 '+esc(a.phone)+'</a>':'')+'<small>Реклама</small></div></div>';
 }
 (function(){if(!('IntersectionObserver' in window)){document.documentElement.classList.add('no-io');return}
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{threshold:.4});
@@ -2715,6 +2719,10 @@ document.addEventListener('click',async e=>{
   if(a==='bphoto'&&S.isOwner){pickBizPhoto(id);return}
   if(a==='dact'||a==='dcrumb'){const hadQ=!!S.dq;S.dq='';{const qi=$('#dir-q');if(qi)qi.value=''}if(a==='dact'){S.dact=v||''}else{S.dact='';S.dgrp=v||''}if(hadQ){renderPane()}else{const sel=$('#dir-act');if(sel){sel.value=S.dact;sel.classList.toggle('on',!!S.dact)}updDir()}const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='dgrp'){S.dgrp=v||'';S.dact='';const sc=$('#scroll');updDir();if(sc)sc.scrollTop=0;return}
+  if(a==='mini-open'){const ad=(S.topAds||[]).find(x=>x.uid===id);if(!ad)return;const d=miniDeal(ad);
+    if(d){S.dmode='dir';S.dgrp='';S.dact='';S.dq=d.store||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq;const sc=$('#scroll');if(sc)sc.scrollTop=0},60);return}
+    if(/^#[a-z-]+$/.test(ad.link||'')){location.hash=ad.link;return}
+    const site=/^https:\/\//.test(ad.link||'')?ad.link:'';if(site)window.open(site,'_blank','noopener');return}
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
   if(a==='login-g'){if(window.ppSignIn)window.ppSignIn();return}
