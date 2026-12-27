@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27T18:26:32.770Z",
+ "updated": "2026-12-27T18:33:24.549Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Game ball, three stars, and snap count analysis: Week 16, Eagles vs. Texans",
+   "s": "In their Week 16 loss to the Houston Texans the Philadelphia Eagles played 59 snaps on offense and 68 on defense. Let's just get right to the snap counts, some notes, and some special recognition.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/game-ball-three-stars-and-snap-count-analysis-week-16-eagles-vs-texans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020855Z_1080062800_MT1USATODAY30660119_RTRMADP_3_NFL-HOUSTON-TE.JPG",
+   "ts": 1798393150000,
+   "ru": false
+  },
   {
    "t": "Узнайте, как делают кленовый сироп, на бесплатном фестивале в парке Уиссахикон-Вэлли",
    "s": "Узнайте, как делают кленовый сироп, на бесплатном фестивале кленового сахара в парке Уиссахикон-Вэлли в Филадельфии 27 февраля. Вас ждут подсочка деревьев, дегустации и приготовление сладостей.",
@@ -163,16 +172,6 @@
    "sumDone": true
   },
   {
-   "t": "Танцевальная вечеринка, посвященная Дэвиду Боуи и Принсу, вернется в Underground Arts в Филадельфии в январе",
-   "s": "Танцевальная вечеринка Riot Nerd, посвященная Дэвиду Боуи и Принсу, снова пройдет в Underground Arts в Филадельфии 9 января 2027 года. Гостей ждут тематические напитки и возможность сделать пожертвования в пользу Детской больницы Филадельфии (CHOP).",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/david-bowie-prince-dance-party-philadelphia-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/by_Influence.JPG",
-   "ts": 1798303331000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Арабские иммигранты Филадельфии делятся своими устными историями с Al-Bustan",
    "s": "Выставка «Хикаят» рассказывает об истории общин и предприятий, созданных арабскими иммигрантами в Филадельфии.",
    "src": "WHYY",
@@ -304,6 +303,15 @@
   }
  ],
  "us": [
+  {
+   "t": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+   "s": "The nor'easter, named for its powerful winds that blow from the northeast, was projected Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington D.C., stretching from North Carolina to Maine.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358752116764-1024x682.jpg",
+   "ts": 1798395657000,
+   "ru": false
+  },
   {
    "t": "2026 год в области окружающей среды и климата",
    "s": "Несмотря на рекордное потепление и его последствия, расширение использования возобновляемых источников энергии и различные меры по охране окружающей среды дают основания для оптимизма.",
@@ -481,16 +489,6 @@
    "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
    "ts": 1798312447000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему в последние годы счета за электроэнергию так сильно выросли",
-   "s": "По данным Управления энергетической информации США, средние национальные розничные цены на электроэнергию для бытовых потребителей с 2024 по 2026 год вырастут на 10,9%.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-07T144958Z_1489364320_RC2D2GA91A31_RTRMADP_3_USA-ENERGY-1024x683.jpg",
-   "ts": 1798309352000,
    "ru": true,
    "sumDone": true
   },

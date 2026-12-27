@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:27:06.603Z",
+ "updated": "2026-12-27T18:33:48.017Z",
  "items": [
   {
    "title": "Бременские музыканты «Новогодние приключения»",
@@ -12,6 +12,20 @@
    "why": "список вручную",
    "id": "bot-2026-12-30-kkb1j9",
    "seen": "2026-12-17T19:21:21.051Z"
+  },
+  {
+   "title": "«Рождество в замке» — экскурсия в Glencairn Museum (до 3 января)",
+   "date": "2027-01-02",
+   "time": "12:30",
+   "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2026/11/27/christmas-in-the-castle-tour",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Рождественская экскурсия по замку-музею рядом с собором Bryn Athyn. Идёт каждый день до 3 января: в будни сеансы с 12:30 до 15:00, в выходные — до 14:30, каждые полчаса. Билет $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно.",
+   "price": "$15",
+   "id": "bot-2027-01-02-glencairn-museum-3-1lx7rne",
+   "seen": "2026-12-27T18:33:48.017Z"
   },
   {
    "title": "The Launch — A Live Tribute to Queen",
@@ -98,6 +112,34 @@
    "seen": "2026-12-17T19:21:21.051Z"
   },
   {
+   "title": "Мастер-класс: украинская писанка в Glencairn Museum",
+   "date": "2027-03-06",
+   "time": "09:00",
+   "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/6/pysanky-ukrainian-egg-dyeing-workshop-weekend-one",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Учат расписывать пасхальные яйца по украинской традиции, подходит и новичкам. Сеансы: суббота 6 марта 9:00–12:00 и 13:00–16:00, воскресенье 7 марта 13:00–16:00. $50 с материалами, с 16 лет, запись до 3 марта на сайте музея. В билет входит осмотр первого этажа музея.",
+   "price": "$50",
+   "id": "bot-2027-03-06-glencairn-museum-1l3h347",
+   "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "Мастер-класс: украинская писанка в Glencairn Museum (второй уикенд)",
+   "date": "2027-03-13",
+   "time": "09:00",
+   "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/13/pysanky-ukrainian-egg-dyeing-workshop-weekend-two",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Повтор мастер-класса по украинской писанке. Сеансы: суббота 13 марта 9:00–12:00 и 13:00–16:00, воскресенье 14 марта 13:00–16:00. $50 с материалами, с 16 лет, запись заранее на сайте музея.",
+   "price": "$50",
+   "id": "bot-2027-03-13-glencairn-museum-1796apt",
+   "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
    "title": "Спектакль «Альфа Центавра»",
    "date": "2027-03-14",
    "time": "19:00",
@@ -110,6 +152,20 @@
    "seen": "2026-12-17T19:21:21.051Z"
   },
   {
+   "title": "Камерный концерт Curtis on Tour: Шуман, Брамс, Донаньи",
+   "date": "2027-04-09",
+   "time": "19:30",
+   "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/9/curtis-on-tour-dohnnyi-sextet-concert",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Вечер камерной музыки в замке-музее рядом с собором Bryn Athyn: Шуман, Хальворсен, Брамс (Кларнетовое трио) и секстет Донаньи. Играют виолончелист Николас Канеллакис и молодые музыканты Института Кёртиса. Билет $40, покупка на сайте музея.",
+   "price": "$40",
+   "id": "bot-2027-04-09-curtis-on-tour-pr04s3",
+   "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
    "title": "Спектакль «Сюрприз»",
    "date": "2027-04-10",
    "time": "19:00",
@@ -120,6 +176,34 @@
    "why": "список вручную",
    "id": "bot-2027-04-10-1kgg9sd",
    "seen": "2026-12-17T19:21:21.051Z"
+  },
+  {
+   "title": "Фестиваль духовного искусства (Sacred Arts Festival) в Glencairn Museum",
+   "date": "2027-04-25",
+   "time": "12:00",
+   "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/25/sacred-arts-festival",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Фестиваль в замке-музее Glencairn с 12:00 до 16:00. Вход $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно, по программе ACCESS — $2.",
+   "price": "$15",
+   "id": "bot-2027-04-25-sacred-arts-festival-glencairn-m-9y2iak",
+   "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "«Огни исторического Bryn Athyn» (Landmarks in Lights)",
+   "date": "2027-06-22",
+   "time": "20:00",
+   "place": "Bryn Athyn Historic District (собор и Glencairn Museum), Bryn Athyn, PA 19009",
+   "link": "https://www.glencairnmuseum.org/upcoming-events/2027/6/22/landmarks-in-lights",
+   "src": "Glencairn Museum",
+   "hood": "mont",
+   "why": "список вручную",
+   "details": "Вечерняя прогулка по историческому району Bryn Athyn с подсветкой, с 20:00 до 22:00. Вход $5, подъём на лифте на башню Glencairn — ещё $5. Регистрация не нужна.",
+   "price": "$5",
+   "id": "bot-2027-06-22-bryn-athyn-landmarks-in-lights-1eglgod",
+   "seen": "2026-12-27T18:33:48.017Z"
   }
  ]
 }
