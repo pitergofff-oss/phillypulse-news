@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:01:35.667Z",
+ "updated": "2026-12-27T19:42:27.109Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,26 @@
  ],
  "us": [
   {
+   "t": "Эйзенкот обещает «жесткие меры» после ожесточенных антиправительственных протестов и другие новости Ближнего Востока",
+   "s": "Вот последние новости с Ближнего Востока за воскресенье.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
+   "ts": 1798399770000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По данным правительства, число подтвержденных случаев заболевания лихорадкой Эбола в Конго превысило 14 000",
+   "s": "Вспышка вызвана редким вирусом Бундибугио, для которого не существует одобренной вакцины или специфического лечения, но в настоящее время проводятся клинические испытания.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1024x668.jpg",
+   "ts": 1798398485000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Мощный северо-восточный циклон готов обрушиться на регион, охватывающий 14 штатов, в начале последней недели года",
    "s": "По прогнозам, сделанным в воскресенье, северо-восточный циклон, названный так из-за сильных ветров, дующих с северо-востока, должен был охватить регион, в котором проживает около 60 миллионов человек, по меньшей мере в 14 штатах и Вашингтоне, округ Колумбия, простирающийся от Северной Каролины до Мэна.",
    "src": "PBS NewsHour",
@@ -485,32 +505,12 @@
    "sumDone": true
   },
   {
-   "t": "Россия нанесла ракетный удар по Киеву после окончания рождественского перемирия, в результате чего погиб один человек",
-   "s": "48-часовое перемирие, первое из трех, запланированных при поддержке США на праздники, официально закончилось в пятницу в 21:01 по Гринвичу. Мэр Виталий Кличко сообщил об атаке на Киев через час.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
-   "ts": 1798312447000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "В результате израильского обстрела в Газе погибли по меньшей мере 4 человека, и другие новости Ближнего Востока",
    "s": "По словам представителей органов здравоохранения, в результате израильского обстрела в Газе погибли по меньшей мере четыре человека. Между тем, в результате ударов в Йемене погибли по меньшей мере шесть человек. А «Хезболла» в Ливане возобновила протесты в Бейруте.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
    "ts": 1798305196000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "От летающих врачей до прилежных пастухов: 12 наших любимых фотографий из стран Глобального Юга",
-   "s": "В эпоху видео статичная фотография по-прежнему обладает огромной силой. Представляем вашему вниманию подборку лучших фотографий 2026 года от нашей команды по вопросам глобального здравоохранения и развития.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg",
-   "ts": 1798297821000,
    "ru": true,
    "sumDone": true
   }
