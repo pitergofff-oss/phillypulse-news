@@ -53,9 +53,9 @@ function ppLang(){var uk=false;try{uk=localStorage.getItem('pp.lang')==='uk';loc
 (function(){var uk=false;try{uk=localStorage.getItem('pp.lang')==='uk'}catch(e){}if(!uk)return;document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('langbtn');if(b)b.textContent='Рус';[].forEach.call(document.querySelectorAll('[data-uk]'),function(e){e.textContent=e.getAttribute('data-uk')})});
 if(!/googtrans=\\/ru\\/uk/.test(document.cookie))document.cookie='googtrans=/ru/uk;path=/';window.googleTranslateElementInit=function(){try{new google.translate.TranslateElement({pageLanguage:'ru',includedLanguages:'uk',autoDisplay:false},'gt')}catch(e){}};
 document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[data-u]').forEach(function(a){a.href='https://translate.google.com/translate?sl=en&tl=uk&hl=uk&u='+encodeURIComponent(a.getAttribute('data-u'))})});var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';s.async=true;document.head.appendChild(s)})();</script>`;
-const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+const shell = (title, desc, canon, body, ld, og) => `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${SITE}/pics/og-v2.jpg">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${og || SITE + '/pics/og-v2.jpg'}">${og ? `<meta property="og:type" content="article"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Philly Pulse"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${og}">` : ''}
 <link rel="icon" href="${SITE}/pics/favicon-64.png">${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}<style>${CSS}</style></head>
 <body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px" data-uk="· Филадельфия на родном языке">· русскоязычная Филадельфия</span><button type="button" id="langbtn" class="notranslate" translate="no" onclick="ppLang()" style="float:right;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:14px;padding:4px 10px;font-weight:700;font-size:13px;cursor:pointer">🇺🇦 UA</button></header><div id="gt" style="display:none"></div>${LANGJS}<main>${body}
 <div class="card"><h2 data-uk="Philly Pulse — вся Филадельфия в одном месте">Philly Pulse — приложение русскоязычной Филадельфии</h2><p class="muted" style="margin:0 0 6px" data-uk="Бизнесы, где говорят по-русски и по-украински, объявления, работа, события и новости Филадельфии. Бесплатно.">Справочник русскоговорящих бизнесов, объявления, работа, события и новости Филадельфии на русском. Бесплатно.</p>
@@ -453,10 +453,13 @@ ol.steps li:before{content:counter(st);position:absolute;left:12px;top:10px;widt
 .bz-p{flex:none;width:40px;height:40px;border-radius:50%;background:#e7f7ee;display:grid;place-items:center;text-decoration:none;font-size:18px}.bz-all{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none}
 details.src summary{cursor:pointer;font-weight:700;color:#374151}details.src li{font-size:14px;word-break:break-all}
 .cta{background:linear-gradient(135deg,#1E5BD8,#7b4fe0);color:#fff;border-radius:20px;padding:20px;margin:0 0 14px}.cta h2{color:#fff}.cta p{opacity:.9;margin:4px 0 6px}.cta .btn{background:#fff;color:#1E5BD8!important}
+.shr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:0 0 14px}.shr a,.shr button{border:0;cursor:pointer;font:inherit;text-decoration:none;display:grid;place-items:center;height:46px;min-width:46px;border-radius:23px;color:#fff!important;font-weight:800;font-size:19px}
+.shr-m{background:#111827;padding:0 20px;font-size:16px!important;flex:1 1 100%;max-width:340px}.shr-fb{background:#1877f2;font-family:Arial,sans-serif;font-size:24px!important}.shr-tg{background:#29a9eb}.shr-wa{background:#25d366}.shr-vb{background:#7360f2}.shr-cp{background:#e5e7eb;color:#111!important}
 .gt{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.gtile{display:block;border-radius:18px;padding:16px;color:#fff!important;text-decoration:none;min-height:150px;position:relative;overflow:hidden;box-shadow:0 4px 14px rgba(20,40,90,.15)}
 .gtile i{font-style:normal;font-size:38px;display:block;margin-bottom:8px}.gtile b{display:block;font-size:16px;line-height:1.3}.gtile small{display:block;opacity:.85;margin-top:6px;font-size:12.5px}</style>`;
   const tint = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})` };
   const grad = c => `linear-gradient(135deg,${c},${tint(c, .75)})`;
+  const OGI = await readFile('site/og/index.json', 'utf8').then(JSON.parse).catch(() => ({}));
   const arts = [];
   for (const f of files) {
     const txt = await readFile('articles/' + f, 'utf8'), fm = txt.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); if (!fm) continue;
@@ -474,19 +477,26 @@ details.src summary{cursor:pointer;font-weight:700;color:#374151}details.src li{
     const mins = Math.max(2, Math.round(a.r.words / 170));
     const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description || '', datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ru', author: { '@type': 'Organization', name: 'Philly Pulse', url: SITE }, publisher: { '@type': 'Organization', name: 'Philly Pulse', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/pics/icon-512.png` } }, image: [`${SITE}/pics/og-v2.jpg`], mainEntityOfPage: a.canon };
     const more = arts.filter(x => x !== a).slice(0, 4);
+    const ogi = OGI[a.slug] ? `${SITE}/og/${a.slug}.jpg?v=${OGI[a.slug]}` : '';
+    if (ogi) ld.image = [ogi.split('?')[0]];
+    const shareTxt = a.title + ' — Philly Pulse', u = encodeURIComponent(a.canon + '?from=share'), tx = encodeURIComponent(shareTxt);
+    const share = `<div class="shr"><button type="button" class="shr-m" onclick="ppShare()">📤 Поделиться</button><a class="shr-fb" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener" aria-label="Facebook">f</a><a class="shr-tg" href="https://t.me/share/url?url=${u}&text=${tx}" target="_blank" rel="noopener" aria-label="Telegram">✈</a><a class="shr-wa" href="https://wa.me/?text=${tx}%20${u}" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a><a class="shr-vb" href="viber://forward?text=${tx}%20${u}" aria-label="Viber">☎</a><button type="button" class="shr-cp" onclick="ppCopy(this)" aria-label="Скопировать ссылку">🔗</button></div>`;
     const keys = a.key.map(k => { const [e, ...t] = k.split('|'); return t.length ? [e.trim(), t.join('|').trim()] : ['✅', k] });
     const body = `${ACSS}<div style="--ac:${a.color};--kc:${tint(a.color, .1)}">
 <div class="ah" style="background:${grad(a.color)}"><div class="bc"><a href="${SITE}/guide/">📚 Полезное</a> › гид</div><span class="ae">${a.emoji}</span><h1>${esc(a.title)}</h1>${a.description ? `<p>${esc(a.description)}</p>` : ''}
 <div class="chips"><span>🗓 ${ruDate(a.updated || a.date)}</span><span>⏱ ${mins} мин чтения</span><span>✔️ Проверено по официальным источникам</span></div></div>
+${share}
 ${keys.length ? `<div class="card"><h2>⚡ Коротко о главном</h2><div class="keys">${keys.map(([e, t]) => `<div class="key"><i>${esc(e)}</i><b>${inl(t)}</b></div>`).join('')}</div></div>` : ''}
 ${a.r.toc.length > 2 ? `<div class="card toc"><h2>📑 Содержание</h2><ol>${a.r.toc.map(([id, t]) => `<li><a href="#${id}">${esc(t.replace(/\*\*/g, ''))}</a></li>`).join('')}</ol></div>` : ''}
 <div class="card art">${a.r.html}
 ${a.sources.length ? `<details class="src"><summary>🔗 Источники (${a.sources.length})</summary><ul>${a.sources.map(u => `<li><a href="${esc(u)}" rel="noopener" target="_blank">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 80))}</a></li>`).join('')}</ul></details>` : ''}
 <p class="muted">Информация проверена на дату обновления. Правила и цены меняются — уточняйте у официальных источников.</p></div>
+<div class="card" style="text-align:center"><h2>Полезно? Отправьте тем, кому пригодится 💙</h2>${share}</div>
 <div class="cta"><h2>📱 Вся русскоязычная Филадельфия в одном приложении</h2><p>Справочник бизнесов, афиша, объявления, работа и новости — бесплатно.</p><a class="btn" href="${SITE}/?from=guide">Открыть Philly Pulse</a></div>
 ${more.length ? `<div class="card"><h2>📚 Читайте также</h2><div class="gt">${more.map(x => `<a class="gtile" style="background:${grad(x.color)}" href="${x.canon}"><i>${x.emoji}</i><b>${esc(x.title)}</b></a>`).join('')}</div></div>` : ''}</div>`;
     await mkdir('pages/guide/' + a.slug, { recursive: true });
-    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body, ld));
+    const sjs = `<script>var PPU=${JSON.stringify(a.canon + '?from=share')},PPT=${JSON.stringify(shareTxt)};function ppShare(){if(navigator.share){navigator.share({title:PPT,url:PPU}).catch(function(){})}else{location.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(PPU)}}function ppCopy(b){var d=function(){b.textContent='✅';setTimeout(function(){b.textContent='🔗'},1500)};if(navigator.clipboard)navigator.clipboard.writeText(PPU).then(d,function(){prompt('Ссылка:',PPU)});else prompt('Ссылка:',PPU)}</script>`;
+    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body + sjs, ld, ogi));
     urls.push(a.canon);
   }
   await writeFile('pages/articles.json', JSON.stringify({ updated: new Date().toISOString(), items: arts.map(a => ({ slug: a.slug, title: a.title, desc: a.description || '', emoji: a.emoji, color: a.color, date: a.updated || a.date, url: a.canon })) }));
