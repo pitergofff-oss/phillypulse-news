@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-27T18:33:24.549Z",
+ "updated": "2026-12-27T18:38:28.160Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Game ball, three stars, and snap count analysis: Week 16, Eagles vs. Texans",
-   "s": "In their Week 16 loss to the Houston Texans the Philadelphia Eagles played 59 snaps on offense and 68 on defense. Let's just get right to the snap counts, some notes, and some special recognition.",
+   "t": "Мяч игры, три звезды и анализ количества снэпов: неделя 16, «Иглз» против «Тексанс»",
+   "s": "В матче 16-й недели, проигранном «Хьюстон Тексанс», «Филадельфия Иглз» сыграли 59 снэпов в нападении и 68 — в защите. Давайте сразу перейдем к количеству снэпов, некоторым замечаниям и особому признанию.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/game-ball-three-stars-and-snap-count-analysis-week-16-eagles-vs-texans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T020855Z_1080062800_MT1USATODAY30660119_RTRMADP_3_NFL-HOUSTON-TE.JPG",
-   "ts": 1798393150000,
-   "ru": false
+   "ts": 1798394267000,
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Узнайте, как делают кленовый сироп, на бесплатном фестивале в парке Уиссахикон-Вэлли",
@@ -304,13 +305,14 @@
  ],
  "us": [
   {
-   "t": "Powerful nor'easter poised to strike 14-state region to start year's final week",
-   "s": "The nor'easter, named for its powerful winds that blow from the northeast, was projected Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington D.C., stretching from North Carolina to Maine.",
+   "t": "Мощный северо-восточный циклон готов обрушиться на регион, охватывающий 14 штатов, в начале последней недели года",
+   "s": "По прогнозам, сделанным в воскресенье, северо-восточный циклон, названный так из-за сильных ветров, дующих с северо-востока, должен был охватить регион, в котором проживает около 60 миллионов человек, по меньшей мере в 14 штатах и Вашингтоне, округ Колумбия, простирающийся от Северной Каролины до Мэна.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358752116764-1024x682.jpg",
    "ts": 1798395657000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "2026 год в области окружающей среды и климата",
