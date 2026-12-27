@@ -17,5 +17,9 @@
 /e/:slug       https://pitergofff-oss.github.io/phillypulse-news/pages/e/:slug/index.html  200
 /e/            https://pitergofff-oss.github.io/phillypulse-news/pages/e/index.html  200
 /e             https://pitergofff-oss.github.io/phillypulse-news/pages/e/index.html  200
+/guide/:slug/  https://pitergofff-oss.github.io/phillypulse-news/pages/guide/:slug/index.html  200
+/guide/:slug   https://pitergofff-oss.github.io/phillypulse-news/pages/guide/:slug/index.html  200
+/guide/        https://pitergofff-oss.github.io/phillypulse-news/pages/guide/index.html  200
+/guide         https://pitergofff-oss.github.io/phillypulse-news/pages/guide/index.html  200
 /sitemap.xml   https://pitergofff-oss.github.io/phillypulse-news/pages/sitemap.xml  200
 /install  /?install=1  302

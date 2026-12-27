@@ -59,7 +59,7 @@ const shell = (title, desc, canon, body, ld) => `<!doctype html><html lang="ru">
 <link rel="icon" href="${SITE}/pics/favicon-64.png">${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}<style>${CSS}</style></head>
 <body><header><a href="${SITE}/">Philly Pulse</a> <span style="opacity:.85;font-size:14px" data-uk="· Филадельфия на родном языке">· русскоязычная Филадельфия</span><button type="button" id="langbtn" class="notranslate" translate="no" onclick="ppLang()" style="float:right;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;border-radius:14px;padding:4px 10px;font-weight:700;font-size:13px;cursor:pointer">🇺🇦 UA</button></header><div id="gt" style="display:none"></div>${LANGJS}<main>${body}
 <div class="card"><h2 data-uk="Philly Pulse — вся Филадельфия в одном месте">Philly Pulse — приложение русскоязычной Филадельфии</h2><p class="muted" style="margin:0 0 6px" data-uk="Бизнесы, где говорят по-русски и по-украински, объявления, работа, события и новости Филадельфии. Бесплатно.">Справочник русскоговорящих бизнесов, объявления, работа, события и новости Филадельфии на русском. Бесплатно.</p>
-<a class="btn" href="${SITE}/">Открыть приложение</a><a class="btn g" href="${SITE}/biz/">Все бизнесы</a></div></main>
+<a class="btn" href="${SITE}/">Открыть приложение</a><a class="btn g" href="${SITE}/biz/">Все бизнесы</a><a class="btn g" href="${SITE}/guide/">Полезные гиды</a></div></main>
 <footer>© Philly Pulse · <a href="${SITE}/">phillypulse.app</a></footer></body></html>`;
 
 const deals = (await list('deals')).filter(d => d.store && !(d.activeUntil && d.activeUntil < Date.now()));
@@ -404,6 +404,52 @@ ${jbHtml ? `<div class="card"><h2>Работа</h2><ul class="l">${jbHtml}</ul><
   urls.push(`${SITE}/w/`);
   console.log('pages: weekly', mon, 'events', evs.length, 'new biz', nb.length, 'jobs', jobs.length);
 } catch (e) { console.log('weekly failed', e.message) }
+// Articles (guides) written by Claude in articles/*.md → phillypulse.app/guide/<slug>/
+// Front matter: title, description, date, updated, sources (one URL per "- " line under "sources:").
+// In the text: {{biz:<activity>}} inserts the directory businesses of that kind with links to their pages.
+try {
+  const { readdir } = await import('node:fs/promises');
+  const files = (await readdir('articles').catch(() => [])).filter(f => /\.md$/.test(f));
+  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (m, a, u) => `<a href="${u.startsWith('/') ? SITE + u : u}"${u.startsWith('/') || u.startsWith(SITE) ? '' : ' rel="noopener"'}>${a}</a>`);
+  const bizList = a => { const ds = (byAct.get(a) || []).slice(0, 12); if (!ds.length) return '';
+    return `<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul><p><a href="${SITE}/biz/c/${actSlug.get(a)}/">Все: ${esc(actName(a))} (${(byAct.get(a) || []).length}) →</a></p>` };
+  const md = src => { const out = []; let list = null, para = [];
+    const flush = () => { if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } if (list) { out.push(`<${list.t}>${list.i.map(x => `<li>${inl(x)}</li>`).join('')}</${list.t}>`); list = null } };
+    for (const raw of src.split('\n')) { const l = raw.trim(); let m;
+      if (!l) { flush(); continue }
+      if ((m = l.match(/^\{\{biz:(.+)\}\}$/))) { flush(); out.push(bizList(m[1].trim())); continue }
+      if ((m = l.match(/^(#{2,3})\s+(.+)/))) { flush(); out.push(`<h${m[1].length}>${inl(m[2])}</h${m[1].length}>`); continue }
+      if ((m = l.match(/^[-*]\s+(.+)/)) || (m = l.match(/^\d+[.)]\s+(.+)/))) { const t = /^\d/.test(l) ? 'ol' : 'ul'; if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } if (!list || list.t !== t) { if (list) flush(); list = { t, i: [] } } list.i.push(m[1]); continue }
+      if (list) flush(); para.push(l) }
+    flush(); return out.join('\n') };
+  const arts = [];
+  for (const f of files) {
+    const txt = await readFile('articles/' + f, 'utf8'), fm = txt.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); if (!fm) continue;
+    const meta = { sources: [] }; let inSrc = false;
+    for (const l of fm[1].split('\n')) { let m; if ((m = l.match(/^(\w+):\s*(.*)$/))) { inSrc = m[1] === 'sources'; if (!inSrc) meta[m[1]] = m[2].trim().replace(/^"|"$/g, '') } else if (inSrc && (m = l.match(/^\s*-\s*(https?:\/\/\S+)/))) meta.sources.push(m[1]) }
+    if (!meta.title || meta.draft === 'true' || (meta.date && meta.date > new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10))) continue;
+    const slug = f.replace(/\.md$/, ''), canon = `${SITE}/guide/${slug}/`;
+    arts.push({ ...meta, slug, canon, body: md(fm[2]) });
+  }
+  arts.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  for (const a of arts) {
+    const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description || '', datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ru', author: { '@type': 'Organization', name: 'Philly Pulse', url: SITE }, publisher: { '@type': 'Organization', name: 'Philly Pulse', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/pics/icon-512.png` } }, image: [`${SITE}/pics/og-v2.jpg`], mainEntityOfPage: a.canon };
+    const more = arts.filter(x => x !== a).slice(0, 5);
+    const body = `<div class="card"><p class="muted"><a href="${SITE}/guide/">Полезное</a> · обновлено ${esc(a.updated || a.date)}</p><h1>${esc(a.title)}</h1>${a.description ? `<p class="muted">${esc(a.description)}</p>` : ''}</div>
+<div class="card art">${a.body}${a.sources.length ? `<h3>Источники</h3><ul>${a.sources.map(u => `<li><a href="${esc(u)}" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70))}</a></li>`).join('')}</ul>` : ''}<p class="muted">Информация проверена на дату обновления. Правила и цены меняются — уточняйте у официальных источников.</p></div>
+${more.length ? `<div class="card"><h2>Ещё полезное</h2><ul class="l">${more.map(x => `<li><a href="${x.canon}"><b>${esc(x.title)}</b></a></li>`).join('')}</ul></div>` : ''}`;
+    await mkdir('pages/guide/' + a.slug, { recursive: true });
+    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body.replace('<div class="card art">', '<style>.art h2{margin-top:18px}.art li{margin:4px 0}</style><div class="card art">'), ld));
+    urls.push(a.canon);
+  }
+  if (arts.length) {
+    await mkdir('pages/guide', { recursive: true });
+    await writeFile('pages/guide/index.html', shell('Полезное для русскоязычных в Филадельфии — гиды и советы | Philly Pulse', 'Практические гиды на русском: врачи, документы, транспорт, дети, работа и жизнь в Филадельфии.', `${SITE}/guide/`,
+      `<div class="card"><h1>Полезное: жизнь в Филадельфии на русском</h1><p class="muted">Практические гиды со ссылками на официальные источники и русскоговорящих специалистов.</p><ul class="l">${arts.map(a => `<li><a href="${a.canon}"><b>${esc(a.title)}</b></a><div class="muted">${esc(a.description || '')}</div></li>`).join('')}</ul></div>`));
+    urls.push(`${SITE}/guide/`);
+  }
+  console.log('pages: articles', arts.length);
+} catch (e) { console.log('articles failed', e.message) }
 const day = new Date().toISOString().slice(0, 10);
 await writeFile('pages/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages: businesses', deals.length, 'kinds', byAct.size);
