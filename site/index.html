@@ -1289,7 +1289,7 @@ function renderList(){
   }).join(''):'<p class="hint" style="text-align:center">Ничего не найдено</p>');
   $('#dot').className='dot'+(S.live?' live':'');
   {const ab=$('#authbtn');setTextMemo(ab,S.uid?'Выйти':'Войти');const at=$('#authtop');if(at){setTextMemo(at,S.uid?'Выйти':'Войти');at.classList.toggle('out',!!S.uid)}}
-  setTextMemo($('#conn'),S.live?(S.canWrite===false?('Гость'+(S.online?' · онлайн: '+S.online:'')):('В сети'+(S.online?' · онлайн: '+S.online:''))):(S.loading?'Подключение…':'Войдите, чтобы видеть ленту'));
+  setTextMemo($('#conn'),S.live?(S.canWrite===false?('Гость'+(S.online!=null?' · онлайн: '+S.online:'')):('В сети'+(S.online!=null?' · онлайн: '+S.online+(S.isOwner?' (кроме вас)':''):''))):(S.loading?'Подключение…':'Войдите, чтобы видеть ленту'));
 }
 
 /* ---------- pane ---------- */
@@ -1297,7 +1297,7 @@ function headInfo(){
   const v=S.view;
   if(v==='chats')return{t:'Чаты',s:'общение по интересам',av:'<svg><use href="#i-group"/></svg>',bg:'linear-gradient(180deg,#4F8BFF,#1E5BD8)'};
   if(v==='me')return{t:'Мой Pulse',s:'купоны, события и ваш бизнес',av:'<svg><use href="#i-user"/></svg>',bg:'linear-gradient(180deg,#72d5fd,#2a9ef1)'};
-  if(v==='feed'){const n=S.posts.filter(p=>inHood(p.hood)).length;return{t:ADS_ONLY?'Объявления':'Лента района',s:(S.online?'онлайн: '+S.online+' · ':'')+(innerWidth>760?HOOD[S.hood]+' · ':'')+n+' '+(ADS_ONLY?plural(n,'объявление','объявления','объявлений'):plural(n,'пост','поста','постов')),av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',hood:true}}
+  if(v==='feed'){const n=S.posts.filter(p=>inHood(p.hood)).length;return{t:ADS_ONLY?'Объявления':'Лента района',s:(S.online!=null?'онлайн: '+S.online+' · ':'')+(innerWidth>760?HOOD[S.hood]+' · ':'')+n+' '+(ADS_ONLY?plural(n,'объявление','объявления','объявлений'):plural(n,'пост','поста','постов')),av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#5aa9ff,#2f6fe0)',hood:true}}
   if(v==='deals'){const ad=activeDeals().filter(d=>inHood(d.hood)),n=ad.length,k=ad.filter(d=>d.code).length;return{t:'Бизнесы',s:n+' '+plural(n,'компания','компании','компаний')+(k?' · '+k+' '+plural(k,'скидка','скидки','скидок'):''),av:'<svg><use href="#i-tag"/></svg>',bg:'linear-gradient(180deg,#ffcd6a,#ffa85c)',hood:true}}
   if(v==='home')return{t:'Philly Pulse',s:homeGreet(),av:'<svg viewBox="0 0 64 64"><use href="#logo"/></svg>',bg:'linear-gradient(180deg,#ffb36b,#ff6f61)',hood:true};
   if(v==='news'){const N=S.news;return{t:'Новости',s:N&&N.updated?'Филадельфия и США · обновлено '+newsAgo(Date.parse(N.updated)):L('Филадельфия и США на русском','Новости Филадельфии и США'),av:'<svg><use href="#i-news"/></svg>',bg:'linear-gradient(180deg,#ff8a8a,#e0453f)'}}
