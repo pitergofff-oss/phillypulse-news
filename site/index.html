@@ -2216,9 +2216,9 @@ function activeMiniAds(){const now=Date.now();return (S.topAds||[]).filter(x=>x&
 const MINI_DAYS=14;
 function miniPrice(){return 10}
 /* Website for a mini banner: its own link, else the big banner of the same business, else the directory card's site. */
-function miniSite(a,d){const ok=u=>/^https?:\/\//.test(u||'')?u:'';if(ok(a.link))return a.link;const nm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,''),k=String(a.uid||'').replace(/^mini-/,'');
+function miniSite(a,d){const ok=u=>/^https?:\/\//.test(u||'')&&!/^https?:\/\/(www\.)?phillypulse\.app\//i.test(u)?u:'';if(ok(a.link))return a.link;const nm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,''),k=String(a.uid||'').replace(/^mini-/,'');
   const big=(S.topAds||[]).find(x=>x&&x.kind!=='mini'&&ok(x.link)&&(x.uid===k||(a.ownerUid&&(x.uid===a.ownerUid||x.ownerUid===a.ownerUid))||(nm(x.business)&&nm(x.business)===nm(a.business))));
-  return big?big.link:(d&&ok(d.site))||''}
+  return big?big.link:(d&&ok(d.site))||(/^https:\/\//.test(a.link||'')?a.link:'')}
 function miniDeal(a){const nm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,''),ok=x=>x&&x.activeUntil!==1,k=String(a.uid||'').replace(/^mini-/,'');
   return [S.deals.find(x=>x.id===a.ownerUid),S.deals.find(x=>x.id===k),nm(a.business)?S.deals.find(x=>nm(x.store)===nm(a.business)):null].find(ok)||null}
 function miniInline(k){

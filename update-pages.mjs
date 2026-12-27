@@ -66,7 +66,7 @@ const deals = (await list('deals')).filter(d => d.store && !(d.activeUntil && d.
 // Businesses Claude added from banners (site/manual-biz.json) get pages too, even before they are in Firestore.
 for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).catch(() => [])) {
   const ex = x && deals.find(d => d.id === 'pub-' + x.id && d.source === 'manual');
-  if (ex) Object.assign(ex, { activity: x.activity || ex.activity, details: x.details || ex.details || '', publishedAt: x.added ? Date.parse(x.added) : ex.publishedAt });
+  if (ex) Object.assign(ex, { activity: x.activity || ex.activity, details: x.details || ex.details || '', site: ex.site || x.site || '', phone: ex.phone || x.phone || '', address: ex.address || x.address || '', publishedAt: x.added ? Date.parse(x.added) : ex.publishedAt });
   if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ publishedAt: x.added ? Date.parse(x.added) : 0, id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
 }
 // Official sites Claude found (site/biz-sites.json): fill in only where a business has none.
