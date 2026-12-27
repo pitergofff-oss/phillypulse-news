@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-27T05:38:27.706Z",
+ "updated": "2026-12-27T13:07:46.097Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.99e4f16be63328389eec3b90dd64e1eb653e9b3c.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.737222a4c3e1b56d7093583be023f9950dbc2fa3.001.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "Предупреждение о возможном наводнении выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 26 декабря в 16:43 EST и действует до 29 декабря 06:00 EST",
-   "en": "Flood Watch issued December 26 at 4:43PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 27 декабря в 03:32 EST и действует до 29 декабря 06:00 EST",
+   "en": "Flood Watch issued December 27 at 3:32AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
    "starts": "2026-12-27T19:00:00-05:00",
    "ends": "2026-12-29T06:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   },
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.fdbde750fc1fc983830877450cf767a80514a760.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.958d606452f2a2ba2fab9a7a606fa1f39acd07e6.001.1",
    "event": "High Wind Watch",
    "title": "",
-   "ru": "Предупреждение о сильном ветре, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 26 декабря в 13:10 EST до 28 декабря в 19:00 EST",
-   "en": "High Wind Watch issued December 26 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о сильном ветре, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 27 декабря в 01:16 EST до 28 декабря в 19:00 EST",
+   "en": "High Wind Watch issued December 27 at 1:16AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
    "severity": "Severe",
    "starts": "2026-12-28T06:00:00-05:00",
    "ends": "2026-12-28T19:00:00-05:00",
