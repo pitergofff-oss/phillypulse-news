@@ -220,7 +220,22 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
     const ld = { '@context': 'https://schema.org', '@type': 'Event', name: title, startDate: e.date + (tm ? 'T' + tm + ':00-05:00' : ''), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', inLanguage: 'ru',
       location: { '@type': 'Place', name: (pname || 'Philadelphia').trim(), address: { '@type': 'PostalAddress', streetAddress: paddr.join(',').trim() || place || 'Philadelphia, PA', addressLocality: 'Philadelphia', addressRegion: 'PA', addressCountry: 'US' } },
       description: String(e.details || title).slice(0, 300), image: [`${SITE}/pics/og-v2.jpg`] };
-    if (e.link && /^https:\/\//.test(e.link)) ld.offers = { '@type': 'Offer', url: e.link, availability: 'https://schema.org/InStock', validFrom: today };
+    // Fields Google Search Console asks for (endDate, organizer, performer, offers.price/priceCurrency).
+    // Only real data: price from the text ("$60", "от $60", "бесплатно"), performer from "Имя — шоу" titles.
+    { const sd = ld.startDate; if (tm) { const [h, m] = tm.split(':').map(Number), t = h * 60 + m + 120;
+        ld.endDate = t < 1440 ? `${e.date}T${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}:00-05:00` : `${e.date}T23:59:00-05:00`; } else ld.endDate = sd; }
+    const vname = (pname || '').trim();
+    if (e.organizer) ld.organizer = { '@type': 'Organization', name: String(e.organizer) };
+    else if (vname && !/^\d/.test(vname) && !/street|broad st/i.test(vname)) ld.organizer = { '@type': 'Organization', name: vname };
+    const pm = title.match(/^(.{3,60}?)\s+[—–-]\s+/);
+    if (e.performer) ld.performer = { '@type': 'PerformingGroup', name: String(e.performer) };
+    else if (pm && !/^(спектакль|концерт|вечер|праздник|парад|фестиваль|ярмарка)/i.test(pm[1])) ld.performer = { '@type': 'Person', name: pm[1].replace(/[«»"]/g, '').trim() };
+    const txt = `${e.price || ''} ${e.details || ''} ${e.why || ''}`, pr = txt.match(/\$\s?(\d+(?:\.\d{1,2})?)/);
+    const free = /бесплатн|безкоштовн|\bfree\b/i.test(txt);
+    if ((e.link && /^https:\/\//.test(e.link)) || pr || free) {
+      ld.offers = { '@type': 'Offer', url: e.link && /^https:\/\//.test(e.link) ? e.link : canon, availability: 'https://schema.org/InStock', validFrom: today };
+      if (pr) { ld.offers.price = pr[1]; ld.offers.priceCurrency = 'USD' } else if (free) { ld.offers.price = '0'; ld.offers.priceCurrency = 'USD' }
+    }
     const body = `<div class="card"><p class="muted" data-uk="Афиша Philly Pulse">Афиша русскоязычной Филадельфии</p><h1>${esc(title)}</h1>
 <div class="row">📅 <b>${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}</b></div>${place ? `<div class="row">📍 ${esc(place)}</div>` : ''}
 ${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.link) ? `<a class="btn" href="${esc(e.link)}" rel="nofollow noopener">Билеты и подробности</a>` : ''}<a class="btn g" href="${SITE}/?from=seo-event#events">Вся афиша в Philly Pulse</a></div>`;
