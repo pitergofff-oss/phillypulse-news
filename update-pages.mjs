@@ -65,7 +65,9 @@ const shell = (title, desc, canon, body, ld, og) => `<!doctype html><html lang="
 const deals = (await list('deals')).filter(d => d.store && !(d.activeUntil && d.activeUntil < Date.now()));
 // Businesses Claude added from banners (site/manual-biz.json) get pages too, even before they are in Firestore.
 for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).catch(() => [])) {
-  const ex = x && deals.find(d => d.id === 'pub-' + x.id && d.source === 'manual');
+  const ex0 = x && deals.find(d => d.id === 'pub-' + x.id);
+  if (ex0) { for (const k of ['site', 'phone', 'address']) if (!ex0[k] && x[k]) ex0[k] = x[k] }
+  const ex = ex0 && ex0.source === 'manual' ? ex0 : null;
   if (ex) Object.assign(ex, { activity: x.activity || ex.activity, details: x.details || ex.details || '', site: ex.site || x.site || '', phone: ex.phone || x.phone || '', address: ex.address || x.address || '', publishedAt: x.added ? Date.parse(x.added) : ex.publishedAt });
   if (x && x.id && x.store && !deals.some(d => d.id === 'pub-' + x.id)) deals.push({ publishedAt: x.added ? Date.parse(x.added) : 0, id: 'pub-' + x.id, store: x.store, activity: x.activity || '', hood: x.hood || 'ne', address: x.address || '', phone: x.phone || '', cat: x.cat || 'shop', site: x.site || '', details: x.details || '', title: '', code: '', unclaimed: true });
 }
