@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:39:06.192Z",
+ "updated": "2026-12-27T19:02:12.939Z",
  "weather": [
   {
    "key": "nws:urn:oid:2.49.0.1.840.0.d533baf2c7111aa78cc5f8df066910fc71e13266.001.1",
@@ -50,14 +50,6 @@
    "link": "https://www.septa.org/service-alerts/"
   },
   {
-   "key": "septa:bus_route_18:Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Re",
-   "route": "18",
-   "ru": "В Новый год действует воскресное расписание. В Новый год автобусы, метро и пригородные поезда работают по воскресному расписанию. Маршруты, не имеющие расписания на воскресенье, не обслуживаются. Изменение расписания движения автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и…",
-   "en": "Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Regional Rail operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate. Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and…",
-   "updated": "2023-06-01 08:11 am",
-   "link": "https://www.septa.org/service-alerts/"
-  },
-  {
    "key": "septa:bus_route_19:Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Re",
    "route": "19",
    "ru": "В Новый год действует расписание воскресного дня. В Новый год автобусы, метро и пригородные поезда работают по воскресному расписанию. Маршруты, для которых не предусмотрено расписание на воскресенье, не обслуживаются.",
@@ -95,6 +87,14 @@
    "ru": "В Новый год действует расписание воскресного дня. В Новый год автобусы, метро и пригородные поезда работают по воскресному расписанию. Маршруты, не предусмотренные расписанием на воскресенье, не обслуживаются.",
    "en": "Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Regional Rail operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate.",
    "updated": "2023-05-28 01:18 pm",
+   "link": "https://www.septa.org/service-alerts/"
+  },
+  {
+   "key": "septa:bus_route_24:Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Re",
+   "route": "24",
+   "ru": "В Новый год действует воскресное расписание. В Новый год автобусы, метро и пригородные поезда работают по воскресному расписанию. Маршруты, не предусмотренные в расписании на воскресенье, не обслуживаются.",
+   "en": "Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Regional Rail operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate.",
+   "updated": "2023-05-11 07:34 pm",
    "link": "https://www.septa.org/service-alerts/"
   },
   {
