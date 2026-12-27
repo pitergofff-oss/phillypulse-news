@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:42:27.109Z",
+ "updated": "2026-12-27T20:54:38.349Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "Трамп нацелился на денежные переводы в Сомали в рамках новой меры по обеспечению национальной безопасности",
+   "s": "Заявление Трампа прозвучало через неделю после того, как его администрация предприняла шаги по депортации более 4000 сомалийских беженцев, однако это действие было временно приостановлено судьей.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T025338Z_24484837_RC2MEPAARVUL_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798401676000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Эйзенкот обещает «жесткие меры» после ожесточенных антиправительственных протестов и другие новости Ближнего Востока",
    "s": "Вот последние новости с Ближнего Востока за воскресенье.",
    "src": "PBS NewsHour",
@@ -491,16 +501,6 @@
    "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
    "ts": 1798319358000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Источники AP: европейский орган по безопасности преодолел тупиковую ситуацию в руководстве, которая угрожала его наблюдательной деятельности в Украине",
-   "s": "Руководящий совет Организации по безопасности и сотрудничеству в Европе единогласно утвердил страны, которые будут председательствовать в этом органе безопасности в течение следующих четырех лет, сообщили дипломаты в субботу.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-02-15T125330Z_1465058307_RC2CKS9917AN_RTRMADP_3_UKRAINE-CRISIS-OSCE-2-1024x677.jpg",
-   "ts": 1798316700000,
    "ru": true,
    "sumDone": true
   },
