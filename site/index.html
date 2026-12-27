@@ -758,6 +758,7 @@ body.wd-on{overflow:hidden}
 .ph-say{margin-top:8px;border:0;background:var(--react);color:var(--accent);font-weight:700;border-radius:999px;padding:7px 14px;font-size:14px}
 .tmrw{margin:4px 0 6px;font-size:13px;color:var(--mute);text-align:center}
 :root[data-theme="dark"] .wx{background:rgba(255,255,255,.06)}
+.gtl{flex:none;width:190px;min-height:128px;border-radius:16px;padding:12px 13px;color:#fff!important;text-decoration:none;display:flex;flex-direction:column;gap:6px;box-shadow:0 3px 10px rgba(20,40,90,.15);scroll-snap-align:start}.gtl i{font-style:normal;font-size:30px;line-height:1}.gtl b{font-size:14px;line-height:1.3;font-weight:700;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .alerts .al{border-radius:14px;padding:10px 12px;margin:0 0 8px;font-size:14.5px;line-height:1.45;display:flex;flex-direction:column;gap:2px}
 .alerts .al a{font-size:13px;font-weight:600;text-decoration:none;margin-top:2px}
 .al-w{background:#fde8ea;color:#7a1020}
@@ -1485,6 +1486,15 @@ function dtileHtml(d,g,fresh){
 /* ---------- «Чем заняться в Филадельфии» (data from the robots: guide.json) ---------- */
 const GTAGS=[['all','Все'],['history','🏛 История'],['museum','🖼 Музеи'],['kids','🧸 С детьми'],['nature','🌳 Парки'],['free','🎟 Бесплатно'],['food','🥨 Еда и рынки'],['winter','⛸ Зимой'],['shop','🛍 Шопинг']];
 const GEMO={history:'🏛',museum:'🖼',kids:'🧸',nature:'🌳',food:'🥨',winter:'⛸',shop:'🛍',free:'🎟'};
+let artBusy=false;
+async function loadArts(){
+  if(!S.arts){try{const c=JSON.parse(lsGet('pp.arts')||'null');if(c&&c.items)S.arts=c}catch(_){}}
+  const u=newsUrl();if(!u||artBusy||(S.artTs&&Date.now()-S.artTs<3600e3))return;artBusy=true;
+  try{const r=await fetch(u.replace(/news\.json(\?.*)?$/,'pages/articles.json')+'?t='+Math.floor(Date.now()/3600e3));if(r.ok){const j=await r.json();if(j&&j.items){S.arts=j;S.artTs=Date.now();lsSet('pp.arts',JSON.stringify(j));if(S.view==='home')updHome()}}}catch(_){}
+  artBusy=false;
+}
+function artsCard(){loadArts();const A=(S.arts&&S.arts.items||[]).filter(a=>/^https:\/\/phillypulse\.app\/guide\//.test(a.url||'')).slice(0,10);if(!A.length)return '';
+  return '<section class="hsec"><div class="hhd"><h2>📚 Полезное <span class="tdate">· гиды на русском</span></h2><a class="hmore" href="https://phillypulse.app/guide/" target="_blank" rel="noopener">Все ›</a></div><div class="dscroll">'+A.map(a=>{const c=/^#[0-9a-f]{6}$/i.test(a.color||'')?a.color:'#1E5BD8';return '<a class="gtl" href="'+esc(a.url)+'?from=app" target="_blank" rel="noopener" style="background:linear-gradient(135deg,'+c+','+c+'bb)"><i>'+esc(a.emoji||'📘')+'</i><b>'+esc(a.title)+'</b></a>'}).join('')+'</div></section>'}
 function guideUrl(){const u=newsUrl();return u?u.replace(/news\.json(\?.*)?$/,'guide.json'):''}
 let guideBusy=false;
 let vidBusy=false;
@@ -1628,9 +1638,11 @@ function fmtWhen(iso){try{const d=new Date(iso);return d.toLocaleString('ru-RU',
 function alertsCard(){
   loadCity();const C=CITY||{},items=[];
   const now=Date.now();
-  (C.weather||[]).filter(w=>!w.ends||Date.parse(w.ends)>now).forEach(w=>items.push('<div class="al al-w"><b>⚠️ '+esc(w.title||w.ru||w.event)+'</b>'+(w.ends?'<span>до '+esc(fmtWhen(w.ends))+'</span>':'')+(w.title&&w.ru?'<small>'+esc(w.ru)+'</small>':'')+'<a href="'+esc(w.link)+'" target="_blank" rel="noopener">Национальная служба погоды ↗</a></div>'));
+  const hzK=e=>{e=String(e||'');return /flood/i.test(e)?'flood':/wind/i.test(e)?'wind':/winter|snow|ice|freez|blizzard/i.test(e)?'winter':/heat/i.test(e)?'heat':/cold|chill/i.test(e)?'cold':/fog/i.test(e)?'fog':/air quality/i.test(e)?'air':e.replace(/\b(Watch|Warning|Advisory|Statement|Emergency|Outlook)\b/gi,'').trim().toLowerCase()},hzR=e=>/warning|emergency/i.test(e)?3:/watch/i.test(e)?2:/advisory/i.test(e)?1:0;
+  const wBest=new Map();(C.weather||[]).filter(w=>!w.ends||Date.parse(w.ends)>now).forEach(w=>{const k=hzK(w.event||w.title),o=wBest.get(k);if(!o||hzR(w.event)>hzR(o.event)||(hzR(w.event)===hzR(o.event)&&Date.parse(w.ends||0)>Date.parse(o.ends||0)))wBest.set(k,w)});
+  [...wBest.values()].forEach(w=>items.push('<div class="al al-w"><b>⚠️ '+esc(w.title||w.ru||w.event)+'</b>'+(w.ends?'<span>до '+esc(fmtWhen(w.ends))+'</span>':'')+(w.title&&w.ru?'<small>'+esc(w.ru)+'</small>':'')+'<a href="'+esc(w.link)+'" target="_blank" rel="noopener">Национальная служба погоды ↗</a></div>'));
   const NIC={phila:['🏛','Город'],school:['🏫','Школы'],irs:['💵','Налоги (IRS)'],ssa:['👵','Social Security'],holiday:['🇺🇸','Праздник']};
-  (C.notices||[]).filter(n=>n&&(n.ru||n.en)&&NIC[n.src]&&now-(n.ts||0)<(n.src==='ssa'?21:10)*864e5+864e5).slice(0,5).forEach(n=>{const k=NIC[n.src];items.push('<div class="al al-n"><b>'+k[0]+' '+esc(k[1])+'</b><span>'+esc(n.ru||n.en)+'</span>'+(n.ru&&n.en&&n.src!=='holiday'?'<small>'+esc(n.en)+'</small>':'')+(/^https:\/\//.test(n.link||'')?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">Подробнее ↗</a>':'')+'</div>')});
+  (C.notices||[]).filter(n=>n&&(n.ru||n.en)&&NIC[n.src]&&now-(n.ts||0)<(n.src==='ssa'?21:10)*864e5+864e5).filter((n,i,a)=>a.findIndex(x=>x.src===n.src)===i).slice(0,2).forEach(n=>{const k=NIC[n.src];items.push('<div class="al al-n"><b>'+k[0]+' '+esc(k[1])+'</b><span>'+esc(n.ru||n.en)+'</span>'+(n.ru&&n.en&&n.src!=='holiday'?'<small>'+esc(n.en)+'</small>':'')+(/^https:\/\//.test(n.link||'')?'<a href="'+esc(n.link)+'" target="_blank" rel="noopener">Подробнее ↗</a>':'')+'</div>')});
   const tn=trashNote();if(tn)items.push('<div class="al al-t">'+esc(tn)+'<a href="https://www.phila.gov/departments/department-of-sanitation/" target="_blank" rel="noopener">Подробнее на phila.gov ↗</a></div>');
   const sp=(C.septa||[]).filter(x=>x.ru||x.en);
   if(sp.length)items.push('<details class="al al-s"><summary>🚌 Автобусы SEPTA: изменения в расписании ('+sp.length+')</summary>'+sp.map(x=>'<div class="sp"><b>'+esc(x.route)+'</b> '+esc(x.ru||x.en)+'</div>').join('')+'<a href="https://www.septa.org/service-alerts/" target="_blank" rel="noopener">Все изменения на septa.org ↗</a></details>');
@@ -1665,7 +1677,7 @@ function updHome(){
   loadGuide();
   const hero=(S.uid?'':'<section class="hsec hhero"><h2>'+L('Русскоязычная Филадельфия','Вся Филадельфия')+'<br>в одном месте</h2><p>Объявления, афиша, скидки и гид по городу — '+L('бесплатно, на русском и украинском.','бесплатно и на родном языке.')+'</p><button type="button" class="hjoin" data-act="'+(INAPP?'auth':'login-g')+'"><span class="g">G</span>Войти через Google — 1 клик</button><div class="hjoin-s">Бесплатно: размещайте объявления, сохраняйте купоны, получайте новые скидки</div>')+
     '<div class="hqk'+(S.uid?' hsec':'')+'">'+[['feed','mega','#2f6fe0','Объявления'],['events','ticket','#2b9a4a','Афиша'],['deals','store','#e8890c','Скидки и бизнесы'],['guide','compass','#7b4fe0','Куда пойти']].map(x=>'<button type="button" data-view="'+x[0]+'">'+icTile(x[1],x[2])+'<span class="qt">'+x[3]+'</span></button>').join('')+'</div>'+(S.uid?'':'</section>');
-  let h=hero+alertsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>'+ic('news','h2i')+'Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
+  let h=hero+alertsCard()+artsCard()+badgeCard()+wdCard()+'<section class="hsec"><div class="hhd"><h2>'+ic('news','h2i')+'Новости дня</h2><button type="button" class="hmore" data-view="news">Все новости ›</button></div>';
   h+=nws.length?nws.map(it=>'<a class="hnews'+(okPic(it.img)?' hn-pic':'')+'" href="'+esc(/^https:\/\//.test(it.link||'')?trLink(it.link):'#')+'" target="_blank" rel="noopener"><span class="hn-t"><span class="hn-src">'+esc(it.src)+' · '+esc(newsAgo(it.ts))+'</span><b>'+esc(it.t)+'</b></span>'+nimg(it,'hn-img')+'</a>').join(''):'<div class="hempty">'+(newsUrl()?'Загружаем новости…':'Новости скоро появятся.')+'</div>';
   h+='</section><section class="hsec"><div class="hhd"><h2>'+(ADS_ONLY?ic('mega','h2i')+'Новые объявления':ic('chat','h2i')+'Лента района')+'</h2><button type="button" class="hmore" data-view="feed">'+(ADS_ONLY?'Все объявления ›':'Вся лента ›')+'</button></div>';
   h+='<button type="button" class="hwrite" data-view="feed">'+(ADS_ONLY?ic('mega','hwi')+'Разместить объявление…':'Написать соседям…')+'</button>';

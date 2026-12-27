@@ -405,47 +405,96 @@ ${jbHtml ? `<div class="card"><h2>Работа</h2><ul class="l">${jbHtml}</ul><
   console.log('pages: weekly', mon, 'events', evs.length, 'new biz', nb.length, 'jobs', jobs.length);
 } catch (e) { console.log('weekly failed', e.message) }
 // Articles (guides) written by Claude in articles/*.md → phillypulse.app/guide/<slug>/
-// Front matter: title, description, date, updated, sources (one URL per "- " line under "sources:").
-// In the text: {{biz:<activity>}} inserts the directory businesses of that kind with links to their pages.
+// Front matter: title, description, date, updated, emoji, color (#hex), and lists "key:" (short facts, "emoji|text")
+// and "sources:" (URLs). In the text: "## " headings, lists, **bold**, links, "> " tip boxes ("> ⚠️ ..." for warnings),
+// and {{biz:<activity>}} — the directory businesses of that kind as cards. Also writes pages/articles.json for the app.
 try {
   const { readdir } = await import('node:fs/promises');
+  const today0 = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
   const files = (await readdir('articles').catch(() => [])).filter(f => /\.md$/.test(f));
-  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (m, a, u) => `<a href="${u.startsWith('/') ? SITE + u : u}"${u.startsWith('/') || u.startsWith(SITE) ? '' : ' rel="noopener"'}>${a}</a>`);
-  const bizList = a => { const ds = (byAct.get(a) || []).slice(0, 12); if (!ds.length) return '';
-    return `<ul class="l">${ds.map(d => `<li><a href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b></a><div class="muted">${esc(d.address || HOOD[d.hood] || '')}${d.phone ? ' · ' + esc(d.phone) : ''}</div></li>`).join('')}</ul><p><a href="${SITE}/biz/c/${actSlug.get(a)}/">Все: ${esc(actName(a))} (${(byAct.get(a) || []).length}) →</a></p>` };
-  const md = src => { const out = []; let list = null, para = [];
-    const flush = () => { if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } if (list) { out.push(`<${list.t}>${list.i.map(x => `<li>${inl(x)}</li>`).join('')}</${list.t}>`); list = null } };
+  const MONR = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  const ruDate = d => { const [y, m, dd] = String(d).split('-').map(Number); return m ? `${dd} ${MONR[m - 1]} ${y}` : d };
+  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (m, a, u) => `<a href="${u.startsWith('/') ? SITE + u : u}"${u.startsWith('/') || u.startsWith(SITE) ? '' : ' rel="noopener" target="_blank"'}>${a}</a>`);
+  const PAL = ['#1E5BD8', '#7b4fe0', '#e8590c', '#0f9d76', '#d6336c', '#1098ad', '#5c7cfa', '#f08c00'];
+  const ini = s => String(s).replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '•';
+  const bizList = a => { const all = byAct.get(a) || [], ds = all.slice(0, 12); if (!ds.length) return '';
+    return `<div class="bz"><div class="bz-h">📍 ${esc(Q[a] || actName(a))} — в справочнике Philly Pulse</div>${ds.map((d, i) => `<div class="bz-c"><span class="bz-a" style="background:${PAL[i % PAL.length]}">${esc(ini(d.store))}</span><a class="bz-t" href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b><small>${esc(d.address || HOOD[d.hood] || '')}</small></a>${d.phone ? `<a class="bz-p" href="tel:${esc(String(d.phone).replace(/[^\d+]/g, ''))}" aria-label="Позвонить">📞</a>` : ''}</div>`).join('')}${all.length > ds.length || true ? `<a class="bz-all" href="${SITE}/biz/c/${actSlug.get(a)}/">Все: ${esc(actName(a))} (${all.length}) →</a>` : ''}</div>` };
+  const md = src => { const out = [], toc = []; let list = null, para = [], quote = null;
+    const flushP = () => { if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } };
+    const flushL = () => { if (list) { out.push(`<${list.t} class="${list.t === 'ol' ? 'steps' : 'chk'}">${list.i.map(x => `<li>${inl(x)}</li>`).join('')}</${list.t}>`); list = null } };
+    const flushQ = () => { if (quote) { const t = quote.join(' '), warn = /^(⚠️|❗|🚫)/.test(t), m = t.match(/^(\p{Extended_Pictographic}\uFE0F?)\s*/u);
+      out.push(`<div class="tip${warn ? ' warn' : ''}"><span class="tip-i">${m ? m[1] : '💡'}</span><div>${inl(m ? t.slice(m[0].length) : t)}</div></div>`); quote = null } };
+    const flush = () => { flushP(); flushL(); flushQ() };
     for (const raw of src.split('\n')) { const l = raw.trim(); let m;
       if (!l) { flush(); continue }
       if ((m = l.match(/^\{\{biz:(.+)\}\}$/))) { flush(); out.push(bizList(m[1].trim())); continue }
-      if ((m = l.match(/^(#{2,3})\s+(.+)/))) { flush(); out.push(`<h${m[1].length}>${inl(m[2])}</h${m[1].length}>`); continue }
-      if ((m = l.match(/^[-*]\s+(.+)/)) || (m = l.match(/^\d+[.)]\s+(.+)/))) { const t = /^\d/.test(l) ? 'ol' : 'ul'; if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } if (!list || list.t !== t) { if (list) flush(); list = { t, i: [] } } list.i.push(m[1]); continue }
-      if (list) flush(); para.push(l) }
-    flush(); return out.join('\n') };
+      if ((m = l.match(/^>\s?(.*)/))) { flushP(); flushL(); (quote ||= []).push(m[1]); continue }
+      if ((m = l.match(/^(#{2,3})\s+(.+)/))) { flush(); if (m[1] === '##') { const id = 's' + (toc.length + 1); toc.push([id, m[2]]); out.push(`<h2 id="${id}"><span class="hn">${toc.length}</span>${inl(m[2])}</h2>`) } else out.push(`<h3>${inl(m[2])}</h3>`); continue }
+      if ((m = l.match(/^[-*]\s+(.+)/)) || (m = l.match(/^\d+[.)]\s+(.+)/))) { const t = /^\d/.test(l) ? 'ol' : 'ul'; flushP(); flushQ(); if (list && list.t !== t) flushL(); (list ||= { t, i: [] }).i.push(m[1]); continue }
+      flushL(); flushQ(); para.push(l) }
+    flush(); return { html: out.join('\n'), toc, words: src.replace(/\{\{[^}]+\}\}/g, '').split(/\s+/).length } };
+  const ACSS = `<style>.ah{border-radius:22px;padding:26px 22px 22px;margin:0 0 14px;color:#fff;position:relative;overflow:hidden;box-shadow:0 8px 24px rgba(20,40,90,.18)}
+.ah:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12)}
+.ah .ae{font-size:54px;line-height:1;display:block;margin-bottom:10px;position:relative;z-index:1}.ah h1{color:#fff;font-size:27px;position:relative;z-index:1}
+.ah p{margin:8px 0 0;opacity:.92;position:relative;z-index:1}.ah .bc{font-size:13px;opacity:.85;margin-bottom:10px;position:relative;z-index:1}.ah .bc a{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;position:relative;z-index:1}.chips span{background:rgba(255,255,255,.2);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.key{background:var(--kc);border-radius:14px;padding:12px}.key i{font-style:normal;font-size:24px;display:block}.key b{display:block;font-size:14.5px;line-height:1.35;margin-top:4px}
+.toc ol{margin:0;padding-left:20px}.toc li{margin:5px 0}.toc a{text-decoration:none;font-weight:600}
+.art{font-size:16.5px;line-height:1.65}.art h2{display:flex;align-items:center;gap:10px;font-size:20px;margin:26px 0 10px;scroll-margin-top:12px}
+.art h2 .hn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:15px}.art h3{font-size:17px;margin:18px 0 6px}
+ul.chk{list-style:none;padding:0}ul.chk li{position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed #e5e9f2}ul.chk li:last-child{border:0}
+ul.chk li:before{content:"✓";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--kc);color:var(--ac);font-weight:800;display:grid;place-items:center;font-size:13px}
+ol.steps{list-style:none;padding:0;counter-reset:st}ol.steps li{counter-increment:st;position:relative;padding:10px 12px 10px 50px;margin:8px 0;background:#f6f8fc;border-radius:14px}
+ol.steps li:before{content:counter(st);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:9px;background:var(--ac);color:#fff;font-weight:800;display:grid;place-items:center}
+.tip{display:flex;gap:12px;background:#fff8e1;border-left:5px solid #f5b400;border-radius:14px;padding:14px;margin:16px 0}.tip.warn{background:#fff0f0;border-color:#e03131}.tip-i{font-size:24px;line-height:1}
+.bz{background:linear-gradient(180deg,#f2f6ff,#fff);border:1px solid #dfe7fb;border-radius:18px;padding:14px;margin:18px 0}.bz-h{font-weight:800;margin-bottom:8px}
+.bz-c{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px;margin:8px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.bz-a{flex:none;width:42px;height:42px;border-radius:12px;color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}.bz-t{flex:1;min-width:0;text-decoration:none;color:#111827}.bz-t b{display:block}.bz-t small{display:block;color:#6b7280;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bz-p{flex:none;width:40px;height:40px;border-radius:50%;background:#e7f7ee;display:grid;place-items:center;text-decoration:none;font-size:18px}.bz-all{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none}
+details.src summary{cursor:pointer;font-weight:700;color:#374151}details.src li{font-size:14px;word-break:break-all}
+.cta{background:linear-gradient(135deg,#1E5BD8,#7b4fe0);color:#fff;border-radius:20px;padding:20px;margin:0 0 14px}.cta h2{color:#fff}.cta p{opacity:.9;margin:4px 0 6px}.cta .btn{background:#fff;color:#1E5BD8!important}
+.gt{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.gtile{display:block;border-radius:18px;padding:16px;color:#fff!important;text-decoration:none;min-height:150px;position:relative;overflow:hidden;box-shadow:0 4px 14px rgba(20,40,90,.15)}
+.gtile i{font-style:normal;font-size:38px;display:block;margin-bottom:8px}.gtile b{display:block;font-size:16px;line-height:1.3}.gtile small{display:block;opacity:.85;margin-top:6px;font-size:12.5px}</style>`;
+  const tint = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})` };
+  const grad = c => `linear-gradient(135deg,${c},${tint(c, .75)})`;
   const arts = [];
   for (const f of files) {
     const txt = await readFile('articles/' + f, 'utf8'), fm = txt.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); if (!fm) continue;
-    const meta = { sources: [] }; let inSrc = false;
-    for (const l of fm[1].split('\n')) { let m; if ((m = l.match(/^(\w+):\s*(.*)$/))) { inSrc = m[1] === 'sources'; if (!inSrc) meta[m[1]] = m[2].trim().replace(/^"|"$/g, '') } else if (inSrc && (m = l.match(/^\s*-\s*(https?:\/\/\S+)/))) meta.sources.push(m[1]) }
-    if (!meta.title || meta.draft === 'true' || (meta.date && meta.date > new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10))) continue;
-    const slug = f.replace(/\.md$/, ''), canon = `${SITE}/guide/${slug}/`;
-    arts.push({ ...meta, slug, canon, body: md(fm[2]) });
+    const meta = { sources: [], key: [] }; let inList = '';
+    for (const l of fm[1].split('\n')) { let m;
+      if ((m = l.match(/^(\w+):\s*(.*)$/))) { inList = ['sources', 'key'].includes(m[1]) ? m[1] : ''; if (!inList) meta[m[1]] = m[2].trim().replace(/^"|"$/g, '') }
+      else if (inList && (m = l.match(/^\s*-\s*(.+)$/))) meta[inList].push(m[1].trim()) }
+    meta.sources = meta.sources.filter(u => /^https?:\/\//.test(u));
+    if (!meta.title || meta.draft === 'true' || (meta.date && meta.date > today0)) continue;
+    const slug = f.replace(/\.md$/, ''), color = /^#[0-9a-f]{6}$/i.test(meta.color || '') ? meta.color : PAL[arts.length % PAL.length];
+    arts.push({ ...meta, slug, color, emoji: meta.emoji || '📘', canon: `${SITE}/guide/${slug}/`, r: md(fm[2]) });
   }
-  arts.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  arts.sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.slug.localeCompare(b.slug));
   for (const a of arts) {
+    const mins = Math.max(2, Math.round(a.r.words / 170));
     const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description || '', datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ru', author: { '@type': 'Organization', name: 'Philly Pulse', url: SITE }, publisher: { '@type': 'Organization', name: 'Philly Pulse', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/pics/icon-512.png` } }, image: [`${SITE}/pics/og-v2.jpg`], mainEntityOfPage: a.canon };
-    const more = arts.filter(x => x !== a).slice(0, 5);
-    const body = `<div class="card"><p class="muted"><a href="${SITE}/guide/">Полезное</a> · обновлено ${esc(a.updated || a.date)}</p><h1>${esc(a.title)}</h1>${a.description ? `<p class="muted">${esc(a.description)}</p>` : ''}</div>
-<div class="card art">${a.body}${a.sources.length ? `<h3>Источники</h3><ul>${a.sources.map(u => `<li><a href="${esc(u)}" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70))}</a></li>`).join('')}</ul>` : ''}<p class="muted">Информация проверена на дату обновления. Правила и цены меняются — уточняйте у официальных источников.</p></div>
-${more.length ? `<div class="card"><h2>Ещё полезное</h2><ul class="l">${more.map(x => `<li><a href="${x.canon}"><b>${esc(x.title)}</b></a></li>`).join('')}</ul></div>` : ''}`;
+    const more = arts.filter(x => x !== a).slice(0, 4);
+    const keys = a.key.map(k => { const [e, ...t] = k.split('|'); return t.length ? [e.trim(), t.join('|').trim()] : ['✅', k] });
+    const body = `${ACSS}<div style="--ac:${a.color};--kc:${tint(a.color, .1)}">
+<div class="ah" style="background:${grad(a.color)}"><div class="bc"><a href="${SITE}/guide/">📚 Полезное</a> › гид</div><span class="ae">${a.emoji}</span><h1>${esc(a.title)}</h1>${a.description ? `<p>${esc(a.description)}</p>` : ''}
+<div class="chips"><span>🗓 ${ruDate(a.updated || a.date)}</span><span>⏱ ${mins} мин чтения</span><span>✔️ Проверено по официальным источникам</span></div></div>
+${keys.length ? `<div class="card"><h2>⚡ Коротко о главном</h2><div class="keys">${keys.map(([e, t]) => `<div class="key"><i>${esc(e)}</i><b>${inl(t)}</b></div>`).join('')}</div></div>` : ''}
+${a.r.toc.length > 2 ? `<div class="card toc"><h2>📑 Содержание</h2><ol>${a.r.toc.map(([id, t]) => `<li><a href="#${id}">${esc(t.replace(/\*\*/g, ''))}</a></li>`).join('')}</ol></div>` : ''}
+<div class="card art">${a.r.html}
+${a.sources.length ? `<details class="src"><summary>🔗 Источники (${a.sources.length})</summary><ul>${a.sources.map(u => `<li><a href="${esc(u)}" rel="noopener" target="_blank">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 80))}</a></li>`).join('')}</ul></details>` : ''}
+<p class="muted">Информация проверена на дату обновления. Правила и цены меняются — уточняйте у официальных источников.</p></div>
+<div class="cta"><h2>📱 Вся русскоязычная Филадельфия в одном приложении</h2><p>Справочник бизнесов, афиша, объявления, работа и новости — бесплатно.</p><a class="btn" href="${SITE}/?from=guide">Открыть Philly Pulse</a></div>
+${more.length ? `<div class="card"><h2>📚 Читайте также</h2><div class="gt">${more.map(x => `<a class="gtile" style="background:${grad(x.color)}" href="${x.canon}"><i>${x.emoji}</i><b>${esc(x.title)}</b></a>`).join('')}</div></div>` : ''}</div>`;
     await mkdir('pages/guide/' + a.slug, { recursive: true });
-    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body.replace('<div class="card art">', '<style>.art h2{margin-top:18px}.art li{margin:4px 0}</style><div class="card art">'), ld));
+    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body, ld));
     urls.push(a.canon);
   }
+  await writeFile('pages/articles.json', JSON.stringify({ updated: new Date().toISOString(), items: arts.map(a => ({ slug: a.slug, title: a.title, desc: a.description || '', emoji: a.emoji, color: a.color, date: a.updated || a.date, url: a.canon })) }));
   if (arts.length) {
     await mkdir('pages/guide', { recursive: true });
-    await writeFile('pages/guide/index.html', shell('Полезное для русскоязычных в Филадельфии — гиды и советы | Philly Pulse', 'Практические гиды на русском: врачи, документы, транспорт, дети, работа и жизнь в Филадельфии.', `${SITE}/guide/`,
-      `<div class="card"><h1>Полезное: жизнь в Филадельфии на русском</h1><p class="muted">Практические гиды со ссылками на официальные источники и русскоговорящих специалистов.</p><ul class="l">${arts.map(a => `<li><a href="${a.canon}"><b>${esc(a.title)}</b></a><div class="muted">${esc(a.description || '')}</div></li>`).join('')}</ul></div>`));
+    await writeFile('pages/guide/index.html', shell('Полезное для русскоязычных в Филадельфии — гиды и советы | Philly Pulse', 'Практические гиды на русском: документы, права, дети, налоги, врачи и жизнь в Филадельфии.', `${SITE}/guide/`,
+      `${ACSS}<div class="ah" style="background:${grad('#1E5BD8')}"><span class="ae">📚</span><h1>Полезное: жизнь в Филадельфии на русском</h1><p>Простые гиды с проверенными фактами, ссылками на официальные источники и русскоговорящих специалистов.</p><div class="chips"><span>📘 ${arts.length} гидов</span><span>🆕 Новые каждую неделю</span></div></div>
+<div class="gt">${arts.map(a => `<a class="gtile" style="background:${grad(a.color)}" href="${a.canon}"><i>${a.emoji}</i><b>${esc(a.title)}</b><small>${esc((a.description || '').length > 110 ? a.description.slice(0, 110).replace(/\s+\S*$/, '') + '…' : (a.description || ''))}</small></a>`).join('')}</div><div style="height:14px"></div>`));
     urls.push(`${SITE}/guide/`);
   }
   console.log('pages: articles', arts.length);
