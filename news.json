@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27T20:54:38.349Z",
+ "updated": "2026-12-27T20:56:05.738Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Посмотрите «Звездные войны: Новая надежда» с живым исполнением Филадельфийского оркестра в январе",
+   "s": "Посмотрите «Звездные войны: Новая надежда» на большом экране под живое исполнение музыки Джона Уильямса Филадельфийским оркестром в Центре Киммеля 21–23 января.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/star-wars-a-new-hope-concert-philadelphia-orchestra-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/POA_20251113_63_MargoReed.jpg",
+   "ts": 1798401843000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Мяч игры, три звезды и анализ количества снэпов: неделя 16, «Иглз» против «Тексанс»",
    "s": "В матче 16-й недели, проигранном «Хьюстон Тексанс», «Филадельфия Иглз» сыграли 59 снэпов в нападении и 68 — в защите. Давайте сразу перейдем к количеству снэпов, некоторым замечаниям и особому признанию.",
@@ -149,16 +159,6 @@
    "link": "https://www.phillyvoice.com/philly-sports-biggest-disappointments-2026-eagles-crumble-phillies-flyers-sixers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T041702Z_921856893_MT1USATODAY30660224_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
    "ts": 1798319058000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Наблюдение за «Иглз» в 2026 году: неделя 16",
-   "s": "Если бы сезон закончился сегодня (а он не закончится), «Иглз» получили бы право выбора одного из пяти лучших игроков на драфте НФЛ 2027 года. Что касается игр в остальной части лиги, болельщикам «Иглз» следует сосредоточиться на том, какие результаты будут наилучшими с точки зрения позиций на драфте.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-16-colts-titans-saints-chargers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-18T181332Z_1537206544_MT1USATODAY30123666_RTRMADP_3_NFL-NEW-ORLEAN.JPG",
-   "ts": 1798316130000,
    "ru": true,
    "sumDone": true
   },
