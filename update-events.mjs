@@ -249,7 +249,7 @@ await icalFeeds().catch(e => console.log('iCal feeds failed', e.message));
 // Event Cartel closes its site to robots (answers 403), so its shows come from a list
 // that Claude prepares by hand: manual-events.json (an array of events). Upload a new one any time.
 const manual = await readFile('manual-events.json', 'utf8').then(JSON.parse).catch(() => []);
-for (const e of manual) add({ title: e.title, date: e.date, time: e.time || '', place: e.place || '', link: e.link || '', src: e.src || 'вручную', hood: e.hood || 'ne', why: e.why || 'список вручную', ...(e.details ? { details: e.details } : {}), ...(e.price ? { price: e.price } : {}) });
+for (const e of manual) add({ title: e.title, date: e.date, time: e.time || '', place: e.place || '', link: e.link || '', src: e.src || 'вручную', hood: e.hood || 'ne', why: e.why || 'список вручную', ...(e.details ? { details: e.details } : {}), ...(e.price ? { price: e.price } : {}), ...(e.auto ? { auto: true } : {}) });
 console.log('manual-events.json:', manual.length, 'events');
 
 const today = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);

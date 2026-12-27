@@ -1666,7 +1666,7 @@ function dayCard(){
     (('speechSynthesis' in window)?'<button type="button" class="ph-say" data-act="say" data-v="'+esc(ph[0])+'">🔊 Послушать</button>':'')+'</div>'+'</section>';
 }
 function dirHome(){const e=document.getElementById(L('dir-ru','dir-uk'));return e?(e.tagName==='TEMPLATE'?e.innerHTML:e.textContent):''}
-function updHome(){
+function updHome(){loadEvBot();
   const list=$('#list'),sc=$('#scroll');if(!list)return;
   loadNews();loadAds();
   const N=S.news||{},ph=(N.philly||[]).slice(0,2),us=(N.us||[]).slice(0,1);
@@ -1870,7 +1870,7 @@ function venuesBox(){
   return '<div class="venues"><h3>'+ic('compass','h2i')+'Где проходят наши события</h3><div class="vsub">Площадки и афиши общины — загляните на их сайты</div>'+
    VENUES.map(v=>'<a href="'+v[3]+'" target="_blank" rel="noopener"><b>'+esc(v[0])+' ↗</b><span>'+esc(v[1])+' · '+esc(v[2])+'</span></a>').join('')+'</div>';
 }
-function updEvents(){
+function updEvents(){loadEvBot();
   const list=upcoming().filter(e=>inHood(e.hood));
   let html=list.length?evBrowse(list):'';
   html+=list.map((e,ix)=>{
@@ -2101,7 +2101,11 @@ function adbotHtml(){const A=S.ads,u=adsUrl();
 function evbotUrl(){const u=newsUrl();return u?u.replace(/news\.json(\?.*)?$/,'events.json'):''}
 let evbotTs=0,evbotBusy=false;
 async function loadEvBot(force){const u=evbotUrl();if(!u||evbotBusy||(!force&&Date.now()-evbotTs<15*60000))return;evbotBusy=true;evbotTs=Date.now();
-  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/300000),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.items)){S.evbot=j;refresh()}}}catch(e){}finally{evbotBusy=false}}
+  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/300000),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.items)){S.evbot=j;evAutoMerge();refresh()}}}catch(e){}finally{evbotBusy=false}}
+/* Events Claude checked by hand (manual-events.json, auto:true) are shown to every visitor without the owner publishing them. */
+function evAutoMerge(){const B=S.evbot;if(!B||!B.items)return;S.events=S.events||[];const today=new Date().toISOString().slice(0,10),t=x=>String(x||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
+  for(const it of B.items){if(!it.auto||!it.id||!it.title||it.date<today)continue;if(S.events.some(e=>e.id===it.id||(e.date===it.date&&t(e.title).slice(0,14)===t(it.title).slice(0,14))))continue;
+    const ev={id:it.id,title:it.title,date:it.date,time:it.time||'',place:it.place||'',hood:it.hood||'ne',details:it.details||'Билеты и подробности — по ссылке.',_local:true,auto:true};if(/^https:\/\//.test(it.link||''))ev.link=it.link;S.events.push(ev)}}
 function evbotSkip(){try{return JSON.parse(localStorage.getItem('pp.evskip')||'[]')}catch(e){return []}}
 function evbotList(){const B=S.evbot;if(!B||!B.items)return [];const today=new Date().toISOString().slice(0,10),sk=evbotSkip(),have=new Set((S.events||[]).map(e=>e.id));
   const t=x=>String(x||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
@@ -3220,7 +3224,7 @@ async function init(){
   db.collection('userMsgs').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).items||{}});S.rawMsgs=m;buildMsgs();refresh()},()=>{});
   db.collection('bizRecs').onSnapshot(s=>{const m={},c={};s.docs.forEach(d=>{const b=(d.data()||{}).biz||{};m[d.id]=b;Object.keys(b).forEach(k=>{if(b[k])c[k]=(c[k]||0)+1})});S.recs=m;S.recN=c;refresh()},()=>{});
   db.collection('deals').onSnapshot(s=>{S.deals=s.docs.map(d=>Object.assign({id:d.id},d.data()));mbMerge();refresh();setTimeout(newBizPop,2500);syncManualBiz()},fail);
-  db.collection('events').onSnapshot(s=>{S.events=s.docs.map(d=>Object.assign({id:d.id},d.data()));refresh()},fail);
+  db.collection('events').onSnapshot(s=>{S.events=s.docs.map(d=>Object.assign({id:d.id},d.data()));evAutoMerge();refresh()},fail);
   db.collection('rsvp').onSnapshot(s=>{const m={};s.docs.forEach(d=>{m[d.id]=(d.data()||{}).events||{}});S.rsvpAll=m;refresh()},fail);
   db.doc('config/payments').onSnapshot(d=>{S.cfg=d.exists?d.data():{};refresh()},()=>{});
   db.doc('config/news').onSnapshot(d=>{S.newsCfg=d.exists?d.data():{};loadNews(true);loadAds(true)},()=>{});
