@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-27T20:56:05.738Z",
+ "updated": "2026-12-28T01:00:27.123Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Отслеживание позиции «Иглз» в первом раунде драфта 2027 года",
+   "s": "Какой номер драфта НФЛ 2027 года получат «Иглз»? Мы будем следить за этим здесь.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-2027-first-round-draft-pick-position-tracker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-05T025038Z_776059413_MT1USATODAY30002882_RTRMADP_3_NFL-LOS-ANGELES.JPG",
+   "ts": 1798406647000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Леброн Джеймс не сыграет в матче «Сиксерс» — «Клипперс» в воскресенье",
+   "s": "Леброн Джеймс сыграет только один матч в Лос-Анджелесе в этом сезоне.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/lebron-james-ruled-out-sixers-clippers-sunday-76ers-news-analysis-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T005550Z_1381897631_MT1USATODAY30613353_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1798406008000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Посмотрите «Звездные войны: Новая надежда» с живым исполнением Филадельфийского оркестра в январе",
    "s": "Посмотрите «Звездные войны: Новая надежда» на большом экране под живое исполнение музыки Джона Уильямса Филадельфийским оркестром в Центре Киммеля 21–23 января.",
@@ -59,16 +79,6 @@
    "link": "https://www.phillyvoice.com/top-ten-local-sports-figures-2026-philly-lebron-james-jalen-hurts-kyle-schwarber-matvei-michkov/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-6354.jpg",
    "ts": 1798381981000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отслеживание позиции «Иглз» в первом раунде драфта 2027 года",
-   "s": "Какой номер драфта НФЛ 2027 года получат «Иглз»? Мы будем следить за этим здесь.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-2027-first-round-draft-pick-position-tracker/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-10-05T025038Z_776059413_MT1USATODAY30002882_RTRMADP_3_NFL-LOS-ANGELES.JPG",
-   "ts": 1798376152000,
    "ru": true,
    "sumDone": true
   },
@@ -149,16 +159,6 @@
    "link": "https://whyy.org/articles/philadelphia-last-firstival/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Philadelphia-last-firstival-1.jpeg",
    "ts": 1798322036000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Самые большие разочарования в спорте Филадельфии в 2026 году",
-   "s": "«Филлис» попытались повторить успех, но потерпели неудачу. «Иглз» потерпели крах. А «Флайерз» потерпели сокрушительное поражение.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-sports-biggest-disappointments-2026-eagles-crumble-phillies-flyers-sixers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-25T041702Z_921856893_MT1USATODAY30660224_RTRMADP_3_NFL-HOUSTON-TEX.JPG",
-   "ts": 1798319058000,
    "ru": true,
    "sumDone": true
   },
@@ -304,6 +304,36 @@
   }
  ],
  "us": [
+  {
+   "t": "Трамп заявляет, что не подпишет законопроект о контроле за экспортом чипов для ИИ, но он вступит в силу и без его подписи.",
+   "s": "Законопроект был единогласно принят Конгрессом на фоне недовольства обеих партий скандалом с Nvidia и тем, как администрация Трампа отреагировала на попадание технологий производителя чипов в Китай.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T025408Z_98567756_RC2MEPAZD5X4_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798409492000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Законодатели предостерегают Трампа от нападения на Кубу, поскольку США демонстрируют свою силу",
+   "s": "Вооруженные силы США проводят учения вблизи Кубы, а президент Кубы Мигель Диас-Канель настаивает на том, что его страна не сдастся. Отношения между США и Кубой ухудшились из-за ужесточения санкций со стороны США и серьезных ограничений в сфере энергетики, которые…",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+   "ts": 1798405930000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По меньшей мере 6 человек погибли в результате опрокидывания лодки у побережья Эквадора во время наводнений, связанных с Эль-Ниньо",
+   "s": "В декабре климатическое явление Эль-Ниньо вызвало сильные дожди в Эквадоре и Перу, которые привели к оползням и наводнениям в нескольких городах.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T195226Z_1872007452_RC29GPAJW0LE_RTRMADP_3_ECUADOR-LANDSLIDES-1024x683.jpg",
+   "ts": 1798405647000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Трамп нацелился на денежные переводы в Сомали в рамках новой меры по обеспечению национальной безопасности",
    "s": "Заявление Трампа прозвучало через неделю после того, как его администрация предприняла шаги по депортации более 4000 сомалийских беженцев, однако это действие было временно приостановлено судьей.",
@@ -481,36 +511,6 @@
    "link": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26360683193298-1024x683.jpg",
    "ts": 1798324530000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Данные AP свидетельствуют о том, что в ходе недавнего всплеска иммиграции резко увеличилось число женщин и детей среди мигрантов",
-   "s": "По данным, полученным и проанализированным исключительно агентством Associated Press, в период с октября 2018 года по июль 2025 года почти шесть из каждых десяти мигрантов, пересекших границу и выпущенных на территорию США, составляли женщины и дети.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351795303814-1024x683.jpg",
-   "ts": 1798323008000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Израиль заявляет, что в ходе первого за несколько месяцев удара вблизи столицы Ливана был поражен представитель «Хезболлы»",
-   "s": "Израильский удар произошел на фоне усиливающихся внутренних волнений в Ливане, где «Хезболла» ведет обостряющуюся борьбу за власть с правительством.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
-   "ts": 1798319358000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В результате израильского обстрела в Газе погибли по меньшей мере 4 человека, и другие новости Ближнего Востока",
-   "s": "По словам представителей органов здравоохранения, в результате израильского обстрела в Газе погибли по меньшей мере четыре человека. Между тем, в результате ударов в Йемене погибли по меньшей мере шесть человек. А «Хезболла» в Ливане возобновила протесты в Бейруте.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
-   "ts": 1798305196000,
    "ru": true,
    "sumDone": true
   }
