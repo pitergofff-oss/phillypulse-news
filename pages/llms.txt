@@ -1,0 +1,78 @@
+# Philly Pulse
+
+> Philly Pulse (phillypulse.app) — бесплатное приложение и сайт для русскоязычных и украиноязычных жителей Филадельфии, Bucks County и Montgomery County: справочник русскоговорящих бизнесов и специалистов (врачи, стоматологи, юристы, бухгалтеры, садики, салоны красоты, автосервисы, магазины, церкви и общины), афиша событий, объявления, работа, новости и практические гиды на русском. Free Russian-language community app for Philadelphia: directory of Russian-speaking businesses, events, classifieds and guides.
+
+Факты в гидах проверены по официальным источникам (pa.gov, phila.gov, irs.gov и др.), ссылки на них — внизу каждой статьи. Данные о бизнесах — с их официальных сайтов и из открытых источников; адрес и телефон лучше уточнять перед визитом.
+
+## Главное
+- [Приложение Philly Pulse](https://phillypulse.app/): лента объявлений, афиша, справочник, новости
+- [Справочник русскоговорящих бизнесов](https://phillypulse.app/biz/): все категории
+- [Полезное — гиды на русском](https://phillypulse.app/guide/): документы, права, дети, налоги и жизнь в Филадельфии
+
+## Гиды
+- [Налоги в Филадельфии: где подать декларацию бесплатно в 2027 году](https://phillypulse.app/guide/besplatnaya-pomosch-s-nalogami-filadelfiya/): Бесплатная помощь с налоговой декларацией в Филадельфии — VITA, Campaign for Working Families, городские программы. Кому положено, что взять с собой и когда русскоязычный бухгалтер выгоднее.
+- [Детский сад в Филадельфии: бесплатный pre-K и субсидия Child Care Works](https://phillypulse.app/guide/detskiy-sad-filadelfiya-subsidiya/): Как устроить ребёнка в садик в Филадельфии дешевле: бесплатный PHLpreK для 3–4 лет без ограничений по доходу и субсидия штата Child Care Works. Плюс русскоязычные садики.
+- [Переехали в Пенсильванию: как поменять права и поставить машину на учёт](https://phillypulse.app/guide/prava-i-nomera-novyy-zhitel-pensilvanii/): Сроки, документы и порядок обмена прав другого штата и регистрации машины в Пенсильвании — простым языком, со ссылками на PennDOT.
+- [REAL ID в Пенсильвании: нужен ли он, какие документы и сколько стоит](https://phillypulse.app/guide/real-id-v-pensilvanii/): Что такое REAL ID, кому он нужен для полётов по США, какие документы принести в PennDOT, сколько стоит и как получить его в тот же день.
+
+## Категории справочника
+- [Детский сад, присмотр за детьми](https://phillypulse.app/biz/c/detskiy-sad-prismotr-za-detmi/): 21
+- [Риелтор](https://phillypulse.app/biz/c/rieltor/): 20
+- [Салон красоты, парикмахерская](https://phillypulse.app/biz/c/salon-krasoty-parikmakherskaya/): 20
+- [Автомастерская, ремонт двигателя](https://phillypulse.app/biz/c/avtomasterskaya-remont-dvigatelya/): 18
+- [Окулист и оптика](https://phillypulse.app/biz/c/okulist-i-optika/): 17
+- [Ресторан](https://phillypulse.app/biz/c/restoran/): 16
+- [Церковь, религиозная община](https://phillypulse.app/biz/c/tserkov-religioznaya-obschina/): 14
+- [Кузовной ремонт и покраска](https://phillypulse.app/biz/c/kuzovnoy-remont-i-pokraska/): 7
+- [Гастроном, продуктовый магазин](https://phillypulse.app/biz/c/gastronom-produktovyy-magazin/): 7
+- [Нотариус](https://phillypulse.app/biz/c/notarius/): 6
+- [Семейный врач, терапевт](https://phillypulse.app/biz/c/semeynyy-vrach-terapevt/): 5
+- [Психолог, психотерапевт](https://phillypulse.app/biz/c/psikholog-psikhoterapevt/): 5
+- [Помощь иммигрантам](https://phillypulse.app/biz/c/pomosch-immigrantam/): 5
+- [Спа-салон](https://phillypulse.app/biz/c/spa-salon/): 4
+- [Медицинский центр, клиника](https://phillypulse.app/biz/c/meditsinskiy-tsentr-klinika/): 4
+- [Страхование](https://phillypulse.app/biz/c/strakhovanie/): 4
+- [Стоматология](https://phillypulse.app/biz/c/stomatologiya/): 3
+- [Синагога, еврейская община](https://phillypulse.app/biz/c/sinagoga-evreyskaya-obschina/): 3
+- [Аптека](https://phillypulse.app/biz/c/apteka/): 3
+- [Номера и регистрация авто](https://phillypulse.app/biz/c/nomera-i-registratsiya-avto/): 3
+- [Гинеколог](https://phillypulse.app/biz/c/ginekolog/): 3
+- [Адвокат по травмам](https://phillypulse.app/biz/c/advokat-po-travmam/): 3
+- [Иммиграционный адвокат](https://phillypulse.app/biz/c/immigratsionnyy-advokat/): 3
+- [Физиотерапия](https://phillypulse.app/biz/c/fizioterapiya/): 2
+- [Дневной центр для взрослых](https://phillypulse.app/biz/c/dnevnoy-tsentr-dlya-vzroslykh/): 2
+- [Косметолог](https://phillypulse.app/biz/c/kosmetolog/): 2
+- [Банкетный зал](https://phillypulse.app/biz/c/banketnyy-zal/): 2
+- [Кардиолог](https://phillypulse.app/biz/c/kardiolog/): 2
+- [Подолог](https://phillypulse.app/biz/c/podolog/): 2
+- [Хиропрактик](https://phillypulse.app/biz/c/khiropraktik/): 2
+- [Педиатр](https://phillypulse.app/biz/c/pediatr/): 2
+- [Продажа автомобилей](https://phillypulse.app/biz/c/prodazha-avtomobiley/): 2
+- [Бухгалтер, налоги](https://phillypulse.app/biz/c/bukhgalter-nalogi/): 2
+- [Маникюр и педикюр](https://phillypulse.app/biz/c/manikyur-i-pedikyur/): 2
+- [Туристическое агентство](https://phillypulse.app/biz/c/turisticheskoe-agentstvo/): 2
+- [Мастер на час](https://phillypulse.app/biz/c/master-na-chas/): 2
+- [Дизайн жилых и коммерческих интерьеров](https://phillypulse.app/biz/c/dizayn-zhilykh-i-kommercheskikh-intererov/): 1
+- [Уход на дому](https://phillypulse.app/biz/c/ukhod-na-domu/): 1
+- [Мясной магазин](https://phillypulse.app/biz/c/myasnoy-magazin/): 1
+- [Шиномонтаж и шины](https://phillypulse.app/biz/c/shinomontazh-i-shiny/): 1
+- [Курсы английского и языков](https://phillypulse.app/biz/c/kursy-angliyskogo-i-yazykov/): 1
+- [Полы и плитка](https://phillypulse.app/biz/c/poly-i-plitka/): 1
+- [Пекарня](https://phillypulse.app/biz/c/pekarnya/): 1
+- [Репетиторы](https://phillypulse.app/biz/c/repetitory/): 1
+- [Адвокат по банкротству](https://phillypulse.app/biz/c/advokat-po-bankrotstvu/): 1
+- [Кухни и ванные](https://phillypulse.app/biz/c/kukhni-i-vannye/): 1
+- [Кейтеринг](https://phillypulse.app/biz/c/keytering/): 1
+- [Общественная организация](https://phillypulse.app/biz/c/obschestvennaya-organizatsiya/): 1
+- [Барбершоп](https://phillypulse.app/biz/c/barbershop/): 1
+- [Цветы](https://phillypulse.app/biz/c/tsvety/): 1
+- [Курсы и обучение профессии](https://phillypulse.app/biz/c/kursy-i-obuchenie-professii/): 1
+- [Другое](https://phillypulse.app/biz/c/drugoe/): 1
+- [Дом престарелых, assisted living](https://phillypulse.app/biz/c/dom-prestarelykh-assisted-living/): 1
+- [Автостёкла](https://phillypulse.app/biz/c/avtostekla/): 1
+- [Банк, кредитный союз](https://phillypulse.app/biz/c/bank-kreditnyy-soyuz/): 1
+- [Спортивная секция, единоборства](https://phillypulse.app/biz/c/sportivnaya-sektsiya-edinoborstva/): 1
+- [Мечеть, исламский центр](https://phillypulse.app/biz/c/mechet-islamskiy-tsentr/): 1
+
+## Optional
+- [Карта сайта](https://phillypulse.app/sitemap.xml)
