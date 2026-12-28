@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-28T19:39:36.570Z",
+ "updated": "2026-12-28T22:22:26.514Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Избранные должностные лица Филадельфии раскритиковали нападение на Кубу, а активисты провели акцию протеста у здания мэрии",
+   "s": "Губернатор Джош Шапиро назвал удары «неспровоцированным нападением», а член Палаты представителей США Брайан Фицпатрик заявил, что администрация Трампа действовала незаконно.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/cuba-attack-philadelphia-protest-activists/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/cuba-attacks-ap-122826.jpg",
+   "ts": 1798493757000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Корреспондент Нора Мучаник, проработавшая 31 год на канале 6ABC, скончалась в возрасте 69 лет",
+   "s": "По сообщению телеканала, в понедельник в возрасте 69 лет скончалась Нора Муханик, многолетняя репортерка 6ABC, которая освещала события в Нью-Джерси в течение 31 года работы в Action News. Уроженка Саут-Амбоя возглавляла освещение урагана «Сэнди» на канале в 2012 году.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/6abc-reporter-nora-muchanic-dies-action-news/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122826_Nora_Muchanic.png",
+   "ts": 1798492925000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Action News скорбит о потере давнего корреспондента из Нью-Джерси Норы Муханик",
+   "s": "Талант Муканик рассказывать истории привлек внимание Action News, и в 1986 году она стала корреспондентом 6abc в Трентоне.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/action-news-mourns-loss-of-longtime-n-j-correspondent-nora-muchanic/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/nora-muchanic-6abc-122826.png",
+   "ts": 1798492281000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пик метеорного потока Квадрантиды приходится на ночь воскресенья. Вот когда его можно будет наблюдать в окрестностях Филадельфии",
+   "s": "Пик метеорного потока Квадрантиды придется на 3 января в районе Филадельфии. Узнайте, когда наблюдать за яркими болидами и как получить более качественный обзор.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/quadrantid-meteor-shower-2027-philadelphia-when-to-watch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/stanislao-d-ambrosio-U99STX8A9vE-unsplash.jpg",
+   "ts": 1798489405000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "На этой неделе Jefferson Health может выйти из сети Independence Blue Cross. Что нужно знать",
    "s": "У крупнейшей системы здравоохранения и крупнейшей медицинской страховой компании в регионе Филадельфии осталось всего несколько дней […] Публикация «Jefferson Health может выйти из сети Independence Blue Cross на этой неделе. Вот что нужно знать» впервые опубликована на сайте Billy Penn at WHYY.",
@@ -9,6 +49,26 @@
    "link": "https://billypenn.com/2026/12/28/jefferson-health-ibx-contract-dispute-patient-coverage-update/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/02/IMG_6133-scaled.jpeg?fit=1024%2C768&ssl=1",
    "ts": 1798486800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Мужчине предъявлено обвинение спустя 33 года после убийства подростка на станции SEPTA в Лэнсдейле",
+   "s": "53-летний Скотт Хатчинс был обвинен в рамках расследования нераскрытого дела о смерти 18-летней Джули Барньок, произошедшей в 1993 году на станции SEPTA в Лэнсдейле. По словам прокуроров округа Монтгомери, ДНК-улики связывают Хатчинса с преступлением.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/julie-barnyock-lansdale-homicide-cold-case-man-charged/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122826_Julie_Barnyock.jpg",
+   "ts": 1798484806000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Рисуйте портреты и потягивайте коктейли на вечернем мероприятии PAFA в январе",
+   "s": "Мероприятие «Пятницы после 5» в Пенсильванской академии изящных искусств возвращается 8 января. Вас ждут портретная живопись, музыка и доступ в галерею после закрытия за 15 долларов. Еда и коктейли оплачиваются дополнительно.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/pafa-fridays-after-5-portrait-painting-philadelphia-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Pennsylvania_Academy_of_the_Fine_Arts_1.jpg",
+   "ts": 1798483718000,
    "ru": true,
    "sumDone": true
   },
@@ -104,53 +164,33 @@
   },
   {
    "t": "Чемпионат NAGA Philadelphia Grappling Championship пройдет в Университете Темпл в феврале",
-   "s": "",
+   "s": "Чемпионат NAGA Philadelphia Grappling Championship пройдет 6 февраля в комплексе Star при Университете Темпл. Узнайте расписание поединков, стоимость билетов для зрителей и порядок регистрации.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/naga-philadelphia-grappling-championship-2027-temple-university/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/jonathan-borba-gwe7WS3nwOo-unsplash.jpg",
    "ts": 1798474657000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Обзор новостей WHYY за 2026 год: Часть 1. Подача новостей",
-   "s": "",
+   "s": "В 22-м выпуске программы The Source представлены лучшие репортажи WHYY News за 2026 год. Среди сюжетов, вызвавших интерес аудитории, — борьба жителей Филадельфии за сохранение экспозиции «Дом президента» после того, как президент Дональд Трамп издал указ о ее демонтаже…",
    "src": "WHYY",
    "link": "https://whyy.org/episodes/the-source-episode-22/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/the-source-logo_1920x108086.jpg",
    "ts": 1798473781000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Ведение дневника о прошлых этапах жизни может помочь облегчить депрессию. Вот несколько полезных подсказок.",
-   "s": "",
+   "s": "Ведение дневника как способ поразмышлять о прошлых этапах жизни и попытаться осмыслить их может помочь облегчить депрессию. Новое исследование также показывает, что такой вид ведения дневника с описанием событий под руководством специалиста может помочь людям почувствовать более тесную связь со своим прошлым и будущим «я».",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/journaling-mental-health-depression-benefits/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/122826JournalingDepression.jpg",
    "ts": 1798473297000,
    "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Моделирование драфта только для «Иглз», выпуск с выбором 5 лучших игроков",
-   "s": "У «Филадельфия Иглз» осталось две игры в календаре, и они, скорее всего, закончат сезон с результатом 4–13, что даст им право на выбор одного из пяти лучших игроков на драфте НФЛ 2027 года, а также дополнительный выбор в первом раунде от «Джексонвилл Джагуарс». Итак, давайте посмотрим в будущее и начнем строить прогнозы…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-only-mock-draft-top-5-pick-edition-colin-simmons-greg-johnson-lance-heard/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-11-16T061450Z_2013185759_MT1USATODAY27602826_RTRMADP_3_NCAA-FOOTBALL-.JPG",
-   "ts": 1798471106000,
-   "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "5 мыслей о «Сиксерс»: Джоэл Эмбиид вернулся, календарь становится легче и многое другое",
-   "s": "",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-jared-mccain-nba-trade-rumors-miles-deuce-mcbride-labaron-philon-jr/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-07T005610Z_711369462_MT1USATODAY30294858_RTRMADP_3_NBA-PHILADELP_jqwwIFT.JPG",
-   "ts": 1798468455000,
-   "ru": true,
-   "sumDone": false
   },
   {
    "t": "Последний прогноз: ожидается сильный северо-восточный циклон в районе Филадельфии; в Нью-Джерси объявлено чрезвычайное положение",
@@ -199,26 +239,6 @@
    "link": "https://whyy.org/articles/3-chester-county-communities-tax-incentives-2027/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/united-states-department-of-the-treasury-scaled.jpg",
    "ts": 1798452049000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "10 статистических показателей, которые определили спорт в Филадельфии в 2026 году",
-   "s": "10 статистических показателей, которые определили 2026 год для спорта в Филадельфии.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/10-stats-defined-philly-sports-2026-eagles-sixers-flyers-phillies-union-lebron-james--joel-embiid-saquon-barkley/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-09-21T225742Z_940851667_MT1USATODAY27141280_RTRMADP_3_NFL-LOS-ANGELES.JPG",
-   "ts": 1798452000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сотрудники PhillyVoice выбирают любимые фильмы 2026 года",
-   "s": "Чтобы отметить год в кино, мы составили рейтинг наших любимых фильмов 2026 года. «Одиссея», «Ты можешь видеть всё» и «Клубный тусовщик» были популярными выборами.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/best-movies-2026-odyssey-you-can-see-everything-club-kid/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122326_staff_picks_the_odyssey.jpg",
-   "ts": 1798452000000,
    "ru": true,
    "sumDone": true
   },
@@ -273,26 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "Последний из 52 фестивалей Firstival в Филадельфии посвящен культовым блюдам и друзьям, приобретенным по пути",
-   "s": "Преданным поклонникам, известным как «первачи», сериал подарил друзей, воспоминания и чувство принадлежности.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-last-firstival/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Philadelphia-last-firstival-1.jpeg",
-   "ts": 1798322036000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Кардинал Джастин Ригали, бывший архиепископ Филадельфии, скончался в возрасте 91 года",
-   "s": "В 1985 году он стал архиепископом, в 1994 году был назначен архиепископом Сент-Луиса, а в 2003 году — архиепископом Филадельфии.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/cardinal-justin-rigali-philadelphia-archbishop-dead/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/justin-regali.jpg",
-   "ts": 1798308421000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Как молодые люди, находящиеся под опекой в Филадельфии, могут получить необходимые документы?",
    "s": "Ричетт Уолтон, которая провела годы в приемных семьях, поняла, что это не всегда легко […] Сообщение «Как молодые люди, находящиеся под опекой в Филадельфии, могут получить основные документы?» впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -304,6 +304,66 @@
   }
  ],
  "us": [
+  {
+   "t": "По данным Министерства здравоохранения Газы, число погибших палестинцев в результате войны между Израилем и ХАМАС достигло 75 000 человек.",
+   "s": "По данным Министерства здравоохранения Газы, опубликованным в понедельник, число погибших палестинцев в результате войны между Израилем и ХАМАС достигло 75 000 человек. При этом военные операции Израиля продолжаются под руководством нового израильского правительства премьер-министра Гади Айзенкота, несмотря на хрупкое перемирие.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T144924Z_945454748_RC2TCPAB8QLL_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x682.jpg",
+   "ts": 1798495473000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Солнечное затмение, гигантский астероид и посадка луноходов: 2027 год обещает стать еще одним важным годом в космосе",
+   "s": "Солнечное затмение будет наблюдаться в 10 странах, а астероид пролетит рядом с Землей, но на безопасном расстоянии.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T034130Z_1216067818_RC2QEPANH8PY_RTRMADP_3_CHRISTMAS-SEASON-ARGENTINA-1024x688.jpg",
+   "ts": 1798491543000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По предварительным официальным данным, победу на президентских выборах в Сербии одержал Радомир Саичич",
+   "s": "Предварительные официальные результаты, опубликованные в понедельник, подтвердили убедительную победу профессора химии Радомира Саичича на состоявшихся в минувшие выходные президентских выборах в Сербии, что вновь продемонстрировало доминирование студенческого движения спустя два месяца после того, как оно свергло правительство бывшего авторитарного лидера…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T211650Z_50562835_RC2KGPA9IVEI_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
+   "ts": 1798490181000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ВИДЕО: После ударов США по Кубе Трамп заявил режиму, что было бы «глупо» мстить",
+   "s": "Трамп попытался оправдать удары, заявив на пресс-конференции, что у Кубы есть беспилотники, которые могут добраться до Соединенных Штатов «за считанные минуты» и представляют «прямую угрозу» для территории США. Он не предоставил никаких доказательств.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162352Z_962816829_RC23HPATPEEE_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798487802000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Демократы обещают обуздать Трампа в вопросе Кубы, как только придут к власти в Конгрессе",
+   "s": "Демократы выступают против ночных ударов президента Дональда Трампа по Кубе, которые были нанесены всего за несколько дней до того, как они возьмут под свой контроль Палату представителей и Сенат.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T232243Z_656834361_RC2B5PAWR4NN_RTRMADP_3_USA-CONGRESS-SPORTS-1024x683.jpg",
+   "ts": 1798487245000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сбои в авиасообщении по всей Америке после нападения США на Кубу",
+   "s": "В понедельник на Кубе и в основных пунктах отправления рейсов на остров в США, включая Майами, участились отмены и задержки рейсов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T232049Z_1165019831_RC2WFPACB3KC_RTRMADP_3_USA-WEATHER-1024x683.jpg",
+   "ts": 1798486572000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Трамп ссылается на доктрину Монро, чтобы оправдать нападение на Кубу. Вот ее история",
    "s": "Президенты Джеймс Монро и Теодор Рузвельт помогли сформировать политику, которая оправдывает вмешательство США в дела Латинской Америки и других регионов. Но Трамп вывел эту идею на совершенно новый уровень.",
@@ -385,27 +445,6 @@
    "sumDone": true
   },
   {
-   "t": "Проснувшись от звуков взрывов во время нападения США, кубинцы опасаются того, что будет дальше",
-   "s": "Некоторые кубинцы проявили неповиновение перед лицом нападений, в то время как другие надеялись, что они могут привести к переменам.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/awoken-by-the-sounds-of-explosions-of-u-s-attack-cubans-fear-what-will-come-next",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T155810Z_1614680304_RC23HPAVRJKD_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
-   "ts": 1798478869000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Шесть человек госпитализированы после стрельбы в сикхском храме в Северной Калифорнии",
-   "s": "В офисе шерифа сообщили, что во время стрельбы присутствовали сотни людей, и следователи считают, что это было спланированное нападение.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/03/2021-01-17T163923Z_220380404_MT1USATODAY15446809_RTRMADP_3_NEWS-INAUGURATION-HEIGHTENED-SECURITY-AND-INAUGURATION-PREPARATION-IN-WASHINGTON-DC.jpg",
-   "ts": 1798477487000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
    "t": "Фотографии: последствия и реакция на удары США по Кубе",
    "s": "Президент Трамп заявил, что американские военные атаковали и уничтожили кубинский завод по производству беспилотников и военно-морскую верфь в порту Гаваны.",
    "src": "NPR",
@@ -416,54 +455,14 @@
    "sumDone": true
   },
   {
-   "t": "Мощные штормы приносят сильные дожди и снег на восточное и западное побережья",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T140759Z_1095272309_RC21HPAZR622_RTRMADP_3_USA-WEATHER-1024x683.jpg",
-   "ts": 1798474097000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Вот почему эксперты утверждают, что нападение США на Кубу нарушает международное право",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T132442Z_754511811_RC21HPA4JNBN_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
-   "ts": 1798473077000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "Любители веселья заполонили район Майами Литл-Гавана, чтобы отпраздновать удары США по Кубе",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T135714Z_1227466589_RC20HPA1DIYK_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1024x695.jpg",
-   "ts": 1798470945000,
-   "ru": true,
-   "sumDone": false
-  },
-  {
    "t": "Мировые лидеры реагируют на нападение США на Кубу, в основном осуждая его",
-   "s": "",
+   "s": "От союзника США — Франции — до региональных держав Мексики и Бразилии — международное осуждение последовало незамедлительно после того, как США минувшей ночью нанесли «высокоточный удар» по Кубе.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
    "ts": 1798470024000,
    "ru": true,
-   "sumDone": false
-  },
-  {
-   "t": "СМОТРИТЕ: Трамп проводит пресс-конференцию после военного удара США по Кубе",
-   "s": "",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T025408Z_98567756_RC2MEPAZD5X4_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798468044000,
-   "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "США нанесли удар по Кубе. Кроме того, компании Megaspeed предъявлены обвинения в предполагаемых незаконных поставках чипов.",

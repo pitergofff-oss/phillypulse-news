@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:40:56.390Z",
+ "updated": "2026-12-28T22:23:27.810Z",
  "weather": [
   {
    "key": "nws:urn:oid:2.49.0.1.840.0.363187bf8c490fcf4af38ff68cd1c97b0fddf308.002.1",
@@ -21,17 +21,6 @@
    "severity": "Severe",
    "starts": "2026-12-28T13:29:00-05:00",
    "ends": "2026-12-29T06:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.026c086e996e0925da1caf489ab5772793755010.007.1",
-   "event": "Coastal Flood Advisory",
-   "title": "Подтопление у реки",
-   "ru": "Предупреждение о затоплении прибрежных районов, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 28 декабря в 04:10 EST и действующее до 28 декабря 20:00 EST",
-   "en": "Coastal Flood Advisory issued December 28 at 4:10AM EST until December 28 at 8:00PM EST by NWS Mount Holly NJ",
-   "severity": "Minor",
-   "starts": "2026-12-28T15:00:00-05:00",
-   "ends": "2026-12-28T20:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   }
  ],
