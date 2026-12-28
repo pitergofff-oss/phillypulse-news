@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-28T22:57:56.673Z",
+ "updated": "2026-12-28T23:19:03.270Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Muslim leaders press for thorough investigation into 'suspicious' fire at Siddiq's Water Ice",
+   "s": "Muslim leaders have called for a thorough investigation into a 'suspicious' fire at Siddiq's Water Ice in Center City. The Philadelphia Fire Department has not released a cause, but CAIR fears it could be arson.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/siddiqs-water-ice-fire-arson-anti-muslim-crime/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122826_siddiqs_water_ice_fire.jpg",
+   "ts": 1798497539000,
+   "ru": false
+  },
+  {
+   "t": "Члены Конгресса США назвали военные удары по Кубе «безумием» и незаконными",
+   "s": "Члены Конгресса от Пенсильвании и Нью-Джерси осудили военные удары администрации Трампа по Кубе, заявив, что он нарушил Закон о военных полномочиях. Это восьмая страна, которую Трамп бомбил с 2025 года.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/pa-congress-reaction-us-military-cuba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122826_us_congress_cuba.JPG",
+   "ts": 1798496887000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Избранные должностные лица Филадельфии раскритиковали нападение на Кубу, а активисты провели акцию протеста у здания мэрии",
    "s": "Губернатор Джош Шапиро назвал удары «неспровоцированным нападением», а член Палаты представителей США Брайан Фицпатрик заявил, что администрация Трампа действовала незаконно.",
@@ -143,16 +162,6 @@
    "sumDone": true
   },
   {
-   "t": "Члены Конгресса США назвали военные удары по Кубе «безумием» и незаконными",
-   "s": "Члены Конгресса от Пенсильвании и Нью-Джерси осудили военные удары администрации Трампа по Кубе, заявив, что он нарушил Закон о военных полномочиях. Это восьмая страна, которую Трамп бомбил с 2025 года.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/pa-congress-reaction-us-military-cuba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122826_us_congress_cuba.JPG",
-   "ts": 1798476517000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Отслеживание победных бросков «Сиксерс» в сезоне 2026/27 с таблицей лидеров и видео",
    "s": "Считайте это универсальным источником видео и статистики, демонстрирующих склонность «Сиксерс» к броскам на последних секундах.",
    "src": "PhillyVoice",
@@ -179,16 +188,6 @@
    "link": "https://whyy.org/episodes/the-source-episode-22/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/the-source-logo_1920x108086.jpg",
    "ts": 1798473781000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ведение дневника о прошлых этапах жизни может помочь облегчить депрессию. Вот несколько полезных подсказок.",
-   "s": "Ведение дневника как способ поразмышлять о прошлых этапах жизни и попытаться осмыслить их может помочь облегчить депрессию. Новое исследование также показывает, что такой вид ведения дневника с описанием событий под руководством специалиста может помочь людям почувствовать более тесную связь со своим прошлым и будущим «я».",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/journaling-mental-health-depression-benefits/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122826JournalingDepression.jpg",
-   "ts": 1798473297000,
    "ru": true,
    "sumDone": true
   },
@@ -304,6 +303,24 @@
   }
  ],
  "us": [
+  {
+   "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "s": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
+   "ts": 1798499567000,
+   "ru": false
+  },
+  {
+   "t": "What to know about how new U.S. chip export controls may affect China and the world",
+   "s": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
+   "ts": 1798498608000,
+   "ru": false
+  },
   {
    "t": "По данным Министерства здравоохранения Газы, число погибших палестинцев в результате войны между Израилем и ХАМАС достигло 75 000 человек.",
    "s": "По данным Министерства здравоохранения Газы, опубликованным в понедельник, число погибших палестинцев в результате войны между Израилем и ХАМАС достигло 75 000 человек. При этом военные операции Израиля продолжаются под руководством нового израильского правительства премьер-министра Гади Айзенкота, несмотря на хрупкое перемирие.",
@@ -435,16 +452,6 @@
    "sumDone": true
   },
   {
-   "t": "Путин назвал залет российской ракеты в Финляндию «непреднамеренным» инцидентом",
-   "s": "Президент России Владимир Путин подтвердил, что на прошлой неделе российская крылатая ракета залетела на территорию Финляндии, назвав это «непреднамеренным» инцидентом.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
-   "ts": 1798482153000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Фотографии: последствия и реакция на удары США по Кубе",
    "s": "Президент Трамп заявил, что американские военные атаковали и уничтожили кубинский завод по производству беспилотников и военно-морскую верфь в порту Гаваны.",
    "src": "NPR",
@@ -512,16 +519,6 @@
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4824x2714+0+0/resize/4824x2714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F02%2F6103e9544ce49951d4b5e585a981%2Finspiring-quad2.jpg",
-   "ts": 1798452000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Уровень преступности продолжает снижаться. Исследователи изучают способы сохранить эту тенденцию.",
-   "s": "Это четвертый год подряд, когда уровень преступности снижается после всплеска во время пандемии. Криминалисты работают над тем, чтобы понять, как использовать эту энергию в долгосрочной перспективе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6016x4016+0+0/resize/6016x4016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fcc%2Fa5851b9049328c008e51e3ad05ce%2Fgettyimages-2213338188.jpg",
    "ts": 1798452000000,
    "ru": true,
    "sumDone": true
