@@ -421,9 +421,10 @@ try {
   const ini = s => String(s).replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '•';
   const bizList = a => { const all = byAct.get(a) || [], ds = all.slice(0, 12); if (!ds.length) return '';
     return `<div class="bz"><div class="bz-h">📍 ${esc(Q[a] || actName(a))} — в справочнике Philly Pulse</div>${ds.map((d, i) => `<div class="bz-c"><span class="bz-a" style="background:${PAL[i % PAL.length]}">${esc(ini(d.store))}</span><a class="bz-t" href="${SITE}/biz/${d.slug}/"><b>${esc(d.store)}</b><small>${esc(d.address || HOOD[d.hood] || '')}</small></a>${d.phone ? `<a class="bz-p" href="tel:${esc(String(d.phone).replace(/[^\d+]/g, ''))}" aria-label="Позвонить">📞</a>` : ''}</div>`).join('')}${all.length > ds.length || true ? `<a class="bz-all" href="${SITE}/biz/c/${actSlug.get(a)}/">Все: ${esc(actName(a))} (${all.length}) →</a>` : ''}</div>` };
-  const md = src => { const out = [], toc = []; let list = null, para = [], quote = null;
-    const flushP = () => { if (para.length) { out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } };
-    const flushL = () => { if (list) { out.push(`<${list.t} class="${list.t === 'ol' ? 'steps' : 'chk'}">${list.i.map(x => `<li>${inl(x)}</li>`).join('')}</${list.t}>`); list = null } };
+  const md = src => { const out = [], toc = [], faq = []; let list = null, para = [], quote = null, inFaq = false, q = null;
+    const qa = t => { if (q) q.a.push(t.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')) };
+    const flushP = () => { if (para.length) { qa(para.join(' ')); out.push(`<p>${inl(para.join(' '))}</p>`); para = [] } };
+    const flushL = () => { if (list) { list.i.forEach(qa); out.push(`<${list.t} class="${list.t === 'ol' ? 'steps' : 'chk'}">${list.i.map(x => `<li>${inl(x)}</li>`).join('')}</${list.t}>`); list = null } };
     const flushQ = () => { if (quote) { const t = quote.join(' '), warn = /^(⚠️|❗|🚫)/.test(t), m = t.match(/^(\p{Extended_Pictographic}\uFE0F?)\s*/u);
       out.push(`<div class="tip${warn ? ' warn' : ''}"><span class="tip-i">${m ? m[1] : '💡'}</span><div>${inl(m ? t.slice(m[0].length) : t)}</div></div>`); quote = null } };
     const flush = () => { flushP(); flushL(); flushQ() };
@@ -431,10 +432,11 @@ try {
       if (!l) { flush(); continue }
       if ((m = l.match(/^\{\{biz:(.+)\}\}$/))) { flush(); out.push(bizList(m[1].trim())); continue }
       if ((m = l.match(/^>\s?(.*)/))) { flushP(); flushL(); (quote ||= []).push(m[1]); continue }
-      if ((m = l.match(/^(#{2,3})\s+(.+)/))) { flush(); if (m[1] === '##') { const id = 's' + (toc.length + 1); toc.push([id, m[2]]); out.push(`<h2 id="${id}"><span class="hn">${toc.length}</span>${inl(m[2])}</h2>`) } else out.push(`<h3>${inl(m[2])}</h3>`); continue }
+      if ((m = l.match(/^(#{2,3})\s+(.+)/))) { flush(); if (m[1] === '##') { q = null; inFaq = /вопрос|питання|faq/i.test(m[2]); const id = 's' + (toc.length + 1); toc.push([id, m[2]]); out.push(`<h2 id="${id}"><span class="hn">${toc.length}</span>${inl(m[2])}</h2>`) }
+        else if (inFaq && /\?\s*$/.test(m[2])) { q = { q: m[2].replace(/\*\*/g, ''), a: [] }; faq.push(q); out.push(`<h3 class="faq-q">❓ ${inl(m[2])}</h3>`) } else { q = null; out.push(`<h3>${inl(m[2])}</h3>`) } continue }
       if ((m = l.match(/^[-*]\s+(.+)/)) || (m = l.match(/^\d+[.)]\s+(.+)/))) { const t = /^\d/.test(l) ? 'ol' : 'ul'; flushP(); flushQ(); if (list && list.t !== t) flushL(); (list ||= { t, i: [] }).i.push(m[1]); continue }
       flushL(); flushQ(); para.push(l) }
-    flush(); return { html: out.join('\n'), toc, words: src.replace(/\{\{[^}]+\}\}/g, '').split(/\s+/).length } };
+    flush(); return { html: out.join('\n'), toc, faq: faq.filter(x => x.a.length), words: src.replace(/\{\{[^}]+\}\}/g, '').split(/\s+/).length } };
   const ACSS = `<style>.ah{border-radius:22px;padding:26px 22px 22px;margin:0 0 14px;color:#fff;position:relative;overflow:hidden;box-shadow:0 8px 24px rgba(20,40,90,.18)}
 .ah:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12)}
 .ah .ae{font-size:54px;line-height:1;display:block;margin-bottom:10px;position:relative;z-index:1}.ah h1{color:#fff;font-size:27px;position:relative;z-index:1}
@@ -448,6 +450,7 @@ ul.chk{list-style:none;padding:0}ul.chk li{position:relative;padding:8px 0 8px 3
 ul.chk li:before{content:"✓";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--kc);color:var(--ac);font-weight:800;display:grid;place-items:center;font-size:13px}
 ol.steps{list-style:none;padding:0;counter-reset:st}ol.steps li{counter-increment:st;position:relative;padding:10px 12px 10px 50px;margin:8px 0;background:#f6f8fc;border-radius:14px}
 ol.steps li:before{content:counter(st);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:9px;background:var(--ac);color:#fff;font-weight:800;display:grid;place-items:center}
+.art h3.faq-q{background:var(--kc);border-radius:12px;padding:10px 12px;margin:16px 0 6px}
 .tip{display:flex;gap:12px;background:#fff8e1;border-left:5px solid #f5b400;border-radius:14px;padding:14px;margin:16px 0}.tip.warn{background:#fff0f0;border-color:#e03131}.tip-i{font-size:24px;line-height:1}
 .bz{background:linear-gradient(180deg,#f2f6ff,#fff);border:1px solid #dfe7fb;border-radius:18px;padding:14px;margin:18px 0}.bz-h{font-weight:800;margin-bottom:8px}
 .bz-c{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px;margin:8px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
@@ -479,6 +482,7 @@ details.src summary{cursor:pointer;font-weight:700;color:#374151}details.src li{
     const mins = Math.max(2, Math.round(a.r.words / 170));
     const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description || '', datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ru', author: { '@type': 'Organization', name: 'Philly Pulse', url: SITE }, publisher: { '@type': 'Organization', name: 'Philly Pulse', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/pics/icon-512.png` } }, image: [`${SITE}/pics/og-v2.jpg`], mainEntityOfPage: a.canon };
     const more = arts.filter(x => x !== a).slice(0, 4);
+    const ldAll = a.r.faq.length ? { '@context': 'https://schema.org', '@graph': [Object.assign({}, ld, { '@context': undefined }), { '@type': 'FAQPage', mainEntity: a.r.faq.map(x => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a.join(' ') } })) }] } : ld;
     const ogi = OGI[a.slug] ? `${SITE}/og/${a.slug}.jpg?v=${OGI[a.slug]}` : '';
     if (ogi) ld.image = [ogi.split('?')[0]];
     const shareTxt = a.title + ' — Philly Pulse', u = encodeURIComponent(a.canon + '?from=share'), tx = encodeURIComponent(shareTxt);
@@ -498,7 +502,7 @@ ${a.sources.length ? `<details class="src"><summary>🔗 Источники (${a
 ${more.length ? `<div class="card"><h2>📚 Читайте также</h2><div class="gt">${more.map(x => `<a class="gtile" style="background:${grad(x.color)}" href="${x.canon}"><i>${x.emoji}</i><b>${esc(x.title)}</b></a>`).join('')}</div></div>` : ''}</div>`;
     await mkdir('pages/guide/' + a.slug, { recursive: true });
     const sjs = `<script>var PPU=${JSON.stringify(a.canon + '?from=share')},PPT=${JSON.stringify(shareTxt)};function ppShare(){if(navigator.share){navigator.share({title:PPT,url:PPU}).catch(function(){})}else{location.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(PPU)}}function ppCopy(b){var d=function(){b.textContent='✅';setTimeout(function(){b.textContent='🔗'},1500)};if(navigator.clipboard)navigator.clipboard.writeText(PPU).then(d,function(){prompt('Ссылка:',PPU)});else prompt('Ссылка:',PPU)}</script>`;
-    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body + sjs, ld, ogi));
+    await writeFile(`pages/guide/${a.slug}/index.html`, shell(`${a.title} | Philly Pulse`, (a.description || a.title).slice(0, 300), a.canon, body + sjs, ldAll, ogi));
     urls.push(a.canon);
   }
   await writeFile('pages/articles.json', JSON.stringify({ updated: new Date().toISOString(), items: arts.map(a => ({ slug: a.slug, title: a.title, desc: a.description || '', emoji: a.emoji, color: a.color, date: a.updated || a.date, url: a.canon })) }));
@@ -509,6 +513,14 @@ ${more.length ? `<div class="card"><h2>📚 Читайте также</h2><div c
 <div class="gt">${arts.map(a => `<a class="gtile" style="background:${grad(a.color)}" href="${a.canon}"><i>${a.emoji}</i><b>${esc(a.title)}</b><small>${esc((a.description || '').length > 110 ? a.description.slice(0, 110).replace(/\s+\S*$/, '') + '…' : (a.description || ''))}</small></a>`).join('')}</div><div style="height:14px"></div>`));
     urls.push(`${SITE}/guide/`);
   }
+  { const cats = [...byAct.entries()].filter(([k, v]) => v.length).sort((x, y) => y[1].length - x[1].length);
+    const L = ['# Philly Pulse', '', '> Philly Pulse (phillypulse.app) — бесплатное приложение и сайт для русскоязычных и украиноязычных жителей Филадельфии, Bucks County и Montgomery County: справочник русскоговорящих бизнесов и специалистов (врачи, стоматологи, юристы, бухгалтеры, садики, салоны красоты, автосервисы, магазины, церкви и общины), афиша событий, объявления, работа, новости и практические гиды на русском. Free Russian-language community app for Philadelphia: directory of Russian-speaking businesses, events, classifieds and guides.', '',
+      'Факты в гидах проверены по официальным источникам (pa.gov, phila.gov, irs.gov и др.), ссылки на них — внизу каждой статьи. Данные о бизнесах — с их официальных сайтов и из открытых источников; адрес и телефон лучше уточнять перед визитом.', '',
+      '## Главное', `- [Приложение Philly Pulse](${SITE}/): лента объявлений, афиша, справочник, новости`, `- [Справочник русскоговорящих бизнесов](${SITE}/biz/): все категории`, `- [Полезное — гиды на русском](${SITE}/guide/): документы, права, дети, налоги и жизнь в Филадельфии`, '',
+      '## Гиды', ...arts.map(a => `- [${a.title}](${a.canon}): ${a.description || ''}`), '',
+      '## Категории справочника', ...cats.map(([k, v]) => `- [${actName(k)}](${SITE}/biz/c/${actSlug.get(k)}/): ${v.length}`), '',
+      '## Optional', `- [Карта сайта](${SITE}/sitemap.xml)`, ''];
+    await writeFile('pages/llms.txt', L.join('\n')); }
   console.log('pages: articles', arts.length);
 } catch (e) { console.log('articles failed', e.message) }
 const day = new Date().toISOString().slice(0, 10);
