@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-28T01:01:21.043Z",
+ "updated": "2026-12-28T11:19:24.711Z",
  "weather": [
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.a244c1d5c252c7ea2b932a59df3a958c3608716f.007.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.82be612fc2516dd811edc7595dcaf8ec88142438.003.1",
+   "event": "Wind Advisory",
+   "title": "Сильный ветер",
+   "ru": "Предупреждение о сильном ветре, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 28 декабря в 06:03 EST до 28 декабря в 19:00 EST",
+   "en": "Wind Advisory issued December 28 at 6:03AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+   "severity": "Moderate",
+   "starts": "2026-12-28T06:03:00-05:00",
+   "ends": "2026-12-28T19:00:00-05:00",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
+  },
+  {
+   "key": "nws:urn:oid:2.49.0.1.840.0.026c086e996e0925da1caf489ab5772793755010.007.1",
    "event": "Coastal Flood Advisory",
    "title": "Подтопление у реки",
-   "ru": "Предупреждение о затоплении прибрежных районов, выпущенное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 27 декабря в 19:33 EST и действующее до 28 декабря 20:00 EST",
-   "en": "Coastal Flood Advisory issued December 27 at 7:33PM EST until December 28 at 8:00PM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о затоплении прибрежных районов, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 28 декабря в 04:10 EST и действующее до 28 декабря 20:00 EST",
+   "en": "Coastal Flood Advisory issued December 28 at 4:10AM EST until December 28 at 8:00PM EST by NWS Mount Holly NJ",
    "severity": "Minor",
    "starts": "2026-12-28T15:00:00-05:00",
    "ends": "2026-12-28T20:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   },
   {
-   "key": "nws:urn:oid:2.49.0.1.840.0.d533baf2c7111aa78cc5f8df066910fc71e13266.001.1",
+   "key": "nws:urn:oid:2.49.0.1.840.0.635483e3e51ebd62ea100a2cf0f29d1d04c312f5.001.1",
    "event": "Flood Watch",
    "title": "Возможно наводнение",
-   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 27 декабря в 13:11 EST и действует до 6:00 EST 29 декабря.",
-   "en": "Flood Watch issued December 27 at 1:11PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
+   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 28 декабря в 01:23 EST и действует до 29 декабря 06:00 EST",
+   "en": "Flood Watch issued December 28 at 1:23AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
    "severity": "Severe",
-   "starts": "2026-12-27T19:00:00-05:00",
+   "starts": "2026-12-28T01:23:00-05:00",
    "ends": "2026-12-29T06:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.246e154fb5e358d4685b397615381f4dcb8e9baf.002.2",
-   "event": "Wind Advisory",
-   "title": "Сильный ветер",
-   "ru": "Предупреждение о сильном ветре, объявленное Национальной метеорологической службой (Маунт-Холли, штат Нью-Джерси) 27 декабря в 13:10 EST до 28 декабря 19:00 EST",
-   "en": "Wind Advisory issued December 27 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
-   "starts": "2026-12-28T04:00:00-05:00",
-   "ends": "2026-12-28T19:00:00-05:00",
    "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
   }
  ],
