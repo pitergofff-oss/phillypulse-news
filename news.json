@@ -1,15 +1,46 @@
 {
- "updated": "2026-12-28T23:19:03.270Z",
+ "updated": "2026-12-29T00:21:37.648Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Muslim leaders press for thorough investigation into 'suspicious' fire at Siddiq's Water Ice",
-   "s": "Muslim leaders have called for a thorough investigation into a 'suspicious' fire at Siddiq's Water Ice in Center City. The Philadelphia Fire Department has not released a cause, but CAIR fears it could be arson.",
+   "t": "Компания Waymo может вскоре выйти на улицы Филадельфии после того, как Департамент транспорта Пенсильвании (PennDOT) заявил, что беспилотные автомобили соответствуют «минимальным стандартам» для эксплуатации.",
+   "s": "Чтобы запустить сервис, Waymo еще должна получить дополнительное одобрение от Комиссии по коммунальным услугам Пенсильвании и Управления парковками Филадельфии.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/waymo-philadelphia-autonomous-vehicles-penndot-approval/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/waymo-ap-2026-12-28.jpg",
+   "ts": 1798503080000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "PennDOT разрешает Waymo эксплуатацию беспилотных автомобилей в Филадельфии",
+   "s": "По словам официальных лиц, Waymo получила разрешение от Пенсильванского департамента транспорта (PennDOT) на начало эксплуатации своих беспилотных автомобилей без водителя-контролера за рулем в Филадельфии, округах Монтгомери, Делавэр и Аллегейни.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/penndot-gives-waymo-approval-driverless-operations-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122826_Waymo_Philly_PennDOT.jpg",
+   "ts": 1798502029000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Мусульманские лидеры настаивают на тщательном расследовании «подозрительного» пожара в заведении Siddiq's Water Ice",
+   "s": "Мусульманские лидеры призвали провести тщательное расследование «подозрительного» пожара в заведении Siddiq's Water Ice в Центр-Сити. Пожарная служба Филадельфии не сообщила о причине пожара, но Совет по американо-исламским отношениям (CAIR) опасается, что это мог быть поджог.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/siddiqs-water-ice-fire-arson-anti-muslim-crime/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/122826_siddiqs_water_ice_fire.jpg",
-   "ts": 1798497539000,
-   "ru": false
+   "ts": 1798501753000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "На сельскохозяйственной выставке в Пенсильвании в январе выберут лучшую прическу «муллет»",
+   "s": "11 января 2027 года в Гаррисберге вновь пройдет ежегодный конкурс причесок «муллет» в рамках Пенсильванской сельскохозяйственной выставки. Узнайте, когда смотреть, чем еще заняться и сколько стоит парковка.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/pennsylvania-farm-show-mullet-contest-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/mullet.png",
+   "ts": 1798501274000,
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Члены Конгресса США назвали военные удары по Кубе «безумием» и незаконными",
@@ -162,26 +193,6 @@
    "sumDone": true
   },
   {
-   "t": "Отслеживание победных бросков «Сиксерс» в сезоне 2026/27 с таблицей лидеров и видео",
-   "s": "Считайте это универсальным источником видео и статистики, демонстрирующих склонность «Сиксерс» к броскам на последних секундах.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-highlights-buzzer-beaters-nba-lebron-james-tyrese-maxey-joel-embiid-jaylen-brown-vj-edgecombe/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-8310.jpg",
-   "ts": 1798475918000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Чемпионат NAGA Philadelphia Grappling Championship пройдет в Университете Темпл в феврале",
-   "s": "Чемпионат NAGA Philadelphia Grappling Championship пройдет 6 февраля в комплексе Star при Университете Темпл. Узнайте расписание поединков, стоимость билетов для зрителей и порядок регистрации.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/naga-philadelphia-grappling-championship-2027-temple-university/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/jonathan-borba-gwe7WS3nwOo-unsplash.jpg",
-   "ts": 1798474657000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Обзор новостей WHYY за 2026 год: Часть 1. Подача новостей",
    "s": "В 22-м выпуске программы The Source представлены лучшие репортажи WHYY News за 2026 год. Среди сюжетов, вызвавших интерес аудитории, — борьба жителей Филадельфии за сохранение экспозиции «Дом президента» после того, как президент Дональд Трамп издал указ о ее демонтаже…",
    "src": "WHYY",
@@ -282,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "Штат Делавэр списывает медицинскую задолженность на сумму 52,5 млн долларов США более чем 33 000 жителей",
-   "s": "Благодаря инвестициям штата Делавэр в размере 500 000 долларов США и сотрудничеству с организацией Undue Medical Debt были погашены медицинские долги более чем 33 000 жителей на общую сумму 52,5 млн долларов США.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/delaware-eliminates-medical-debt/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/delaware-medical-bills-restriction.jpg",
-   "ts": 1798367419000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Как молодые люди, находящиеся под опекой в Филадельфии, могут получить необходимые документы?",
    "s": "Ричетт Уолтон, которая провела годы в приемных семьях, поняла, что это не всегда легко […] Сообщение «Как молодые люди, находящиеся под опекой в Филадельфии, могут получить основные документы?» впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -304,22 +305,104 @@
  ],
  "us": [
   {
-   "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "s": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "t": "Трамп защищает удары по Кубе, но критики ставят под сомнение доказательства угрозы применения оружия",
+   "s": "Президент Трамп отдал приказ о нанесении авиаударов по военным объектам на Кубе, чтобы уничтожить то, что он назвал «прямой угрозой» национальной безопасности США. Президент заявил, что кубинское правительство накапливает запасы ударных беспилотников и торпед, но предоставил мало доказательств…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba4-1024x683.jpg",
+   "ts": 1798502112000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Эксперты по Кубе высказывают свое мнение об ударах США и будущем острова",
+   "s": "Чтобы обсудить американский удар по Кубе, Уильям Брэнгем побеседовал с Рикардо Суньигой и Орландо Гутьерресом-Боронатом. Суньига 30 лет проработал в Государственном департаменте и является одним из основателей компании Dinámica Americas. Гутьеррес-Боронат родился на Кубе и является…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
+   "ts": 1798501827000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: мощный северо-восточный циклон обрушился на Восточное побережье",
+   "s": "В нашем новостном обзоре за понедельник: мощный северо-восточный циклон обрушивает проливные дожди на Восточное побережье и покрывает снегом части Аппалачей; один человек погиб в результате стрельбы, произошедшей в выходные в сикхском храме в Северной Калифорнии; премьер-министр Гади…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapdec28-1024x683.jpg",
+   "ts": 1798501512000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Спустя два года после падения Асада предпринимаются усилия по восстановлению Сирии и возвращению людей домой",
+   "s": "Спустя два года после свержения сирийский диктатор Башар Асад сейчас живет в изгнании в России. Миллионы сирийцев также вернулись домой после почти полутора десятилетий гражданской войны. Недавно Амна Наваз беседовала с Кевином Алленом, высокопоставленным представителем ООН в этой стране, который…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/afterassad-1024x683.jpg",
+   "ts": 1798501254000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Познакомьтесь с новым поколением военных ветеранов, которые привносят свой опыт в работу Конгресса",
+   "s": "На прошлой неделе Конгресс покинул Вашингтон, и впервые за 65 лет это произошло без принятия ежегодного законопроекта об оборонной политике, известного как Закон о полномочиях в области национальной обороны. Незавершенные дела переходят к следующему Конгрессу, где новый состав…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/shiftingranks-1024x683.jpg",
+   "ts": 1798500940000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тамара Кит и Эми Уолтер о забастовках на Кубе и внешнеполитическом курсе Трампа",
+   "s": "Тамара Кит из NPR и Эми Уолтер из Cook Political Report with Amy Walter присоединяются к Уильяму Брэнгэму, чтобы обсудить последние политические новости, в том числе удары президента Трампа по Кубе, внимание Трампа к международным делам, в то время как избирателей беспокоят внутренние проблемы…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Show-HD3-is-BACKUP-ONLY-use-CR1-6_36_22-pm-2026-12-28-1024x576.jpg",
+   "ts": 1798500639000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пользователи инвалидных колясок борются за право ремонтировать свои устройства",
+   "s": "Стремительный технический прогресс во многом изменил нашу жизнь, но все более широкое использование микрочипов и программного обеспечения усложняет ремонт и делает его дороже. Это особенно актуально для таких важных устройств, как электрические инвалидные коляски. Для нашей инициативы Disability Reframed…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/wheelchair-users-fight-for-the-right-to-repair-their-devices",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/right-to-repair-1024x688.png",
+   "ts": 1798500356000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему электрические паромы могут стать следующим этапом развития экологически чистого транспорта",
+   "s": "Электромобили теперь часто встречаются на дорогах Америки. Но на воде большинство судов по-прежнему работают на дизельном топливе. Но теперь благодаря достижениям в области аккумуляторных технологий открываются возможности для создания самых разных электрических судов, которые помогают сократить выбросы, вызывающие глобальное потепление. Специальные…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/why-electric-ferries-could-be-the-next-wave-of-clean-transportation",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/electric-ferries-new-york-harbor-1024x576.jpg",
+   "ts": 1798500057000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Кубинцы во Флориде радуются, видя проблеск надежды в ударе США",
+   "s": "Сотни кубинцев собрались на улицах Маленькой Гаваны в Майами, чтобы отпраздновать нападение США на военный объект на Кубе. Многие представители диаспоры уже давно разочарованы тем, что США не предприняли больше шагов для свержения правительства, возглавляемого коммунистами.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
    "ts": 1798499567000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "What to know about how new U.S. chip export controls may affect China and the world",
-   "s": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation.",
+   "t": "Что нужно знать о том, как новые меры контроля над экспортом чипов в США могут повлиять на Китай и весь мир",
+   "s": "Новые меры должны вступить в силу 1 января после того, как они были подавляющим большинством голосов одобрены обеими палатами Конгресса, хотя президент Дональд Трамп не подписал этот законопроект.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
    "ts": 1798498608000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "По данным Министерства здравоохранения Газы, число погибших палестинцев в результате войны между Израилем и ХАМАС достигло 75 000 человек.",
@@ -352,36 +435,6 @@
    "sumDone": true
   },
   {
-   "t": "ВИДЕО: После ударов США по Кубе Трамп заявил режиму, что было бы «глупо» мстить",
-   "s": "Трамп попытался оправдать удары, заявив на пресс-конференции, что у Кубы есть беспилотники, которые могут добраться до Соединенных Штатов «за считанные минуты» и представляют «прямую угрозу» для территории США. Он не предоставил никаких доказательств.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162352Z_962816829_RC23HPATPEEE_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798487802000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Демократы обещают обуздать Трампа в вопросе Кубы, как только придут к власти в Конгрессе",
-   "s": "Демократы выступают против ночных ударов президента Дональда Трампа по Кубе, которые были нанесены всего за несколько дней до того, как они возьмут под свой контроль Палату представителей и Сенат.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T232243Z_656834361_RC2B5PAWR4NN_RTRMADP_3_USA-CONGRESS-SPORTS-1024x683.jpg",
-   "ts": 1798487245000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сбои в авиасообщении по всей Америке после нападения США на Кубу",
-   "s": "В понедельник на Кубе и в основных пунктах отправления рейсов на остров в США, включая Майами, участились отмены и задержки рейсов.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T232049Z_1165019831_RC2WFPACB3KC_RTRMADP_3_USA-WEATHER-1024x683.jpg",
-   "ts": 1798486572000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Трамп ссылается на доктрину Монро, чтобы оправдать нападение на Кубу. Вот ее история",
    "s": "Президенты Джеймс Монро и Теодор Рузвельт помогли сформировать политику, которая оправдывает вмешательство США в дела Латинской Америки и других регионов. Но Трамп вывел эту идею на совершенно новый уровень.",
    "src": "NPR",
@@ -398,56 +451,6 @@
    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F1d%2Fe1ec77824c43bda5214667164437%2Fap26362537771986.jpg",
    "ts": 1798486258000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Иногда странные советы по здоровью, которые вы, возможно, видели в 2026 году",
-   "s": "Каждый год на нас обрушивается новая информация о здоровье. Она может поступать от государственных органов здравоохранения, групп врачей, из яркой рекламы или маркетинговых кампаний в социальных сетях.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/the-sometimes-strange-health-advice-you-may-have-seen-in-2026",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T110215Z_463511715_RC2ZHMA2CMYR_RTRMADP_3_USA-HEALTH-KENNEDY-VACCINES-1024x674.jpg",
-   "ts": 1798485839000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ВИДЕО: Трамп подписывает закон об увеличении компенсаций для уволенных по состоянию здоровья ветеранов с боевыми травмами",
-   "s": "Закон также улучшает доступ к услугам в области психического здоровья и программам для лиц, осуществляющих уход.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T172602Z_1427423454_RC24HPAXNZEU_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798483840000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Что мы знаем о военном ударе США по Кубе",
-   "s": "Президент Дональд Трамп и высокопоставленные члены его администрации оправдывают нападение, совершенное американскими военными ранним утром в понедельник на военно-морскую верфь на Кубе, заявляя, что островное государство накопило большое количество высокотехнологичного оружия.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T165944Z_1654180576_RC24HPA83DC4_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
-   "ts": 1798482985000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ограничения в сфере ИИ и споры об опеке над домашними животными возглавляют список новых законов, вступающих в силу в штатах",
-   "s": "Начало нового года в пятницу означает, что в штатах по всей территории США вступают в силу сотни новых законов. Некоторые из них касаются самых актуальных тем, таких как искусственный интеллект.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-04T100131Z_1049418521_RC2HWFA4ECHJ_RTRMADP_3_USA-TRUMP-MIGRATION-PETS-1024x683.jpg",
-   "ts": 1798482710000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В результате российских ударов по Украине погибли 4 человека, и ожидаются новые отключения электроэнергии в преддверии второго запланированного прекращения огня",
-   "s": "Атаки произошли за несколько дней до вступления в силу второго временного перемирия на период праздников.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T090048Z_845741603_RC2VGPABZ0CK_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
-   "ts": 1798482625000,
    "ru": true,
    "sumDone": true
   },

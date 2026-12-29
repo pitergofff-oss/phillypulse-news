@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-28T23:19:26.867Z",
+ "updated": "2026-12-29T00:22:32.991Z",
  "weather": [
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.363187bf8c490fcf4af38ff68cd1c97b0fddf308.002.1",
-   "event": "Wind Advisory",
-   "title": "Сильный ветер",
-   "ru": "Предупреждение о сильном ветре выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 28 декабря в 13:35 EST и действует до 28 декабря, 19:00 EST",
-   "en": "Wind Advisory issued December 28 at 1:35PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
-   "starts": "2026-12-28T13:35:00-05:00",
-   "ends": "2026-12-28T19:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  },
   {
    "key": "nws:urn:oid:2.49.0.1.840.0.98ca350773128b01d621f76077bf5314ff104b87.001.1",
    "event": "Flood Watch",
