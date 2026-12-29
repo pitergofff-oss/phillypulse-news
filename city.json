@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:00:17.995Z",
+ "updated": "2026-12-29T17:14:10.141Z",
  "weather": [],
  "septa": [
   {
@@ -19,10 +19,10 @@
    "link": "https://www.septa.org/service-alerts/"
   },
   {
-   "key": "septa:bus_route_18:Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Re",
+   "key": "septa:bus_route_18:Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school",
    "route": "18",
-   "ru": "В Новый год действует воскресное расписание. В Новый год автобусы, метро и пригородные поезда работают по воскресному расписанию. Маршруты, не имеющие расписания на воскресенье, не обслуживаются. Изменение расписания движения автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и…",
-   "en": "Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Regional Rail operate on a Sunday schedule. Routes that do not have Sunday schedules do not operate. Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and…",
+   "ru": "Изменение расписания автобусов: зимние каникулы в школах Филадельфии В связи с изменением расписания школьных занятий в период между Днем благодарения и Днем президентов на некоторых автобусных маршрутах с ноября 2026 года по февраль 2027 года будет действовать измененное расписание. В Новый год действует расписание воскресных рейсов В Новый год автобусы,…",
+   "en": "Modified Bus Schedules: Philadelphia Schools Winter Break Due to adjusted school schedules between Thanksgiving and President&rsquo;s Day, select bus routes operate on modified schedules between November 2026 and February 2027. Sunday Schedule in Effect for New Years Day On New Years Day , Bus,…",
    "updated": "2023-06-01 08:11 am",
    "link": "https://www.septa.org/service-alerts/"
   },

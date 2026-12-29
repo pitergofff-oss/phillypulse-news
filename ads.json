@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T07:00:18.697Z",
- "jobsUpdated": "2026-12-28T11:19:25.507Z",
+ "updated": "2026-12-29T17:14:10.975Z",
+ "jobsUpdated": "2026-12-29T17:14:10.975Z",
  "jobs": [
   {
    "id": "mj-bells-apply",
@@ -172,24 +172,34 @@
    "min": 0,
    "max": 0,
    "link": "https://jooble.org/jdp/-3543679146293573294",
-   "ts": 1798070400000,
+   "ts": 1798502400000,
    "t": "Двуязычный школьный психолог (только оценки)"
   },
   {
-   "id": "jb-4094279615117848000",
+   "id": "jb--1414281977539109000",
    "title": "Tax Manager - Office Lead (Principal in Charge)",
-   "company": "toogeza",
+   "company": "Toogeza",
    "place": "Philadelphia, PA",
    "hood": "cc",
-   "desc": "...We are toogeza , a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking for a Tax Manager – Office Lead (Principal...",
+   "desc": "...Tax Manager – Office Lead (Principal in Charge)We are toogeza, a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking...",
    "min": 100000,
    "max": 200000,
-   "link": "https://jooble.org/jdp/4094279615117847873",
-   "ts": 1794544633917,
+   "link": "https://jooble.org/jdp/-1414281977539109008",
+   "ts": 1798488391357,
    "t": "Налоговый менеджер — руководитель офиса (ответственный руководитель)"
   }
  ],
  "cands": [
+  {
+   "id": "b-aloyy9",
+   "text": "Компания Old Fox Custom Carpentry, специализирующаяся на изготовлении и монтаже деревянных лестниц и перил, а также выполняющая различные столярные работы, приглашает в свою команду мастеров с опытом работы с деревом и помощников, готовых работать и учиться. Работа предполагает занятость в столярной мастерской и выезды на объекты. Мы предлагаем: - Полную занятость и стабильную постоянную работу - Достойную оплату труда - Хорошие условия труда и дружный коллектив - Возможность профессионального развития Ищем ответственных, трудолюбивых и порядочных людей, заинтересованных в долгосрочном сотрудничестве. За более подробной информацией звоните.",
+   "tel": "",
+   "src": "Bazar.club",
+   "url": "https://www.bazar.club/philadelphia",
+   "cat": "svc",
+   "sus": false,
+   "seen": "2026-12-29T17:14:10.975Z"
+  },
   {
    "id": "b-53mmv1",
    "text": "Компания MISHKA.PHILADELPHIA ищет аниматоров для поздравлений и праздничных мероприятий.Работа в различных костюмах: дни рождения, свадьбы, корпоративы, торжества и сюрпризы. Оплата: $40–50/час. График: частичная занятость. Продолжительность одного заказа — примерно 1–1,5 часа, количество заказов зависит от спроса.Заинтересованы? Оставляйте заявку — работодатель свяжется с вами!",
@@ -269,16 +279,6 @@
    "cat": "job",
    "sus": false,
    "seen": "2026-12-24T10:15:02.088Z"
-  },
-  {
-   "id": "b-1i0f6u4",
-   "text": "Сэйрвилл, Нью-ДжерсиУход за новорожденным, помощь ночью и уборка дома. Обязательно: опыт работы с младенцами, любовь к детям и идеальное владение украинским языком.Проживание, хорошая стабильная оплата, долгосрочная работа. Начало — уже сейчас! SMS: 773-614-3352 Укажите имя, возраст, город проживания, опыт, наличие водительских прав и рекомендаций, а также когда можете приступить к работе.",
-   "tel": "773-614-3352",
-   "src": "Bazar.club",
-   "url": "https://www.bazar.club/philadelphia",
-   "cat": "job",
-   "sus": false,
-   "seen": "2026-12-22T05:30:17.010Z"
   },
   {
    "id": "b-huhmw2",
