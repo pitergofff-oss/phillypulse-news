@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-29T00:22:32.991Z",
- "weather": [
-  {
-   "key": "nws:urn:oid:2.49.0.1.840.0.98ca350773128b01d621f76077bf5314ff104b87.001.1",
-   "event": "Flood Watch",
-   "title": "Возможно наводнение",
-   "ru": "Предупреждение о наводнении выпущено Национальной метеорологической службой (Маунт-Холли, Нью-Джерси) 28 декабря в 13:29 EST и действует до 6:00 EST 29 декабря.",
-   "en": "Flood Watch issued December 28 at 1:29PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "starts": "2026-12-28T13:29:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=39.9526&lon=-75.1652"
-  }
- ],
+ "updated": "2026-12-29T07:00:17.995Z",
+ "weather": [],
  "septa": [
   {
    "key": "septa:bus_route_1:Sunday Schedule in Effect for New Years Day On New Years Day , Bus, Metro and Re",
@@ -112,6 +100,14 @@
   }
  ],
  "notices": [
+  {
+   "key": "hol:2027-01-01",
+   "src": "holiday",
+   "en": "",
+   "ru": "1 января — Новый год: почта, банки и госучреждения закрыты.",
+   "link": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "ts": 1798761600000
+  },
   {
    "key": "irs:Treasury, IRS provide guidance for the Education Freedom Tax Credit",
    "src": "irs",
