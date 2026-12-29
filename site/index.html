@@ -1543,9 +1543,42 @@ function dirBrowse(all){
   if(!S.uid||!myBizList().length)h+='<div class="dcta"><div><b>Ваш бизнес — тоже здесь?</b><span>Бесплатная страница: фото, телефон, скидки, карта.</span></div><button type="button" data-act="biz-promo">Добавить бизнес</button></div>';
   return h;
 }
+/* Smart directory search: Russian + English synonyms, word endings, Latin↔Cyrillic, all words must match.
+   Looks in name, category, description, address, area and offers. */
+const SYN=[['онколог','oncolog','cancer','рак','опухол','химиотерап','hematolog','гематолог'],['стоматолог','дантист','зубн','зуб','dentist','dental','orthodont','ортодонт','teeth','tooth','имплант'],
+['врач','доктор','doctor','physician','md','терапевт','primary care','family','семейн','клиник','clinic','medical','медицин','больниц','hospital'],['окулист','офтальмолог','глазн','глаз','оптик','очки','линз','eye','optometr','ophthalm','optic','glasses','vision','зрени'],
+['кардиолог','сердц','cardio','heart'],['педиатр','детск врач','pediatr','kids doctor'],['гинеколог','obgyn','ob/gyn','gyneco','женск','беремен','pregnan'],['невролог','neurolog','нерв'],['дерматолог','кож','derma','skin'],
+['психолог','психотерап','психиатр','psycholog','psychiatr','therap','counsel','mental'],['физиотерап','реабилит','physical therap','rehab','chiropract','хиропракт','массаж','massage'],['аптек','pharmac','лекарств','drugstore'],
+['юрист','адвокат','lawyer','attorney','law','legal','суд'],['иммиграц','immigra','грин карт','green card','виз','visa','гражданств','citizenship','беженц','refugee','parole'],['травм','авари','injury','accident'],
+['бухгалтер','налог','tax','account','cpa','бухгалтери','bookkeep'],['нотариус','notary','апостил','apostille'],['перевод','translat','переводчик'],['страхов','insurance','страховк'],['риелтор','недвижим','realtor','real estate','квартир','дом','apartment','rent','аренд'],
+['номер','регистрац','tag','registration','title','права','license','penndot'],['авто','машин','car','auto','mechanic','механик','ремонт авто','repair','шин','tire','кузов','body shop','collision','покраск','масл','oil'],
+['садик','детский сад','сад','daycare','day care','childcare','preschool','pre-k','ясл','присмотр','няня','babysit'],['парикмахер','стрижк','подстрич','волос','hair','haircut','barber','барбер','укладк','окрашив'],
+['маникюр','педикюр','ногт','nail','manicure','pedicure'],['косметолог','лиц','facial','cosmetolog','брови','ресниц','lash','brow','эпиляц','лазер','botox','ботокс'],['спа','баня','сауна','spa','sauna','banya'],
+['продукт','гастроном','магазин','grocery','market','deli','еда','food','колбас','мяс','butcher','рыб'],['ресторан','кафе','restaurant','cafe','кухн','обед','ужин','банкет','banquet','кейтеринг','catering'],['выпечк','торт','пекар','bakery','cake','хлеб','bread','кондитер','пирож'],
+['цвет','букет','flower','florist'],['церков','church','храм','приход','баптист','пятидесят','православ','orthodox','baptist','pentecost','молитв'],['синагог','synagogue','еврейск','jewish','chabad','хабад'],['мечет','mosque','masjid','ислам','islam','мусульман'],
+['уход','сиделк','home care','homecare','caregiver','пожил','senior','adult day','дневной центр'],['ремонт','мастер','час','handyman','repair','renovat','строител','contractor','электрик','electric','сантехник','plumb','hvac','отоплен','кондиционер'],
+['переезд','moving','грузчик','movers'],['уборк','клининг','cleaning','maid'],['фото','photo','видео','video','съемк'],['спорт','фитнес','gym','fitness','sport','танц','dance','бокс','box','карате','karate'],['школ','курс','урок','school','class','tutor','репетитор','английск','english','esl','музык','music'],
+['банк','кредит','bank','credit union','loan','ипотек','mortgage'],['путешеств','турагент','travel','билет','ticket','авиа'],['одежд','clothes','обув','shoe','ателье','tailor','швея'],['ветеринар','vet','животн','pet','собак','кошк','груминг','grooming']];
+const TR={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'sch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya',і:'i',ї:'yi',є:'ye',ґ:'g'};
+const nrmS=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ё/g,'е').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const latS=t=>t.replace(/[а-яіїєґ]/g,c=>TR[c]??c);
+const stemS=w=>w.length>6?w.slice(0,w.length-2):w.length>4?w.slice(0,w.length-1):w;
+function bizIndex(d){if(d._six&&d._sixv===(d.store||'')+(d.activity||'')+(d.details||''))return d._six;const t=nrmS([d.store,d.activity,d.details,d.address,(HOODS.find(h=>h[0]===d.hood)||[])[1],d.title,d.site].filter(Boolean).join(' '));d._sixv=(d.store||'')+(d.activity||'')+(d.details||'');d._six={t:' '+t+' ',l:' '+latS(t)+' ',n:' '+nrmS(d.store)+' ',a:' '+nrmS(d.activity)+' '};return d._six}
+function wordAlts(w){const out=new Set([w,stemS(w)]);const lw=latS(w);out.add(lw);out.add(stemS(lw));
+  for(const g of SYN){if(g.some(x=>{const nx=nrmS(x);return nx.startsWith(stemS(w))||w.startsWith(nx)||stemS(w).startsWith(nx)}))g.forEach(x=>out.add(nrmS(x)))}
+  return [...out].filter(x=>x&&x.length>1)}
+const STOPS=/^(по|в|во|на|и|для|с|со|у|к|от|из|за|при|где|как|мне|нужен|нужна|нужно|ищу|хочу|the|for|in|of|and|a|an|near|me|my|to|with|рядом|хорош\S*|лучш\S*|best|good|top|русск\S*|russian|украин\S*|ukrain\S*|говорящ\S*|speak\S*|филадельф\S*|philadelph\S*|phila|philly|pa|пенсильван\S*)$/;
+function bizSearch(list,q){const ws0=nrmS(q).split(' ').filter(w=>w.length>1||/\d/.test(w)),ws=ws0.filter(w=>!STOPS.test(w));if(!ws.length)return ws0.length?list:list;const alts=ws.map(wordAlts);
+  const has=(hay,a)=>a.some(x=>x.length<=3?hay.includes(' '+x+' '):hay.includes(' '+x)||(x.length>=5&&hay.includes(x)));
+  const scored=[];for(const d of list){const I=bizIndex(d);let sc=0,ok=true;
+    for(let i=0;i<ws.length;i++){const a=alts[i];if(has(I.n,a)||has(latS(I.n),a))sc+=10;else if(has(I.a,a))sc+=6;else if(has(I.t,a)||has(I.l,a))sc+=2;else{ok=false;break}}
+    if(ok)scored.push([sc,d])}
+  const best={};for(const [sc,d] of scored){const k=d.activity||'';best[k]=Math.max(best[k]||0,sc)}
+  return scored.sort((x,y)=>(best[y[1].activity||'']-best[x[1].activity||''])||String(x[1].activity||'').localeCompare(String(y[1].activity||''),'ru')||(y[0]-x[0])).map(x=>x[1])}
 function updDir(){
   const q=(S.dq||'').toLowerCase();
-  const list=activeDeals().filter(d=>inHood(d.hood)&&(!S.dact||d.activity===S.dact)&&(!S.dgrp||dgrpOf(d)===S.dgrp)&&(!q||String(d.store).toLowerCase().includes(q)||String(d.activity||'').toLowerCase().includes(q))).sort((a,b)=>String(a.activity||'я').localeCompare(String(b.activity||'я'),'ru')||String(a.store).localeCompare(String(b.store),'ru'));
+  let list=activeDeals().filter(d=>inHood(d.hood)&&(!S.dact||d.activity===S.dact)&&(!S.dgrp||dgrpOf(d)===S.dgrp)).sort((a,b)=>String(a.activity||'я').localeCompare(String(b.activity||'я'),'ru')||String(a.store).localeCompare(String(b.store),'ru'));
+  if(q)list=bizSearch(list,q);
   if(!S.dact&&!q&&!S.dgrp&&list.length){const sc=$('#scroll'),keep=sc?sc.scrollTop:0;paint(dirBrowse(list));if(sc)sc.scrollTop=keep;return}
   let html='',last=null;
   if(S.dact){const d0=list[0]||activeDeals().find(d=>d.activity===S.dact);const gk=S.dgrp||(d0?dgrpOf(d0):'');const g=DGRPS.find(x=>x[0]===gk);
@@ -1557,7 +1590,7 @@ function updDir(){
   if((S.dact||q)&&list.length&&list.length<4)html+=miniInline(0);
   list.forEach((d,ix)=>{if(ix>0&&ix%6===0)html+=adInline(ix/6-1);if(ix%6===3)html+=miniInline((ix-3)/6);const act=d.activity||'Без категории';if(act!==last){const n=list.filter(x=>(x.activity||'Без категории')===act).length;html+=S.dact?'':!d.activity?'<div class="dirhdr">'+esc(act)+'</div>':(n<2?'<div class="dirhdr">'+esc(act)+'</div>':'<button type="button" class="dirhdr" data-act="dact" data-v="'+esc(act)+'">'+esc(act)+'&nbsp;<span class="dcnt">('+n+')</span><span class="dgo">Все&nbsp;›</span></button>');last=act}
     html+=dirCardHtml(d)});
-  if(!list.length)html+='<div class="empty">'+(S.demo?'Войдите, чтобы увидеть справочник.':S.loading?'Загружаем…':(S.dact||q?'По этому запросу пока никого нет. Попробуйте другой вид деятельности.':'Здесь появятся местные бизнесы. Владелец бизнеса может добавить себя кнопкой внизу.'))+'</div>';
+  if(!list.length)html+='<div class="empty">'+(S.demo?'Войдите, чтобы увидеть справочник.':S.loading?'Загружаем…':(q?'По запросу «'+esc(S.dq)+'» пока никого нет в справочнике. Попробуйте другое слово (например, «врач», «dentist», «ремонт») или откройте категории.<br><br><button type="button" class="btn" data-act="dcrumb" data-v="">Все категории</button>':S.dact?'По этому запросу пока никого нет. Попробуйте другой вид деятельности.':'Здесь появятся местные бизнесы. Владелец бизнеса может добавить себя кнопкой внизу.'))+'</div>';
   const sc=$('#scroll'),keep=sc?sc.scrollTop:0;paint(html);if(sc)sc.scrollTop=keep;
 }
 function updDeals(){
