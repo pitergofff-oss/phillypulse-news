@@ -105,7 +105,7 @@ if (!state) {
 }
 const done = new Set(state.posted || []);
 // One-time welcome post, pinned at the top of the channel.
-const WELCOME = '👋 <b>Philly Pulse — русскоязычная Филадельфия</b>\n\nЗдесь появляется всё новое из приложения Philly Pulse:\n🎭 концерты и события на русском и украинском\n🏪 новые русскоговорящие бизнесы и скидки\n💼 работа и вакансии\n🏠 аренда, услуги, продам / отдам\n\n📲 Приложение бесплатное: phillypulse.app\nРазместить объявление или свой бизнес — тоже бесплатно.\n\nПодписывайтесь и делитесь с друзьями 🙌';
+const WELCOME = '👋 <b>Philly Pulse — вся Филадельфия в одном месте</b>\n\nЗдесь появляется всё новое из приложения Philly Pulse:\n🎭 концерты и события на русском и украинском\n🏪 новые местные бизнесы и скидки\n💼 работа и вакансии\n🏠 аренда, услуги, продам / отдам\n\n📲 Приложение бесплатное: phillypulse.app\nРазместить объявление или свой бизнес — тоже бесплатно.\n\nПодписывайтесь и делитесь с друзьями 🙌';
 if (!state.welcome) {
   const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chat_id: CHANNEL, text: WELCOME, parse_mode: 'HTML', disable_web_page_preview: true, reply_markup: { inline_keyboard: [[{ text: '📲 Открыть Philly Pulse', url: SITE }]] } }) }).catch(() => null);
   const j = r && await r.json().catch(() => null);
@@ -163,7 +163,8 @@ if (hour >= 7 && state.digest !== today) {
   const nws = (news.philly || []).filter(calm).slice(0, 3).map(n => '• ' + esc(cut(n.t, 110)));
   const week = evAll.filter(e => e.date <= addDays(7)).slice(0, 4).map(evLine);
   const newPosts = items.filter(i => i.id.startsWith('post:') && i.ts > Date.now() - 864e5).length;
-  let t = '☀️ <b>Доброе утро, русская Филадельфия!</b>\n<i>' + WD[dow] + ', ' + ruDate(today) + '</i>\n';
+  const greet = hour < 12 ? '☀️ Доброе утро, Филадельфия!' : hour < 18 ? '🌤 Добрый день, Филадельфия!' : hour < 23 ? '🌆 Добрый вечер, Филадельфия!' : '🌙 Доброй ночи, Филадельфия!';
+  let t = '<b>' + greet + '</b>\n<i>' + WD[dow] + ', ' + ruDate(today) + '</i>\n';
   if (imp.length) t += '\n<b>Важно сегодня</b>\n' + imp.join('\n') + '\n';
   if (nws.length) t += '\n<b>Новости</b>\n' + nws.join('\n') + '\n';
   if (week.length) t += '\n<b>Афиша на неделю</b>\n' + week.join('\n') + '\n';
@@ -186,7 +187,7 @@ if (dow === 2 && hour >= 12 && state.deals !== today) {
   offers.sort((a, b) => (+b.publishedAt) - (+a.publishedAt));
   const L = offers.slice(0, 8).map(d => '• <b>' + esc(d.store) + '</b> — ' + esc(cut(d.title, 90)) + (d.code ? ' 🎁' : ''));
   if (!L.length) state.deals = today;
-  else if (await send('🏷 <b>Скидки недели у русскоговорящих бизнесов</b>\n\n' + L.join('\n') + '\n\n🎁 — есть промокод для пользователей Philly Pulse.\nВаш бизнес тоже может быть здесь — бесплатно.', '🏷 Все скидки', SITE + '/?from=tg-deals#deals')) { state.deals = today; console.log('Deals post sent') }
+  else if (await send('🏷 <b>Скидки недели у бизнесов Philly Pulse</b>\n\n' + L.join('\n') + '\n\n🎁 — есть промокод для пользователей Philly Pulse.\nВаш бизнес тоже может быть здесь — бесплатно.', '🏷 Все скидки', SITE + '/?from=tg-deals#deals')) { state.deals = today; console.log('Deals post sent') }
 }
 if (!stats.length || stats[stats.length - 1].d !== today) {
   const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/getChatMemberCount?chat_id=' + encodeURIComponent(CHANNEL)).then(r => r.json()).catch(() => null);
