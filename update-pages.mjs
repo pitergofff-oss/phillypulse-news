@@ -76,6 +76,10 @@ for (const x of await readFile('site/manual-biz.json', 'utf8').then(JSON.parse).
   const P = BS._phones || {}, F = BS._fix || {}, C = new Set(BS._closed || []);
   for (const d of deals) { const u = BS[d.id]; if (typeof u === 'string' && /^https?:\/\//.test(u) && !d.site) d.site = u; if (P[d.id] && !d.phone) d.phone = P[d.id]; if (F[d.id]) Object.assign(d, F[d.id]); }
   for (let i = deals.length - 1; i >= 0; i--) if (C.has(deals[i].id)) deals.splice(i, 1); }
+// Partner (affiliate) ticket links from site/affiliates.json (domain -> "ref=CODE" or a template with {url}).
+const AFF = await readFile('site/affiliates.json', 'utf8').then(JSON.parse).catch(() => ({}));
+const affLink = u => { try { const x = new URL(u), h = x.hostname.replace(/^www\./, ''), k = Object.keys(AFF).find(d => d[0] !== '_' && (h === d || h.endsWith('.' + d))), v = k && String(AFF[k] || '').trim(); if (!v) return u;
+  if (v.includes('{url}')) return v.replace('{url}', encodeURIComponent(u)); new URLSearchParams(v).forEach((val, key) => x.searchParams.set(key, val)); return x.toString() } catch { return u } };
 const used = new Set(), byAct = new Map(), urls = [];
 for (const d of deals.sort((a, b) => String(a.store).localeCompare(String(b.store), 'ru'))) {
   let s = slugify(d.store); if (used.has(s)) s += '-' + slugify(d.id).slice(-6); used.add(s); d.slug = s;
@@ -235,12 +239,12 @@ await writeFile('pages/biz/index.html', shell('Русскоговорящие б
     const txt = `${e.price || ''} ${e.details || ''} ${e.why || ''}`, pr = txt.match(/\$\s?(\d+(?:\.\d{1,2})?)/);
     const free = /бесплатн|безкоштовн|\bfree\b/i.test(txt);
     if ((e.link && /^https:\/\//.test(e.link)) || pr || free) {
-      ld.offers = { '@type': 'Offer', url: e.link && /^https:\/\//.test(e.link) ? e.link : canon, availability: 'https://schema.org/InStock', validFrom: today };
+      ld.offers = { '@type': 'Offer', url: e.link && /^https:\/\//.test(e.link) ? affLink(e.link) : canon, availability: 'https://schema.org/InStock', validFrom: today };
       if (pr) { ld.offers.price = pr[1]; ld.offers.priceCurrency = 'USD' } else if (free) { ld.offers.price = '0'; ld.offers.priceCurrency = 'USD' }
     }
     const body = `<div class="card"><p class="muted" data-uk="Афиша Philly Pulse">Афиша русскоязычной Филадельфии</p><h1>${esc(title)}</h1>
 <div class="row">📅 <b>${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}</b></div>${place ? `<div class="row">📍 ${esc(place)}</div>` : ''}
-${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.link) ? `<a class="btn" href="${esc(e.link)}" rel="nofollow noopener">Билеты и подробности</a>` : ''}<a class="btn g" href="${SITE}/?from=seo-event#events">Вся афиша в Philly Pulse</a></div>`;
+${e.details ? `<p>${esc(e.details)}</p>` : ''}${e.link && /^https:\/\//.test(e.link) ? `<a class="btn" href="${esc(affLink(e.link))}" rel="nofollow sponsored noopener">Билеты и подробности</a>` : ''}<a class="btn g" href="${SITE}/?from=seo-event#events">Вся афиша в Philly Pulse</a></div>`;
     await mkdir('pages/e/' + sl, { recursive: true });
     await writeFile(`pages/e/${sl}/index.html`, shell(`${title} — ${ruD(e.date)}, Филадельфия | Philly Pulse`, `${title}: ${ruD(e.date)}${e.time ? ' в ' + e.time : ''}${place ? ', ' + place : ''}. Афиша русскоязычной Филадельфии.`.slice(0, 300), canon, body, ld));
     urls.push(canon); evLinks.push(`<li><a href="${canon}"><b>${esc(title)}</b></a><div class="muted">${ruD(e.date)}${e.time ? ', ' + esc(e.time) : ''}${place ? ' · ' + esc(pname.trim()) : ''}</div></li>`);
