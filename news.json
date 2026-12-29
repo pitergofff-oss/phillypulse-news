@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-29T17:12:38.998Z",
+ "updated": "2026-12-29T19:39:30.077Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Помещение Малой лиги в округе Бакс сильно пострадало от упавшего во время шторма в понедельник дерева",
+   "s": "Малая лига Фолс в Левиттауне отменила все предстоящие тренировки и занятия, поскольку во время северо-восточного шторма в понедельник на крытое тренировочное помещение упало дерево. Ущерб был «колоссальным» и может быть приравнен к «полной утрате», — заявили представители организации…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/falls-little-league-fallen-tree-bucks-county/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Little_League_3.2.png",
+   "ts": 1798571578000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пять игроков «Сиксерс» входят в число 20 игроков, набравших наибольшее количество голосов в первом раунде голосования болельщиков на Матч всех звезд НБА",
+   "s": "Только у «Сиксерс» пять игроков входят в топ-20 по числу голосов, полученных в рамках голосования за участие в Матче всех звезд в своей конференции. Один из них — неожиданность.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-all-star-voting-returns-lebron-james-joel-embiid-tyrese-maxey-jaylen-brown-adem-bona/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-10-23T014423Z_829725129_MT1USATODAY30157973_RTRMADP_3_NBA-CLEVELAND_NEPHUSe.JPG",
+   "ts": 1798568366000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Дом Painter's Folly, некогда служивший мастерской Эндрю Уайета, продан за 814 000 долларов в Чаддс-Форде",
+   "s": "Фирма по дизайну интерьеров Dwell & Co. приобрела у администрации поселка Чаддс-Форд дом в итальянском стиле Painter's Folly, который служил дополнительной мастерской художника Эндрю Уайета. Представители фирмы заявили, что надеются предоставить общественности возможность посещать этот дом.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/painters-folly-chadds-ford-sold-andrew-wyeth-historic-property/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122926_Painters_Folly.jpg",
+   "ts": 1798568130000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джейлен Браун добавлен в список травмированных игроков на матч «Сиксерс» — «Кингз», который состоится во вторник",
+   "s": "Джейлен Браун не показывал себя с лучшей стороны с тех пор, как вернулся в игру в начале этого месяца.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-status-vs-kings-jaylen-brown-lebron-james-joel-embiid-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-28T003417Z_116725944_MT1USATODAY30670827_RTRMADP_3_NBA-PHILADELPHI.JPG",
+   "ts": 1798567953000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Услуга онлайн- и телефонных платежей PPA приостановлена из-за инцидента, связанного с кибербезопасностью",
+   "s": "Системы оплаты онлайн и по телефону Управления парковками Филадельфии (PPA) были временно приостановлены в понедельник, […] Публикация «Сервис оплаты онлайн и по телефону PPA приостановлен из-за инцидента, связанного с кибербезопасностью» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/29/philadelphia-parking-authority-online-phone-payments-disabled-cybersecurity/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-12.01.44-PM.jpg?fit=1024%2C576&ssl=1",
+   "ts": 1798567200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Смотрите, без рук: Waymo получает зеленый свет на запуск беспилотных автомобилей в Филадельфии",
+   "s": "Способен ли компьютер ориентироваться в организованном хаосе, который представляет собой вождение в Филадельфии? Пенсильвания […] Публикация «Смотрите, без рук: Waymo получает разрешение на беспилотное вождение в Филадельфии» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/07/Screenshot-2025-07-08-at-2.41.59-PM.png?fit=1024%2C662&ssl=1",
+   "ts": 1798565400000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Прогноз коэффициентов на матч «Иглз» — «Форти Найнерс»: «Орлы» — явные аутсайдеры против лидера Национальной футбольной конференции",
+   "s": "На этой неделе «Иглз» считаются аутсайдерами с форой в 17,5 очка в матче против Брока Перди и «Форти Найнерс». «Филадельфия» определенно не привыкла к такому.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-odds-moneylines-preview-zach-ertz-nick-sirianni-hot-seat-rumors-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-27T223648Z_659528884_MT1USATODAY30668763_RTRMADP_3_NFL-SAN-FRANCIS.JPG",
+   "ts": 1798565322000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Исследование показало, что каждый десятый человек сталкивается с угрозами применения огнестрельного оружия со стороны своих романтических партнеров",
+   "s": "Согласно новому исследованию, каждый десятый человек сталкивается с угрозами применения огнестрельного оружия со стороны романтических партнеров. Такое насилие приводит к высокому уровню депрессии, злоупотребления психоактивными веществами и суицидальных мыслей.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/gun-violence-threats-domestic-abuse/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/122926_Domestic_Violence_Vigil_Gun_Violence_Prevention_.JPG",
+   "ts": 1798564324000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "На рынке Reading Terminal Market пройдет вечеринка в стиле «Бриджертонов» с бесплатными напитками и едой от продавцов",
    "s": "20 февраля на рынке Reading Terminal Market пройдет вечеринка в стиле «Бриджертонов» с бесплатными напитками, едой почти от всех продавцов, живой музыкой и танцами.",
@@ -43,16 +123,6 @@
    "sumDone": true
   },
   {
-   "t": "Члены Конгресса США назвали военные удары по Кубе «безумием» и незаконными",
-   "s": "Члены Конгресса от Пенсильвании и Нью-Джерси осудили военные удары администрации Трампа по Кубе, заявив, что он нарушил Закон о военных полномочиях. Это восьмая страна, которую Трамп бомбил с 2025 года.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/pa-congress-reaction-us-military-cuba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122826_us_congress_cuba.JPG",
-   "ts": 1798556615000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Наши самые читаемые и любимые спортивные истории 2026 года",
    "s": "Какие статьи на нашей странице о спорте были самыми читаемыми? И какими из них наши штатные авторы больше всего гордятся?",
    "src": "PhillyVoice",
@@ -69,16 +139,6 @@
    "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-draft-picks-labaron-philon-jr-moussa-diabate-brook-lopez/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/060826_033_MikeGanseyPressConference_KevinBarrett.jpg",
    "ts": 1798552246000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Соперники «Филадельфия Иглз» в 2027 году",
-   "s": "«Филадельфия Иглз» с результатом 4–11 в настоящее время занимают последнее место в Восточном дивизионе Национальной футбольной конференции (NFC East). Если они проиграют свои последние две игры, они займут последнее место в турнирной таблице.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-eagles-2027-opponents-schedule-home-road-games-nfc-east/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2024-11-10T210318Z_593568483_MT1USATODAY24729733_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798551324000,
    "ru": true,
    "sumDone": true
   },
@@ -133,52 +193,12 @@
    "sumDone": true
   },
   {
-   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Кингз» во вторник",
-   "s": "Полные отчеты о травмах игроков «Сиксерс» и «Кингз» во вторник",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-kings-status-joel-embiid-lebron-james-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-28T013757Z_1636106899_MT1USATODAY30459381_RTRMADP_3_NBA-PHILADEL_m8C86mc.JPG",
-   "ts": 1798515799000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Компания Waymo может вскоре выйти на улицы Филадельфии после того, как Департамент транспорта Пенсильвании (PennDOT) заявил, что беспилотные автомобили соответствуют «минимальным стандартам» для эксплуатации.",
    "s": "Чтобы запустить сервис, Waymo еще должна получить дополнительное одобрение от Комиссии по коммунальным услугам Пенсильвании и Управления парковками Филадельфии.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/waymo-philadelphia-autonomous-vehicles-penndot-approval/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/waymo-ap-2026-12-28.jpg",
    "ts": 1798503080000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "PennDOT разрешает Waymo эксплуатацию беспилотных автомобилей в Филадельфии",
-   "s": "По словам официальных лиц, Waymo получила разрешение от Пенсильванского департамента транспорта (PennDOT) на начало эксплуатации своих беспилотных автомобилей без водителя-контролера за рулем в Филадельфии, округах Монтгомери, Делавэр и Аллегейни.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/penndot-gives-waymo-approval-driverless-operations-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122826_Waymo_Philly_PennDOT.jpg",
-   "ts": 1798502029000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мусульманские лидеры настаивают на тщательном расследовании «подозрительного» пожара в заведении Siddiq's Water Ice",
-   "s": "Мусульманские лидеры призвали провести тщательное расследование «подозрительного» пожара в заведении Siddiq's Water Ice в Центр-Сити. Пожарная служба Филадельфии не сообщила о причине пожара, но Совет по американо-исламским отношениям (CAIR) опасается, что это мог быть поджог.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/siddiqs-water-ice-fire-arson-anti-muslim-crime/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122826_siddiqs_water_ice_fire.jpg",
-   "ts": 1798501753000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На сельскохозяйственной выставке в Пенсильвании в январе выберут лучшую прическу «муллет»",
-   "s": "11 января 2027 года в Гаррисберге вновь пройдет ежегодный конкурс причесок «муллет» в рамках Пенсильванской сельскохозяйственной выставки. Узнайте, когда смотреть, чем еще заняться и сколько стоит парковка.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/pennsylvania-farm-show-mullet-contest-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/mullet.png",
-   "ts": 1798501274000,
    "ru": true,
    "sumDone": true
   },
@@ -281,29 +301,81 @@
    "ts": 1798452000000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Календарь еженедельных мероприятий в Филадельфии: с 28 декабря по 3 января",
-   "s": "🏙️ Путеводитель по городу от Billy Penn✏️ Путеводитель по викторинам в Филадельфии🍜 Путеводитель по супам для зимы🛍️ Путеводитель по магазинам необычных товаров🍵 Послеобеденный […] The post Еженедельный календарь мероприятий в Филадельфии: с 28 декабря по 3 января appeared first on Billy Penn at WHYY .",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/28/philly-weekly-events-calendar-december-28-to-january-3/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/01/001_01-01-26_BP_Mummers-scaled.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1798452000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как молодые люди, находящиеся под опекой в Филадельфии, могут получить необходимые документы?",
-   "s": "Ричетт Уолтон, которая провела годы в приемных семьях, поняла, что это не всегда легко […] Сообщение «Как молодые люди, находящиеся под опекой в Филадельфии, могут получить основные документы?» впервые появилось на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/26/foster-care-youth-philadelphia-important-documents-birth-certificate/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/2019-04-04-e-lee-philadelphia-city-hall-city-id-2-768x512-1.jpg?fit=768%2C512&ssl=1",
-   "ts": 1798282800000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Впервые за несколько десятилетий Южная Корея завершит год без единого международного усыновления",
+   "s": "По словам правительственных чиновников, Южная Корея намерена завершить 2026 год, не отправив ни одного ребенка на усыновление за границу, что станет первым таким случаем за семь десятилетий. Это связано с решением прекратить программу международного усыновления, запятнанную широко распространенным мошенничеством и незаконным разлучением детей с семьями.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363180074763.jpg",
+   "ts": 1798572388000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "С помощью мер против Кубы Трамп снова пытается доминировать в Западном полушарии",
+   "s": "Президентская кампания Трампа в 2024 году была построена на идее о том, что он не будет втягивать Соединенные Штаты в затяжные зарубежные конфликты. Это обещание было заменено стремлением его администрации установить свое господство в регионе.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/with-cuba-strikes-trump-again-seeks-to-dominate-the-western-hemisphere",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T163657Z_1038601618_RC24HPA5EDCB_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798571068000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "На Большом острове Гавайев распространяется лесной пожар, угрожающий домам и вынуждающий людей эвакуироваться",
+   "s": "Неконтролируемый пожар, охвативший за ночь не менее 600 акров на Большом острове Гавайев, во вторник угрожал десяткам домов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363603747438-768x1024.jpg",
+   "ts": 1798569610000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Россия и Украина готовятся обменять еще 700 военнопленных на этой неделе",
+   "s": "Обмен запланирован на среду. Он последует за крупнейшим обменом за почти 5 лет войны, состоявшимся в середине декабря, когда за два дня было обменяно чуть более 2000 человек.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T133315Z_1899519660_RC2MHPAKSE1W_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1024x710.jpg",
+   "ts": 1798568721000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Монголия возводит на престол 11-летнего мальчика в качестве духовного лидера страны, что вызывает критику со стороны Китая",
+   "s": "Выбор лидеров в тибетском буддизме — это спорный политический вопрос, в котором Китай выступает с одной стороны, а Далай-лама — с другой.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2311122835-1024x683.jpg",
+   "ts": 1798567244000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Смертоносные дроны или «гаражный эксперимент»? Эксперты ставят под сомнение заявления США о кубинском оружии",
+   "s": "Многие достижения в области боевого применения беспилотников стали возможны благодаря тому, что значительная часть военно-воздушных и военно-морских сил Кубы не может быть задействована из-за нехватки топлива, запасных частей и технического обслуживания.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/lethal-drones-or-a-garage-experiment-experts-question-u-s-claims-about-cuban-weapons",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T084253Z_443668678_RC2WGPAACGZO_RTRMADP_3_CUBA-CRISIS-USA.jpg",
+   "ts": 1798565842000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Монголия возводит на престол 11-летнего мальчика в качестве нового духовного лидера, что вызывает критику со стороны Китая",
+   "s": "Выбор лидеров в тибетском буддизме — это спорный политический вопрос, в котором Китай выступает с одной стороны, а Далай-лама — с другой.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+   "ts": 1798565815000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Последние новости об ударах США по Кубе",
    "s": "Трамп настаивает на том, что авиаудары были необходимы для предотвращения угрозы, но он предоставил мало доказательств в поддержку своих заявлений.",
@@ -331,6 +403,16 @@
    "link": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162616Z_1852382882_RC23HPA1N3TY_RTRMADP_3_USA-TRUMP-1024x683.jpg",
    "ts": 1798561624000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ВИДЕО: Дипломаты США и Кубы спорят на экстренном заседании Совета Безопасности Организации Объединенных Наций",
+   "s": "Во вторник высокопоставленный кубинский дипломат решительно отверг утверждения о том, что его страна представляет прямую угрозу для территории США, что вызвало упрек со стороны высокопоставленного чиновника администрации Трампа на экстренном заседании Организации Объединенных Наций. Чиновник заявил: «Я не собираюсь выслушивать нотации».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T155529Z_528559808_RC2RHPA8N31S_RTRMADP_3_CUBA-CRISIS-USA-UN-1024x683.jpg",
+   "ts": 1798560193000,
    "ru": true,
    "sumDone": true
   },
@@ -429,16 +511,6 @@
    "imgTried": true
   },
   {
-   "t": "В фильме «Возрождение» бывший игрок «Нью-Орлеан Сэйнтс» Стив Глисон рассказывает о том, как он живет с БАС",
-   "s": "Бывший игрок «Нью-Орлеан Сэйнтс» Стив Глисон бросает вызов болезни — боковому амиотрофическому склерозу — и вместе с известными музыкантами записывает новый альбом, посвященный жизни и любимому городу.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2717+0+0/resize/4076x2717!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg",
-   "ts": 1798537490000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Трамп защищает удары по Кубе, но критики ставят под сомнение доказательства угрозы применения оружия",
    "s": "Президент Трамп отдал приказ о нанесении авиаударов по военным объектам на Кубе, чтобы уничтожить то, что он назвал «прямой угрозой» национальной безопасности США. Президент заявил, что кубинское правительство накапливает запасы ударных беспилотников и торпед, но предоставил мало доказательств…",
    "src": "PBS NewsHour",
@@ -455,76 +527,6 @@
    "link": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
    "ts": 1798501827000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: мощный северо-восточный циклон обрушился на Восточное побережье",
-   "s": "В нашем новостном обзоре за понедельник: мощный северо-восточный циклон обрушивает проливные дожди на Восточное побережье и покрывает снегом части Аппалачей; один человек погиб в результате стрельбы, произошедшей в выходные в сикхском храме в Северной Калифорнии; премьер-министр Гади…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapdec28-1024x683.jpg",
-   "ts": 1798501512000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Спустя два года после падения Асада предпринимаются усилия по восстановлению Сирии и возвращению людей домой",
-   "s": "Спустя два года после свержения сирийский диктатор Башар Асад сейчас живет в изгнании в России. Миллионы сирийцев также вернулись домой после почти полутора десятилетий гражданской войны. Недавно Амна Наваз беседовала с Кевином Алленом, высокопоставленным представителем ООН в этой стране, который…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/afterassad-1024x683.jpg",
-   "ts": 1798501254000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Познакомьтесь с новым поколением военных ветеранов, которые привносят свой опыт в работу Конгресса",
-   "s": "На прошлой неделе Конгресс покинул Вашингтон, и впервые за 65 лет это произошло без принятия ежегодного законопроекта об оборонной политике, известного как Закон о полномочиях в области национальной обороны. Незавершенные дела переходят к следующему Конгрессу, где новый состав…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/shiftingranks-1024x683.jpg",
-   "ts": 1798500940000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Тамара Кит и Эми Уолтер о забастовках на Кубе и внешнеполитическом курсе Трампа",
-   "s": "Тамара Кит из NPR и Эми Уолтер из Cook Political Report with Amy Walter присоединяются к Уильяму Брэнгэму, чтобы обсудить последние политические новости, в том числе удары президента Трампа по Кубе, внимание Трампа к международным делам, в то время как избирателей беспокоят внутренние проблемы…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Show-HD3-is-BACKUP-ONLY-use-CR1-6_36_22-pm-2026-12-28-1024x576.jpg",
-   "ts": 1798500639000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пользователи инвалидных колясок борются за право ремонтировать свои устройства",
-   "s": "Стремительный технический прогресс во многом изменил нашу жизнь, но все более широкое использование микрочипов и программного обеспечения усложняет ремонт и делает его дороже. Это особенно актуально для таких важных устройств, как электрические инвалидные коляски. Для нашей инициативы Disability Reframed…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/wheelchair-users-fight-for-the-right-to-repair-their-devices",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/right-to-repair-1024x688.png",
-   "ts": 1798500356000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему электрические паромы могут стать следующим этапом развития экологически чистого транспорта",
-   "s": "Электромобили теперь часто встречаются на дорогах Америки. Но на воде большинство судов по-прежнему работают на дизельном топливе. Но теперь благодаря достижениям в области аккумуляторных технологий открываются возможности для создания самых разных электрических судов, которые помогают сократить выбросы, вызывающие глобальное потепление. Специальные…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/why-electric-ferries-could-be-the-next-wave-of-clean-transportation",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/electric-ferries-new-york-harbor-1024x576.jpg",
-   "ts": 1798500057000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Что нужно знать о том, как новые меры контроля над экспортом чипов в США могут повлиять на Китай и весь мир",
-   "s": "Новые меры должны вступить в силу 1 января после того, как они были подавляющим большинством голосов одобрены обеими палатами Конгресса, хотя президент Дональд Трамп не подписал этот законопроект.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-17T231408Z_1912828925_RC2M6KA5I6G3_RTRMADP_3_NVIDIA-CHINA-1024x683.jpg",
-   "ts": 1798498608000,
    "ru": true,
    "sumDone": true
   }
