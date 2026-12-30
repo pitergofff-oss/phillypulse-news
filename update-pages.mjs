@@ -527,6 +527,7 @@ ${more.length ? `<div class="card"><h2>📚 Читайте также</h2><div c
     await writeFile('pages/llms.txt', L.join('\n')); }
   console.log('pages: articles', arts.length);
 } catch (e) { console.log('articles failed', e.message) }
+urls.push(`${SITE}/reklama/`);
 const day = new Date().toISOString().slice(0, 10);
 await writeFile('pages/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages: businesses', deals.length, 'kinds', byAct.size);
