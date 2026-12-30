@@ -1,78 +1,96 @@
 {
- "updated": "2026-12-29T23:31:31.635Z",
+ "updated": "2026-12-30T06:11:38.374Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Rep. Chris Deluzio strongly hints at primary challenge to Sen. Fetterman",
-   "s": "Rep. Chris Deluzio is hinting at a Democratic primary challenge to Sen. John Fetterman in 2028. He would be the second candidate in the race, joining Ahmed Moor. The incumbent has not said if he will seek reelection.",
+   "t": "Сообщение: «Филадельфия Севенти Сиксерс» входит в число главных претендентов на Дрэймонда Грина, если он будет выкуплен",
+   "s": "Согласно сообщению ESPN, «Сиксерс» были заинтересованы в обмене Энтони Дэвиса и теперь входят в число команд, которые могут подписать Дрэймонда Грина.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-draymond-green-buyout-lebron-james-stats-highlights-contract/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-02-04T061258Z_347743010_MT1USATODAY28151203_RTRMADP_3_NBA-PHILADELPHI.JPG",
+   "ts": 1798592702000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Конгрессмен Крис Делуцио явно намекает на то, что собирается бросить вызов сенатору Феттерману на праймериз",
+   "s": "Конгрессмен Крис Делуцио намекает на то, что в 2028 году он бросит вызов сенатору Джону Феттерману на праймериз Демократической партии. Он станет вторым кандидатом в этой гонке, присоединившись к Ахмеду Муру. Действующий сенатор не сообщил, будет ли он баллотироваться на переизбрание.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/chris-deluzio-john-fetterman-primary-senate-race-pa/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/122926_chris_deluzio_fetterman_primary.JPG",
    "ts": 1798583826000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "76-year-old man arrested for allegedly sending hate mail to two Philly mosques",
-   "s": "Eugene Charrington, 76, was arrested for allegedly sending hateful letters and other items to a pair of Philadelphia mosques earlier this month, police said Tuesday. He has been charged with ethnic intimidation and related offenses.",
+   "t": "76-летний мужчина арестован по обвинению в отправке писем с ненавистническими высказываниями в адрес двух мечетей Филадельфии",
+   "s": "По словам полиции, 76-летний Юджин Чаррингтон был арестован по обвинению в отправке писем, содержащих ненавистнические высказывания, и других предметов в две мечети Филадельфии в начале этого месяца. Ему предъявлены обвинения в этническом запугивании и связанных с ним правонарушениях.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/mosques-hate-mail-pork-philadelphia-arrest/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Center_City_Mosque_arrest.jpg",
    "ts": 1798580833000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Dave & Buster’s in Philly will ring in 2027 with three New Year’s Eve parties",
-   "s": "Dave & Buster's in Philadelphia will host three New Year's Eve parties with arcade games, food, family-friendly countdowns, live DJs and a midnight toast.",
+   "t": "Dave & Buster’s в Филадельфии встретит 2027 год тремя новогодними вечеринками",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/dave-busters-philadelphia-new-years-eve-parties-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/dave_buster.png",
    "ts": 1798580118000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Lancaster is launching a festival celebrating Pennsylvania Dutch doughnuts",
-   "s": "Lancaster will host its first Fastnacht festival Feb. 3-9, 2027, with Pennsylvania Dutch doughnuts, live music, food and drink specials and a free citywide quest.",
+   "t": "В Ланкастере пройдет фестиваль, посвященный голландским пончикам Пенсильвании",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/fastnacht-lancaster-festival-pennsylvania-dutch-doughnuts-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/pennsylvania_dutch_donuts.png",
    "ts": 1798579127000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Man accused of sending pork to 2 Philadelphia mosques charged with stalking, harassment and intimidation",
-   "s": "The 76-year-old sent anti-Muslim messages to Center City Mosque and Masjid Al-Jamia in mid-December, police say.",
+   "t": "Мужчину, обвиняемого в отправке свинины в две мечети Филадельфии, обвинили в преследовании, домогательстве и запугивании",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/philadelphia-mosques-anti-muslim-messages-charges/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/centercitymosque-pork.jpg",
    "ts": 1798578257000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Jaylen Brown ruled out for Sixers-Kings on Tuesday",
-   "s": "Jaylen Brown had played five straight middling games since returning to action after much of his December was wiped out by reoccurring hamstring issues.",
+   "t": "Джейлен Браун не сыграет в матче «Сиксерс» — «Кингз» во вторник",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-kings-lebron-james-joel-embiid-jaylen-brown-injury-update-report-status-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-28T002115Z_988455297_MT1USATODAY30670825_RTRMADP_3_NBA-PHILADELPHI.JPG",
    "ts": 1798578008000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "WHYY’s The American Revolution Screening at the Rehoboth Beach Film Society",
-   "s": "Join WHYY for a special screening of The American Revolution, the landmark documentary series by Ken Burns.",
+   "t": "Показ фильма WHYY «Американская революция» в Кинообществе Рехобот-Бич",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/calendar/whyys-the-american-revolution-screening-at-the-rehoboth-beach-film-society/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/American-Revolution-247x164-7-26.jpg",
    "ts": 1798576214000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Draymond Green to Sixers? Joel Embiid stays? More on the Anthony Davis trade",
-   "s": "Could the Golden State Warriors' decision to trade for Anthony Davis lead to Draymond Green joining LeBron James' Sixers?",
+   "t": "Дрэймонд Грин в «Сиксерс»? Джоэл Эмбиид остается? Подробнее об обмене Энтони Дэвиса",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/draymond-green-sixers-joel-embiid-staying-put-breaking-down-anthony-davis-trade/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2025-01-26T040824Z_478176903_MT1USATODAY25271643_RTRMADP_3_NBA-LOS-ANGELES.JPG",
    "ts": 1798574893000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Раскройте убийство за ужином в Peddler's Village в выходные на День святого Валентина",
@@ -141,16 +159,6 @@
    "link": "https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/07/Screenshot-2025-07-08-at-2.41.59-PM.png?fit=1024%2C662&ssl=1",
    "ts": 1798565400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прогноз коэффициентов на матч «Иглз» — «Форти Найнерс»: «Орлы» — явные аутсайдеры против лидера Национальной футбольной конференции",
-   "s": "На этой неделе «Иглз» считаются аутсайдерами с форой в 17,5 очка в матче против Брока Перди и «Форти Найнерс». «Филадельфия» определенно не привыкла к такому.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-odds-moneylines-preview-zach-ertz-nick-sirianni-hot-seat-rumors-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-27T223648Z_659528884_MT1USATODAY30668763_RTRMADP_3_NFL-SAN-FRANCIS.JPG",
-   "ts": 1798565322000,
    "ru": true,
    "sumDone": true
   },
@@ -265,16 +273,6 @@
    "sumDone": true
   },
   {
-   "t": "Обзор новостей WHYY за 2026 год: Часть 1. Подача новостей",
-   "s": "В 22-м выпуске программы The Source представлены лучшие репортажи WHYY News за 2026 год. Среди сюжетов, вызвавших интерес аудитории, — борьба жителей Филадельфии за сохранение экспозиции «Дом президента» после того, как президент Дональд Трамп издал указ о ее демонтаже…",
-   "src": "WHYY",
-   "link": "https://whyy.org/episodes/the-source-episode-22/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/02/the-source-logo_1920x108086.jpg",
-   "ts": 1798473781000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Руководство по празднованию Нового года; Советы для молодых людей, находящихся под опекой, по получению документов; Учитель из Филадельфии удостоен награды | Утренний обзор",
    "s": "#ФОТОГРАФИЯ_ДНЯ_ОТ_BILLY_PENN Две звезды на вершинах башен (Фото: @fatlucy23) Ваш путеводитель по новогодней ночи в Филадельфии Есть множество способов завершить 2026 год. Независимо от того, ищете ли вы […] Публикация «Гид по новогодней ночи; советы для детей, находящихся под опекой, которые…»",
    "src": "Billy Penn",
@@ -293,90 +291,201 @@
    "ts": 1798452000000,
    "ru": true,
    "sumDone": true
+  },
+  {
+   "t": "Календарь еженедельных мероприятий в Филадельфии: с 28 декабря по 3 января",
+   "s": "",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/28/philly-weekly-events-calendar-december-28-to-january-3/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/01/001_01-01-26_BP_Mummers-scaled.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1798452000000,
+   "ru": true,
+   "sumDone": false
   }
  ],
  "us": [
   {
-   "t": "An overloaded truck crashes in Nigeria, killing at least 41",
-   "s": "The accident happened Monday morning when a truck carrying 112 passengers lost control.",
+   "t": "США поддерживают удары по Кубе, в то время как мировые лидеры высказывают критику в Организации Объединенных Наций",
+   "s": "США оказались в роли защищающейся стороны в Организации Объединенных Наций, столкнувшись с резкой критикой за нападение на военные объекты в Гаване. Кубинцы возглавили осуждение, к которому присоединились как союзники, так и противники. Тем временем президент Кубы заявил, что он говорил…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29-1024x576.jpg",
+   "ts": 1798588549000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Эксперты оценивают последствия и ставки ударов США по Кубе",
+   "s": "Чтобы получить более полное представление об американских ударах по Кубе и реакции в Организации Объединенных Наций, Уильям Брэнгем побеседовал с Фрэнком Морой и Майклом Бустаманте. Мора занимал должность заместителя помощника министра обороны по Западному полушарию во время президентства Обамы…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29pic2-1024x683.jpg",
+   "ts": 1798588248000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Лидер Северной Кореи осудил США за удар по Кубе и пообещал расширить ядерный арсенал",
+   "s": "Лидер Северной Кореи Ким Чен Ын пообещал и дальше наращивать ядерные силы и «навсегда закрепить» за страной статус государства, обладающего ядерным оружием.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
+   "ts": 1798588208000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Чего США требовали от Кубы перед началом военного нападения",
+   "s": "До авиаударов, произошедших в понедельник, США вели переговоры с кубинскими официальными лицами об экономических и политических реформах. Согласно расследованию, проведенному USA TODAY, ключевым моментом было давление США на Кубу с целью заставить ее отказаться от контроля над основными государственными предприятиями и…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
+   "ts": 1798587923000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: Россия усиливает атаки на Украину в преддверии второго праздничного прекращения огня",
+   "s": "В нашем новостном обзоре во вторник: Россия усилила атаки на Запорожскую область Украины в преддверии второго праздничного прекращения огня, Калифорния готовится к натиску дождя и снега, который грозит сорвать новогодние планы, и 11-летний мальчик был…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukrainenewswrap-1024x724.jpg",
+   "ts": 1798587659000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как выполнить новогоднее обещание стать здоровее, не тратя кучу денег",
+   "s": "Абонементы в спортзал, подписка на наборы продуктов, гаджет для отслеживания циклов сна — попытки выполнить новогоднее обещание стать здоровее могут дорого обойтись. Но это не обязательно так.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/health/how-to-keep-your-new-years-resolution-to-get-healthy-without-spending-a-ton-of-money",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1406750251-1024x683.jpg",
+   "ts": 1798587472000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Как депортированные из США люди одолели охранников и сбежали из самолета в Эквадоре",
+   "s": "По данным Министерства внутренней безопасности, в прошлом году было осуществлено рекордное количество депортаций. Ведомство использует для этого различные методы, в том числе массовые депортационные рейсы, выполняемые частными подрядчиками. Некоторые из этих рейсов сейчас находятся под…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/deportation-2-1024x668.jpg",
+   "ts": 1798587339000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Врача из Нью-Йорка обвинили в назначении беременным женщинам опасных лекарств без их полного согласия",
+   "s": "Врача из Нью-Йорка обвиняют в том, что он назначал беременным женщинам потенциально опасные лекарства без их полного согласия и не сообщал им о рисках. Епископальная больница Святого Иоанна уволила доктора Даниэля Мартингано, но остаются вопросы о том, указывает ли это…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/new-york-doctor-accused-of-giving-risky-medicines-to-pregnant-women-without-full-consent",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/treatmentandconsent-1024x683.jpg",
+   "ts": 1798587057000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Внутри сообщества, где взрослые с аутизмом живут самостоятельно",
+   "s": "Многие семьи, в которых есть дети с аутизмом, сталкиваются с вопросом о том, как найти место для жизни, когда эти дети станут взрослыми. В 2016 году специальный корреспондент Джон Донван рассказал о плане одной матери, которая хотела решить эту проблему для своего ребенка и других детей, похожих на него…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/inside-the-community-where-adults-with-autism-live-independently",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/placetocallhome-1024x576.jpg",
+   "ts": 1798586710000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Ханна Лилит Ассади о том, как в «Парадизо 17» исследуется тема перемещения и изгнания палестинцев",
+   "s": "Лауреат Национальной книжной премии этого года в категории «Художественная литература» рассказывает историю жизни палестинца, который, находясь в изгнании и будучи вынужденным переселенцем, путешествует по всему миру, но так и не может вернуться на свою родину. Для писательницы Ханны Лилит Ассади это глубоко…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/hannah-lillith-assadi-on-exploring-palestinian-displacement-and-exile-in-paradiso-17",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/paradiso-1024x576.jpg",
+   "ts": 1798586454000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В Нигерии перегруженный грузовик попал в аварию, погибли по меньшей мере 41 человек",
+   "s": "Авария произошла в понедельник утром, когда водитель грузовика, перевозившего 112 пассажиров, потерял управление.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363637597352-1-1024x682.jpg",
    "ts": 1798582831000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Report says New Jersey organ transplant organization's practices put patients at risk",
-   "s": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "t": "ООН осуждает удары США, а Майами ликует",
+   "s": "Международная критика ударов США по Кубе усиливается, а реакции Гаваны и Майами отражают резко различающиеся взгляды на действия Вашингтона.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "img": "",
+   "ts": 1798582260000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "В отчете говорится, что методы работы организации по трансплантации органов в Нью-Джерси подвергают пациентов риску",
+   "s": "Согласно новому докладу Конгресса, организация по заготовке органов в Нью-Джерси и больница в Нью-Йорке совершили неэтичные действия.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
    "img": "",
    "ts": 1798582129000,
-   "ru": false,
+   "ru": true,
+   "sumDone": true,
    "imgTried": true
   },
   {
-   "t": "In Havana neighborhood, doors are pocked by shrapnel after U.S. strike",
-   "s": "In this seaside community of some 6,000 people, eyes and ears are sharpened and nerves are frayed after the U.S. military attacked a naval shipyard around the corner from them.",
+   "t": "В районе Гаваны двери изрешечены осколками после удара США",
+   "s": "В этом приморском поселке, где проживает около 6000 человек, все стали более внимательными и настороженными, а нервы у всех на пределе после того, как американские военные нанесли удар по военно-морской верфи, расположенной неподалеку.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363598663450-1024x683.jpg",
    "ts": 1798581845000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
-   "s": "You may not notice them, or try not to notice them, but there are more than 2,000 noninvited species that have been found living indoors in the United States and Canada, according to a new study.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/science/beetles-spiders-and-flies-oh-my-scientists-find-2000-critter-species-sharing-our-homes",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351727162535-1024x684.jpg",
-   "ts": 1798580893000,
-   "ru": false
+   "t": "Землевладельцы Техаса выступают против планов администрации Трампа по строительству пограничной стены",
+   "s": "Администрация Трампа хочет построить пограничную стену, которая пройдет через участки этих землевладельцев в южном Техасе.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4005x2670+0+0/resize/4005x2670!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2Ff3%2F032d1d5c4ff9b957685dd73a7ad4%2Fphoto-one.jpg",
+   "ts": 1798580798000,
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Life goes on in Havana the day after",
-   "s": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+   "t": "Последний рабочий день собаки-терапевта Линка",
+   "s": "Уволиться с работы может быть непросто, а выход на пенсию может сильно повлиять на рабочую обстановку. Это особенно актуально для одного сотрудника детской больницы в Миссури.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+   "img": "",
+   "ts": 1798580795000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Жизнь в Гаване продолжается на следующий день",
+   "s": "Касабланка — это район, в котором расположена военно-морская верфь Кубы. Это рыбацкая община, состоящая из представителей рабочего класса, где люди уже испытывают нехватку продовольствия, электричества, воды и других предметов первой необходимости.",
    "src": "NPR",
    "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
    "ts": 1798580484000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Top AI leaders are set to testify before Congress as security fears grow",
-   "s": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356792602496-1024x683.jpg",
-   "ts": 1798579575000,
-   "ru": false
-  },
-  {
-   "t": "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "s": "A series of monster storms is forecast to bring several days of soaking rains and extraordinary amounts of snow to California.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363671384819-1024x683.jpg",
-   "ts": 1798578394000,
-   "ru": false
-  },
-  {
-   "t": "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
-   "s": "Soaring healthcare costs have squeezed public schools already contending with falling enrollment and rising expenses. Districts are passing some of those costs onto teachers and other employees through higher premiums.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349087245184-1024x683.jpg",
-   "ts": 1798577941000,
-   "ru": false
-  },
-  {
-   "t": "Spacewalk to replace faulty pump on ISS successful",
-   "s": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+   "t": "Выход в открытый космос для замены неисправного насоса на МКС прошел успешно",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
    "ts": 1798576814000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Наскальная живопись возрастом 8000 лет под угрозой из-за бума горнодобывающей промышленности в Турции",
@@ -385,67 +494,6 @@
    "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg",
    "ts": 1798574481000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Тайвань возражает против заявлений Трампа о том, что остров является частью Китая",
-   "s": "Тайвань выступил против неоднократных заявлений президента США Дональда Трампа о том, что самоуправляемый остров является частью Китая.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T032357Z_662067679_RC29QOAZJOTP_RTRMADP_3_USA-TRUMP-TAIWAN-1024x683.jpg",
-   "ts": 1798573613000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Впервые за несколько десятилетий Южная Корея завершит год без единого международного усыновления",
-   "s": "По словам правительственных чиновников, Южная Корея намерена завершить 2026 год, не отправив ни одного ребенка на усыновление за границу, что станет первым таким случаем за семь десятилетий. Это связано с решением прекратить программу международного усыновления, запятнанную широко распространенным мошенничеством и незаконным разлучением детей с семьями.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/for-first-time-in-decades-south-korea-to-end-year-without-a-single-foreign-adoption",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363180074763.jpg",
-   "ts": 1798572388000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "С помощью мер против Кубы Трамп снова пытается доминировать в Западном полушарии",
-   "s": "Президентская кампания Трампа в 2024 году была построена на идее о том, что он не будет втягивать Соединенные Штаты в затяжные зарубежные конфликты. Это обещание было заменено стремлением его администрации установить свое господство в регионе.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/with-cuba-strikes-trump-again-seeks-to-dominate-the-western-hemisphere",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T163657Z_1038601618_RC24HPA5EDCB_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798571068000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "На Большом острове Гавайев распространяется лесной пожар, угрожающий домам и вынуждающий людей эвакуироваться",
-   "s": "Неконтролируемый пожар, охвативший за ночь не менее 600 акров на Большом острове Гавайев, во вторник угрожал десяткам домов.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26363603747438-768x1024.jpg",
-   "ts": 1798569610000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Россия и Украина готовятся обменять еще 700 военнопленных на этой неделе",
-   "s": "Обмен запланирован на среду. Он последует за крупнейшим обменом за почти 5 лет войны, состоявшимся в середине декабря, когда за два дня было обменяно чуть более 2000 человек.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T133315Z_1899519660_RC2MHPAKSE1W_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1024x710.jpg",
-   "ts": 1798568721000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Монголия возводит на престол 11-летнего мальчика в качестве духовного лидера страны, что вызывает критику со стороны Китая",
-   "s": "Выбор лидеров в тибетском буддизме — это спорный политический вопрос, в котором Китай выступает с одной стороны, а Далай-лама — с другой.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2311122835-1024x683.jpg",
-   "ts": 1798567244000,
    "ru": true,
    "sumDone": true
   },
@@ -480,37 +528,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "Совет Безопасности ООН проведет экстренное заседание по поводу нападения Трампа на Кубу",
-   "s": "Удары США по Кубе вызвали широкое осуждение, и эти действия разделили мнения на Капитолийском холме.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F55%2Fa8f4818748288e88b537ed6bd102%2Fap26362544665398.jpg",
-   "ts": 1798543254000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Памяти ушедших в 2026 году: музыканты, которых мы потеряли",
-   "s": "Музыка оставляет в нас след благодаря людям, которые ее создают, и это воздействие сохраняется даже после их ухода. Мы вспоминаем певцов, авторов песен, инструменталистов и других деятелей, которых мир музыки потерял в 2026 году.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-   "img": "",
-   "ts": 1798538400000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Соглашение с Красным Крестом вновь привлекает внимание к пожертвованиям в фонд президентской библиотеки Трампа",
-   "s": "В прошлом году фонд президентской библиотеки Трампа получил не менее 132 миллионов долларов от лоббистов, компаний и лиц, назначенных Трампом. Органы надзора и демократы хотят знать, получили ли они что-нибудь взамен.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F44%2F4ed70f9f4134a055942d498dafb4%2Fgettyimages-2310910368.jpg",
-   "ts": 1798538400000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }
