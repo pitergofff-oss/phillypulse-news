@@ -14,5 +14,14 @@
   "image": "pics/uber-driver-banner.webp",
   "link": "https://drivers.uber.com/i/cdxhcrq",
   "until": "2027-06-30"
+ },
+ {
+  "uid": "pb-uber-mini",
+  "kind": "mini",
+  "business": "Работа водителем Uber",
+  "headline": "",
+  "image": "pics/uber-mini.webp",
+  "link": "https://drivers.uber.com/i/cdxhcrq",
+  "until": "2027-06-30"
  }
 ]
