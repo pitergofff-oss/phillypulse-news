@@ -185,6 +185,7 @@ svg.i{width:24px;height:24px;flex:none}
 .date b{display:block;font-size:22px;line-height:1.1;font-weight:500}
 .date span{font-size:11.5px;text-transform:uppercase;color:var(--accent);font-weight:500}
 
+.updbar{position:fixed;left:50%;transform:translateX(-50%);top:12px;z-index:9999;max-width:calc(100% - 24px);padding:12px 18px;border:0;border-radius:14px;background:#1E5BD8;color:#fff;font:inherit;font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
 .addbiz{display:block;width:calc(100% - 28px);margin:-2px 14px 10px;padding:11px 14px;border-radius:14px;border:1.5px dashed #1E5BD8;background:transparent;color:#1E5BD8;font:inherit;font-weight:700;font-size:15px;cursor:pointer}:root[data-theme="dark"] .addbiz{border-color:#8fb0ff;color:#8fb0ff}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .addbiz{border-color:#8fb0ff;color:#8fb0ff}}
 .adstrip{display:flex;align-items:center;gap:12px;margin:10px 14px;padding:12px 14px;border-radius:16px;text-decoration:none;color:#fff!important;background:linear-gradient(135deg,#1E5BD8,#7b4fe0);box-shadow:0 4px 14px rgba(30,60,140,.2)}
 .adstrip .as-i{font-size:28px;line-height:1}.adstrip .as-t{flex:1;min-width:0}.adstrip b{display:block;font-size:15.5px;line-height:1.3}.adstrip small{display:block;opacity:.9;font-size:13px}.adstrip .as-go{font-size:26px;opacity:.9}
@@ -1754,6 +1755,10 @@ const isStandalone=()=>{try{return matchMedia('(display-mode: standalone)').matc
 const isIOS=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;refresh()});
 addEventListener('appinstalled',()=>{installEvt=null;try{localStorage.setItem('pp.inst','1')}catch(e){};toast('Готово! Philly Pulse теперь на вашем экране');refresh()});
+(function(){let base=null,last=0,shown=false;const h=t=>{let x=0;for(let i=0;i<t.length;i++)x=(x*31+t.charCodeAt(i))|0;return x};
+const get=()=>fetch('/?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>t&&h(t)).catch(()=>null);
+const check=()=>{if(shown||Date.now()-last<120000)return;last=Date.now();get().then(v=>{if(v==null)return;if(base==null){base=v;return}if(v!==base){shown=true;const b=document.createElement('button');b.type='button';b.className='updbar';b.textContent='🔄 Вышло обновление Philly Pulse — нажмите, чтобы обновить';b.onclick=()=>location.reload();document.body.appendChild(b)}})};
+if(location.protocol==='https:'){addEventListener('load',()=>{last=0;check()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});setInterval(()=>{if(!document.hidden)check()},600000)}})();
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(r=>{try{r.update()}catch(e){}}).catch(()=>{}));
 function showIOSGuide(){
   const ua=navigator.userAgent,inApp=/FBAN|FBAV|Instagram|Line\/|Telegram|WhatsApp|GSA\//.test(ua);
