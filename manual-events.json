@@ -178,5 +178,27 @@
   "price": "$5",
   "details": "Вечерняя прогулка по историческому району Bryn Athyn с подсветкой, с 20:00 до 22:00. Вход $5, подъём на лифте на башню Glencairn — ещё $5. Регистрация не нужна.",
   "auto": true
+ },
+ {
+  "title": "Валерий Меладзе — концерт в Атлантик-Сити",
+  "date": "2027-05-08",
+  "time": "20:00",
+  "place": "Circus Maximus Theater, Caesars Atlantic City, 2100 Pacific Ave, Atlantic City, NJ 08401",
+  "link": "https://www.axs.com/venues/125704",
+  "src": "AXS · Caesars Atlantic City",
+  "hood": "nj",
+  "details": "Валерий Меладзе привозит в США новую концертную программу 2027 года: любимые хиты и новые песни. Концерт на русском языке. От Филадельфии около часа езды. Билеты — на AXS (официальная продажа Caesars Atlantic City).",
+  "auto": true
+ },
+ {
+  "title": "Даниил Трифонов играет Прокофьева — Philadelphia Orchestra",
+  "date": "2027-04-23",
+  "time": "14:00",
+  "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
+  "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/daniil-trifonov-plays-prokofiev",
+  "src": "The Philadelphia Orchestra",
+  "hood": "cc",
+  "details": "Пианист Даниил Трифонов исполняет Второй фортепианный концерт Прокофьева, в программе также Пятая симфония Чайковского. Дирижёр — Пааво Ярви. Три концерта: 23 апреля в 14:00, 24 апреля в 20:00 и 25 апреля в 14:00.",
+  "auto": true
  }
 ]
