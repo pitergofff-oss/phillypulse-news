@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:53:30.679Z",
+ "updated": "2026-12-30T20:11:13.805Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,26 @@
  ],
  "us": [
   {
+   "t": "Калифорния встретит Новый год сильными дождями и снегом",
+   "s": "Мощный зимний шторм обрушился на Калифорнию, принеся с собой сильный ветер и высокие прибрежные волны. По прогнозам, в ближайшие дни ожидается усиление шторма.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
+   "ts": 1798660651000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Куба стремится запугать инакомыслящих после удара США, разжигая страх перед более масштабными репрессиями",
+   "s": "Репрессии со стороны правительства являются обычным явлением во времена политических волнений на Кубе, но такая тактика вызвала опасения по поводу возможной более масштабной волны задержаний, поскольку над страной, возглавляемой коммунистами, нависла угроза дальнейших действий со стороны США.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg",
+   "ts": 1798660348000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "ООН вступает в 2027 год, оказавшись в неизведанных водах, с временным руководителем и на фоне глубоких разногласий между ведущими державами",
    "s": "Организация Объединенных Наций вступает в 2027 год, плывя по неизведанным водам под руководством исполняющего обязанности Генерального секретаря впервые за 65 лет. Это связано с тупиковой ситуацией, в которой оказались ведущие державы, чьи усиливающиеся разногласия вызвали серьезные вопросы о глобальном…",
    "src": "PBS NewsHour",
@@ -445,16 +465,6 @@
    "sumDone": true
   },
   {
-   "t": "Google заявляет, что хакер украл код ИИ Gemini 4 во время взлома на Рождество",
-   "s": "Во вторник в публикации в блоге руководители отдела информационной безопасности Google сообщили, что злоумышленник воспользовался уязвимостью, связанной с учетными данными сотрудника, чтобы скопировать код из моделей ИИ во время их тестирования.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1024x683.jpg",
-   "ts": 1798639235000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Законодатели ставят под сомнение угрозу со стороны кубинских беспилотников. А также проекты Трампа в Вашингтоне, округ Колумбия",
    "s": "Законодатели задаются вопросом, представляла ли Куба непосредственную угрозу для США. Кроме того, судебный иск может заблокировать одобрение федеральными органами строительных проектов Трампа в Вашингтоне.",
    "src": "NPR",
@@ -511,16 +521,6 @@
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2698x2056+0+0/resize/2698x2056!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F1f%2Fdd57415b448692d830a7d0218e09%2Fimg-9699-cropped.jpg",
-   "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рыба, почтовые отделения и самодельные удобрения — часть решения проблемы в 2026 году",
-   "s": "Проницательные люди серьезно задумываются о том, что идет не так, и пытаются исправить ситуацию. Решения связаны с рыбой, почтовыми отделениями и удобрениями «сделай сам».",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F70%2Fefebae1a4a04b9ea92ccb0b143ca%2Fsolutions-quad2.jpg",
    "ts": 1798624800000,
    "ru": true,
    "sumDone": true
