@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:45:09.560Z",
+ "updated": "2026-12-30T19:53:30.679Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
@@ -305,6 +305,16 @@
  ],
  "us": [
   {
+   "t": "ООН вступает в 2027 год, оказавшись в неизведанных водах, с временным руководителем и на фоне глубоких разногласий между ведущими державами",
+   "s": "Организация Объединенных Наций вступает в 2027 год, плывя по неизведанным водам под руководством исполняющего обязанности Генерального секретаря впервые за 65 лет. Это связано с тупиковой ситуацией, в которой оказались ведущие державы, чьи усиливающиеся разногласия вызвали серьезные вопросы о глобальном…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152640Z_983301027_RC2RHPAI6EB3_RTRMADP_3_CUBA-CRISIS-USA-UN-1-1024x683.jpg",
+   "ts": 1798659600000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Демократы обещают расследовать действия Трампа. Вот что Конгресс может и не может сделать",
    "s": "Начиная с января 2027 года новое демократическое большинство в Конгрессе сможет воспользоваться своими полномочиями по надзору.",
    "src": "PBS NewsHour",
@@ -426,13 +436,13 @@
   },
   {
    "t": "Россия и Украина обменялись еще несколькими заключенными перед началом краткого праздничного прекращения огня",
-   "s": "",
+   "s": "В среду Россия и Украина обменялись 350 военнопленными с каждой стороны в ходе операции в Беларуси, сообщили официальные лица. Это произошло через несколько часов после того, как Москва и Киев начали обстрелы с использованием оружия дальнего радиуса действия, и накануне очередного праздничного прекращения огня.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
    "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
    "ts": 1798640159000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Google заявляет, что хакер украл код ИИ Gemini 4 во время взлома на Рождество",
@@ -441,16 +451,6 @@
    "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1024x683.jpg",
    "ts": 1798639235000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Папа Римский призывает к срочным переговорам между США и Кубой и уважению суверенитета Кубы",
-   "s": "Папа Лев XIV требует, чтобы благо кубинского народа было в центре любых переговоров и чтобы уважался национальный суверенитет острова.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
-   "ts": 1798638028000,
    "ru": true,
    "sumDone": true
   },
