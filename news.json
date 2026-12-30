@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-30T20:11:13.805Z",
+ "updated": "2026-12-30T21:18:25.449Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "По сообщениям, полиция установила личность восьмой пропавшей женщины, связанной с домом Хорша в Олни.",
+   "s": "Анонимный источник в полиции сообщил 6ABC, что следователи опознали 63-летнюю Лилиану Дориго, которую в последний раз видели десять лет назад, на видеозаписи, изъятой из дома Юджина и Рэймонда «Р. К.» Хоршей в Олни.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eighth-woman-identified-horsch-home-olney/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Horsch_House_road_closures.original.jpg",
+   "ts": 1798662164000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Штат Нью-Джерси получит 14,3 млн $ в рамках межштатного урегулирования с Snapchat",
+   "s": "Компания Snap Inc. выплатит штату Нью-Джерси 14,3 миллиона долларов и внедрит новые функции после того, как согласилась на урегулирование многоштатного судебного иска, в котором компанию, владеющую социальной сетью, обвинили в создании угрозы для детей, пользующихся ее приложением Snapchat.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-jersey-settlement-snapchat-lawsuit/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Snapchat_settlement_new_jersey.jpg",
+   "ts": 1798662092000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Jefferson Health и Independence Blue Cross договорились об избежании перебоев в страховом покрытии",
+   "s": "В среду компании Jefferson Health и Independence Blue Cross объявили о том, что они достигли […] Пост «Jefferson Health и Independence Blue Cross договорились об избежании перебоев в страховом покрытии» впервые опубликован на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/30/jefferson-health-independence-blue-cross-contract-deal/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2022/12/IndependenceBlueCross-3.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1798661812000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Полные отчеты о травмах игроков «Сиксерс» и «Санз» в среду",
+   "s": "Какие звезды будут в распоряжении «Сиксерс» во втором матче их последнего выездного турне?",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-vs-suns-injury-report-jaylen-brown-update-joel-embiid-status-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-27T234407Z_1926531162_MT1USATODAY30670784_RTRMADP_3_NBA-PHILADELPH.JPG",
+   "ts": 1798660925000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Рынок Юго-Востричной Азии в парке FDR впервые перенесет уличную еду в помещение на зимний период",
+   "s": "24 января в районе Брайдсбург в парке FDR Park состоится первый зимний ярмарочный рынок стран Юго-Восточной Азии. Вход свободный, будут шашлыки на гриле, супы, рагу и многое другое.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/fdr-park-southeast-asian-market-winter-pop-up-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/pexels-said-mpinga-3917777-5840330.jpg",
+   "ts": 1798660472000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Год нокаута: как Филадельфия отметила 50-летие «Рокки»",
    "s": "Для парня, чей первый фильм заканчивается поражением, Рокки Бальбоа […] The post Год нокаута: как Филадельфия отметила 50-летие Рокки appeared first on Billy Penn at WHYY .",
@@ -73,16 +123,6 @@
    "sumDone": true
   },
   {
-   "t": "По сообщениям, полиция установила личность восьмой пропавшей женщины, связанной с домом Хорша в Олни.",
-   "s": "Анонимный источник в полиции сообщил 6ABC, что следователи опознали 63-летнюю Лилиану Дориго, которую в последний раз видели десять лет назад, на видеозаписи, изъятой из дома Юджина и Рэймонда «Р. К.» Хоршей в Олни.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eighth-woman-identified-horsch-home-olney/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Horsch_House_road_closures.original.jpg",
-   "ts": 1798642777000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
    "s": "Каждый год в течение сезона студенческого футбола, пока вы смотрите игры, мы каждую неделю называем пять игроков, за которыми стоит понаблюдать, поскольку они могут быть интересны для «Филадельфия Иглз» на драфте НФЛ следующего года.",
    "src": "PhillyVoice",
@@ -119,26 +159,6 @@
    "link": "https://www.phillyvoice.com/eagles-power-ranking-roundup-week-17-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-19T234106Z_1730622209_MT1USATODAY30629365_RTRMADP_3_NFL-SEATTLE-SE.JPG",
    "ts": 1798636661000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Леброн Джеймс оформил самый быстрый трипл-дабл в своей карьере в свой 42-й день рождения, а «Сиксерс» разгромили «Кингз»",
-   "s": "«Сиксерс» стали на шаг ближе к серии из пяти побед на выезде, полностью разгромив «Сакраменто Кингз» во вторник вечером.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-kings-box-score-highlights-lebron-james-joel-embiid-tyrese-maxey-adem-bona/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-30T004000Z_155390567_MT1USATODAY30683679_RTRMADP_3_NBA-PHILADELPHI.JPG",
-   "ts": 1798636326000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» внесли некоторые изменения в состав",
-   "s": "Во вторник «Филадельфия Иглз» объявила о четырех изменениях в составе. Рассмотрим каждое из них по отдельности.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-made-some-roster-moves-junior-colson-jeremiah-trotter-adrian-martinez-beaux-collins/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-08-21T053906Z_1006353734_MT1USATODAY29632497_RTRMADP_3_NFL-SAN-FRANCI.JPG",
-   "ts": 1798636273000,
    "ru": true,
    "sumDone": true
   },
@@ -189,16 +209,6 @@
    "link": "https://billypenn.com/2026/12/30/pennsylvania-online-gambling-regulation-prevention/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8782-scaled.jpg?fit=1024%2C683&ssl=1",
    "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Сообщение: «Филадельфия Севенти Сиксерс» входит в число главных претендентов на Дрэймонда Грина, если он будет выкуплен",
-   "s": "Согласно сообщению ESPN, «Сиксерс» были заинтересованы в обмене Энтони Дэвиса и теперь входят в число команд, которые могут подписать Дрэймонда Грина.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-draymond-green-buyout-lebron-james-stats-highlights-contract/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-02-04T061258Z_347743010_MT1USATODAY28151203_RTRMADP_3_NBA-PHILADELPHI.JPG",
-   "ts": 1798592702000,
    "ru": true,
    "sumDone": true
   },
@@ -291,19 +301,39 @@
    "ts": 1798538400000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "На этой неделе Jefferson Health может выйти из сети Independence Blue Cross. Что нужно знать",
-   "s": "У крупнейшей системы здравоохранения и крупнейшей медицинской страховой компании в регионе Филадельфии осталось всего несколько дней […] Публикация «Jefferson Health может выйти из сети Independence Blue Cross на этой неделе. Вот что нужно знать» впервые опубликована на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/28/jefferson-health-ibx-contract-dispute-patient-coverage-update/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/02/IMG_6133-scaled.jpeg?fit=1024%2C768&ssl=1",
-   "ts": 1798486800000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Запрет на использование социальных сетей детьми младше 15 лет вступит в силу в Греции в первый день нового года",
+   "s": "С 1 января дети в возрасте до 15 лет в Греции больше не смогут иметь аккаунты в социальных сетях. Таким образом, страна станет первой в Европейском союзе, где будет действовать общенациональный запрет на использование социальных сетей детьми.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-04-02T121421Z_1160575603_RC2XVJAXYGZO_RTRMADP_3_GREECE-SOCIALMEDIA-1024x683.jpg",
+   "ts": 1798663710000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Южноазиатцы займут выборные должности по всей территории США в новом году — впервые в некоторых штатах",
+   "s": "После победы в кампании по переизбранию на промежуточных выборах член Палаты представителей штата Мичиган Ранджив Пури помог зажечь две золотые масляные лампы в честь празднования Дивали в здании Капитолия штата. Толпа, в основном одетая в сверкающие официальные наряды в южноазиатском стиле, хлопала и ликовала…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T225950Z_761122155_RC2W9PANB94C_RTRMADP_3_USA-EXPORTS-CHINA-1024x683.jpg",
+   "ts": 1798662819000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Избиратели Массачусетса заявили, что хотят большей прозрачности в работе правительства. Законодатели говорят, что это не для них.",
+   "s": "Сторонники открытого правительства уже давно указывают на то, что Массачусетс — единственный штат в стране, где администрация губернатора, законодательный орган и судебная система в значительной степени освобождены от требований, касающихся публичных документов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-05T011142Z_831452078_RC26HOAEWEBG_RTRMADP_3_USA-ELECTION-2-1024x683.jpg",
+   "ts": 1798661248000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Калифорния встретит Новый год сильными дождями и снегом",
    "s": "Мощный зимний шторм обрушился на Калифорнию, принеся с собой сильный ветер и высокие прибрежные волны. По прогнозам, в ближайшие дни ожидается усиление шторма.",
@@ -431,36 +461,6 @@
    "link": "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26352164262755-1024x682.jpg",
    "ts": 1798642856000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ВИДЕО: Линдси Клэнси снова предстала перед судом, пока судья рассматривает вопрос о запрете прямой трансляции повторного судебного разбирательства в марте",
-   "s": "Линдси Клэнси не придется проходить еще одно психиатрическое освидетельствование по требованию прокуратуры до начала ее второго судебного процесса по делу об убийстве троих детей, который состоится в следующем году. По крайней мере, пока что, постановил в среду судья штата Массачусетс.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T171618Z_837320595_RC2FIPA3CUTU_RTRMADP_3_MASSACHUSETTS-CRIME-CLANCY-1024x683.jpg",
-   "ts": 1798642027000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пентагон заявляет, что Китай нарастил свой военный потенциал на фоне растущей обеспокоенности по поводу Тайваня",
-   "s": "Согласно ежегодной оценке Пентагона, в 2025 году китайские военные нарастили темпы операций вокруг Тайваня и повысили свою боеспособность.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364308246679-1024x683.jpg",
-   "ts": 1798641941000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Россия и Украина обменялись еще несколькими заключенными перед началом краткого праздничного прекращения огня",
-   "s": "В среду Россия и Украина обменялись 350 военнопленными с каждой стороны в ходе операции в Беларуси, сообщили официальные лица. Это произошло через несколько часов после того, как Москва и Киев начали обстрелы с использованием оружия дальнего радиуса действия, и накануне очередного праздничного прекращения огня.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-   "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
-   "ts": 1798640159000,
    "ru": true,
    "sumDone": true
   },
