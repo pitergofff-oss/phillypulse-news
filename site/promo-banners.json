@@ -6,5 +6,13 @@
   "image": "pics/home-business-banner.webp",
   "link": "#post",
   "until": "2027-03-31"
+ },
+ {
+  "uid": "pb-uber-driver",
+  "business": "Работайте водителем Uber в Филадельфии (реферальная ссылка)",
+  "headline": "Гибкий график, работа на своей машине",
+  "image": "pics/uber-driver-banner.webp",
+  "link": "https://drivers.uber.com/i/cdxhcrq",
+  "until": "2027-06-30"
  }
 ]
