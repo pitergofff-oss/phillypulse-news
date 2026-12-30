@@ -186,6 +186,10 @@ svg.i{width:24px;height:24px;flex:none}
 .date span{font-size:11.5px;text-transform:uppercase;color:var(--accent);font-weight:500}
 
 .compose{flex:none;padding:6px 14px 12px;display:flex;justify-content:center}
+.feedc{position:relative;flex-wrap:wrap}.comp-handle{position:absolute;left:50%;top:-2px;transform:translateX(-50%);width:64px;height:20px;border:0;background:none;padding:0;cursor:pointer;z-index:2;display:grid;place-items:center}
+.comp-handle span{display:block;width:42px;height:5px;border-radius:3px;background:var(--mute,#9aa6b8);opacity:.7}.compose.feedc{padding-top:16px}
+.compfab{display:none;position:fixed;right:16px;bottom:calc(var(--tabh,0px) + 16px);z-index:45;width:58px;height:58px;border-radius:50%;border:0;background:var(--accent,#1E5BD8);color:#fff;font-size:26px;cursor:pointer;box-shadow:0 6px 18px rgba(30,60,140,.35);place-items:center}
+body.comp-off .feedc{display:none}body.comp-off .compfab{display:grid}
 .compose form{max-width:760px;width:100%;display:flex;gap:8px;align-items:flex-end}
 .inbar{flex:1;min-width:0;background:var(--in);border-radius:18px 18px 4px 18px;box-shadow:var(--shadow);display:flex;align-items:flex-end;padding:4px 8px;gap:6px;min-height:54px}
 .inbar:focus-within{box-shadow:var(--shadow),0 0 0 2px var(--accent)}
@@ -1324,8 +1328,9 @@ function renderPane(){
   if(v==='deals'&&S.dmode==='deals')html+='<div class="topics" role="group" aria-label="Категории">'+DCATS.map(c=>'<button type="button" class="topic-chip" data-act="deal-cat" data-v="'+c[0]+'" aria-pressed="'+(S.dcat===c[0])+'">'+c[1]+'</button>').join('')+'</div>';
   html+='<div class="scroll" id="scroll"><div class="inner" id="inner">'+(S.demo?'<div class="banner" id="banner"></div>':'')+'<div id="list" style="display:contents"></div></div></div>';
   const ro=S.canWrite===false;
-  if(v==='feed')html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="post-choose">Войти и разместить объявление</button></div>':
-    '<div class="compose"><form id="composer"><div class="inbar">'+(S.cat==='all'?'<label for="post-cat" class="sr">Тема</label><select id="post-cat" required><option value="" selected disabled>Выберите тему…</option>'+CATS.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join('')+'</select>':'')+
+  if(v==='feed')html+='<button type="button" class="compfab" data-act="comp-show" aria-label="Написать объявление"><span aria-hidden="true">✍️</span></button>';
+  if(v==='feed')html+=ro?'<div class="chanbar feedc"><button type="button" class="comp-handle" data-act="comp-hide" aria-label="Свернуть"><span></span></button><button type="button" class="joinbtn" data-act="post-choose">Войти и разместить объявление</button></div>':
+    '<div class="compose feedc"><button type="button" class="comp-handle" data-act="comp-hide" aria-label="Свернуть форму объявления"><span></span></button><form id="composer"><div class="inbar">'+(S.cat==='all'?'<label for="post-cat" class="sr">Тема</label><select id="post-cat" required><option value="" selected disabled>Выберите тему…</option>'+CATS.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join('')+'</select>':'')+
     (S.hood==='all'?'<label for="post-hood" class="sr">Район</label><select id="post-hood">'+PICK.map(x=>'<option value="'+x[0]+'">'+x[1]+'</option>').join('')+'</select>':'')+
     '<label class="attach" for="post-photo" title="Добавить фото" aria-label="Добавить фото"><svg aria-hidden="true"><use href="#i-photo"/></svg></label><input id="post-photo" type="file" accept="image/*" class="sr"><span id="photo-prev"></span><label for="post-text" class="sr">Пост</label><textarea id="post-text" rows="1" maxlength="800" placeholder="'+esc(S.cat!=='all'?(CATHINT[S.cat]||'Написать в «'+CAT[S.cat]+'»'):(ADS_ONLY?'Что, где, цена, телефон':'Написать в ленту'))+'…"></textarea></div><button class="send" type="submit" aria-label="Опубликовать"><svg><use href="#i-send"/></svg></button><div class="telrow"><label for="post-tel">📞 Как с вами связаться:</label><input id="post-tel" type="text" inputmode="tel" maxlength="40" autocomplete="tel" placeholder="телефон или @telegram" value="'+esc(lsGet('pp.tel')||'')+'"></div></form></div>';
   else if(v.startsWith('room-'))html+=ro?'<div class="chanbar"><button type="button" class="joinbtn" data-act="auth">✍️ Войти и написать объявление</button></div>':
@@ -2643,6 +2648,11 @@ function go(v){
   markNewSeen(v);renderPane();renderTabs();
 }
 function hashPost(){if(location.hash!=='#post')return false;history.replaceState(null,'',location.pathname+location.search);go('feed');setTimeout(()=>{const b=document.createElement('button');b.type='button';b.dataset.act='post-choose';b.style.display='none';document.body.appendChild(b);b.click();b.remove()},120);return true}
+/* Ad form at the bottom of «Объявления»: swipe it down (or tap the handle) to hide it; the round ✍️ button brings it back. */
+if(lsGet('pp.compOff')!=='0')document.body.classList.add('comp-off');
+{const th=()=>{const t=$('#tabbar');document.documentElement.style.setProperty('--tabh',(t&&getComputedStyle(t).display!=='none'?t.offsetHeight:0)+'px')};th();addEventListener('resize',th);setTimeout(th,800);setTimeout(th,3000)}
+{let y0=null;addEventListener('touchstart',e=>{const h=e.target.closest&&e.target.closest('.feedc');y0=h&&!e.target.closest('textarea,input,select')?e.touches[0].clientY:null},{passive:true});
+ addEventListener('touchmove',e=>{if(y0!=null&&e.touches[0].clientY-y0>45){y0=null;document.body.classList.add('comp-off');lsSet('pp.compOff','1')}},{passive:true});}
 addEventListener('hashchange',()=>{if(hashPost())return;const v=location.hash.slice(1);if(VIEW_IDS.includes(v)&&v!==S.view)go(v)});
 setTimeout(hashPost,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
@@ -2769,6 +2779,8 @@ document.addEventListener('click',async e=>{
     if(d){S.dmode='dir';S.dgrp='';S.dact='';S.dq=d.store||'';go('deals');setTimeout(()=>{const q=$('#dir-q');if(q)q.value=S.dq;const sc=$('#scroll');if(sc)sc.scrollTop=0},60);return}
     if(/^#[a-z-]+$/.test(ad.link||'')){location.hash=ad.link;return}
     return}
+  if(a==='comp-hide'){document.body.classList.add('comp-off');lsSet('pp.compOff','1');return}
+  if(a==='comp-show'){document.body.classList.remove('comp-off');lsSet('pp.compOff','0');setTimeout(()=>{const t=$('#post-text');if(t)t.focus()},60);return}
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
   if(a==='login-g'){if(window.ppSignIn)window.ppSignIn();return}
