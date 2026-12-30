@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-30T14:19:17.092Z",
+ "updated": "2026-12-30T19:45:09.560Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Год нокаута: как Филадельфия отметила 50-летие «Рокки»",
+   "s": "Для парня, чей первый фильм заканчивается поражением, Рокки Бальбоа […] The post Год нокаута: как Филадельфия отметила 50-летие Рокки appeared first on Billy Penn at WHYY .",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/30/philadelphia-rocky-50th-anniversary-celebrations-fireworks/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/11/11-13-2026-K-Paynter-rocky-world-record-8.jpg?fit=1024%2C683&ssl=1",
+   "ts": 1798657200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Jefferson Health и IBX заключили соглашение, которое позволит избежать перебоев в оказании медицинской помощи тысячам людей",
+   "s": "Компании Jefferson Health и Independence Blue Cross заключили многолетнее соглашение за день до истечения срока действия их контракта, что означает, что тысячи людей в регионе смогут продолжать пользоваться услугами своих врачей, медсестер и больниц.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/jefferson-health-ibx-negotiations-agreement/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123026JeffersonIBXagreement.jpg",
+   "ts": 1798656712000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Легенда «Флайерз» Эрик Линдрос будет раздавать автографы и встречаться с фанатами в торговом центре Oxford Valley Mall 10 января",
+   "s": "10 января легенда «Филадельфия Флайерз» Эрик Линдрос будет раздавать автографы и позировать для фото в торговом центре Oxford Valley Mall в округе Бакс. Стоимость билетов начинается от 99 $.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eric-lindros-flyers-autograph-signing-oxford-valley-mall-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2017-11-15T011132Z_1883975676_MT1USATODAY10412192_RTRMADP_3_NHL-USA-TODAY-.JPG",
+   "ts": 1798653155000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Филадельфия усиливает меры безопасности в канун Нового года и на параде маммеров",
+   "s": "Руководители города Филадельфия и представители служб безопасности призвали жителей и гостей города соблюдать общие […] Сообщение «В Филадельфии усиливают меры безопасности в канун Нового года и на параде маммеров» впервые появилось на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/30/philadelphia-new-years-eve-mummers-parade-safety/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2020/01/fireworks-pennslanding2020-jonathanwilson-04.jpg?fit=1024%2C684&ssl=1",
+   "ts": 1798651923000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Убийство Кастро",
+   "s": "Продюсер 50 Cent и Диего Бонета в роли Кастро рассказывают о скандальном визите кубинского лидера в Гарлем в 1960 году и связанных с ним заговорах.",
+   "src": "WHYY",
+   "link": "https://whyy.org/episodes/killing-castro/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/flicks_killingcastro.jpg",
+   "ts": 1798650765000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Здесь можно посмотреть прямую трансляцию сегодняшних похорон кардинала Джастина Фрэнсиса Ригали",
+   "s": "В среду состоятся похороны бывшего архиепископа Филадельфии Джастина Фрэнсиса Ригали, который скончался в Рождество в Сент-Луисе в возрасте 91 года. Религиозный деятель возглавлял католическую общину города с 2003 по 2011 год. Его пребывание в должности совпало с…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/funeral-services-justin-francis-rigali/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Rigali_funeral_services.jpg",
+   "ts": 1798649949000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Исследования показывают, что зажигание свечей и разжигание костров на дровах может представлять опасность для легких",
+   "s": "Горящие свечи и огонь увеличивают загрязнение воздуха в помещениях больше, чем люди могут себе представить. Вот несколько советов, как свести к минимуму потенциальный вред для легких.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/candles-incense-fires-indoor-pollution/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123026ScentedCandlesPollution.jpg",
+   "ts": 1798644630000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По сообщениям, полиция установила личность восьмой пропавшей женщины, связанной с домом Хорша в Олни.",
+   "s": "Анонимный источник в полиции сообщил 6ABC, что следователи опознали 63-летнюю Лилиану Дориго, которую в последний раз видели десять лет назад, на видеозаписи, изъятой из дома Юджина и Рэймонда «Р. К.» Хоршей в Олни.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eighth-woman-identified-horsch-home-olney/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Horsch_House_road_closures.original.jpg",
+   "ts": 1798642777000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
+   "s": "Каждый год в течение сезона студенческого футбола, пока вы смотрите игры, мы каждую неделю называем пять игроков, за которыми стоит понаблюдать, поскольку они могут быть интересны для «Филадельфия Иглз» на драфте НФЛ следующего года.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-austin-simmons-andrew-rappleyea-boubacar-traore-clev-lubin-jackson-bennee/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-11-28T221727Z_1496379110_MT1USATODAY30467547_RTRMADP_3_NCAA-FOOTBALL-.JPG",
+   "ts": 1798642343000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "24 занятия на новогодние выходные в Филадельфии, пригородах и Южном Джерси",
+   "s": "Узнайте, чем можно заняться рядом с Филадельфией с 1 по 3 января 2027 года, включая парад Маммерс, купание в проруби на побережье Джерси, шоу Disney On Ice, праздничную иллюминацию и метеорный дождь.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/things-to-do-philly-suburbs-south-jersey-new-years-weekend-jan-1-3-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Mummers_Parade_Weekend.jpg",
+   "ts": 1798642192000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о спортивных командах Филадельфии за 2026 год",
+   "s": "Оценки спортивных команд Филадельфии в 2026 году",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philly-sports-teams-report-card-2026-eagles-phillies-sixers-flyers-lebron-james-matvei-michkov/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-13T205212Z_1511563312_MT1USATODAY30583462_RTRMADP_3_NFL-INDIANAPOL.JPG",
+   "ts": 1798641342000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Обзор рейтинга силы «Иглз»: неделя 17",
    "s": "Являются ли рейтинги силы совершенно глупыми и бессмысленными? Да. Да, именно так. Однако, если говорить лично обо мне, то всякий раз, когда я их вижу, я на них нажимаю. И теперь, когда я заманил вас обещаниями множества рейтингов силы, вы прочитаете это и вам понравится. Вот где люди вокруг…",
@@ -93,46 +203,6 @@
    "sumDone": true
   },
   {
-   "t": "Конгрессмен Крис Делуцио явно намекает на то, что собирается бросить вызов сенатору Феттерману на праймериз",
-   "s": "Конгрессмен Крис Делуцио намекает на то, что в 2028 году он бросит вызов сенатору Джону Феттерману на праймериз Демократической партии. Он станет вторым кандидатом в этой гонке, присоединившись к Ахмеду Муру. Действующий сенатор не сообщил, будет ли он баллотироваться на переизбрание.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/chris-deluzio-john-fetterman-primary-senate-race-pa/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/122926_chris_deluzio_fetterman_primary.JPG",
-   "ts": 1798583826000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "76-летний мужчина арестован по обвинению в отправке писем с ненавистническими высказываниями в адрес двух мечетей Филадельфии",
-   "s": "По словам полиции, 76-летний Юджин Чаррингтон был арестован по обвинению в отправке писем, содержащих ненавистнические высказывания, и других предметов в две мечети Филадельфии в начале этого месяца. Ему предъявлены обвинения в этническом запугивании и связанных с ним правонарушениях.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/mosques-hate-mail-pork-philadelphia-arrest/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Center_City_Mosque_arrest.jpg",
-   "ts": 1798580833000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Dave & Buster’s в Филадельфии встретит 2027 год тремя новогодними вечеринками",
-   "s": "В заведении Dave & Buster's в Филадельфии пройдут три новогодние вечеринки с аркадными играми, едой, обратным отсчетом для всей семьи, диджеями и новогодним тостом.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/dave-busters-philadelphia-new-years-eve-parties-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/dave_buster.png",
-   "ts": 1798580118000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В Ланкастере пройдет фестиваль, посвященный голландским пончикам Пенсильвании",
-   "s": "С 3 по 9 февраля 2027 года в Ланкастере пройдет первый фестиваль Фастнахт с пенсильванско-немецкими пончиками, живой музыкой, специальными блюдами и напитками, а также бесплатным городским квестом.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/fastnacht-lancaster-festival-pennsylvania-dutch-doughnuts-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/pennsylvania_dutch_donuts.png",
-   "ts": 1798579127000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Мужчину, обвиняемого в отправке свинины в две мечети Филадельфии, обвинили в преследовании, домогательстве и запугивании",
    "s": "По словам полиции, 76-летний мужчина отправлял антимусульманские сообщения в мечеть Center City Mosque и мечеть Masjid Al-Jamia в середине декабря.",
    "src": "WHYY",
@@ -143,52 +213,12 @@
    "sumDone": true
   },
   {
-   "t": "Джейлен Браун не сыграет в матче «Сиксерс» — «Кингз» во вторник",
-   "s": "Джейлен Браун сыграл пять матчей подряд на среднем уровне после возвращения в игру, поскольку большую часть декабря он пропустил из-за рецидива травмы подколенного сухожилия.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-kings-lebron-james-joel-embiid-jaylen-brown-injury-update-report-status-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-28T002115Z_988455297_MT1USATODAY30670825_RTRMADP_3_NBA-PHILADELPHI.JPG",
-   "ts": 1798578008000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Показ фильма WHYY «Американская революция» в Кинообществе Рехобот-Бич",
    "s": "Присоединяйтесь к WHYY, чтобы посмотреть специальный показ «Американской революции», знакового документального сериала Кена Бернса.",
    "src": "WHYY",
    "link": "https://whyy.org/calendar/whyys-the-american-revolution-screening-at-the-rehoboth-beach-film-society/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/American-Revolution-247x164-7-26.jpg",
    "ts": 1798576214000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Дрэймонд Грин в «Сиксерс»? Джоэл Эмбиид остается? Подробнее об обмене Энтони Дэвиса",
-   "s": "Может ли решение «Голден Стэйт Уорриорз» обменять Энтони Дэвиса привести к переходу Дрэймонда Грина в команду Леброна Джеймса «Филадельфия Севенти Сиксерс»?",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/draymond-green-sixers-joel-embiid-staying-put-breaking-down-anthony-davis-trade/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-26T040824Z_478176903_MT1USATODAY25271643_RTRMADP_3_NBA-LOS-ANGELES.JPG",
-   "ts": 1798574893000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Раскройте убийство за ужином в Peddler's Village в выходные на День святого Валентина",
-   "s": "Раскройте убийство на вымышленной свадьбе в Peddler's Village 13 февраля. Мероприятие в честь Дня святого Валентина, которое пройдет в выходные, стоит 79 долларов и включает ужин из трех блюд и интерактивное шоу.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/peddlers-village-valentines-day-murder-mystery-dinner-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Peddlers_Village.jpg",
-   "ts": 1798572213000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Помещение Малой лиги в округе Бакс сильно пострадало от упавшего во время шторма в понедельник дерева",
-   "s": "Малая лига Фолс в Левиттауне отменила все предстоящие тренировки и занятия, поскольку во время северо-восточного шторма в понедельник на крытое тренировочное помещение упало дерево. Ущерб был «колоссальным» и может быть приравнен к «полной утрате», — заявили представители организации…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/falls-little-league-fallen-tree-bucks-county/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Little_League_3.2.png",
-   "ts": 1798571578000,
    "ru": true,
    "sumDone": true
   },
@@ -263,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "Компания Waymo может вскоре выйти на улицы Филадельфии после того, как Департамент транспорта Пенсильвании (PennDOT) заявил, что беспилотные автомобили соответствуют «минимальным стандартам» для эксплуатации.",
-   "s": "Чтобы запустить сервис, Waymo еще должна получить дополнительное одобрение от Комиссии по коммунальным услугам Пенсильвании и Управления парковками Филадельфии.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/waymo-philadelphia-autonomous-vehicles-penndot-approval/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/waymo-ap-2026-12-28.jpg",
-   "ts": 1798503080000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "На этой неделе Jefferson Health может выйти из сети Independence Blue Cross. Что нужно знать",
    "s": "У крупнейшей системы здравоохранения и крупнейшей медицинской страховой компании в регионе Филадельфии осталось всего несколько дней […] Публикация «Jefferson Health может выйти из сети Independence Blue Cross на этой неделе. Вот что нужно знать» впервые опубликована на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -281,150 +301,138 @@
    "ts": 1798486800000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Магазин фруктового мороженого Siddiq’s Real Fruit Water Ice в Центр-Сити закрыт из-за «подозрительного пожара»",
-   "s": "Siddiq’s Real Fruit Water Ice — настоящий фаворит Филадельфии и официальный победитель […] Публикация «Siddiq’s Real Fruit Water Ice в Центр-Сити закрыто из-за “подозрительного пожара”» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/28/siddiqs-real-fruit-water-ice-fire-damage-philly/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2016/07/siddiqs-waterice.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1798476557000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Руководство по празднованию Нового года; Советы для молодых людей, находящихся под опекой, по получению документов; Учитель из Филадельфии удостоен награды | Утренний обзор",
-   "s": "#ФОТОГРАФИЯ_ДНЯ_BILLY_PENN Две звезды на вершинах башен (фото: @fatlucy23) Ваш путеводитель по новогодней ночи в Филадельфии Есть множество способов завершить 2026 год. Независимо от того, ищете ли вы […] Публикация «Гид по новогодней ночи; советы для приемных детей, которые…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/28/new-years-eve-guide-philly-foster-care-youth-documents-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-at-7.36.26-PM.png?fit=764%2C1024&ssl=1",
-   "ts": 1798461000000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Google заявляет, что хакер украл код ИИ Gemini 4 во время взлома на Рождество",
-   "s": "Во вторник в публикации в блоге руководители отдела информационной безопасности Google сообщили, что злоумышленник воспользовался уязвимостью, связанной с учетными данными сотрудника, чтобы скопировать код из моделей ИИ во время их тестирования.",
+   "t": "Демократы обещают расследовать действия Трампа. Вот что Конгресс может и не может сделать",
+   "s": "Начиная с января 2027 года новое демократическое большинство в Конгрессе сможет воспользоваться своими полномочиями по надзору.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1024x683.jpg",
-   "ts": 1798639235000,
+   "link": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1-1024x683.jpg",
+   "ts": 1798651972000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Папа Римский призывает к срочным переговорам между США и Кубой и уважению суверенитета Кубы",
-   "s": "Папа Лев XIV требует, чтобы благо кубинского народа было в центре любых переговоров и чтобы уважался национальный суверенитет острова.",
+   "t": "Привет из центральных болот Ирака, куда возвращается вода после засухи",
+   "s": "После пяти лет засухи вода возвращается, и семьи со своими буйволами тоже начали возвращаться. Перелетным птицам и местной рыбе потребуется больше времени.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
+   "ts": 1798651900000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Хакер украл мощный код ИИ Google, федералы ищут злоумышленника",
+   "s": "Программное обеспечение, на котором работает ИИ Gemini, было скопировано после того, как учетные данные сотрудника Google были похищены в результате кибератаки.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
+   "ts": 1798651014000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Генеральный директор Kering извинился за то, что назвал самых щедрых покупателей Gucci «дойными коровами»",
+   "s": "Gucci и ее французская материнская компания Kering столкнулись с негативной реакцией после того, как в сеть попало видео, на котором де Мео называет «сумасшедшими» состоятельных покупателей предметов роскоши, тратящих до 100 000 евро в год.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
-   "ts": 1798638028000,
+   "link": "https://www.pbs.org/newshour/arts/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows",
+   "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364393587130-1024x683.jpg",
+   "ts": 1798649596000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Законодатели ставят под сомнение угрозу со стороны кубинских беспилотников. А также проекты Трампа в Вашингтоне, округ Колумбия",
-   "s": "Законодатели задаются вопросом, представляла ли Куба непосредственную угрозу для США. Кроме того, судебный иск может заблокировать одобрение федеральными властями строительных проектов Трампа в Вашингтоне.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "img": "",
-   "ts": 1798634779000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп обещает «свободную Кубу» на встрече с латиноамериканскими союзниками",
-   "s": "Президент Трамп пообещал «изгнать коммунизм из нашего полушария» на встрече с латиноамериканскими союзниками во вторник вечером, на следующий день после того, как США нанесли удары по Кубе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
-   "ts": 1798633172000,
+   "t": "Руководитель отдела искусственного интеллекта Meta извинился за оскорбительное высказывание на частном мероприятии",
+   "s": "Александр Ванг, директор по искусственному интеллекту Meta, высказал эти замечания в ходе 45-минутной дискуссии с основателями стартапов о возможных сценариях будущего ИИ, согласно записи дискуссии, полученной The New York Times.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364553442199-1024x683.jpg",
+   "ts": 1798648380000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "В 2026 году кинематограф обратился к искусству повествования.",
-   "s": "По мере того как реальность и вымысел смешивались с распространением ИИ, рассказчики переходили на метауровень: звезды реалити-шоу разрушали четвертую стену. Натан Филдер заглянул за кулисы. Диггер обманул нас всех.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3840x2160+0+0/resize/3840x2160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2Fb7%2F2e35023b4f76a4db3f4dd03e25c2%2Fpopcultureessaycomposite-2.png",
-   "ts": 1798632000000,
+   "t": "Трамп подписывает законопроект о присвоении месту расовой резни в Талсе, штат Оклахома, произошедшей в 1921 году, статуса национального памятника",
+   "s": "Ранее на этой неделе президент-республиканец подписал закон об учреждении национального памятника историческому району Гринвуд — Черной Уолл-стрит, который уполномочивает Службу национальных парков сохранять и защищать район в Талсе, штат Оклахома, для будущих поколений.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg",
+   "ts": 1798647737000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Пять моментов, которые определили отношения между США и Кубой",
-   "s": "По словам историка, действия Трампа в Гаване возвращают отношения между США и Кубой «к началу 60-х годов», эпохе военного конфликта.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5788x3859+0+0/resize/5788x3859!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2Fd5%2F5c491cb8446bbb2d22f90ee35d89%2Fap26363628382532.jpg",
-   "ts": 1798627500000,
+   "t": "ВИДЕО: Официальные лица Лос-Анджелеса сообщают о погоде в канун Нового года, когда надвигается сильный шторм",
+   "s": "Мощный зимний шторм обрушился на район залива Сан-Франциско, вызвав новые внезапные наводнения. В среду он вступил во вторую фазу и грозит сорвать новогодние планы по всей Калифорнии, поскольку в течение еще нескольких дней ожидаются проливные дожди, сильный ветер и метель…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364172452719-1024x683.jpg",
+   "ts": 1798646630000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "2026 год стал годом «американских горок» для цен на топливо. Что нас ждет в 2027 году?",
-   "s": "2026 год был непростым для водителей, поскольку им приходилось иметь дело с высокими и быстро меняющимися ценами на топливо. Они выразили свое недовольство на промежуточных выборах.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5261x3632+0+0/resize/5261x3632!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fc4%2F2ba859ac474eafda3b0e980f1d00%2Fgas-prices-flag.jpg",
-   "ts": 1798624800000,
+   "t": "В святилище Богоматери Милосердия в Майами ликование по поводу ударов США смешивается со страхом за родственников на Кубе",
+   "s": "Верующие собрались в самом почитаемом святилище американцев кубинского происхождения в Майами с самыми разными чувствами, поддерживая авиаудары США по военно-морской верфи в столице Кубы и одновременно испытывая новые опасения за своих родственников, находящихся на управляемом коммунистами острове.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba",
+   "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg",
+   "ts": 1798643951000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Как при Трампе сократилась система социальной защиты",
-   "s": "По сравнению с прошлым годом миллионы людей лишились федеральных продовольственных пособий или программы Medicaid. Но демократам понадобится поддержка республиканцев и Трампа, чтобы изменить эту ситуацию.",
+   "t": "27 способов изменить свою жизнь в 2027 году",
+   "s": "Подборка идей о том, как развиваться и расти в этом году. Возможно, вы хотите стать более гибкими, оптимистичными или лучшими соседями. У нас есть четкие и практичные советы о том, как этого добиться.",
    "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg",
-   "ts": 1798624800000,
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F91%2F0a%2F9ec3dfef41708d36c85be792b172%2Fdiptych-16x9-5333x3000.jpg",
+   "ts": 1798643927000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Комиссия по планированию, дружественно настроенная по отношению к Трампу, хочет дать «зеленый свет» его проектам в канун Нового года",
-   "s": "Национальная комиссия по планированию столицы планирует рассмотреть вопрос о поле для гольфа Трампа и других проектах в канун Нового года, всего за несколько дней до того, как состав комиссии изменится и в него войдет больше демократов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F59%2F22285e2a4f2794212d9c27e4e6d8%2Fgettyimages-2298114613.jpg",
-   "ts": 1798624800000,
+   "t": "По словам прокурора, новая судебная тяжба Элизабет Холмс основана на «переупакованных» несостоятельных аргументах",
+   "s": "Федеральные прокуроры заявляют, что попытка основательницы Theranos Элизабет Холмс отменить обвинительный приговор по делу о мошенничестве является несвоевременной и не должна быть удовлетворена.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26352164262755-1024x682.jpg",
+   "ts": 1798642856000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Табачные магазины появляются повсюду, а города пытаются с этим бороться",
-   "s": "Местные власти пытаются ограничить деятельность розничных табачных магазинов в таких городах, как Балтимор, где их насчитывается около 15 на квадратную милю. Жители говорят, что они создают проблемы, способствуя курению среди несовершеннолетних и употреблению других наркотиков.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2698x2056+0+0/resize/2698x2056!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F1f%2Fdd57415b448692d830a7d0218e09%2Fimg-9699-cropped.jpg",
-   "ts": 1798624800000,
+   "t": "ВИДЕО: Линдси Клэнси снова предстала перед судом, пока судья рассматривает вопрос о запрете прямой трансляции повторного судебного разбирательства в марте",
+   "s": "Линдси Клэнси не придется проходить еще одно психиатрическое освидетельствование по требованию прокуратуры до начала ее второго судебного процесса по делу об убийстве троих детей, который состоится в следующем году. По крайней мере, пока что, постановил в среду судья штата Массачусетс.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T171618Z_837320595_RC2FIPA3CUTU_RTRMADP_3_MASSACHUSETTS-CRIME-CLANCY-1024x683.jpg",
+   "ts": 1798642027000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Рыба, почтовые отделения и самодельные удобрения — часть решения проблемы в 2026 году",
-   "s": "Проницательные люди серьезно размышляют о том, что идет не так, и пытаются исправить ситуацию. Решения связаны с рыбой, почтовыми отделениями и удобрениями «сделай сам».",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F70%2Fefebae1a4a04b9ea92ccb0b143ca%2Fsolutions-quad2.jpg",
-   "ts": 1798624800000,
+   "t": "Пентагон заявляет, что Китай нарастил свой военный потенциал на фоне растущей обеспокоенности по поводу Тайваня",
+   "s": "Согласно ежегодной оценке Пентагона, в 2025 году китайские военные нарастили темпы операций вокруг Тайваня и повысили свою боеспособность.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364308246679-1024x683.jpg",
+   "ts": 1798641941000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Утренний обзор новостей",
-   "s": "Эксперты ставят под сомнение обоснование президентом Трампом нападения на Кубу, члены Совета Безопасности ООН осуждают удар США по Кубе, взгляд на то, как отмена статуса временной защиты (TPS) перевернула жизни людей.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
-   "img": "",
-   "ts": 1798623803000,
+   "t": "Россия и Украина обменялись еще несколькими заключенными перед началом краткого праздничного прекращения огня",
+   "s": "",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+   "img": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26364363095933-1024x683.jpg",
+   "ts": 1798640159000,
    "ru": true,
-   "sumDone": true,
-   "imgTried": true
+   "sumDone": false
   },
   {
    "t": "Google заявляет, что хакер украл код ИИ Gemini 4 во время взлома на Рождество",
@@ -488,31 +496,11 @@
    "sumDone": true
   },
   {
-   "t": "2026 год стал годом «американских горок» для цен на топливо. Что нас ждет в 2027 году?",
-   "s": "2026 год был непростым для водителей, поскольку им приходилось иметь дело с высокими и быстро меняющимися ценами на топливо. Они выразили свое недовольство на промежуточных выборах.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5261x3632+0+0/resize/5261x3632!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fc4%2F2ba859ac474eafda3b0e980f1d00%2Fgas-prices-flag.jpg",
-   "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Как при Трампе сократилась система социальной защиты",
    "s": "По сравнению с прошлым годом миллионы людей лишились федеральных продовольственных пособий или программы Medicaid. Но демократам понадобится поддержка республиканцев и Трампа, чтобы изменить эту ситуацию.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg",
-   "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Комиссия по планированию, дружественная Трампу, хочет дать «зеленый свет» его проектам в канун Нового года",
-   "s": "Национальная комиссия по планированию столицы планирует рассмотреть вопрос о поле для гольфа Трампа и других проектах в канун Нового года, всего за несколько дней до того, как состав комиссии изменится и в него войдет больше демократов.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F59%2F22285e2a4f2794212d9c27e4e6d8%2Fgettyimages-2298114613.jpg",
    "ts": 1798624800000,
    "ru": true,
    "sumDone": true
@@ -534,117 +522,6 @@
    "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F70%2Fefebae1a4a04b9ea92ccb0b143ca%2Fsolutions-quad2.jpg",
    "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Утренний обзор новостей",
-   "s": "Эксперты ставят под сомнение обоснование президентом Трампом нападения на Кубу, члены Совета Безопасности ООН осуждают удар США по Кубе, взгляд на то, как отмена статуса временной защиты (TPS) перевернула жизнь людей.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
-   "img": "",
-   "ts": 1798623803000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "США поддерживают удары по Кубе, в то время как мировые лидеры высказывают критику в Организации Объединенных Наций",
-   "s": "США оказались в роли защищающейся стороны в Организации Объединенных Наций, столкнувшись с резкой критикой за нападение на военные объекты в Гаване. Кубинцы возглавили осуждение, к которому присоединились как союзники, так и противники. Тем временем президент Кубы заявил, что он говорил…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29-1024x576.jpg",
-   "ts": 1798588549000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Эксперты оценивают последствия и ставки ударов США по Кубе",
-   "s": "Чтобы получить более полное представление об американских ударах по Кубе и реакции в Организации Объединенных Наций, Уильям Брэнгем побеседовал с Фрэнком Морой и Майклом Бустаманте. Мора занимал должность заместителя помощника министра обороны по Западному полушарию во время президентства Обамы…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubadec29pic2-1024x683.jpg",
-   "ts": 1798588248000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Лидер Северной Кореи осудил США за удар по Кубе и пообещал расширить ядерный арсенал",
-   "s": "Лидер Северной Кореи Ким Чен Ын пообещал и дальше наращивать ядерные силы и «навсегда закрепить» за страной статус государства, обладающего ядерным оружием.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356021739775-1024x680.jpg",
-   "ts": 1798588208000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Чего США требовали от Кубы перед началом военного нападения",
-   "s": "До авиаударов, произошедших в понедельник, США вели переговоры с кубинскими официальными лицами об экономических и политических реформах. Согласно расследованию, проведенному USA TODAY, ключевым моментом было давление США на Кубу с целью заставить ее отказаться от контроля над основными государственными предприятиями и…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2-1024x670.jpg",
-   "ts": 1798587923000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: Россия усиливает атаки на Украину в преддверии второго праздничного прекращения огня",
-   "s": "В нашем новостном обзоре во вторник: Россия усилила атаки на Запорожскую область Украины в преддверии второго праздничного прекращения огня, Калифорния готовится к натиску дождя и снега, который грозит сорвать новогодние планы, и 11-летний мальчик был…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukrainenewswrap-1024x724.jpg",
-   "ts": 1798587659000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как выполнить новогоднее обещание стать здоровее, не тратя кучу денег",
-   "s": "Абонементы в спортзал, подписка на наборы продуктов, гаджет для отслеживания циклов сна — попытки выполнить новогоднее обещание стать здоровее могут дорого обойтись. Но это не обязательно так.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/how-to-keep-your-new-years-resolution-to-get-healthy-without-spending-a-ton-of-money",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-1406750251-1024x683.jpg",
-   "ts": 1798587472000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как депортированные из США люди одолели охранников и сбежали из самолета в Эквадоре",
-   "s": "По данным Министерства внутренней безопасности, в прошлом году было осуществлено рекордное количество депортаций. Ведомство использует для этого различные методы, в том числе массовые депортационные рейсы, выполняемые частными подрядчиками. Некоторые из этих рейсов сейчас находятся под…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/how-deportees-from-u-s-overpowered-guards-and-escaped-plane-in-ecuador",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/deportation-2-1024x668.jpg",
-   "ts": 1798587339000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Врача из Нью-Йорка обвинили в назначении беременным женщинам опасных лекарств без их полного согласия",
-   "s": "Врача из Нью-Йорка обвиняют в том, что он назначал беременным женщинам потенциально опасные лекарства без их полного согласия и не сообщал им о рисках. Епископальная больница Святого Иоанна уволила доктора Даниэля Мартингано, но остаются вопросы о том, указывает ли это…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/new-york-doctor-accused-of-giving-risky-medicines-to-pregnant-women-without-full-consent",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/treatmentandconsent-1024x683.jpg",
-   "ts": 1798587057000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Внутри сообщества, где взрослые с аутизмом живут самостоятельно",
-   "s": "Многие семьи, в которых есть дети с аутизмом, сталкиваются с вопросом о том, как найти место для жизни, когда эти дети станут взрослыми. В 2016 году специальный корреспондент Джон Донван рассказал о плане одной матери, которая хотела решить эту проблему для своего ребенка и других детей, похожих на него…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/inside-the-community-where-adults-with-autism-live-independently",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/placetocallhome-1024x576.jpg",
-   "ts": 1798586710000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ханна Лилит Ассади о том, как в «Парадизо 17» исследуется тема перемещения и изгнания палестинцев",
-   "s": "Лауреат Национальной книжной премии этого года в категории «Художественная литература» рассказывает историю жизни палестинца, который, находясь в изгнании и будучи вынужденным переселенцем, путешествует по всему миру, но так и не может вернуться на свою родину. Для писательницы Ханны Лилит Ассади это глубоко…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/hannah-lillith-assadi-on-exploring-palestinian-displacement-and-exile-in-paradiso-17",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/paradiso-1024x576.jpg",
-   "ts": 1798586454000,
    "ru": true,
    "sumDone": true
   }
