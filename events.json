@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:18:47.359Z",
+ "updated": "2026-12-30T14:19:58.925Z",
  "items": [
   {
    "title": "Бременские музыканты «Новогодние приключения»",
@@ -182,6 +182,20 @@
    "seen": "2026-12-17T19:21:21.051Z"
   },
   {
+   "title": "Даниил Трифонов играет Прокофьева — Philadelphia Orchestra",
+   "date": "2027-04-23",
+   "time": "14:00",
+   "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
+   "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/daniil-trifonov-plays-prokofiev",
+   "src": "The Philadelphia Orchestra",
+   "hood": "cc",
+   "why": "список вручную",
+   "details": "Пианист Даниил Трифонов исполняет Второй фортепианный концерт Прокофьева, в программе также Пятая симфония Чайковского. Дирижёр — Пааво Ярви. Три концерта: 23 апреля в 14:00, 24 апреля в 20:00 и 25 апреля в 14:00.",
+   "auto": true,
+   "id": "bot-2027-04-23-philadelphia-orchestra-izxe31",
+   "seen": "2026-12-30T14:19:58.925Z"
+  },
+  {
    "title": "Фестиваль духовного искусства (Sacred Arts Festival) в Glencairn Museum",
    "date": "2027-04-25",
    "time": "12:00",
@@ -195,6 +209,20 @@
    "auto": true,
    "id": "bot-2027-04-25-sacred-arts-festival-glencairn-m-9y2iak",
    "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "Валерий Меладзе — концерт в Атлантик-Сити",
+   "date": "2027-05-08",
+   "time": "20:00",
+   "place": "Circus Maximus Theater, Caesars Atlantic City, 2100 Pacific Ave, Atlantic City, NJ 08401",
+   "link": "https://www.axs.com/venues/125704",
+   "src": "AXS · Caesars Atlantic City",
+   "hood": "nj",
+   "why": "список вручную",
+   "details": "Валерий Меладзе привозит в США новую концертную программу 2027 года: любимые хиты и новые песни. Концерт на русском языке. От Филадельфии около часа езды. Билеты — на AXS (официальная продажа Caesars Atlantic City).",
+   "auto": true,
+   "id": "bot-2027-05-08-1jkwyp4",
+   "seen": "2026-12-30T14:19:58.925Z"
   },
   {
    "title": "«Огни исторического Bryn Athyn» (Landmarks in Lights)",
