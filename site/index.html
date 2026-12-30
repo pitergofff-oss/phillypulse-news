@@ -2642,7 +2642,9 @@ function go(v){
   if(v==='feed'){if(S.feedSince===undefined)S.feedSince=seen.feed||0}else S.feedSince=undefined;
   markNewSeen(v);renderPane();renderTabs();
 }
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(VIEW_IDS.includes(v)&&v!==S.view)go(v)});
+function hashPost(){if(location.hash!=='#post')return false;history.replaceState(null,'',location.pathname+location.search);go('feed');setTimeout(()=>{const b=document.createElement('button');b.type='button';b.dataset.act='post-choose';b.style.display='none';document.body.appendChild(b);b.click();b.remove()},120);return true}
+addEventListener('hashchange',()=>{if(hashPost())return;const v=location.hash.slice(1);if(VIEW_IDS.includes(v)&&v!==S.view)go(v)});
+setTimeout(hashPost,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
 document.addEventListener('click',async e=>{
@@ -3211,11 +3213,14 @@ fetch('manual-biz.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>
 let AFF={};fetch('affiliates.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(o=>{AFF=o&&typeof o==='object'?o:{};try{refresh()}catch(e){}}).catch(()=>{});
 function affLink(u){try{const x=new URL(u),h=x.hostname.replace(/^www\./,''),k=Object.keys(AFF).find(d=>d[0]!=='_'&&(h===d||h.endsWith('.'+d))),v=k&&String(AFF[k]||'').trim();if(!v)return u;
   if(v.includes('{url}'))return v.replace('{url}',encodeURIComponent(u));new URLSearchParams(v).forEach((val,key)=>x.searchParams.set(key,val));return x.toString()}catch(e){return u}}
+/* Philly Pulse's own promo banners (site/promo-banners.json), shown in the top banner rotation for everyone until their date. */
+let PB=[];fetch('promo-banners.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(o=>{PB=Array.isArray(o)?o:[];try{mbMerge();refresh()}catch(e){}}).catch(()=>{});
+function pbMerge(){S.topAds=S.topAds||[];for(const b of PB){const u=b.until?Date.parse(b.until+'T23:59:00-05:00'):0;if(!b.uid||!(u>Date.now())||S.topAds.some(a=>a.uid===b.uid))continue;S.topAds.push({uid:b.uid,business:b.business||'',headline:b.headline||'',sub:'',image:b.image||'',link:b.link||'',until:u})}}
 let BS={};fetch('biz-sites.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(o=>{BS=o&&typeof o==='object'?o:{};bsMerge();try{refresh()}catch(e){}}).catch(()=>{});
 function bsMerge(){const P=BS._phones||{},F=BS._fix||{},C=BS._closed||[];for(const d of S.deals||[]){const u=BS[d.id];if(typeof u==='string'&&/^https?:\/\//.test(u)&&!/^https?:\/\//.test(d.site||''))d.site=u;if(P[d.id]&&!d.phone)d.phone=P[d.id];if(F[d.id])Object.assign(d,F[d.id]);if(C.includes(d.id))d.activeUntil=1}}
 function mbMerge(){bsMerge();
   if(!MB||!MB.length)return;const far=Date.UTC(2027,11,31,5);
-  S.deals=S.deals||[];S.topAds=S.topAds||[];
+  S.deals=S.deals||[];S.topAds=S.topAds||[];pbMerge();
   for(const x of MB){
     if(!x||!/^[a-z0-9-]{2,60}$/.test(x.id||'')||!x.store)continue;
     {const ex=S.deals.find(d=>d.id==='pub-'+x.id);
