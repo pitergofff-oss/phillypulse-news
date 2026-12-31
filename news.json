@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31T20:14:24.011Z",
+ "updated": "2026-12-31T20:28:55.689Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Согласно отчету, выделенные полосы для автобусов сокращают время в пути для пассажиров SEPTA на оживленных участках дорог",
+   "s": "Согласно новому отчету Управления транспортных и информационных систем, создание и четкая разметка выделенных полос для автобусов на восьми основных магистралях центра города повысили надежность SEPTA в будние дни.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/designated-lanes-transit-time-septa-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Market-East-Red-Paint-06-05-23-WEB-06974.jpg",
+   "ts": 1798746579000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Чернокожая женщина вошла в историю парада маммеров в Филадельфии. Она говорит, что эта традиция — для всех",
    "s": "Жанетт Джексон размышляет о замысловатых костюмах, представленности чернокожих и сохранении филадельфийской традиции.",
@@ -119,16 +129,6 @@
    "link": "https://www.phillyvoice.com/where-do-richest-people-gates-buffett-scott-donate-philadelphia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123026_bill_melinda_gates_donations.jpg",
    "ts": 1798729380000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Гипотетические события в спорте Филадельфии, которые могли бы всё изменить в 2026 году",
-   "s": "Кажется, что 2026 год в мире спорта Филадельфии был наполнен вопросами «А что, если?» больше, чем предыдущие годы.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/2026-philly-sports-eagles-brian-daboll-offensive-coordinator-phillies-bo-bichette-sixers-joel-embiid-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-07-18T214600Z_954286588_MT1USATODAY29407625_RTRMADP_3_MLB-NEW-YORK-ME.JPG",
-   "ts": 1798725026000,
    "ru": true,
    "sumDone": true
   },

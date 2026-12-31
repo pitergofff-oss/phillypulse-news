@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:15:14.815Z",
+ "updated": "2026-12-31T20:29:39.696Z",
  "items": [
   {
    "title": "«Рождество в замке» — экскурсия в Glencairn Museum (до 3 января)",
@@ -15,6 +15,36 @@
    "auto": true,
    "id": "bot-2027-01-02-glencairn-museum-3-1lx7rne",
    "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "Rich DeSimone — трибьют Фрэнку Синатре в Sweeney's",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
+   "link": "https://eventcartel.com/events/concert/rich-di-simone-a-live-tribute-to-frank-sinatra-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-25078",
+   "src": "Event Cartel",
+   "hood": "ne",
+   "why": "список вручную",
+   "details": "Живой концерт-трибьют Фрэнку Синатре в Sweeney's на Philmont Ave (Northeast Philly). Двери в 19:00, начало в 20:00. Онлайн-билет $20, возраст 12+.",
+   "price": "$20",
+   "auto": true,
+   "id": "bot-2027-01-14-rich-desimone-sweeney-s-15fp2g",
+   "seen": "2026-12-31T20:29:39.696Z"
+  },
+  {
+   "title": "Сергей Шахов — новогодняя Super Disco",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "place": "The Place Restaurant, 1045 Bustleton Pike, Feasterville-Trevose, PA 19053",
+   "link": "https://eventcartel.com/events/concert/philadelphia-sergey-shakhovs-new-year-super-disco-philadelphia-pa-the-place-restaurant-tickets-24811",
+   "src": "Event Cartel",
+   "hood": "bucks",
+   "why": "список вручную",
+   "details": "Певец Сергей Шахов и вечеринка-концерт: новогодние хиты и любимые песни 90-х и 2000-х, в основном на русском, новые танцевальные ремиксы и DJ-сет. Дресс-код — elegant chic (без спортивной одежды, кепок и рюкзаков). Билеты от $59.58 с комиссией.",
+   "price": "от $59.58",
+   "auto": true,
+   "id": "bot-2027-01-15-super-disco-1qt2vqy",
+   "seen": "2026-12-31T20:29:39.696Z"
   },
   {
    "title": "The Launch — A Live Tribute to Queen",
