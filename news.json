@@ -1,114 +1,96 @@
 {
- "updated": "2026-12-31T19:55:55.021Z",
+ "updated": "2026-12-31T19:58:25.545Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Bus lanes improve transit time for SEPTA riders along busy corridors, report finds",
-   "s": "A new report from the Office of Transportation and Information Systems found that building and clearly marking bus lanes in eight main Center City corridors has improved SEPTA reliability during weekdays.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/designated-lanes-transit-time-septa-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Market-East-Red-Paint-06-05-23-WEB-06974.jpg",
-   "ts": 1798746579000,
-   "ru": false
-  },
-  {
-   "t": "A Black woman made history in Philly’s Mummers Parade. She says the tradition is for everyone",
-   "s": "Jeannette Jackson reflects on elaborate costumes, Black representation and preserving a Philadelphia tradition.",
+   "t": "Чернокожая женщина вошла в историю парада маммеров в Филадельфии. Она говорит, что эта традиция — для всех",
+   "s": "Жанетт Джексон размышляет о замысловатых костюмах, представленности чернокожих и сохранении филадельфийской традиции.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/philadelphia-mummers-parade-black-represntation-tradition/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/jeannette-jackson-philadelphia-mummers-parade-123126.png",
    "ts": 1798745832000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Philly season of 'Reacher' was one of the most-watched TV shows of the year",
-   "s": "'Reacher' was the No. 8 most-watched television series of 2026, per Nielsen. The Prime show went to Philadelphia for its most recent season.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/most-watched-tv-2026-reacher-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123126_most_watched_2026_tv.jpg",
-   "ts": 1798745718000,
-   "ru": false
-  },
-  {
-   "t": "Neighbor charged in fatal shooting of off-duty firefighter who went to wrong house",
-   "s": "Christopher Penn, 64, has been charged with voluntary manslaughter after fatally shooting off-duty Philly firefighter Richard Thomas III. Thomas approached Penn's home on Dec. 13, believing it was his own.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/manslaughter-charges-firefighter-approached-wrong-home/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/firefighter_death_charges.png",
-   "ts": 1798745334000,
-   "ru": false
-  },
-  {
-   "t": "Most people who die by suicide don't disclose intent, signaling need to rethink prevention methods",
-   "s": "Most people don't disclose their intent before dying by suicide, a new study says. The researchers found that nearly 80% of suicide deaths between 2003 and 2023 had no record of documented disclosure.",
+   "t": "Большинство людей, которые совершают самоубийство, не заявляют о своем намерении, что указывает на необходимость переосмысления методов профилактики",
+   "s": "Согласно новому исследованию, большинство людей не сообщают о своем намерении покончить жизнь самоубийством. Исследователи обнаружили, что почти в 80% случаев смерти в результате самоубийства в период с 2003 по 2023 год отсутствуют записи о задокументированном сообщении о намерении покончить с собой.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/suicide-deaths-disclosed-intent-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123126SuicidePrevention.jpg",
    "ts": 1798742239000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Escape the winter cold among tropical plants and blooming flowers at Longwood Gardens",
-   "s": "Escape the winter cold at Longwood Gardens with hundreds of orchids, tropical plants and indoor waterfalls. Winter Wonder runs Jan. 22 through March 21.",
+   "t": "Спрячьтесь от зимнего холода среди тропических растений и цветущих цветов в садах Лонгвуд",
+   "s": "Спрячьтесь от зимнего холода в садах Лонгвуд с сотнями орхидей, тропическими растениями и крытыми водопадами. Мероприятие Winter Wonder проходит с 22 января по 21 марта.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/longwood-gardens-winter-wonder-2027-tropical-flowers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/803005_East_Conservatory_Oval_Basin_Holden_Barnes_for_Longwood_Gardens.jpg",
    "ts": 1798739170000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Fox Chase Lorimer Trail to be closed until mid-February due to nearby demolition",
-   "s": "The Fox Chase Lorimer Trail, a shared-use trail for cyclists and pedestrians, will close on Jan. 4 for about six weeks of nearby demolition and construction on the Pine Road Bridge.",
+   "t": "Тропа Фокс-Чейз — Лоример будет закрыта до середины февраля в связи со сносом близлежащих зданий",
+   "s": "Тропа Фокс-Чейз-Лоример, которой пользуются велосипедисты и пешеходы, будет закрыта 4 января примерно на шесть недель в связи с проведением рядом с ней работ по сносу и строительству моста на Пайн-Роуд.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/fox-chase-lorimer-trail-closed-bridge-demolition/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123126_fox_chase_lorimer_trail.jpg",
    "ts": 1798739045000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Meet 'The Godfather' actor Gianni Russo over an Italian dinner in South Jersey",
-   "s": "Meet \"The Godfather\" actor Gianni Russo at an Italian dinner in South Jersey on Feb. 8. Ten VIP tickets offer fans a chance to sit at his table.",
+   "t": "Познакомьтесь с актером из «Крестного отца» Джанни Руссо за итальянским ужином в Южном Джерси",
+   "s": "8 февраля в Южном Джерси на итальянском ужине вы сможете познакомиться с актером Джанни Руссо, сыгравшим в фильме «Крестный отец». Десять VIP-билетов дают поклонникам возможность посидеть за его столом.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/meet-godfather-actor-gianni-russo-over-italian-dinner-south-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2022-04-03T140405Z_1163481306_MT1USATODAY18012073_RTRMADP_3_GIANNI-RUSSO-I.JPG",
    "ts": 1798735469000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "As a health writer, here are 5 steps I took in 2026 that improved my well-being",
-   "s": "My top five health tips from 2026 include walking with friends, dance-party breaks and cuddling with my dog. These steps helped improved my overall well-being.",
+   "t": "Я пишу статьи о здоровье. Вот 5 шагов, которые я предпринял в 2026 году, чтобы улучшить свое самочувствие.",
+   "s": "Мои пять главных советов по здоровью на 2026 год включают прогулки с друзьями, перерывы на танцевальные вечеринки и объятия с моей собакой. Эти шаги помогли улучшить мое общее самочувствие.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/health-writer-research-tips-mental-health-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123126Dogs.jpg",
    "ts": 1798733145000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Franklin Fountain to debut 48 ice cream flavors in 2027, including dijon mustard and pine",
-   "s": "Franklin Fountain is continuing its program of 'experimental' ice cream in 2027 with a new limited-release flight each month. The weird flavors will include dijon mustard, pine and Old Bay browned butter.",
+   "t": "Franklin Fountain представит 48 вкусов мороженого в 2027 году, включая дижонскую горчицу и сосну",
+   "s": "В 2027 году Franklin Fountain продолжает свою программу «экспериментального» мороженого, ежемесячно выпуская новую ограниченную серию. Среди необычных вкусов будут дижонская горчица, сосна и подрумяненное сливочное масло Old Bay.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/franklin-fountain-weird-ice-cream-flavors-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123126_franklin_fountain_nye_flavors.jpg",
    "ts": 1798731396000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Week 17 NFL straight up, against the spread, and survivor pool picks",
-   "s": "For the gambling degenerates, here are my Week 17 NFL picks.",
+   "t": "Прогнозы на 17-ю неделю НФЛ: победители, форы и пулы «выживших»",
+   "s": "Для любителей азартных игр — мои прогнозы на 17-ю неделю НФЛ.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/week-17-nfl-straight-against-spread-and-survivor-pool-picks-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-01-11T222238Z_1775816232_MT1USATODAY27985514_RTRMADP_3_NFL-NFC-WILD-C.JPG",
    "ts": 1798731069000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Downingtown Mayor Erica Deuso forms committee to explore potential run for U.S. Senate in 2028",
-   "s": "Downingtown Mayor Erica Deuso (D) formed an exploratory committee to determine the feasibility of running for the U.S. Senate in 2028, citing her desire to unseat Sen. John Fetterman (D) as a primary motivation.",
+   "t": "Мэр Даунингтауна Эрика Деузо формирует комитет для изучения возможности участия в выборах в Сенат США в 2028 году",
+   "s": "Мэр Даунингтауна Эрика Деусо (демократ) сформировала исследовательский комитет для определения возможности выдвижения своей кандидатуры в Сенат США в 2028 году, указав в качестве основной мотивации свое желание сместить сенатора Джона Феттермана (демократа).",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/downingtown-mayor-2028-senate-run-committee/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Erica_Deuso.png",
    "ts": 1798730142000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Куда Билл Гейтс, Маккензи Скотт и другие миллиардеры жертвуют свои деньги в Филадельфии?",
@@ -117,6 +99,26 @@
    "link": "https://www.phillyvoice.com/where-do-richest-people-gates-buffett-scott-donate-philadelphia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123026_bill_melinda_gates_donations.jpg",
    "ts": 1798729380000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Гипотетические события в спорте Филадельфии, которые могли бы всё изменить в 2026 году",
+   "s": "Кажется, что 2026 год в мире спорта Филадельфии был наполнен вопросами «А что, если?» больше, чем предыдущие годы.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/2026-philly-sports-eagles-brian-daboll-offensive-coordinator-phillies-bo-bichette-sixers-joel-embiid-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-07-18T214600Z_954286588_MT1USATODAY29407625_RTRMADP_3_MLB-NEW-YORK-ME.JPG",
+   "ts": 1798725026000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Корнербек «Иглз» Куинйон Митчелл и ди-лайнмен Джален Картер попали в Про Боул",
+   "s": "Два игрока «Филадельфия Иглз» — корнербек Куиньон Митчелл и дефенсив-тэкл Джален Картер — попали в Про Боул в этом сезоне. Это второе приглашение Митчелла на Про Боул за его карьеру и третье — Картера.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-cb-quinyon-mitchell-and-idl-jalen-carter-made-pro-bowl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003636Z_1199203753_MT1USATODAY30633377_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1798723730000,
    "ru": true,
    "sumDone": true
   },
@@ -167,6 +169,16 @@
    "link": "https://whyy.org/articles/lithium-ion-batteries-new-jersey-officials-warn-against-tossing-batteries-disposal-fire/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/lithium-ion-batteries-2026-12-30.jpg",
    "ts": 1798711227000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему новогодние обещания «незаслуженно пользуются дурной славой»",
+   "s": "Новое исследование содержит как хорошие, так и плохие новости о новогодних обещаниях: хотя большинство участников со временем не достигли поставленных целей, около 60% все же в основном придерживались их спустя год.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-years-resolutions-goals-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123026NewYearsResolutions.jpg",
+   "ts": 1798711200000,
    "ru": true,
    "sumDone": true
   },
@@ -293,67 +305,74 @@
  ],
  "us": [
   {
-   "t": "Unemployment benefit applications rise slightly but stay near historic lows",
-   "s": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%.",
+   "t": "Количество заявок на пособие по безработице незначительно увеличилось, но остается на уровне исторических минимумов",
+   "s": "Несмотря на широко распространенные опасения по поводу увольнений, связанных с внедрением ИИ, в этом году рынок труда оставался стабильным, а уровень безработицы был исторически низким — 4%.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-523418300-1024x682.jpg",
    "ts": 1798742353000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
-   "s": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
+   "t": "Мощный зимний шторм обрушился на Южную Калифорнию, а в горах бушует метель",
+   "s": "Штормы грозят сорвать новогодние планы в самом густонаселенном штате страны, где еще несколько дней будут идти проливные дожди и дуть сильный ветер.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
    "ts": 1798740975000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-   "s": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception.",
+   "t": "Трамп подписывает законопроект о безопасности полетов, основанный на уроках столкновения в воздухе 2025 года",
+   "s": "Закон о прозрачности и реформе надзора за эксплуатацией винтокрылых летательных аппаратов потребует, чтобы все гражданские и военные воздушные суда, выполняющие полеты в перегруженном воздушном пространстве вблизи аэропортов, были оснащены системами, помогающими пилотам обнаруживать находящиеся поблизости воздушные суда, за одним исключением.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
    "ts": 1798739731000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-   "s": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
+   "t": "Трамп подписывает законопроект о запрете ввоза китайских автомобилей в США как минимум на 15 лет, что является победой для американских автопроизводителей",
+   "s": "Законопроект, известный как Закон о безопасности подключенных транспортных средств, был принят при поддержке обеих партий в декабре.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
    "ts": 1798739195000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "2026 was the year that AI became impossible to ignore",
-   "s": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+   "t": "2026 год стал годом, когда игнорировать ИИ стало невозможно.",
+   "s": "ИИ требовал нашего внимания и вызывал беспокойство: от «неуправляемых» агентов ИИ до рекордных мегалистингов компаний, работающих в сфере ИИ, на фондовом рынке.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg",
    "ts": 1798738263000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "s": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+   "t": "В Греции активизируются усилия по возрождению традиционного судостроения из дерева",
+   "s": "Традиция судостроения в Греции насчитывает тысячи лет, но в последние годы она существенно ослабла. Появляется новое поколение хранителей традиций, которые стремятся возродить это ремесло.",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
    "ts": 1798737891000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-   "s": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
+   "t": "ФОТО: Мир встречает 2027 год впечатляющими фейерверками и праздничными мероприятиями",
+   "s": "Окленд в Новой Зеландии и Сидней в Австралии стали первыми крупными городами в мире, которые встретили 2027 год, положив начало новогодним торжествам по всему миру.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg",
    "ts": 1798732478000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
    "t": "Шторм в Калифорнии нарушает новогодние планы. А также упущенные возможности расследовать дело Эпштейна",
@@ -440,53 +459,53 @@
   },
   {
    "t": "Согласно отчету штата, сотрудники ранчо Эпштейна в Нью-Мексико видели молодых женщин, но не заметили никаких тревожных сигналов.",
-   "s": "",
+   "s": "Интервью с работниками обширного ранчо Джеффри Эпштейна в Нью-Мексико показали, что они видели, как молодые женщины приезжали и уезжали, но не думали, что они несовершеннолетние или у них были проблемы, согласно результатам почти годового исследования, проведенного законодателями штата и опубликованного в среду.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg",
    "ts": 1798675981000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Почему штормы, обрушившиеся на Калифорнию на этой неделе, такие мощные и опасные",
-   "s": "",
+   "s": "На Калифорнию обрушивается мощная серия штормов, приносящих сильные дожди, снег и повсеместное наводнение. Мощный атмосферный поток повалил деревья и затопил города к северу от Сан-Франциско. В Южной Калифорнии в некоторых населенных пунктах может выпасть до 40 сантиметров…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
    "ts": 1798674954000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Глобальная критика усиливается после ударов США по Кубе, поскольку Трамп настаивает на своем решении",
-   "s": "",
+   "s": "В среду в Гаване царило напряженное спокойствие, поскольку кубинцы готовились к Новому году после американских авиаударов, произошедших в понедельник. Критика со стороны мирового сообщества продолжалась, особенно со стороны Папы Льва, но президент Трамп вновь выступил в защиту своего решения нанести удар по военным…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
    "ts": 1798674645000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Репортер рассказывает о реакции на американские удары на Кубе",
-   "s": "",
+   "s": "Чтобы подробнее узнать о том, что происходит на Кубе в дни после американских авиаударов, Уильям Брэнгем побеседовал с Кристианой Мескитой в Гаване. Она является региональным редактором агентства Associated Press по Кубе и Карибскому бассейну.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
    "ts": 1798674354000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Обзор новостей: Украина и Россия обменялись пленными перед вторым праздничным прекращением огня",
-   "s": "",
+   "s": "В нашем новостном обзоре в среду: Украина и Россия обменялись еще 350 заключенными с каждой стороны в преддверии второго прекращения огня на время праздников; федеральный судья заявил, что президент Трамп, вероятно, нарушил Конституцию, продав услугу подписки, предоставляющую ранний доступ к его…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
    "ts": 1798674009000,
    "ru": true,
-   "sumDone": false
+   "sumDone": true
   },
   {
    "t": "Согласно новому отчету, институциональные упущения позволили Эпштейну совершать надругательства на ранчо в Нью-Мексико",
@@ -499,13 +518,14 @@
    "sumDone": false
   },
   {
-   "t": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
-   "s": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
+   "t": "Крошечная землеройка, пятнистая кошка и другие животные, открытые в 2026 году",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
    "img": "",
    "ts": 1798669457000,
-   "ru": false,
+   "ru": true,
+   "sumDone": false,
    "imgTried": true
   }
  ]
