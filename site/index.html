@@ -2099,7 +2099,7 @@ function miniCard(r){
 function miniInner(a){const tel=String(a.phone||'').replace(/[^0-9+]/g,'');return '<div>'+'<b class="mi-t">'+esc(a.business)+'</b>'+(a.phone?'<span class="mi-ph">📞 '+esc(a.phone)+'</span>':'')+'<small>Реклама</small></div>'}
 function basicCard(r,P){
   return '<h3 style="font-size:15px">Справочник и скидки</h3><div class="price" style="color:var(--ok)">Бесплатно <small>навсегда</small></div>'+
-    '<p class="hint" style="margin:0">Карточка бизнеса в справочнике, кнопки «Позвонить» и «На карте», ваша скидка с промокодом во вкладке «Скидки». Без оплаты и без срока.</p>'+'<p style="margin:8px 0 0"><a href="/reklama/" style="font-weight:700">📣 Все варианты рекламы и цены →</a></p>'+(r?'<div><span class="st ok">Подключено бесплатно</span></div>':'');
+    '<p class="hint" style="margin:0">Карточка бизнеса в справочнике, кнопки «Позвонить» и «На карте», ваша скидка с промокодом во вкладке «Скидки». Без оплаты и без срока.</p>'+'<p style="margin:8px 0 0"><a href="/reklama/" style="font-weight:700">📣 Все варианты рекламы и цены →</a> · <a href="mailto:info@phillypulse.app" style="font-weight:700">✉️ info@phillypulse.app</a></p>'+(r?'<div><span class="st ok">Подключено бесплатно</span></div>':'');
 }
 function topCard(r,P){
   let body='<h3 style="font-size:15px">Баннер наверху приложения</h3><div class="price">'+(promoOn()?'<s class="old">$'+PRICE_TOP_FULL+'</s> $'+PROMO_TOP+' <small>за месяц</small> <span class="promo">−75% до 31 декабря</span>':'$'+PRICE_TOP_FULL+' <small>за месяц</small>')+'</div>'+
