@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-31T19:39:34.796Z",
+ "updated": "2026-12-31T19:55:55.021Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Bus lanes improve transit time for SEPTA riders along busy corridors, report finds",
+   "s": "A new report from the Office of Transportation and Information Systems found that building and clearly marking bus lanes in eight main Center City corridors has improved SEPTA reliability during weekdays.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/designated-lanes-transit-time-septa-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/Market-East-Red-Paint-06-05-23-WEB-06974.jpg",
+   "ts": 1798746579000,
+   "ru": false
+  },
   {
    "t": "A Black woman made history in Philly’s Mummers Parade. She says the tradition is for everyone",
    "s": "Jeannette Jackson reflects on elaborate costumes, Black representation and preserving a Philadelphia tradition.",
@@ -9,6 +18,24 @@
    "link": "https://whyy.org/articles/philadelphia-mummers-parade-black-represntation-tradition/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/jeannette-jackson-philadelphia-mummers-parade-123126.png",
    "ts": 1798745832000,
+   "ru": false
+  },
+  {
+   "t": "Philly season of 'Reacher' was one of the most-watched TV shows of the year",
+   "s": "'Reacher' was the No. 8 most-watched television series of 2026, per Nielsen. The Prime show went to Philadelphia for its most recent season.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/most-watched-tv-2026-reacher-philly/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123126_most_watched_2026_tv.jpg",
+   "ts": 1798745718000,
+   "ru": false
+  },
+  {
+   "t": "Neighbor charged in fatal shooting of off-duty firefighter who went to wrong house",
+   "s": "Christopher Penn, 64, has been charged with voluntary manslaughter after fatally shooting off-duty Philly firefighter Richard Thomas III. Thomas approached Penn's home on Dec. 13, believing it was his own.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/manslaughter-charges-firefighter-approached-wrong-home/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/firefighter_death_charges.png",
+   "ts": 1798745334000,
    "ru": false
   },
   {
@@ -94,25 +121,6 @@
    "sumDone": true
   },
   {
-   "t": "Philly sports what-ifs that would have changed everything in 2026",
-   "s": "More than previous years in the Philly sports world, it feels like 2026 was a year strewn with questions of \"what if?\"",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/2026-philly-sports-eagles-brian-daboll-offensive-coordinator-phillies-bo-bichette-sixers-joel-embiid-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-07-18T214600Z_954286588_MT1USATODAY29407625_RTRMADP_3_MLB-NEW-YORK-ME.JPG",
-   "ts": 1798725026000,
-   "ru": false
-  },
-  {
-   "t": "Корнербек «Иглз» Куинйон Митчелл и ди-лайнмен Джален Картер попали в Про-Боул",
-   "s": "Два игрока «Филадельфия Иглз» — корнербек Куинйон Митчелл и дефенсив-лайнмен Джален Картер — попали в Про Боул в этом сезоне. Это второе приглашение Митчелла на Про-боул за его карьеру и третье — Картера.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-cb-quinyon-mitchell-and-idl-jalen-carter-made-pro-bowl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003636Z_1199203753_MT1USATODAY30633377_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1798723730000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Джефферсон и IBX заключили соглашение; Меры по предотвращению игровой зависимости; Безопасность в новогодние праздники | Утренний обзор",
    "s": "#ФОТО_ДНЯ_В_BILLY_PENN В этом году, как и каждый год, яркие разговоры (Фото: @mediumsizeddeal) Повышенные меры безопасности в новогоднюю ночь и на параде «Маммерс» Городские власти призвали всех составить план на […] Публикация «Джефферсон и IBX достигли соглашения; профилактика игровой зависимости…»",
    "src": "Billy Penn",
@@ -159,16 +167,6 @@
    "link": "https://whyy.org/articles/lithium-ion-batteries-new-jersey-officials-warn-against-tossing-batteries-disposal-fire/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/lithium-ion-batteries-2026-12-30.jpg",
    "ts": 1798711227000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему новогодние обещания «незаслуженно пользуются дурной славой»",
-   "s": "Новое исследование содержит как хорошие, так и плохие новости о новогодних обещаниях: хотя большинство участников со временем не достигли поставленных целей, около 60% все же в основном придерживались их спустя год.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/new-years-resolutions-goals-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123026NewYearsResolutions.jpg",
-   "ts": 1798711200000,
    "ru": true,
    "sumDone": true
   },
