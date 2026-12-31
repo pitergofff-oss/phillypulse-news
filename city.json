@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:11:05.778Z",
+ "updated": "2026-12-31T13:04:25.704Z",
  "weather": [],
  "septa": [
   {
@@ -112,7 +112,7 @@
    "key": "irs:A Historic year of the IRS delivering for American taxpayers",
    "src": "irs",
    "en": "A Historic year of the IRS delivering for American taxpayers",
-   "ru": "",
+   "ru": "Исторический год, в котором Налоговое управление США (IRS) добилось результатов в интересах американских налогоплательщиков",
    "link": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers",
    "ts": 1798588800000
   },

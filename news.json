@@ -1,78 +1,166 @@
 {
- "updated": "2026-12-31T06:10:41.940Z",
+ "updated": "2026-12-31T13:02:53.962Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Jaylen Brown and Tyrese Maxey shine, but late collapse burns Sixers vs. Suns",
-   "s": "The Sixers' two available stars did their parts on Wednesday, but flimsy support and a fiery three-point shooting night for the surging Suns doomed them.",
+   "t": "Джефферсон и IBX заключили соглашение; Меры по предотвращению игровой зависимости; Безопасность в новогодние праздники | Утренний обзор",
+   "s": "#ФОТО_ДНЯ_В_BILLY_PENN В этом году, как и каждый год, яркие разговоры (Фото: @mediumsizeddeal) Повышенные меры безопасности в новогоднюю ночь и на параде «Маммерс» Городские власти призвали всех составить план на […] Публикация «Джефферсон и IBX достигли соглашения; профилактика игровой зависимости…»",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/31/jefferson-health-ibx-deal-gambling-prevention-efforts-philadelphia-new-years-security-morning-roundup/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-1.32.54-PM.png?fit=1024%2C686&ssl=1",
+   "ts": 1798720200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о травмах игроков «Иглз» и «Форти Найнерс» на 17-й неделе с анализом",
+   "s": "В среду, накануне матча 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1798719936000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Корнербек «Иглз» Куинйон Митчелл и ди-лайнмен Джален Картер попали в Про-Боул",
+   "s": "Два игрока «Филадельфия Иглз» — корнербек Куинйон Митчелл и дефенсив-лайнмен Джален Картер — попали в Про Боул в этом сезоне. Это второе приглашение Митчелла на Про-боул за его карьеру и третье — Картера.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-cb-quinyon-mitchell-and-idl-jalen-carter-made-pro-bowl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003636Z_1199203753_MT1USATODAY30633377_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1798719091000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Пенсильвания лидирует в стране по количеству колледжей, признанных за активное участие студентов в голосовании",
+   "s": "Двадцать три колледжа Пенсильвании были отмечены в рамках инициативы ALL IN Campus Democracy Challenge за их работу по повышению явки студентов на выборах и их гражданской активности.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/pennsylvania-college-student-voter-engagement/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/2026-12-23-e-lee-philadelphia-university-of-pennsylvania-college-hall-woodland-walk.jpeg",
+   "ts": 1798716646000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Новогодняя ночь в Филадельфии с Kindred the Family Soul и праздничные мероприятия для всей семьи в рубрике «Чем заняться» на этой неделе",
+   "s": "31 декабря — 3 января: празднование Нового года в Филадельфии, Делавэре и Южном Джерси — одно из главных событий выходных.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/things-to-do-new-years-weekend/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/12/mummers-kelce-costume-bp-123025.jpg",
+   "ts": 1798714808000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тубист отмечает 20-летие преодоления «стеклянных потолков» в Филадельфийском оркестре",
+   "s": "9-летняя девочка отказалась стричь ногти. Если бы она это сделала, история могла бы […] Публикация «Тубистка отмечает 20-летие преодоления барьеров для духовых инструментов в Филадельфийском оркестре» впервые появилась на сайте Billy Penn at WHYY.",
+   "src": "Billy Penn",
+   "link": "https://billypenn.com/2026/12/31/philadelphia-orchestra-carol-jantsch-tuba-20-years/",
+   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/CarolJantschVictoriaKnudtson-rotated.jpg?fit=640%2C480&ssl=1",
+   "ts": 1798714800000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Власти Нью-Джерси предостерегают от выбрасывания батареек в мусорные баки на улице",
+   "s": "По словам одного эксперта по утилизации отходов, возгорание литий-ионного аккумулятора в мусоровозе — это как вылить бутылку жидкости для зажигалок на угольный гриль и поджечь его.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/lithium-ion-batteries-new-jersey-officials-warn-against-tossing-batteries-disposal-fire/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/lithium-ion-batteries-2026-12-30.jpg",
+   "ts": 1798711227000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Куда Билл Гейтс, Маккензи Скотт и другие миллиардеры жертвуют свои деньги в Филадельфии?",
+   "s": "Куда Билл Гейтс, Маккензи Скотт и другие крупнейшие американские филантропы жертвуют свои деньги в Филадельфии? Миллиардер Уоррен Баффет постоянно поддерживал некоммерческие организации, занимающиеся абортами, в городе.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/where-do-richest-people-gates-buffett-scott-donate-philadelphia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123026_bill_melinda_gates_donations.jpg",
+   "ts": 1798711200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Почему новогодние обещания «незаслуженно пользуются дурной славой»",
+   "s": "Новое исследование содержит как хорошие, так и плохие новости о новогодних обещаниях: хотя большинство участников со временем не достигли поставленных целей, около 60% все же в основном придерживались их спустя год.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-years-resolutions-goals-study/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/123026NewYearsResolutions.jpg",
+   "ts": 1798711200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джейлен Браун и Тайриз Макси блистают, но поздний провал сжигает «Сиксерс» в матче против «Санз»",
+   "s": "Две доступные звезды «Сиксерс» сделали свое дело в среду, но слабая поддержка и неудачный вечер с точки зрения трехочковых бросков для набирающих обороты «Санз» обрекли их на поражение.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sixers-news-76ers-vs-suns-box-score-highlights-analysis-jaylen-brown-tyrese-maxey-vj-edgecombe-injury-fall-nba/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-31T003003Z_1158468183_MT1USATODAY30689448_RTRMADP_3_NBA-PHILADELPH.JPG",
    "ts": 1798692256000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Sidney Kimmel, a Philly native, film producer and philanthropist, dies at 98",
-   "s": "Sidney Kimmel, a Philadelphia native, film producer, fashion executive and philanthropist, died Tuesday at 98. Caroline Kimmel said her late husband's dedication to the many Philly institutions that bear his name 'reflects his deep respect and extraordinary…",
+   "t": "Сидни Киммел, уроженец Филадельфии, кинопродюсер и филантроп, скончался в возрасте 98 лет",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/sidney-kimmel-philadelphia-native-film-producer-philanthropist-dies-98/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/Sidney_Kimmel.png",
    "ts": 1798672741000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Sidney Kimmel, Philadelphia philanthropist who championed the arts and cancer research, dies at 98",
-   "s": "Kimmel made a fortune in fashion and film, gave away $850 million during his lifetime and committed another $150 million through his estate.",
+   "t": "Сидни Киммел, филадельфийский филантроп, поддерживавший искусство и исследования в области онкологии, скончался в возрасте 98 лет",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/sidney-kimmel-philadelphia-philanthropist-dead/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/Kimmels-joint-photo-HIGH-RES-credit-Julie-Skarratt.jpg",
    "ts": 1798672407000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Eagles-49ers Week 17 injury report, with analysis",
-   "s": "The Philadelphia Eagles listed 17 players on their initial Wednesday injury report ahead of their Week 17 matchup against the San Francisco 49ers.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798672254000,
-   "ru": false
-  },
-  {
-   "t": "Pa. ends the year with over 2,000 measles cases, one of only two states to cross this threshold",
-   "s": "Pennsylvania is reporting 2,068 measles cases for 2026, the second-highest total in the U.S. after Wisconsin. Most of the infections were recorded in Lancaster. Philadelphia did not report any.",
+   "t": "Пенсильвания завершает год с более чем 2000 случаев заболевания корью. Это один из всего двух штатов, где был превышен данный порог.",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/pennsylvania-measles-cases-outbreak-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/123026_measles_count_pa.JPG",
    "ts": 1798672072000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Remembering Philadelphia’s artists, leaders and local legends who died in 2026",
-   "s": "In a year when Philadelphia celebrated much of its history, the city also […] The post Remembering Philadelphia’s artists, leaders and local legends who died in 2026 appeared first on Billy Penn at WHYY .",
+   "t": "Памяти художников, лидеров и местных легенд Филадельфии, ушедших из жизни в 2026 году",
+   "s": "",
    "src": "Billy Penn",
    "link": "https://billypenn.com/2026/12/30/philadelphia-in-memoriam-people-we-lost-deaths-2026/",
    "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2023/04/artmuseum-skyline-sunset-may2021-scaled.jpg?fit=1024%2C686&ssl=1",
    "ts": 1798669026000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Philadelphia Councilmember Mark Squilla won’t seek reelection in 2027",
-   "s": "Squilla was first elected to the city’s 1st District seat on Council in 2012, holding it through three different mayoral administrations.",
+   "t": "Член городского совета Филадельфии Марк Сквилла не будет баллотироваться на переизбрание в 2027 году",
+   "s": "",
    "src": "WHYY",
    "link": "https://whyy.org/articles/philadelphia-councilmember-mark-squilla-no-reelection-2027/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2023/01/2023-01-19-e-lee-mark-squilla-philadelphia-city-hall-council-session-no-glasses.jpeg",
    "ts": 1798667664000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Mark Squilla will not seek reelection after 15 years on Philadelphia City Council",
-   "s": "Councilmember Mark Squilla said he will not seek reelection in May after 15 years serving the city’s 1st District. The Democrat called the job 'the honor of a lifetime.'",
+   "t": "Марк Сквилла не будет баллотироваться на переизбрание после 15 лет работы в городском совете Филадельфии",
+   "s": "",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/mark-squilla-reelection-philadelphia-city-council/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/squilla_2.png",
    "ts": 1798666588000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "По сообщениям, полиция установила личность восьмой пропавшей женщины, связанной с домом Хорша в Олни.",
@@ -135,26 +223,6 @@
    "sumDone": true
   },
   {
-   "t": "Jefferson Health и IBX заключили соглашение, которое позволит избежать перебоев в оказании медицинской помощи тысячам людей",
-   "s": "Компании Jefferson Health и Independence Blue Cross заключили многолетнее соглашение за день до истечения срока действия их контракта, что означает, что тысячи людей в регионе смогут продолжать пользоваться услугами своих врачей, медсестер и больниц.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/jefferson-health-ibx-negotiations-agreement/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123026JeffersonIBXagreement.jpg",
-   "ts": 1798656712000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Легенда «Флайерз» Эрик Линдрос будет раздавать автографы и встречаться с фанатами в торговом центре Oxford Valley Mall 10 января",
-   "s": "10 января легенда «Филадельфия Флайерз» Эрик Линдрос будет раздавать автографы и позировать для фото в торговом центре Oxford Valley Mall в округе Бакс. Стоимость билетов начинается от 99 $.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eric-lindros-flyers-autograph-signing-oxford-valley-mall-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2017-11-15T011132Z_1883975676_MT1USATODAY10412192_RTRMADP_3_NHL-USA-TODAY-.JPG",
-   "ts": 1798653155000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Филадельфия усиливает меры безопасности в канун Нового года и на параде маммеров",
    "s": "Руководители города Филадельфия и представители служб безопасности призвали жителей и гостей города соблюдать общие […] Сообщение «В Филадельфии усиливают меры безопасности в канун Нового года и на параде маммеров» впервые появилось на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -171,16 +239,6 @@
    "link": "https://whyy.org/episodes/killing-castro/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/flicks_killingcastro.jpg",
    "ts": 1798650765000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Здесь можно посмотреть прямую трансляцию сегодняшних похорон кардинала Джастина Фрэнсиса Ригали",
-   "s": "В среду состоятся похороны бывшего архиепископа Филадельфии Джастина Фрэнсиса Ригали, который скончался в Рождество в Сент-Луисе в возрасте 91 года. Религиозный деятель возглавлял католическую общину города с 2003 по 2011 год. Его пребывание в должности совпало с…",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/funeral-services-justin-francis-rigali/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Rigali_funeral_services.jpg",
-   "ts": 1798649949000,
    "ru": true,
    "sumDone": true
   },
@@ -243,175 +301,201 @@
    "ts": 1798578257000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Показ фильма WHYY «Американская революция» в Кинообществе Рехобот-Бич",
-   "s": "Присоединяйтесь к WHYY, чтобы посмотреть специальный показ «Американской революции», знакового документального сериала Кена Бернса.",
-   "src": "WHYY",
-   "link": "https://whyy.org/calendar/whyys-the-american-revolution-screening-at-the-rehoboth-beach-film-society/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/American-Revolution-247x164-7-26.jpg",
-   "ts": 1798576214000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Услуга онлайн- и телефонных платежей PPA приостановлена из-за инцидента, связанного с кибербезопасностью",
-   "s": "Системы оплаты онлайн и по телефону Управления парковками Филадельфии (PPA) были временно приостановлены в понедельник, […] Публикация «Сервис оплаты онлайн и по телефону PPA приостановлен из-за инцидента, связанного с кибербезопасностью» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/29/philadelphia-parking-authority-online-phone-payments-disabled-cybersecurity/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-12.01.44-PM.jpg?fit=1024%2C576&ssl=1",
-   "ts": 1798567200000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Смотрите, без рук: Waymo получает зеленый свет на запуск беспилотных автомобилей в Филадельфии",
-   "s": "Способен ли компьютер ориентироваться в организованном хаосе, который представляет собой вождение в Филадельфии? Пенсильвания […] Публикация «Смотрите, без рук: Waymo получает разрешение на беспилотное вождение в Филадельфии» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2025/07/Screenshot-2025-07-08-at-2.41.59-PM.png?fit=1024%2C662&ssl=1",
-   "ts": 1798565400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Филадельфия реагирует на нападение на Кубу; дань уважения морякам на военно-морской верфи в День святого Валентина; новости о Jefferson/IBX | Утренний обзор",
-   "s": "#BILLYPENNGRAM ДНЯ Эхо прошлого (Фото: @t.do__) Местные власти осудили нападение на Кубу, а активисты провели акцию протеста у мэрии. Губернатор Джош Шапиро назвал удары […] Публикация «Филадельфия реагирует на нападение на Кубу; дань уважения морякам на военно-морской верфи…»",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/29/cuba-attack-trump-philly-protest-navy-yard-sailors-valentine-art-jefferson-ibx-update-morning-roundup/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-3.17.16-PM.png?fit=734%2C1024&ssl=1",
-   "ts": 1798547400000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Попрощайтесь с новогодними елками благодаря программам переработки в Филадельфии",
-   "s": "Еще одно Рождество осталось позади, и пришло время попрощаться […] Публикация «Попрощайтесь с рождественскими елками благодаря этим программам утилизации в Филадельфии» впервые появилась на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/29/philadelphia-christmas-tree-recycling-ecofriendly-compost-goats/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2017/12/phillygoatproject-christmas.jpg?fit=1024%2C575&ssl=1",
-   "ts": 1798538400000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-   "s": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in…",
+   "t": "Шторм в Калифорнии нарушает новогодние планы. А также упущенные возможности расследовать дело Эпштейна",
+   "s": "Мощный шторм нарушает новогодние планы по всей Калифорнии. А ведущие программы Morning Edition возвращаются к разговорам, которые запомнились им в 2026 году.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "img": "",
+   "ts": 1798719801000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Министр Индии заявил, что в результате схода лавины в Гималайском Кашмире погибли по меньшей мере 65 человек",
+   "s": "По словам индийского министра, по меньшей мере 65 человек погибли после того, как лавина накрыла отдаленную деревню в контролируемом Индией Кашмире.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+   "ts": 1798715615000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Историк джаза Кевин Уайтхед вспоминает нескольких музыкантов, умерших в 2026 году",
+   "s": "Мы уже писали о кончине Сонни Роллинза, Абдуллы Ибрагима и Кассандры Уилсон. Теперь Уайтхед вспоминает еще девять музыкантов, в том числе трех гитаристов и саксофониста, озвучившего «Розовую пантеру».",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+   "img": "",
+   "ts": 1798711200000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "4 небольших хитрости, которые помогут вам вернуться к старому хобби",
+   "s": "Подумываете о том, чтобы в этом году вернуться к старому хобби? Попробуйте эти простые, но эффективные советы, подкрепленные научными данными. Они помогут вам наконец достичь цели, к которой вы стремитесь.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2F2a%2Faa443b794241adbd6a860f6cf730%2F05-lk-tryagain-extra-3000x2000.png",
+   "ts": 1798711200000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Россия и Украина объявляют о двухдневном прекращении огня на Новый год и планируют провести очередной обмен пленными",
+   "s": "После 48-часового прекращения огня в период рождественских праздников на прошлой неделе в полночь по московскому времени началось еще одно двухдневное перемирие. Третье праздничное прекращение огня запланировано на период с 6 по 8 января в связи с православным Рождеством.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+   "ts": 1798711012000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Утренний обзор новостей",
+   "s": "Куба задерживает нескольких диссидентов после нападений США, Россия и Украина готовятся начать временное прекращение огня, Калифорния встретит Новый год сильным штормом.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+   "img": "",
+   "ts": 1798710514000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Трамп назвал удары по Кубе «ограниченными, взвешенными и спланированными» в официальном уведомлении Конгрессу",
+   "s": "Президент Дональд Трамп официально уведомил Конгресс о своих военных действиях на Кубе, назвав авиаудары по военно-морской верфи в Гаване «соответствующими моей обязанности защищать американцев и интересы Соединенных Штатов как внутри страны, так и за рубежом, и в…",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg",
    "ts": 1798678050000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-   "s": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date.",
+   "t": "Мощный шторм в Калифорнии привел к беспрецедентной задержке Парадa роз в Новый год",
+   "s": "Организационный комитет «Парад роз» в Пасадине заявил, что его цель — провести парад в субботу, 2 января, но пока не может подтвердить дату.",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg",
    "ts": 1798677086000,
-   "ru": false
+   "ru": true,
+   "sumDone": true
   },
   {
-   "t": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-   "s": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday.",
+   "t": "Согласно отчету штата, сотрудники ранчо Эпштейна в Нью-Мексико видели молодых женщин, но не заметили никаких тревожных сигналов.",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg",
    "ts": 1798675981000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "What makes this week's storms in California so powerful and dangerous",
-   "s": "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches…",
+   "t": "Почему штормы, обрушившиеся на Калифорнию на этой неделе, такие мощные и опасные",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
    "ts": 1798674954000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-   "s": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military…",
+   "t": "Глобальная критика усиливается после ударов США по Кубе, поскольку Трамп настаивает на своем решении",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
    "ts": 1798674645000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Inside Cuba, reporter describes reaction to U.S. strikes",
-   "s": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean.",
+   "t": "Репортер рассказывает о реакции на американские удары на Кубе",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
    "ts": 1798674354000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-   "s": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his…",
+   "t": "Обзор новостей: Украина и Россия обменялись пленными перед вторым праздничным прекращением огня",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
    "ts": 1798674009000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Ant&oacute;nio Guterres reflects on decade leading UN and global challenges that remain",
-   "s": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
+   "t": "Антониу Гутерриш размышляет о десятилетии руководства ООН и сохраняющихся глобальных проблемах",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unsecgeneral-1024x683.jpg",
    "ts": 1798673757000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Parents help create a new kind of home for adults with profound autism",
-   "s": "About one-third of people with autism are considered profoundly autistic and require the highest levels of support. Parents of these adults are working to create real homes for when their families are no longer there to care for them. Special correspondent…",
+   "t": "Родители помогают создать новый тип дома для взрослых с тяжелой формой аутизма",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/parents-help-create-a-new-kind-of-home-for-adults-with-profound-autism",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/FS-autism-home-high-five-1024x576.jpg",
    "ts": 1798673417000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Why the Constitution is so difficult to amend and how that shapes America",
-   "s": "This year, as the nation marked 250 years since the Declaration of Independence, Judy Woodruff explored the many ways our founding history continues to shape the country today. She turns now to another founding document, the Constitution, to ask whether it's…",
+   "t": "Почему в Конституцию так сложно вносить поправки и как это влияет на Америку",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/show/why-the-constitution-is-so-difficult-to-amend-and-how-that-shapes-america",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_54_17-pm-2026-12-30-1024x576.jpg",
    "ts": 1798673111000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Squinting into 2027 through the frames of those New Year's Eve glasses",
-   "s": "A little over 200 years after Benjamin Franklin invented bifocals, America leveled up its optical contributions to the world. In the hub of technological innovation that is Seattle, two friends dreamed up something game-changing: New Year's Eve glasses.",
+   "t": "Вглядываясь в 2027 год сквозь линзы новогодних очков",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/squinting-into-2027-through-the-frames-of-those-new-years-eve-glasses",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T184343Z_100704953_RC2R9PAB58X8_RTRMADP_3_NEW-YEAR-NEW-YORK-NUMERALS-1024x683.jpg",
    "ts": 1798671671000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "s": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+   "t": "Согласно новому отчету, институциональные упущения позволили Эпштейну совершать надругательства на ранчо в Нью-Мексико",
+   "s": "",
    "src": "NPR",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg",
    "ts": 1798670649000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
-   "t": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-   "s": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users.",
+   "t": "Snap урегулировала споры с десятками штатов на фоне растущего недовольства родителей и законодателей социальными сетями",
+   "s": "",
    "src": "PBS NewsHour",
    "link": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T082531Z_1167087669_RC2QCIAL3QIU_RTRMADP_3_GLOBAL-SOCIALMEDIA-CHILDREN-FRANCE-1024x683.jpg",
    "ts": 1798669909000,
-   "ru": false
+   "ru": true,
+   "sumDone": false
   },
   {
    "t": "Калифорния встретит Новый год сильными дождями и снегом",
@@ -440,67 +524,6 @@
    "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
    "ts": 1798651014000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "27 способов изменить свою жизнь в 2027 году",
-   "s": "Подборка идей о том, как развиваться и расти в этом году. Возможно, вы хотите стать более гибкими, оптимистичными или лучшими соседями. У нас есть четкие и практичные советы о том, как этого добиться.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F91%2F0a%2F9ec3dfef41708d36c85be792b172%2Fdiptych-16x9-5333x3000.jpg",
-   "ts": 1798643927000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Законодатели ставят под сомнение угрозу со стороны кубинских беспилотников. А также проекты Трампа в Вашингтоне, округ Колумбия",
-   "s": "Законодатели задаются вопросом, представляла ли Куба непосредственную угрозу для США. Кроме того, судебный иск может заблокировать одобрение федеральными органами строительных проектов Трампа в Вашингтоне.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "img": "",
-   "ts": 1798634779000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп обещает «свободную Кубу» на встрече с латиноамериканскими союзниками",
-   "s": "Президент Трамп пообещал «изгнать коммунизм из нашего полушария» на встрече с союзниками из Латинской Америки во вторник вечером, на следующий день после того, как США нанесли удары по Кубе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
-   "ts": 1798633172000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В 2026 году кинематограф обратился к искусству повествования.",
-   "s": "По мере того, как реальность и вымысел смешивались с распространением ИИ, рассказчики переходили на метауровень: звезды реалити-шоу разрушали четвертую стену. Натан Филдер заглянул за кулисы. Диггер обманул нас всех.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3840x2160+0+0/resize/3840x2160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2Fb7%2F2e35023b4f76a4db3f4dd03e25c2%2Fpopcultureessaycomposite-2.png",
-   "ts": 1798632000000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пять моментов, которые определили отношения между США и Кубой",
-   "s": "Удары Трампа по Гаване возвращают отношения между США и Кубой «к началу 60-х годов», эпохе военного конфликта, считает историк",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5788x3859+0+0/resize/5788x3859!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2Fd5%2F5c491cb8446bbb2d22f90ee35d89%2Fap26363628382532.jpg",
-   "ts": 1798627500000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Как при Трампе сократилась система социальной защиты",
-   "s": "По сравнению с прошлым годом миллионы людей лишились федеральных продовольственных пособий или программы Medicaid. Но демократам понадобится поддержка республиканцев и Трампа, чтобы изменить эту ситуацию.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg",
-   "ts": 1798624800000,
    "ru": true,
    "sumDone": true
   }
