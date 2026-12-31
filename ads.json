@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T14:26:31.890Z",
- "jobsUpdated": "2026-12-30T19:46:34.049Z",
+ "updated": "2026-12-31T19:40:08.638Z",
+ "jobsUpdated": "2026-12-31T19:40:08.638Z",
  "jobs": [
   {
    "id": "mj-bells-apply",
@@ -161,6 +161,19 @@
    "until": "2027-02-28",
    "src": "NetCost Market",
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
+  },
+  {
+   "id": "jb--3543679146293573000",
+   "title": "Bilingual School Psychologist (Evaluations Only)",
+   "company": "Aspire Educational Services",
+   "place": "Philadelphia, PA",
+   "hood": "cc",
+   "desc": "...accredited college or university. Current Pennsylvania school psychologist certification from the board of education. Fluent in Ukrainian Proficiency in computer applications (e.g., Microsoft Office, IEP software, scoring programs) Have current (or be able to...",
+   "min": 0,
+   "max": 0,
+   "link": "https://jooble.org/jdp/-3543679146293573294",
+   "ts": 1798502400000,
+   "t": ""
   },
   {
    "id": "jb-4094279615117848000",
