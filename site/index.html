@@ -2419,6 +2419,11 @@ function wdKey(k){
     return}
   if(/^[а-яё]$/.test(k)&&WG.cur.length<WD_LEN){WG.cur+=k==='ё'?'е':k;wdRender()}
 }
+(function(){var EBP=null,EBN=0;function ebId(u){try{var x=new URL(u,location.href);if(!/(^|\.)eventbrite\.[a-z.]+$/.test(x.hostname))return '';var m=x.pathname.match(/^\/e\/[^?#]*?(\d{9,})\/?$/);return m?m[1]:''}catch(e){return ''}}
+function ebLoad(){if(window.EBWidgets)return Promise.resolve();if(EBP)return EBP;EBP=new Promise(function(ok,no){var s=document.createElement('script');s.src='https://www.eventbrite.com/static/widgets/eb_widgets.js';s.async=true;s.onload=function(){window.EBWidgets?ok():no()};s.onerror=no;document.head.appendChild(s);setTimeout(no,6000)});EBP.catch(function(){EBP=null});return EBP}
+document.addEventListener('click',function(ev){if(ev.defaultPrevented||ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey)return;var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var id=ebId(a.href);if(!id)return;ev.preventDefault();var href=a.href,done=false,t=setTimeout(function(){if(!done){done=true;window.open(href,'_blank','noopener')}},6500);
+ebLoad().then(function(){if(done)return;var bid='ebtrig'+(++EBN),b=document.createElement('button');b.type='button';b.id=bid;b.style.display='none';document.body.appendChild(b);
+window.EBWidgets.createWidget({widgetType:'checkout',eventId:id,modal:true,modalTriggerElementId:bid,onOrderComplete:function(){}});setTimeout(function(){if(done)return;done=true;clearTimeout(t);b.click()},150)}).catch(function(){if(!done){done=true;clearTimeout(t);window.open(href,'_blank','noopener')}})},true)})();
 document.addEventListener('click',e=>{const b=e.target.closest('#wd [data-wk]');if(b){e.preventDefault();wdKey(b.dataset.wk)}});
 document.addEventListener('keydown',e=>{if(!WG||!$('#wd')||$('#sheet.open')||e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key.toLowerCase();
   if(k==='enter'){e.preventDefault();wdKey('enter')}else if(k==='backspace'){e.preventDefault();wdKey('back')}else if(k==='escape')wdKey('close');else if(/^[а-яё]$/.test(k))wdKey(k);else if(WD_LAT[k])wdKey(WD_LAT[k])});
