@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-31T13:02:53.962Z",
+ "updated": "2026-12-31T14:26:06.001Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Philly sports what-ifs that would have changed everything in 2026",
+   "s": "More than previous years in the Philly sports world, it feels like 2026 was a year strewn with questions of \"what if?\"",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/2026-philly-sports-eagles-brian-daboll-offensive-coordinator-phillies-bo-bichette-sixers-joel-embiid-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-07-18T214600Z_954286588_MT1USATODAY29407625_RTRMADP_3_MLB-NEW-YORK-ME.JPG",
+   "ts": 1798725026000,
+   "ru": false
+  },
+  {
+   "t": "Корнербек «Иглз» Куинйон Митчелл и ди-лайнмен Джален Картер попали в Про-Боул",
+   "s": "Два игрока «Филадельфия Иглз» — корнербек Куинйон Митчелл и дефенсив-лайнмен Джален Картер — попали в Про Боул в этом сезоне. Это второе приглашение Митчелла на Про-боул за его карьеру и третье — Картера.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-cb-quinyon-mitchell-and-idl-jalen-carter-made-pro-bowl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003636Z_1199203753_MT1USATODAY30633377_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1798723730000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Джефферсон и IBX заключили соглашение; Меры по предотвращению игровой зависимости; Безопасность в новогодние праздники | Утренний обзор",
    "s": "#ФОТО_ДНЯ_В_BILLY_PENN В этом году, как и каждый год, яркие разговоры (Фото: @mediumsizeddeal) Повышенные меры безопасности в новогоднюю ночь и на параде «Маммерс» Городские власти призвали всех составить план на […] Публикация «Джефферсон и IBX достигли соглашения; профилактика игровой зависимости…»",
@@ -19,16 +38,6 @@
    "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
    "ts": 1798719936000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Корнербек «Иглз» Куинйон Митчелл и ди-лайнмен Джален Картер попали в Про-Боул",
-   "s": "Два игрока «Филадельфия Иглз» — корнербек Куинйон Митчелл и дефенсив-лайнмен Джален Картер — попали в Про Боул в этом сезоне. Это второе приглашение Митчелла на Про-боул за его карьеру и третье — Картера.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-cb-quinyon-mitchell-and-idl-jalen-carter-made-pro-bowl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-20T003636Z_1199203753_MT1USATODAY30633377_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1798719091000,
    "ru": true,
    "sumDone": true
   },
@@ -199,16 +208,6 @@
    "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-vs-suns-injury-report-jaylen-brown-update-joel-embiid-status-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-12-27T234407Z_1926531162_MT1USATODAY30670784_RTRMADP_3_NBA-PHILADELPH.JPG",
    "ts": 1798660925000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Рынок Юго-Востричной Азии в парке FDR впервые перенесет уличную еду в помещение на зимний период",
-   "s": "24 января в районе Брайдсбург в парке FDR Park состоится первый зимний ярмарочный рынок стран Юго-Восточной Азии. Вход свободный, будут шашлыки на гриле, супы, рагу и многое другое.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/fdr-park-southeast-asian-market-winter-pop-up-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/pexels-said-mpinga-3917777-5840330.jpg",
-   "ts": 1798660472000,
    "ru": true,
    "sumDone": true
   },
