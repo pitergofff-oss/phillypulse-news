@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:48:59.102Z",
+ "updated": "2027-01-01T21:33:09.822Z",
  "items": [
   {
    "title": "«Рождество в замке» — экскурсия в Glencairn Museum (до 3 января)",
@@ -15,6 +15,20 @@
    "auto": true,
    "id": "bot-2027-01-02-glencairn-museum-3-1lx7rne",
    "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "Сонг-Джин Чо играет Рахманинова — Philadelphia Orchestra",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
+   "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/seong-jin-cho-plays-rachmaninoff",
+   "src": "Philadelphia Orchestra",
+   "hood": "cc",
+   "why": "список вручную",
+   "details": "Пианист Сонг-Джин Чо исполняет Второй фортепианный концерт Рахманинова, во втором отделении — Вторая симфония Сибелиуса; дирижирует Дима Слободенюк (дебют с оркестром). Около 1 ч 55 мин с антрактом; повтор 10 января.",
+   "auto": true,
+   "id": "bot-2027-01-09-philadelphia-orchestra-1u932i",
+   "seen": "2027-01-01T21:33:09.822Z"
   },
   {
    "title": "Rich DeSimone — трибьют Фрэнку Синатре в Sweeney's",
@@ -83,6 +97,20 @@
    "seen": "2026-12-17T19:21:21.051Z"
   },
   {
+   "title": "Национальный симфонический оркестр Украины в Принстоне",
+   "date": "2027-02-01",
+   "time": "19:30",
+   "place": "Matthews Theatre, McCarter Theatre Center, 91 University Place, Princeton, NJ 08540",
+   "link": "https://www.mccarter.org/ukraine",
+   "src": "McCarter Theatre",
+   "hood": "nj",
+   "why": "список вручную",
+   "details": "Оркестр под управлением Владимира Сиренко и пианист Антоний Барышевский: Бортнянский, Четвёртый фортепианный концерт и Пятая симфония Бетховена, «Тихая музыка» Сильвестрова. В 18:30 — бесплатная вступительная беседа с профессором Принстона Саймоном Моррисоном (для зрителей с билетами).",
+   "auto": true,
+   "id": "bot-2027-02-01-1gv014i",
+   "seen": "2027-01-01T21:33:09.822Z"
+  },
+  {
    "title": "Спектакль «Свободная пара»",
    "date": "2027-02-02",
    "time": "20:00",
@@ -95,6 +123,21 @@
    "seen": "2026-12-17T19:21:21.051Z"
   },
   {
+   "title": "«Love: Forbidden Letters» — вечер романсов и фортепианной музыки",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "place": "First Unitarian Church of Philadelphia, 2125 Chestnut St, Philadelphia, PA 19103",
+   "link": "https://allevents.in/philadelphia/love-forbidden-letters-an-evening-of-vocal-and-piano-music/100002005171481880",
+   "src": "allevents",
+   "hood": "cc",
+   "why": "список вручную",
+   "details": "Сопрано Анастасия Антропова и пианистка Дарья Васильева: Чайковский («День ли царит»), Шуман, Пуччини, Верди и фортепианные пьесы Скрябина. Песни звучат на русском, итальянском и немецком; концерт идёт около полутора часов.",
+   "price": "$55",
+   "auto": true,
+   "id": "bot-2027-02-13-love-forbidden-letters-1cmkdnf",
+   "seen": "2027-01-01T21:33:09.822Z"
+  },
+  {
    "title": "Максим Галкин — юбилейный тур",
    "date": "2027-02-19",
    "time": "20:00",
@@ -105,6 +148,21 @@
    "why": "список вручную",
    "id": "bot-2027-02-19-dr2vtu",
    "seen": "2026-12-17T19:21:21.051Z"
+  },
+  {
+   "title": "Little Big — концерт в Филадельфии",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "place": "Underground Arts, 1200 Callowhill St, Philadelphia, PA 19107",
+   "link": "https://eventcartel.com/events/concert/little-big-live-20853-philadelphia-pa-underground-arts-tickets-20853",
+   "src": "Event Cartel / rusevents",
+   "hood": "cc",
+   "why": "список вручную",
+   "details": "Рейв-группа Little Big привозит в Филадельфию свой североамериканский тур 2027 года — в программе хиты вроде «Skibidi», «Uno» и «Hypnodancer». Клубный формат, танцпол без мест, вход с 19:00, строго 21+.",
+   "price": "от $60.50",
+   "auto": true,
+   "id": "bot-2027-02-25-little-big-1ob6zuj",
+   "seen": "2027-01-01T21:33:09.822Z"
   },
   {
    "title": "Святослав Вакарчук — сольный концерт (one-man show)",
@@ -144,6 +202,20 @@
    "auto": true,
    "id": "bot-2027-03-06-glencairn-museum-1l3h347",
    "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "Ян Левинзон — «Встречаемся в 7:40»",
+   "date": "2027-03-06",
+   "time": "19:40",
+   "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA 19116",
+   "link": "https://booking.showimpulse.com/event-details/yan-levinzon-philadelphia/",
+   "src": "afishka / ShowImpulse",
+   "hood": "ne",
+   "why": "список вручную",
+   "details": "Юморист и сатирик Ян Левинзон, известный по КВН-команде «Одесские джентльмены», с программой «Встречаемся в 7:40». Вечер на русском языке; начало ровно в 19:40.",
+   "auto": true,
+   "id": "bot-2027-03-06-7-40-2wo4ma",
+   "seen": "2027-01-01T21:33:09.822Z"
   },
   {
    "title": "Мастер-класс: украинская писанка в Glencairn Museum (второй уикенд)",
@@ -201,6 +273,21 @@
    "auto": true,
    "id": "bot-2027-04-09-curtis-on-tour-pr04s3",
    "seen": "2026-12-27T18:33:48.017Z"
+  },
+  {
+   "title": "«Несчастный случай» — «Халатный концерт»",
+   "date": "2027-04-09",
+   "time": "20:00",
+   "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA 19116",
+   "link": "https://eventcartel.com/events/concert/gruppa-neschastnyy-sluchay-khalatnyy-kontsert-philadelphia-pa-jcc-kleinlife-tickets-21129/",
+   "src": "Event Cartel / afishka",
+   "hood": "ne",
+   "why": "список вручную",
+   "details": "Алексей Кортнев и группа «Несчастный случай» в камерном «домашнем» формате: на сцене стол, как на кухне, и несколько зрителей приглашают посидеть с музыкантами. На русском языке, около двух часов.",
+   "price": "от $82",
+   "auto": true,
+   "id": "bot-2027-04-09-11zs04k",
+   "seen": "2027-01-01T21:33:09.822Z"
   },
   {
    "title": "Спектакль «Сюрприз»",

@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01T20:48:20.274Z",
+ "updated": "2027-01-01T21:32:30.212Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Жители Делавэра встречают Новый год на природе в государственном парке Кейп-Хенлопен, занимаясь пешим туризмом и велоспортом.",
+   "s": "Жители Делавэра встречают Новый год на свежем воздухе: мероприятие First Day Hikes собирает семьи, пары и гостей штата для совместного посещения парков.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/delaware-hiking-biking-new-year/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2027/01/delaware-hike-jpg-010127-01.jpg",
+   "ts": 1798838962000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Парад ряженых — 2027: Филадельфия начинает новый год со 126-го ежегодного конкурса",
    "s": "Старейший в стране народный парад прошел от здания муниципалитета Филадельфии до Вашингтон-авеню, где встретились близкие люди и заиграли струнные оркестры.",
@@ -283,16 +293,6 @@
    "sumDone": true
   },
   {
-   "t": "Член городского совета Филадельфии Марк Сквилла не будет баллотироваться на переизбрание в 2027 году",
-   "s": "Сквилла был впервые избран в Совет от 1-го округа города в 2012 году и занимал этот пост при трех разных мэрах.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/philadelphia-councilmember-mark-squilla-no-reelection-2027/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2023/01/2023-01-19-e-lee-mark-squilla-philadelphia-city-hall-council-session-no-glasses.jpeg",
-   "ts": 1798667664000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Jefferson Health и Independence Blue Cross договорились об избежании перебоев в страховом покрытии",
    "s": "В среду компании Jefferson Health и Independence Blue Cross объявили о том, что они достигли […] Пост «Jefferson Health и Independence Blue Cross договорились об избежании перебоев в страховом покрытии» впервые опубликован на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -304,6 +304,16 @@
   }
  ],
  "us": [
+  {
+   "t": "Трамп подписывает законопроект о решении проблемы отставания в ремонте национальных парков и лесов",
+   "s": "Около 1500 проектов по всей стране остаются незавершенными, включая работы по ремонту дорог, троп и систем водоснабжения в таких знаменитых парках, как Йеллоустоун, Йосемити и Гранд-Каньон.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/06/2025-06-30T043554Z_287931145_RC2GCFA9SSTD_RTRMADP_3_USA-TRUMP-PARKS-1024x683.jpg",
+   "ts": 1798835904000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Соучредитель группы Los Lobos Луи Перес скончался в возрасте 73 лет после инсульта",
    "s": "Луи Перес, один из основателей удостоенной премии «Грэмми» чикано-рок-группы Los Lobos, чья работа в качестве автора песен, барабанщика и гитариста помогла группе из Восточного Лос-Анджелеса завоевать международное признание, скончался в возрасте 73 лет.",
@@ -413,16 +423,6 @@
    "link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
    "ts": 1798821087000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Число мигрантов, прибывающих в Великобританию после пересечения Ла-Манша, в 2023 году упало до самого низкого уровня за 6 лет",
-   "s": "Общий показатель стал самым низким с 2020 года, когда данные были искажены из-за пандемии COVID-19.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001550008782-1024x683.jpg",
-   "ts": 1798817666000,
    "ru": true,
    "sumDone": true
   },
