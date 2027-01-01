@@ -1,14 +1,34 @@
 {
- "updated": "2027-01-01T13:56:28.127Z",
+ "updated": "2027-01-01T17:20:16.859Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "В феврале в Филадельфии пройдет фестиваль саун с холодными ваннами, звуковыми ваннами и йогой",
+   "s": "6 февраля в Филадельфийском центре Шуйлкилл пройдет фестиваль саун с холодными ваннами, звукотерапией, йогой и походами с гидом.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/fiorst-fest-philadelphia-sauna-festival-cold-plunge-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/clay-banks-sDqyw1c5xaM-unsplash.jpg",
+   "ts": 1798820694000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "События 2027 года, за которыми стоит понаблюдать: сеть Sheetz вторгается на территорию Wawa, а демократы захватывают Гаррисберг",
+   "s": "От вторжения Sheetz на территорию Wawa до захвата демократами Гаррисберга — вот пять самых громких новостей Филадельфии в 2026 году. Эти темы будут иметь большое значение в наступающем году, поэтому вот на что следует обратить внимание в каждой из них.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philly-stories-2027-sheetz-trifecta-academy-natural-sciences-schools-horsch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/IMG_8708.original.jpg",
+   "ts": 1798816309000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
    "s": "Каждый год в течение сезона студенческого футбола, пока вы смотрите игры, мы каждую неделю называем пять игроков, за которыми стоит понаблюдать, поскольку они могут быть интересны для «Филадельфия Иглз» на драфте НФЛ следующего года.",
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-leonard-moore-jordan-hall-david-stone-peyton-bowen-jackson-harris/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2025-01-19T170426Z_1032784555_MT1USATODAY25225627_RTRMADP_3_NOTRE-DAME-COR.JPG",
-   "ts": 1798807373000,
+   "ts": 1798815374000,
    "ru": true,
    "sumDone": true
   },
@@ -49,16 +69,6 @@
    "link": "https://whyy.org/articles/philadelphia-yards-brewery-penn-state-artificial-intelligence-beer/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/yards-brewing-philadelphia-neal-goss-ES-123026.jpg",
    "ts": 1798799431000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "События 2027 года, за которыми стоит понаблюдать: сеть Sheetz вторгается на территорию Wawa, а демократы захватывают Гаррисберг",
-   "s": "От вторжения Sheetz на территорию Wawa до захвата демократами Гаррисберга — вот пять самых громких новостей Филадельфии в 2026 году. Эти темы будут иметь большое значение в наступающем году, поэтому вот на что следует обратить внимание в каждой из них.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-stories-2027-sheetz-trifecta-academy-natural-sciences-schools-horsch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/IMG_8708.original.jpg",
-   "ts": 1798797600000,
    "ru": true,
    "sumDone": true
   },
@@ -183,16 +193,6 @@
    "sumDone": true
   },
   {
-   "t": "Согласно отчету, выделенные полосы для автобусов сокращают время в пути для пассажиров SEPTA на оживленных участках дорог",
-   "s": "В новом отчете Управления по транспорту и информационным системам было установлено, что создание и четкая разметка выделенных полос для автобусов на восьми основных магистралях центра города повысили надежность SEPTA в будние дни.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/designated-lanes-transit-time-septa-report/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Market-East-Red-Paint-06-05-23-WEB-06974.jpg",
-   "ts": 1798746579000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Чернокожая женщина вошла в историю парада маммеров в Филадельфии. Она говорит, что эта традиция — для всех",
    "s": "Жанетт Джексон размышляет о замысловатых костюмах, представленности чернокожих и сохранении филадельфийской традиции.",
    "src": "WHYY",
@@ -304,6 +304,86 @@
   }
  ],
  "us": [
+  {
+   "t": "Несколько человек погибли и получили ранения в результате стрельбы во время празднования Нового года",
+   "s": "В результате новогодней стрельбы, произошедшей в пятницу утром по всей стране, погибли и получили ранения несколько человек, в том числе 8-летний ребенок в Техасе и женщина в Нэшвилле. Они пострадали в результате случайных инцидентов или во время праздничных мероприятий, посвященных встрече 2027 года.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/08/2025-08-09T023315Z_1110690658_RC2B3GAWT9TY_RTRMADP_3_USA-SHOOTING-ATLANTA-1024x683.jpg",
+   "ts": 1798822414000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Спецслужбы проинформировали Конгресс о программе использования беспилотников на Кубе, но не оценили непосредственную угрозу перед нанесением удара",
+   "s": "В пятницу разведывательные службы Соединенных Штатов сообщили Конгрессу, что Куба разрабатывает беспилотники, по крайней мере, с 2023 года, и в последний год делает это более активно, чтобы защититься от потенциальных военных действий со стороны США.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798821087000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Число мигрантов, прибывающих в Великобританию после пересечения Ла-Манша, в 2023 году упало до самого низкого уровня за 6 лет",
+   "s": "Общий показатель стал самым низким с 2020 года, когда данные были искажены из-за пандемии COVID-19.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001550008782-1024x683.jpg",
+   "ts": 1798817666000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Китай призывает к строгому контролю над ИИ, чтобы обуздать «чрезвычайные риски», в новом законопроекте",
+   "s": "Согласно предлагаемому китайскому закону, компании, работающие в сфере ИИ, в том числе предоставляющие услуги ИИ в Китае, должны нести ответственность за системы ИИ, чтобы предотвратить возникновение «чрезвычайных рисков, связанных с ИИ», таких как потеря контроля, включая автономное отключение и манипулирование людьми.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
+   "ts": 1798816972000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Суровое начало для палестинцев в Газе: в результате израильских ударов погибли по меньшей мере 14 человек",
+   "s": "По словам представителей органов здравоохранения, в результате израильских ударов в пятницу в секторе Газа погибло более десятка человек, в том числе семь членов одной семьи.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T111228Z_1321047388_RC2JJPA07Q6D_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x646.jpg",
+   "ts": 1798816031000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Записная книжка репортера: оглядываясь на год, который перевернул Кеннеди-центр",
+   "s": "Год назад в Центре Кеннеди еще проходили некоторые представления. Год подходит к концу, а главное здание стоит темным, и дата его ремонта не предвидится.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
+   "ts": 1798814680000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп повышает пошлины на автомобили из Канады до 35% в рамках последней протекционистской меры",
+   "s": "В четверг президент Дональд Трамп повысил пошлины на автомобили, импортируемые из Канады, что стало очередным этапом торговой войны, которую Белый дом начал против близкого соседа и одного из крупнейших экспортных рынков Соединенных Штатов.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+   "ts": 1798813409000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Куба сигнализирует о возможности диалога после ударов США, поскольку Гавана отмечает усиление военного присутствия",
+   "s": "Заместитель министра иностранных дел Кубы Карлос Фернандес де Коссио заявил в четверг, что «существует возможность структурированного, серьезного и ответственного диалога», спустя несколько дней после того, как президент США Дональд Трамп отдал приказ о нанесении ударов по острову.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1024x683.jpg",
+   "ts": 1798812355000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Трамп рассматривает возможность новых нападений на Иран. И чего мир может ожидать в следующем году",
    "s": "Растет неуверенность в том, что дипломатические переговоры помогут предотвратить очередную эскалацию напряженности между Ираном и США. Международные корреспонденты NPR высказывают свое мнение о том, на что следует обратить внимание в этом году.",
@@ -429,76 +509,6 @@
    "sumDone": true
   },
   {
-   "t": "В новогоднем обращении Си Цзиньпин призвал больше жителей Тайваня присоединиться к делу «воссоединения»",
-   "s": "Председатель КНР Си Цзиньпин не уточнил сроки или свои планы в отношении Тайваня — самоуправляемого острова, который Пекин считает своей территорией.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T022721Z_481490956_RC22QOAKX91X_RTRMADP_3_APEC-SUMMIT-CEO-1024x683.jpg",
-   "ts": 1798761995000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "АНБ опубликовало редкое публичное предупреждение об угрозе цифровой безопасности, которую представляет ИИ",
-   "s": "Агентство национальной безопасности США предупреждает, что прогресс в области искусственного интеллекта может поставить под угрозу цифровую безопасность, которая обеспечивает защиту таких сервисов, как онлайн-банкинг, обмен сообщениями и просмотр веб-страниц. Это лишь усилило опасения по поводу стремительного развития ИИ…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ai-1-1024x683.jpg",
-   "ts": 1798761339000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: проливные дожди вызвали наводнения в Калифорнии",
-   "s": "В нашем новостном обзоре за четверг: проливные дожди и паводковые воды превратили некоторые дороги в Калифорнии в водные пути; президент Трамп подписал законопроект, запрещающий ввоз китайских автомобилей в США как минимум на 15 лет; Россия и Украина обвиняют друг друга в нарушении…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-9-1024x675.jpg",
-   "ts": 1798761047000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Изменения в федеральном финансировании угрожают группам, борющимся с дискриминацией в сфере жилья",
-   "s": "Прошло почти шесть десятилетий с тех пор, как Конгресс принял Закон о запрете дискриминации при продаже жилья, запрещающий дискриминацию при предоставлении жилья по признаку расы, цвета кожи, религии или национального происхождения. Сегодня некоторые общественные организации, которым поручено обеспечивать соблюдение закона и просвещать в вопросах…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/House2-1024x683.jpg",
-   "ts": 1798760729000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Растущая проблема фальсифицированных научных исследований",
-   "s": "В 2026 году тысячи научных статей были отозваны после того, как в ходе расследований были обнаружены сфабрикованные данные. В докладе Национальных академий наук отмечается, что, согласно одному из анализов, примерно 6% публикаций, вероятно, являются поддельными, а 15% имеют «подозрительные…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/study-1024x683.jpg",
-   "ts": 1798760411000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Студентка Брауновского университета находит исцеление в небольших картинах после стрельбы в кампусе",
-   "s": "В декабре исполнился год со дня стрельбы в Университете Брауна, в результате которой погибли два студента и девять получили ранения. С тех пор сообщество кампуса пытается найти способ залечить раны. Изабелла Джибилян из Ocean State Media поговорила с одним студентом о том, как искусство помогло…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/brown-student-finds-healing-in-little-paintings-after-campus-shooting",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/arttt-1024x576.jpg",
-   "ts": 1798760114000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Тони Плохецки и Джефф Беннетт обсуждают примирение с родителями в программе «Settle In»",
-   "s": "Удостоенный наград журналист-расследователь Тони Плохецки много лет не общался со своим отцом после того, как во время учебы в колледже признался, что он гей. Но вместо того, чтобы порвать с отцом, Плохецки провел последний год его жизни, беседуя с ним. По его словам, этот процесс…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/tony-plohetski-and-geoff-bennett-discuss-making-peace-with-parents-on-settle-in",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-2-1024x581.jpg",
-   "ts": 1798759818000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Федеральная комиссия по планированию одобрила планы Трампа по строительству поля для гольфа в Вашингтоне, округ Колумбия, но юридические препятствия остаются",
    "s": "Комиссия по планированию, благосклонно относящаяся к Трампу, одобрила его планы по строительству поля для гольфа в Вашингтоне, округ Колумбия, в ходе голосования в канун Нового года, завершившегося с результатом 7 голосов «за» и 4 «против». Однако спорный проект по-прежнему заблокирован федеральным судьей.",
    "src": "NPR",
@@ -518,16 +528,6 @@
    "ru": true,
    "sumDone": true,
    "imgTried": true
-  },
-  {
-   "t": "США повышают пошлины на автомобили и автозапчасти из Канады до 35%",
-   "s": "Что будут означать последние тарифы на канадский импорт для американской автомобильной промышленности.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
-   "ts": 1798757449000,
-   "ru": true,
-   "sumDone": true
   }
  ]
 }
