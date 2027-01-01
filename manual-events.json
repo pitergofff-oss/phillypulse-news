@@ -1,240 +1,309 @@
 [
- {
-  "title": "СПЕКТР ГАЗА — легендарный трибьют группы «Сектор Газа»!",
-  "date": "2026-12-20",
-  "time": "20:00",
-  "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
-  "link": "https://eventcartel.com/events/concert/spektr-gaza-legendarnyy-tribyut-gruppy-sektor-gaza-philadelphia-PA-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-21841",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "🎄 Рождество с группой «Интерес» — рок-дискотека 80-х и 90-х!",
-  "date": "2026-12-25",
-  "time": "20:00",
-  "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
-  "link": "https://eventcartel.com/events/concert/rozhdestvo-s-gruppoy-interes-rok-diskoteka-80-kh-i-90-kh-21056-philadelphia-PA-sweeneys-station-saloon-tickets-21056",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Бременские музыканты «Новогодние приключения»",
-  "date": "2026-12-30",
-  "time": "18:30",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/theater/bremenskie-muzykanty-novogodnie-priklyucheniya-19801-philadelphia-pa-jcc-kleinlife-tickets-19801",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "The Launch — A Live Tribute to Queen",
-  "date": "2027-01-15",
-  "time": "21:00",
-  "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
-  "link": "https://eventcartel.com/events/concert/the-launch-a-live-tribute-to-queen-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-24759",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "FLYING TO SANREMO",
-  "date": "2027-01-21",
-  "time": "20:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/concert/flying-to-sanremo-18938-philadelphia-PA-jcc-kleinlife-tickets-18938",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Андрей Айрапетов — стендап",
-  "date": "2027-01-30",
-  "time": "19:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/concert/andrey-ayrapetov-stand-up-kontsert-18885-philadelphia-PA-jcc-kleinlife-tickets-18885",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Спектакль «Свободная пара»",
-  "date": "2027-02-02",
-  "time": "20:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/theater/svobodnaja-para-14609-philadelphia-PA-jcc-kleinlife-tickets-14609",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Максим Галкин — юбилейный тур",
-  "date": "2027-02-19",
-  "time": "20:00",
-  "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
-  "link": "https://eventcartel.com/events/concert/maxim-galkin-50th-anniversary-tour-2-14247-philadelphia-PA-keswick-theatre-tickets-14247",
-  "src": "Event Cartel",
-  "hood": "mont"
- },
- {
-  "title": "Святослав Вакарчук — сольный концерт (one-man show)",
-  "date": "2027-02-28",
-  "time": "20:00",
-  "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
-  "link": "https://forvipro.com/",
-  "src": "Forvi Productions",
-  "hood": "mont"
- },
- {
-  "title": "Спектакль «Женский день, или Мужчины особого назначения»",
-  "date": "2027-03-03",
-  "time": "20:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/theater/womens-day-or-special-assignment-men-philadelphia-PA-jcc-kleinlife-tickets-20753",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Спектакль «Альфа Центавра»",
-  "date": "2027-03-14",
-  "time": "19:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/theater/alfa-tsentavra-24151-philadelphia-pa-jcc-kleinlife-tickets-24151",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "Спектакль «Сюрприз»",
-  "date": "2027-04-10",
-  "time": "19:00",
-  "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
-  "link": "https://eventcartel.com/events/theater/spektakl-syurpriz-philadelphia-PA-jcc-kleinlife-tickets-15737",
-  "src": "Event Cartel",
-  "hood": "ne"
- },
- {
-  "title": "«Рождество в замке» — экскурсия в Glencairn Museum (до 3 января)",
-  "date": "2027-01-02",
-  "time": "12:30",
-  "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2026/11/27/christmas-in-the-castle-tour",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$15",
-  "details": "Рождественская экскурсия по замку-музею рядом с собором Bryn Athyn. Идёт каждый день до 3 января: в будни сеансы с 12:30 до 15:00, в выходные — до 14:30, каждые полчаса. Билет $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно.",
-  "auto": true
- },
- {
-  "title": "Мастер-класс: украинская писанка в Glencairn Museum",
-  "date": "2027-03-06",
-  "time": "09:00",
-  "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/6/pysanky-ukrainian-egg-dyeing-workshop-weekend-one",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$50",
-  "details": "Учат расписывать пасхальные яйца по украинской традиции, подходит и новичкам. Сеансы: суббота 6 марта 9:00–12:00 и 13:00–16:00, воскресенье 7 марта 13:00–16:00. $50 с материалами, с 16 лет, запись до 3 марта на сайте музея. В билет входит осмотр первого этажа музея.",
-  "auto": true
- },
- {
-  "title": "Мастер-класс: украинская писанка в Glencairn Museum (второй уикенд)",
-  "date": "2027-03-13",
-  "time": "09:00",
-  "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/13/pysanky-ukrainian-egg-dyeing-workshop-weekend-two",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$50",
-  "details": "Повтор мастер-класса по украинской писанке. Сеансы: суббота 13 марта 9:00–12:00 и 13:00–16:00, воскресенье 14 марта 13:00–16:00. $50 с материалами, с 16 лет, запись заранее на сайте музея.",
-  "auto": true
- },
- {
-  "title": "Камерный концерт Curtis on Tour: Шуман, Брамс, Донаньи",
-  "date": "2027-04-09",
-  "time": "19:30",
-  "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/9/curtis-on-tour-dohnnyi-sextet-concert",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$40",
-  "details": "Вечер камерной музыки в замке-музее рядом с собором Bryn Athyn: Шуман, Хальворсен, Брамс (Кларнетовое трио) и секстет Донаньи. Играют виолончелист Николас Канеллакис и молодые музыканты Института Кёртиса. Билет $40, покупка на сайте музея.",
-  "auto": true
- },
- {
-  "title": "Фестиваль духовного искусства (Sacred Arts Festival) в Glencairn Museum",
-  "date": "2027-04-25",
-  "time": "12:00",
-  "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/25/sacred-arts-festival",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$15",
-  "details": "Фестиваль в замке-музее Glencairn с 12:00 до 16:00. Вход $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно, по программе ACCESS — $2.",
-  "auto": true
- },
- {
-  "title": "«Огни исторического Bryn Athyn» (Landmarks in Lights)",
-  "date": "2027-06-22",
-  "time": "20:00",
-  "place": "Bryn Athyn Historic District (собор и Glencairn Museum), Bryn Athyn, PA 19009",
-  "link": "https://www.glencairnmuseum.org/upcoming-events/2027/6/22/landmarks-in-lights",
-  "src": "Glencairn Museum",
-  "hood": "mont",
-  "price": "$5",
-  "details": "Вечерняя прогулка по историческому району Bryn Athyn с подсветкой, с 20:00 до 22:00. Вход $5, подъём на лифте на башню Glencairn — ещё $5. Регистрация не нужна.",
-  "auto": true
- },
- {
-  "title": "Валерий Меладзе — концерт в Атлантик-Сити",
-  "date": "2027-05-08",
-  "time": "20:00",
-  "place": "Circus Maximus Theater, Caesars Atlantic City, 2100 Pacific Ave, Atlantic City, NJ 08401",
-  "link": "https://www.axs.com/venues/125704",
-  "src": "AXS · Caesars Atlantic City",
-  "hood": "nj",
-  "details": "Валерий Меладзе привозит в США новую концертную программу 2027 года: любимые хиты и новые песни. Концерт на русском языке. От Филадельфии около часа езды. Билеты — на AXS (официальная продажа Caesars Atlantic City).",
-  "auto": true
- },
- {
-  "title": "Даниил Трифонов играет Прокофьева — Philadelphia Orchestra",
-  "date": "2027-04-23",
-  "time": "14:00",
-  "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
-  "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/daniil-trifonov-plays-prokofiev",
-  "src": "The Philadelphia Orchestra",
-  "hood": "cc",
-  "details": "Пианист Даниил Трифонов исполняет Второй фортепианный концерт Прокофьева, в программе также Пятая симфония Чайковского. Дирижёр — Пааво Ярви. Три концерта: 23 апреля в 14:00, 24 апреля в 20:00 и 25 апреля в 14:00.",
-  "auto": true
- },
- {
-  "title": "Мюзикл «Гуцулка Ксеня» — театр им. Франко (Ивано-Франковск)",
-  "date": "2027-04-02",
-  "time": "19:00",
-  "place": "Penn Live Arts / Annenberg Center for the Performing Arts, 3680 Walnut St, Philadelphia, PA 19104",
-  "link": "https://www.eventbrite.com/e/-hutsulka-ksenia-philadelphia-tickets-2004853314232",
-  "src": "Eventbrite · Film Hive & Ukraine Harmony",
-  "hood": "cc",
-  "price": "$129.71–236.31",
-  "details": "Впервые в Северной Америке: мюзикл «Гуцулка Ксеня» Ярослава Барнича в постановке Ивано-Франковского национального академического драмтеатра им. Ивана Франко, режиссёр — народный артист Украины Ростислав Держипильский. Спектакль на украинском языке, около 3,5 часа. Тур по 10 городам США и Канады в апреле 2027.",
-  "auto": true
- },
- {
-  "title": "Сергей Шахов — новогодняя Super Disco",
-  "date": "2027-01-15",
-  "time": "20:00",
-  "place": "The Place Restaurant, 1045 Bustleton Pike, Feasterville-Trevose, PA 19053",
-  "link": "https://eventcartel.com/events/concert/philadelphia-sergey-shakhovs-new-year-super-disco-philadelphia-pa-the-place-restaurant-tickets-24811",
-  "src": "Event Cartel",
-  "hood": "bucks",
-  "price": "от $59.58",
-  "details": "Певец Сергей Шахов и вечеринка-концерт: новогодние хиты и любимые песни 90-х и 2000-х, в основном на русском, новые танцевальные ремиксы и DJ-сет. Дресс-код — elegant chic (без спортивной одежды, кепок и рюкзаков). Билеты от $59.58 с комиссией.",
-  "auto": true
- },
- {
-  "title": "Rich DeSimone — трибьют Фрэнку Синатре в Sweeney's",
-  "date": "2027-01-14",
-  "time": "20:00",
-  "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
-  "link": "https://eventcartel.com/events/concert/rich-di-simone-a-live-tribute-to-frank-sinatra-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-25078",
-  "src": "Event Cartel",
-  "hood": "ne",
-  "price": "$20",
-  "details": "Живой концерт-трибьют Фрэнку Синатре в Sweeney's на Philmont Ave (Northeast Philly). Двери в 19:00, начало в 20:00. Онлайн-билет $20, возраст 12+.",
-  "auto": true
- }
+  {
+    "title": "СПЕКТР ГАЗА — легендарный трибьют группы «Сектор Газа»!",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
+    "link": "https://eventcartel.com/events/concert/spektr-gaza-legendarnyy-tribyut-gruppy-sektor-gaza-philadelphia-PA-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-21841",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "🎄 Рождество с группой «Интерес» — рок-дискотека 80-х и 90-х!",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
+    "link": "https://eventcartel.com/events/concert/rozhdestvo-s-gruppoy-interes-rok-diskoteka-80-kh-i-90-kh-21056-philadelphia-PA-sweeneys-station-saloon-tickets-21056",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Бременские музыканты «Новогодние приключения»",
+    "date": "2026-12-30",
+    "time": "18:30",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/theater/bremenskie-muzykanty-novogodnie-priklyucheniya-19801-philadelphia-pa-jcc-kleinlife-tickets-19801",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "The Launch — A Live Tribute to Queen",
+    "date": "2027-01-15",
+    "time": "21:00",
+    "place": "Sweeney's, 13639 Philmont Ave, Philadelphia, PA 19116",
+    "link": "https://eventcartel.com/events/concert/the-launch-a-live-tribute-to-queen-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-24759",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "FLYING TO SANREMO",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/concert/flying-to-sanremo-18938-philadelphia-PA-jcc-kleinlife-tickets-18938",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Андрей Айрапетов — стендап",
+    "date": "2027-01-30",
+    "time": "19:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/concert/andrey-ayrapetov-stand-up-kontsert-18885-philadelphia-PA-jcc-kleinlife-tickets-18885",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Спектакль «Свободная пара»",
+    "date": "2027-02-02",
+    "time": "20:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/theater/svobodnaja-para-14609-philadelphia-PA-jcc-kleinlife-tickets-14609",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Максим Галкин — юбилейный тур",
+    "date": "2027-02-19",
+    "time": "20:00",
+    "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
+    "link": "https://eventcartel.com/events/concert/maxim-galkin-50th-anniversary-tour-2-14247-philadelphia-PA-keswick-theatre-tickets-14247",
+    "src": "Event Cartel",
+    "hood": "mont"
+  },
+  {
+    "title": "Святослав Вакарчук — сольный концерт (one-man show)",
+    "date": "2027-02-28",
+    "time": "20:00",
+    "place": "Keswick Theatre, 291 N Keswick Ave, Glenside, PA",
+    "link": "https://forvipro.com/",
+    "src": "Forvi Productions",
+    "hood": "mont"
+  },
+  {
+    "title": "Спектакль «Женский день, или Мужчины особого назначения»",
+    "date": "2027-03-03",
+    "time": "20:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/theater/womens-day-or-special-assignment-men-philadelphia-PA-jcc-kleinlife-tickets-20753",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Спектакль «Альфа Центавра»",
+    "date": "2027-03-14",
+    "time": "19:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/theater/alfa-tsentavra-24151-philadelphia-pa-jcc-kleinlife-tickets-24151",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "Спектакль «Сюрприз»",
+    "date": "2027-04-10",
+    "time": "19:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA",
+    "link": "https://eventcartel.com/events/theater/spektakl-syurpriz-philadelphia-PA-jcc-kleinlife-tickets-15737",
+    "src": "Event Cartel",
+    "hood": "ne"
+  },
+  {
+    "title": "«Рождество в замке» — экскурсия в Glencairn Museum (до 3 января)",
+    "date": "2027-01-02",
+    "time": "12:30",
+    "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2026/11/27/christmas-in-the-castle-tour",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$15",
+    "details": "Рождественская экскурсия по замку-музею рядом с собором Bryn Athyn. Идёт каждый день до 3 января: в будни сеансы с 12:30 до 15:00, в выходные — до 14:30, каждые полчаса. Билет $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно.",
+    "auto": true
+  },
+  {
+    "title": "Мастер-класс: украинская писанка в Glencairn Museum",
+    "date": "2027-03-06",
+    "time": "09:00",
+    "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/6/pysanky-ukrainian-egg-dyeing-workshop-weekend-one",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$50",
+    "details": "Учат расписывать пасхальные яйца по украинской традиции, подходит и новичкам. Сеансы: суббота 6 марта 9:00–12:00 и 13:00–16:00, воскресенье 7 марта 13:00–16:00. $50 с материалами, с 16 лет, запись до 3 марта на сайте музея. В билет входит осмотр первого этажа музея.",
+    "auto": true
+  },
+  {
+    "title": "Мастер-класс: украинская писанка в Glencairn Museum (второй уикенд)",
+    "date": "2027-03-13",
+    "time": "09:00",
+    "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2027/3/13/pysanky-ukrainian-egg-dyeing-workshop-weekend-two",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$50",
+    "details": "Повтор мастер-класса по украинской писанке. Сеансы: суббота 13 марта 9:00–12:00 и 13:00–16:00, воскресенье 14 марта 13:00–16:00. $50 с материалами, с 16 лет, запись заранее на сайте музея.",
+    "auto": true
+  },
+  {
+    "title": "Камерный концерт Curtis on Tour: Шуман, Брамс, Донаньи",
+    "date": "2027-04-09",
+    "time": "19:30",
+    "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/9/curtis-on-tour-dohnnyi-sextet-concert",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$40",
+    "details": "Вечер камерной музыки в замке-музее рядом с собором Bryn Athyn: Шуман, Хальворсен, Брамс (Кларнетовое трио) и секстет Донаньи. Играют виолончелист Николас Канеллакис и молодые музыканты Института Кёртиса. Билет $40, покупка на сайте музея.",
+    "auto": true
+  },
+  {
+    "title": "Фестиваль духовного искусства (Sacred Arts Festival) в Glencairn Museum",
+    "date": "2027-04-25",
+    "time": "12:00",
+    "place": "Glencairn Museum, 1001 Cathedral Rd, Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2027/4/25/sacred-arts-festival",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$15",
+    "details": "Фестиваль в замке-музее Glencairn с 12:00 до 16:00. Вход $15, для пенсионеров и студентов $12, дети до 4 лет бесплатно, по программе ACCESS — $2.",
+    "auto": true
+  },
+  {
+    "title": "«Огни исторического Bryn Athyn» (Landmarks in Lights)",
+    "date": "2027-06-22",
+    "time": "20:00",
+    "place": "Bryn Athyn Historic District (собор и Glencairn Museum), Bryn Athyn, PA 19009",
+    "link": "https://www.glencairnmuseum.org/upcoming-events/2027/6/22/landmarks-in-lights",
+    "src": "Glencairn Museum",
+    "hood": "mont",
+    "price": "$5",
+    "details": "Вечерняя прогулка по историческому району Bryn Athyn с подсветкой, с 20:00 до 22:00. Вход $5, подъём на лифте на башню Glencairn — ещё $5. Регистрация не нужна.",
+    "auto": true
+  },
+  {
+    "title": "Валерий Меладзе — концерт в Атлантик-Сити",
+    "date": "2027-05-08",
+    "time": "20:00",
+    "place": "Circus Maximus Theater, Caesars Atlantic City, 2100 Pacific Ave, Atlantic City, NJ 08401",
+    "link": "https://www.axs.com/venues/125704",
+    "src": "AXS · Caesars Atlantic City",
+    "hood": "nj",
+    "details": "Валерий Меладзе привозит в США новую концертную программу 2027 года: любимые хиты и новые песни. Концерт на русском языке. От Филадельфии около часа езды. Билеты — на AXS (официальная продажа Caesars Atlantic City).",
+    "auto": true
+  },
+  {
+    "title": "Даниил Трифонов играет Прокофьева — Philadelphia Orchestra",
+    "date": "2027-04-23",
+    "time": "14:00",
+    "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
+    "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/daniil-trifonov-plays-prokofiev",
+    "src": "The Philadelphia Orchestra",
+    "hood": "cc",
+    "details": "Пианист Даниил Трифонов исполняет Второй фортепианный концерт Прокофьева, в программе также Пятая симфония Чайковского. Дирижёр — Пааво Ярви. Три концерта: 23 апреля в 14:00, 24 апреля в 20:00 и 25 апреля в 14:00.",
+    "auto": true
+  },
+  {
+    "title": "Мюзикл «Гуцулка Ксеня» — театр им. Франко (Ивано-Франковск)",
+    "date": "2027-04-02",
+    "time": "19:00",
+    "place": "Penn Live Arts / Annenberg Center for the Performing Arts, 3680 Walnut St, Philadelphia, PA 19104",
+    "link": "https://www.eventbrite.com/e/-hutsulka-ksenia-philadelphia-tickets-2004853314232",
+    "src": "Eventbrite · Film Hive & Ukraine Harmony",
+    "hood": "cc",
+    "price": "$129.71–236.31",
+    "details": "Впервые в Северной Америке: мюзикл «Гуцулка Ксеня» Ярослава Барнича в постановке Ивано-Франковского национального академического драмтеатра им. Ивана Франко, режиссёр — народный артист Украины Ростислав Держипильский. Спектакль на украинском языке, около 3,5 часа. Тур по 10 городам США и Канады в апреле 2027.",
+    "auto": true
+  },
+  {
+    "title": "Сергей Шахов — новогодняя Super Disco",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "place": "The Place Restaurant, 1045 Bustleton Pike, Feasterville-Trevose, PA 19053",
+    "link": "https://eventcartel.com/events/concert/philadelphia-sergey-shakhovs-new-year-super-disco-philadelphia-pa-the-place-restaurant-tickets-24811",
+    "src": "Event Cartel",
+    "hood": "bucks",
+    "price": "от $59.58",
+    "details": "Певец Сергей Шахов и вечеринка-концерт: новогодние хиты и любимые песни 90-х и 2000-х, в основном на русском, новые танцевальные ремиксы и DJ-сет. Дресс-код — elegant chic (без спортивной одежды, кепок и рюкзаков). Билеты от $59.58 с комиссией.",
+    "auto": true
+  },
+  {
+    "title": "Rich DeSimone — трибьют Фрэнку Синатре в Sweeney's",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "place": "Sweeney's Station Saloon, 13639 Philmont Ave, Philadelphia, PA 19116",
+    "link": "https://eventcartel.com/events/concert/rich-di-simone-a-live-tribute-to-frank-sinatra-at-sweeneys-philadelphia-pa-sweeneys-13639-philmont-avenue-philadelphia-pa-19116-tickets-25078",
+    "src": "Event Cartel",
+    "hood": "ne",
+    "price": "$20",
+    "details": "Живой концерт-трибьют Фрэнку Синатре в Sweeney's на Philmont Ave (Northeast Philly). Двери в 19:00, начало в 20:00. Онлайн-билет $20, возраст 12+.",
+    "auto": true
+  },
+  {
+    "title": "Little Big — концерт в Филадельфии",
+    "date": "2027-02-25",
+    "time": "20:00",
+    "place": "Underground Arts, 1200 Callowhill St, Philadelphia, PA 19107",
+    "link": "https://eventcartel.com/events/concert/little-big-live-20853-philadelphia-pa-underground-arts-tickets-20853",
+    "src": "Event Cartel / rusevents",
+    "hood": "cc",
+    "price": "от $60.50",
+    "details": "Рейв-группа Little Big привозит в Филадельфию свой североамериканский тур 2027 года — в программе хиты вроде «Skibidi», «Uno» и «Hypnodancer». Клубный формат, танцпол без мест, вход с 19:00, строго 21+.",
+    "auto": true
+  },
+  {
+    "title": "«Несчастный случай» — «Халатный концерт»",
+    "date": "2027-04-09",
+    "time": "20:00",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA 19116",
+    "link": "https://eventcartel.com/events/concert/gruppa-neschastnyy-sluchay-khalatnyy-kontsert-philadelphia-pa-jcc-kleinlife-tickets-21129/",
+    "src": "Event Cartel / afishka",
+    "hood": "ne",
+    "price": "от $82",
+    "details": "Алексей Кортнев и группа «Несчастный случай» в камерном «домашнем» формате: на сцене стол, как на кухне, и несколько зрителей приглашают посидеть с музыкантами. На русском языке, около двух часов.",
+    "auto": true
+  },
+  {
+    "title": "Ян Левинзон — «Встречаемся в 7:40»",
+    "date": "2027-03-06",
+    "time": "19:40",
+    "place": "JCC KleinLife, 10100 Jamison Ave, Philadelphia, PA 19116",
+    "link": "https://booking.showimpulse.com/event-details/yan-levinzon-philadelphia/",
+    "src": "afishka / ShowImpulse",
+    "hood": "ne",
+    "details": "Юморист и сатирик Ян Левинзон, известный по КВН-команде «Одесские джентльмены», с программой «Встречаемся в 7:40». Вечер на русском языке; начало ровно в 19:40.",
+    "auto": true
+  },
+  {
+    "title": "Национальный симфонический оркестр Украины в Принстоне",
+    "date": "2027-02-01",
+    "time": "19:30",
+    "place": "Matthews Theatre, McCarter Theatre Center, 91 University Place, Princeton, NJ 08540",
+    "link": "https://www.mccarter.org/ukraine",
+    "src": "McCarter Theatre",
+    "hood": "nj",
+    "details": "Оркестр под управлением Владимира Сиренко и пианист Антоний Барышевский: Бортнянский, Четвёртый фортепианный концерт и Пятая симфония Бетховена, «Тихая музыка» Сильвестрова. В 18:30 — бесплатная вступительная беседа с профессором Принстона Саймоном Моррисоном (для зрителей с билетами).",
+    "auto": true
+  },
+  {
+    "title": "«Love: Forbidden Letters» — вечер романсов и фортепианной музыки",
+    "date": "2027-02-13",
+    "time": "19:00",
+    "place": "First Unitarian Church of Philadelphia, 2125 Chestnut St, Philadelphia, PA 19103",
+    "link": "https://allevents.in/philadelphia/love-forbidden-letters-an-evening-of-vocal-and-piano-music/100002005171481880",
+    "src": "allevents",
+    "hood": "cc",
+    "price": "$55",
+    "details": "Сопрано Анастасия Антропова и пианистка Дарья Васильева: Чайковский («День ли царит»), Шуман, Пуччини, Верди и фортепианные пьесы Скрябина. Песни звучат на русском, итальянском и немецком; концерт идёт около полутора часов.",
+    "auto": true
+  },
+  {
+    "title": "Сонг-Джин Чо играет Рахманинова — Philadelphia Orchestra",
+    "date": "2027-01-09",
+    "time": "20:00",
+    "place": "Marian Anderson Hall, Kimmel Center, 300 S Broad St, Philadelphia, PA 19102",
+    "link": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/seong-jin-cho-plays-rachmaninoff",
+    "src": "Philadelphia Orchestra",
+    "hood": "cc",
+    "details": "Пианист Сонг-Джин Чо исполняет Второй фортепианный концерт Рахманинова, во втором отделении — Вторая симфония Сибелиуса; дирижирует Дима Слободенюк (дебют с оркестром). Около 1 ч 55 мин с антрактом; повтор 10 января.",
+    "auto": true
+  }
 ]
