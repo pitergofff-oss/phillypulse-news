@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01T21:32:30.212Z",
+ "updated": "2027-01-01T23:32:30.766Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
+   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1798842115000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Жители Делавэра встречают Новый год на природе в государственном парке Кейп-Хенлопен, занимаясь пешим туризмом и велоспортом.",
    "s": "Жители Делавэра встречают Новый год на свежем воздухе: мероприятие First Day Hikes собирает семьи, пары и гостей штата для совместного посещения парков.",
@@ -173,16 +183,6 @@
    "sumDone": true
   },
   {
-   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
-   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798763947000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Полный отчет о травмах игроков «Сиксерс» и «Бакс» в пятницу",
    "s": "Леброн Джеймс и Джоэл Эмбиид пропустили вторую игру «Филадельфии Севенти Сиксерс» из двух подряд, состоявшуюся в среду в Финиксе, когда Ви Джей Эджкомб неудачно упал.",
    "src": "PhillyVoice",
@@ -305,6 +305,36 @@
  ],
  "us": [
   {
+   "t": "Иранские государственные СМИ сообщают о взрывах в Тегеране и других городах на фоне обострения напряженности между США и Ираном",
+   "s": "Последние удары могут привести к возобновлению широкомасштабных боевых действий, что может еще больше поставить под угрозу стабильность в регионе.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1024x683.jpg",
+   "ts": 1798845361000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Великобритания принимает новаторский закон о создании поколения, свободного от курения",
+   "s": "Исторический закон запрещает продажу табака всем, кто родился после 31 декабря 2008 года. Это означает, что любому, кому в Новый год не исполнилось 18 лет, будет пожизненно запрещено покупать сигареты — даже после того, как ему исполнится 18 лет.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2020/01/RTX6XBWV-1024x715.jpg",
+   "ts": 1798839770000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Ньюсом включает Калифорнию в федеральную программу выбора школ, что вызывает разногласия среди демократов",
+   "s": "Налоговая льгота по федеральной стипендии будет введена в действие в Новый год. Она представляет собой финансируемую налогоплательщиками меру стимулирования семей к выбору частной школы или домашнего обучения в участвующих штатах.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/deathrow-1024x683.jpg",
+   "ts": 1798839192000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Трамп подписывает законопроект о решении проблемы отставания в ремонте национальных парков и лесов",
    "s": "Около 1500 проектов по всей стране остаются незавершенными, включая работы по ремонту дорог, троп и систем водоснабжения в таких знаменитых парках, как Йеллоустоун, Йосемити и Гранд-Каньон.",
    "src": "PBS NewsHour",
@@ -393,36 +423,6 @@
    "link": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1024x683.jpg",
    "ts": 1798824686000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Украина заявляет, что в результате российских атак погибли 6 человек, при этом обе стороны обмениваются обвинениями в нарушении режима прекращения огня",
-   "s": "По данным украинских военных, опубликованным в пятницу, в результате российских атак по всей Украине погибли шесть человек и 15 получили ранения, несмотря на заключенное при посредничестве США соглашение о прекращении огня на время новогодних праздников.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T182518Z_1832319351_RC2XIPAPG034_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
-   "ts": 1798823755000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Несколько человек погибли и получили ранения в результате стрельбы во время празднования Нового года",
-   "s": "В результате новогодней стрельбы, произошедшей в пятницу утром по всей стране, погибли и получили ранения несколько человек, в том числе 8-летний ребенок в Техасе и женщина в Нэшвилле. Они пострадали в результате случайных инцидентов или во время праздничных мероприятий, посвященных встрече 2027 года.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2025/08/2025-08-09T023315Z_1110690658_RC2B3GAWT9TY_RTRMADP_3_USA-SHOOTING-ATLANTA-1024x683.jpg",
-   "ts": 1798822414000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Спецслужбы проинформировали Конгресс о программе использования беспилотников на Кубе, но не оценили непосредственную угрозу перед нанесением удара",
-   "s": "В пятницу разведывательные службы Соединенных Штатов сообщили Конгрессу, что Куба разрабатывает беспилотники, по крайней мере, с 2023 года, и в последний год делает это более активно, чтобы защититься от потенциальных военных действий со стороны США.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798821087000,
    "ru": true,
    "sumDone": true
   },
