@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-31T21:22:14.184Z",
+ "updated": "2027-01-01T02:40:12.414Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "В январе в Cantina Los Caballitos появятся тако с курицей под сыром пармезан и с чизбургером",
+   "s": "Ресторан Cantina Los Caballitos в Южной Филадельфии планирует предложить тако с курицей под сыром пармезан, чизбургером и другими начинками в рамках январской акции «Паспорт тако».",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/cantina-los-caballitos-taco-passport-south-philly-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/los_caballitos.png",
+   "ts": 1798768094000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
+   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1798763947000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Полный отчет о травмах игроков «Сиксерс» и «Бакс» в пятницу",
+   "s": "Леброн Джеймс и Джоэл Эмбиид пропустили вторую игру «Филадельфии Севенти Сиксерс» из двух подряд, состоявшуюся в среду в Финиксе, когда Ви Джей Эджкомб неудачно упал.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vj-edgecombe-injury-video-fall-devin-booker-joel-embiid-lebron-james-report-update/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-15T004311Z_338910898_MT1USATODAY30591226_RTRMADP_3_NBA-PHILADELPHI.JPG",
+   "ts": 1798758170000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
+   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
+   "ts": 1798756348000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Примечание редактора: в 2026 году WHYY News расширила свою деятельность по освещению новостей и взаимодействию с сообществом.",
+   "s": "Будь то чемпионат мира по футболу, празднование 250-летия США или промежуточные выборы, команда WHYY News была на месте событий, чтобы рассказать о них местным сообществам и связать их с окружающим миром.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/2026-newsroom-recap/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/09/WHYY-office-philadelphia-k-paynter-2025-09-24-1.jpg",
+   "ts": 1798756236000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» поместили сейфти Маркуса Эппса в список травмированных и включили в основной состав из 53 человек ресивера Эммануэля Хендерсона",
+   "s": "В четверг «Филадельфия Иглз» объявили, что перевели сейфти Маркуса Эппса в список травмированных игроков. Его сезон окончен. Они также включили в основной состав из 53 человек ресивера Эммануэля Хендерсона. Давайте рассмотрим каждое из этих изменений в составе.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-place-s-marcus-epps-ir-sign-wr-emmanuel-henderson-53-man-roster/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-08-29T035008Z_1323682646_MT1USATODAY29686760_RTRMADP_3_NFL-SEATTLE-SE.JPG",
+   "ts": 1798756051000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Pew стремится повысить экономическую мобильность в Филадельфии, выделив 4,1 млн долл. США в виде грантов на профессиональное обучение и финансовое консультирование",
+   "s": "Программы будут предусматривать обучение для работы в сфере информационных технологий и биомедицины, помощь в подготовке налоговых деклараций, продовольственную помощь и улучшение программы SNAP.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-pew-grants-economic-mobility/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/per-scholas-philadelphia-class-01-123026.jpeg",
+   "ts": 1798754189000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Согласно отчету, выделенные полосы для автобусов сокращают время в пути для пассажиров SEPTA на оживленных участках дорог",
    "s": "В новом отчете Управления по транспорту и информационным системам было установлено, что создание и четкая разметка выделенных полос для автобусов на восьми основных магистралях центра города повысили надежность SEPTA в будние дни.",
@@ -79,56 +149,6 @@
    "link": "https://www.phillyvoice.com/meet-godfather-actor-gianni-russo-over-italian-dinner-south-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2022-04-03T140405Z_1163481306_MT1USATODAY18012073_RTRMADP_3_GIANNI-RUSSO-I.JPG",
    "ts": 1798735469000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Я пишу статьи о здоровье. Вот 5 шагов, которые я предпринял в 2026 году, чтобы улучшить свое самочувствие.",
-   "s": "Мои пять главных советов по здоровью на 2026 год включают прогулки с друзьями, перерывы на танцевальные вечеринки и объятия с моей собакой. Эти шаги помогли улучшить мое общее самочувствие.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/health-writer-research-tips-mental-health-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123126Dogs.jpg",
-   "ts": 1798733145000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Franklin Fountain представит 48 вкусов мороженого в 2027 году, включая дижонскую горчицу и сосну",
-   "s": "В 2027 году Franklin Fountain продолжает свою программу «экспериментального» мороженого, ежемесячно выпуская новую ограниченную серию. Среди необычных вкусов будут дижонская горчица, сосна и подрумяненное сливочное масло Old Bay.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/franklin-fountain-weird-ice-cream-flavors-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123126_franklin_fountain_nye_flavors.jpg",
-   "ts": 1798731396000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Прогнозы на 17-ю неделю НФЛ: победители, форы и пулы «выживших»",
-   "s": "Для любителей азартных игр — мои прогнозы на 17-ю неделю НФЛ.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/week-17-nfl-straight-against-spread-and-survivor-pool-picks-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-01-11T222238Z_1775816232_MT1USATODAY27985514_RTRMADP_3_NFL-NFC-WILD-C.JPG",
-   "ts": 1798731069000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мэр Даунингтауна Эрика Деузо формирует комитет для изучения возможности участия в выборах в Сенат США в 2028 году",
-   "s": "Мэр Даунингтауна Эрика Деусо (демократ) сформировала исследовательский комитет для определения возможности выдвижения своей кандидатуры в Сенат США в 2028 году, указав в качестве основной мотивации свое желание сместить сенатора Джона Феттермана (демократа).",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/downingtown-mayor-2028-senate-run-committee/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Erica_Deuso.png",
-   "ts": 1798730142000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Куда Билл Гейтс, Маккензи Скотт и другие миллиардеры жертвуют свои деньги в Филадельфии?",
-   "s": "Куда Билл Гейтс, Маккензи Скотт и другие крупнейшие американские филантропы жертвуют свои деньги в Филадельфии? Миллиардер Уоррен Баффет постоянно поддерживал некоммерческие организации, занимающиеся абортами, в городе.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/where-do-richest-people-gates-buffett-scott-donate-philadelphia/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/123026_bill_melinda_gates_donations.jpg",
-   "ts": 1798729380000,
    "ru": true,
    "sumDone": true
   },
@@ -281,66 +301,157 @@
    "ts": 1798626648000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Выборы 2027 года: в следующем году в Филадельфии пройдут выборы мэра. Вот что еще будет включено в избирательные бюллетени в Филадельфии и по всему штату",
-   "s": "От мэрии и городского совета до Верховного суда Пенсильвании и местных школьных советов — в 2027 году избирателям предстоит принять множество решений.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/2027-elections-philadelphia-mayor-city-council/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/mayor-parker-city-council-2026-12-08.jpg",
-   "ts": 1798624857000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Поскольку азартные игры становятся частью повседневной жизни в Филадельфии, профилактические меры проходят проверку",
-   "s": "До того как Дэвид Йегер впервые обратился за лечением от игровой зависимости в 2007 году, он […] Статья «Поскольку азартные игры становятся частью повседневной жизни в Филадельфии, профилактические меры проходят проверку» впервые была опубликована на сайте Billy Penn at WHYY.",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/30/pennsylvania-online-gambling-regulation-prevention/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/12/IMG_8782-scaled.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1798624800000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
   {
-   "t": "Количество заявок на пособие по безработице незначительно увеличилось, но остается на уровне исторических минимумов",
-   "s": "Несмотря на широко распространенные опасения по поводу увольнений, связанных с внедрением ИИ, в этом году рынок труда оставался стабильным, а уровень безработицы был исторически низким — 4%.",
+   "t": "Трамп ссылается на антикоммунистический закон 1950-х годов после того, как удары США по Кубе вызвали критику",
+   "s": "В четверг президент Дональд Трамп поручил своей администрации выявить лиц или организации, чья поддержка кубинского правительства может повлечь за собой уголовное преследование в соответствии с редко используемым законом 1950-х годов, направленным против Коммунистической партии. По мнению экспертов по свободе слова, этот закон является…",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-523418300-1024x682.jpg",
-   "ts": 1798742353000,
+   "link": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg",
+   "ts": 1798768122000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Мощный зимний шторм обрушился на Южную Калифорнию, а в горах бушует метель",
-   "s": "Штормы грозят сорвать новогодние планы в самом густонаселенном штате страны, где еще несколько дней будут идти проливные дожди и дуть сильный ветер.",
+   "t": "В своем последнем новогоднем обращении Макрон заявил, что «история рассудит» его 10-летний срок на посту президента.",
+   "s": "В четверг президент Франции Эммануэль Макрон заявил, что «история рассудит» его 10-летний срок пребывания в должности и что служить Франции — «величайшая честь» в его жизни. Это было его последнее новогоднее обращение к нации в качестве президента.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
-   "ts": 1798740975000,
+   "link": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T205352Z_10182898_RC2NZOAFFZJS_RTRMADP_3_FRANCE-NETHERLANDS-1024x683.jpg",
+   "ts": 1798767432000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Трамп подписывает законопроект о безопасности полетов, основанный на уроках столкновения в воздухе 2025 года",
-   "s": "Закон о прозрачности и реформе надзора за эксплуатацией винтокрылых летательных аппаратов потребует, чтобы все гражданские и военные воздушные суда, выполняющие полеты в перегруженном воздушном пространстве вблизи аэропортов, были оснащены системами, помогающими пилотам обнаруживать находящиеся поблизости воздушные суда, за одним исключением.",
+   "t": "Исследования показывают, что тренироваться под свой собственный плейлист — это отличный совет. Вот что работает лучше всего",
+   "s": "В тренажерных залах звучит рок-н-ролл, а на занятиях аэробикой — клубная музыка, выбранная инструктором, но исследования указывают на дополнительные психологические и физиологические эффекты, когда человек, выполняющий упражнения, сам составляет свой плейлист.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
-   "ts": 1798739731000,
+   "link": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2018-06-11T100239Z_1680106077_RC153A6180E0_RTRMADP_3_USA-HEALTHCARE-EMPLOYERS-1024x683.jpg",
+   "ts": 1798764675000,
    "ru": true,
    "sumDone": true
   },
   {
-   "t": "Трамп подписывает законопроект о запрете ввоза китайских автомобилей в США как минимум на 15 лет, что является победой для американских автопроизводителей",
-   "s": "Законопроект, известный как Закон о безопасности подключенных транспортных средств, был принят при поддержке обеих партий в декабре.",
+   "t": "Россия и Украина объявляют 48-часовое новогоднее прекращение огня и обмениваются еще сотнями пленных",
+   "s": "В феврале исполнится пять лет с начала войны, и нет никаких признаков того, что боевые действия прекратятся, несмотря на периодические компромиссы.",
    "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
-   "ts": 1798739195000,
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
+   "ts": 1798762927000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Куба освобождает оппозиционного активиста, задержанного после удара США, и помещает его под домашний арест",
+   "s": "Мануэль Куэста Моруа был одним из семи активистов и религиозных лидеров, которых, по словам представителей групп гражданского общества, задержали кубинские власти после удара США по кубинской военной базе в понедельник.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-11-23T165230Z_1410419989_RC29NX9XSXR3_RTRMADP_3_CUBA-ELECTIONS-1024x683.jpg",
+   "ts": 1798762319000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "В новогоднем обращении Си Цзиньпин призвал больше жителей Тайваня присоединиться к делу «воссоединения»",
+   "s": "Председатель КНР Си Цзиньпин не уточнил сроки или свои планы в отношении Тайваня — самоуправляемого острова, который Пекин считает своей территорией.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T022721Z_481490956_RC22QOAKX91X_RTRMADP_3_APEC-SUMMIT-CEO-1024x683.jpg",
+   "ts": 1798761995000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "АНБ опубликовало редкое публичное предупреждение об угрозе цифровой безопасности, которую представляет ИИ",
+   "s": "Агентство национальной безопасности США предупреждает, что прогресс в области искусственного интеллекта может поставить под угрозу цифровую безопасность, которая обеспечивает защиту таких сервисов, как онлайн-банкинг, обмен сообщениями и просмотр веб-страниц. Это лишь усилило опасения по поводу стремительного развития ИИ…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ai-1-1024x683.jpg",
+   "ts": 1798761339000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Обзор новостей: проливные дожди вызвали наводнения в Калифорнии",
+   "s": "В нашем новостном обзоре за четверг: проливные дожди и паводковые воды превратили некоторые дороги в Калифорнии в водные пути; президент Трамп подписал законопроект, запрещающий ввоз китайских автомобилей в США как минимум на 15 лет; Россия и Украина обвиняют друг друга в нарушении…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-9-1024x675.jpg",
+   "ts": 1798761047000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Изменения в федеральном финансировании угрожают группам, борющимся с дискриминацией в сфере жилья",
+   "s": "Прошло почти шесть десятилетий с тех пор, как Конгресс принял Закон о запрете дискриминации при продаже жилья, запрещающий дискриминацию при предоставлении жилья по признаку расы, цвета кожи, религии или национального происхождения. Сегодня некоторые общественные организации, которым поручено обеспечивать соблюдение закона и просвещать в вопросах…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/House2-1024x683.jpg",
+   "ts": 1798760729000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Растущая проблема фальсифицированных научных исследований",
+   "s": "В 2026 году тысячи научных статей были отозваны после того, как в ходе расследований были обнаружены сфабрикованные данные. В докладе Национальных академий наук отмечается, что, согласно одному из анализов, примерно 6% публикаций, вероятно, являются поддельными, а 15% имеют «подозрительные…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/study-1024x683.jpg",
+   "ts": 1798760411000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Студентка Брауновского университета находит исцеление в небольших картинах после стрельбы в кампусе",
+   "s": "В декабре исполнился год со дня стрельбы в Университете Брауна, в результате которой погибли два студента и девять получили ранения. С тех пор сообщество кампуса пытается найти способ залечить раны. Изабелла Джибилян из Ocean State Media поговорила с одним студентом о том, как искусство помогло…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/brown-student-finds-healing-in-little-paintings-after-campus-shooting",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/arttt-1024x576.jpg",
+   "ts": 1798760114000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Тони Плохецки и Джефф Беннетт обсуждают примирение с родителями в программе «Settle In»",
+   "s": "Удостоенный наград журналист-расследователь Тони Плохецки много лет не общался со своим отцом после того, как во время учебы в колледже признался, что он гей. Но вместо того, чтобы порвать с отцом, Плохецки провел последний год его жизни, беседуя с ним. По его словам, этот процесс…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/show/tony-plohetski-and-geoff-bennett-discuss-making-peace-with-parents-on-settle-in",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-2-1024x581.jpg",
+   "ts": 1798759818000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Федеральная комиссия по планированию одобрила планы Трампа по строительству поля для гольфа в Вашингтоне, округ Колумбия, но юридические препятствия остаются",
+   "s": "Комиссия по планированию, благосклонно относящаяся к Трампу, одобрила его планы по строительству поля для гольфа в Вашингтоне, округ Колумбия, в ходе голосования в канун Нового года, завершившегося с результатом 7 голосов «за» и 4 «против». Однако спорный проект по-прежнему заблокирован федеральным судьей.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg",
+   "ts": 1798758996000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Федеральная комиссия по планированию проведет голосование по проектам Трампа в Вашингтоне в канун Нового года",
+   "s": "Национальная комиссия по планированию столицы проводит необычное собрание в последний день года, чтобы проголосовать за некоторые строительные проекты президента Трампа в Вашингтоне.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+   "img": "",
+   "ts": 1798757575000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "США повышают пошлины на автомобили и автозапчасти из Канады до 35%",
+   "s": "Что будут означать последние тарифы на канадский импорт для американской автомобильной промышленности.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
+   "ts": 1798757449000,
    "ru": true,
    "sumDone": true
   },
@@ -361,16 +472,6 @@
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
    "ts": 1798737891000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "ФОТО: Мир встречает 2027 год впечатляющими фейерверками и праздничными мероприятиями",
-   "s": "Окленд в Новой Зеландии и Сидней в Австралии стали первыми крупными городами в мире, которые встретили 2027 год, положив начало новогодним торжествам по всему миру.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg",
-   "ts": 1798732478000,
    "ru": true,
    "sumDone": true
   },
@@ -425,108 +526,6 @@
    "ts": 1798711012000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Утренний обзор новостей",
-   "s": "Куба задерживает нескольких диссидентов после нападений США, Россия и Украина готовятся начать временное прекращение огня, Калифорния встретит Новый год сильным штормом.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-   "img": "",
-   "ts": 1798710514000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Трамп назвал удары по Кубе «ограниченными, взвешенными и спланированными» в официальном уведомлении Конгрессу",
-   "s": "Президент Дональд Трамп официально уведомил Конгресс о своих военных действиях на Кубе, назвав авиаудары по военно-морской верфи в Гаване «соответствующими моей обязанности защищать американцев и интересы Соединенных Штатов как внутри страны, так и за рубежом, и в…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg",
-   "ts": 1798678050000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Мощный шторм в Калифорнии привел к беспрецедентной задержке Парадa роз в Новый год",
-   "s": "Организационный комитет «Парад роз» в Пасадине заявил, что его цель — провести парад в субботу, 2 января, но пока не может подтвердить дату.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg",
-   "ts": 1798677086000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Согласно отчету штата, сотрудники ранчо Эпштейна в Нью-Мексико видели молодых женщин, но не заметили никаких тревожных сигналов.",
-   "s": "Интервью с работниками обширного ранчо Джеффри Эпштейна в Нью-Мексико показали, что они видели, как молодые женщины приезжали и уезжали, но не думали, что они несовершеннолетние или у них были проблемы, согласно результатам почти годового исследования, проведенного законодателями штата и опубликованного в среду.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg",
-   "ts": 1798675981000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Почему штормы, обрушившиеся на Калифорнию на этой неделе, такие мощные и опасные",
-   "s": "На Калифорнию обрушивается мощная серия штормов, приносящих сильные дожди, снег и повсеместное наводнение. Мощный атмосферный поток повалил деревья и затопил города к северу от Сан-Франциско. В Южной Калифорнии в некоторых населенных пунктах может выпасть до 40 сантиметров…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
-   "ts": 1798674954000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Глобальная критика усиливается после ударов США по Кубе, поскольку Трамп настаивает на своем решении",
-   "s": "В среду в Гаване царило напряженное спокойствие, поскольку кубинцы готовились к Новому году после американских авиаударов, произошедших в понедельник. Критика со стороны мирового сообщества продолжалась, особенно со стороны Папы Льва, но президент Трамп вновь выступил в защиту своего решения нанести удар по военным…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
-   "ts": 1798674645000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Репортер рассказывает о реакции на американские удары на Кубе",
-   "s": "Чтобы подробнее узнать о том, что происходит на Кубе в дни после американских авиаударов, Уильям Брэнгем побеседовал с Кристианой Мескитой в Гаване. Она является региональным редактором агентства Associated Press по Кубе и Карибскому бассейну.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg",
-   "ts": 1798674354000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Обзор новостей: Украина и Россия обменялись пленными перед вторым праздничным прекращением огня",
-   "s": "В нашем новостном обзоре в среду: Украина и Россия обменялись еще 350 заключенными с каждой стороны в преддверии второго прекращения огня на время праздников; федеральный судья заявил, что президент Трамп, вероятно, нарушил Конституцию, продав услугу подписки, предоставляющую ранний доступ к его…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg",
-   "ts": 1798674009000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Согласно новому отчету, институциональные упущения позволили Эпштейну совершать надругательства на ранчо в Нью-Мексико",
-   "s": "Государственная комиссия заявила, что дом осужденного за сексуальные преступления Джеффри Эпштейна в Нью-Мексико изначально не подвергался такой же юридической проверке, как его дома в Нью-Йорке или Палм-Бич. В своем последнем докладе комиссия пытается понять, почему так произошло.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg",
-   "ts": 1798670649000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Крошечная землеройка, пятнистая кошка и другие животные, открытые в 2026 году",
-   "s": "Это был важный год для открытия новых видов. Ученые впервые за более чем сто лет открыли новые виды кошек и пингвинов. А также множество других, менее привлекательных существ.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
-   "img": "",
-   "ts": 1798669457000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   }
  ]
 }
