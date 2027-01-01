@@ -305,7 +305,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ['Italian_Market', 'Итальянский рынок', 'food,free', 'Старейший уличный рынок Америки: сыры, специи, кафе, мясные лавки.', 'South Philadelphia'],
     ['Christmas_Village_in_Philadelphia', 'Рождественская ярмарка', 'winter,free', 'Немецкая ярмарка с глинтвейном и подарками у мэрии — в декабре.', 'Center City'],
     ['Dilworth_Park', 'Каток в Dilworth Park', 'winter,kids', 'Зимний каток прямо у мэрии, рядом с рождественской ярмаркой.', 'Center City'],
-    ["Penn's_Landing", 'Каток RiverRink Winterfest', 'winter,kids,free', 'Зимний городок на набережной Делавэра: каток, домики с обогревом, костры, еда. Вход бесплатный, коньки и катание отдельно.', "Penn's Landing, 101 S Columbus Blvd"],
+    ["Penn's_Landing", 'Каток RiverRink Winterfest', 'winter,kids', 'Зимний городок на набережной Делавэра: каток, домики с обогревом, костры, еда. Катание на коньках платное (билет на каток и прокат коньков), бесплатно только погулять по городку.', "Penn's Landing, 101 S Columbus Blvd"],
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
     ['Philadelphia_Mills', 'Franklin Mall (бывший Philadelphia Mills)', 'shop', 'Большой аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии, у Woodhaven Road. Многие до сих пор зовут его Franklin Mills.', 'Northeast Philadelphia'],
   ];
