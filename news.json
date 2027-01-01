@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01T19:44:50.896Z",
+ "updated": "2027-01-01T20:28:19.878Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Парад ряженых — 2027: Филадельфия начинает новый год со 126-го ежегодного конкурса",
+   "s": "Старейший в стране народный парад прошел от здания муниципалитета Филадельфии до Вашингтон-авеню, где встретились близкие люди и заиграли струнные оркестры.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/mummers-parade-philadelphia-2027-photos/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2027/01/philadelphia-mummers-parade-010127-cs-03.jpg",
+   "ts": 1798834135000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "12 ресторанов поборются за звание лучшего грибного супа в Кеннет-Скуэре",
    "s": "Попробуйте грибные супы из 12 местных ресторанов и проголосуйте за понравившийся на первом конкурсе грибных супов в Кеннетт-Сквер 21 января.",
@@ -291,19 +301,29 @@
    "ts": 1798661812000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Год нокаута: как Филадельфия отметила 50-летие «Рокки»",
-   "s": "Для парня, чей первый фильм заканчивается поражением, Рокки Бальбоа […] The post Год нокаута: как Филадельфия отметила 50-летие Рокки appeared first on Billy Penn at WHYY .",
-   "src": "Billy Penn",
-   "link": "https://billypenn.com/2026/12/30/philadelphia-rocky-50th-anniversary-celebrations-fireworks/",
-   "img": "https://i0.wp.com/billypenn.com/wp-content/uploads/2026/11/11-13-2026-K-Paynter-rocky-world-record-8.jpg?fit=1024%2C683&ssl=1",
-   "ts": 1798657200000,
-   "ru": true,
-   "sumDone": true
   }
  ],
  "us": [
+  {
+   "t": "Какова текущая ситуация на фоне нового обострения напряженности между США и Ираном",
+   "s": "Новый Конгресс США, контролируемый демократами, приступит к исполнению своих обязанностей в воскресенье. Израильский лидер, который подтолкнул Трампа к развязыванию войны, покинул свой пост. А соседи Ирана более откровенно высказываются о региональной безопасности, и несколько министров иностранных дел приглашены на встречу…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T134740Z_1707087656_RC2ZIPA29S8W_RTRMADP_3_IRAN-CRISIS-HORMUZ-1024x683.jpg",
+   "ts": 1798834539000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Майк Уолц становится пресс-секретарем Белого дома, пока Трамп рассматривает возможность эскалации напряженности в отношениях с Кубой и Ираном",
+   "s": "УЭСТ-ПАЛМ-БИЧ, Флорида (AP) — Майк Уолц еще не был официальным представителем президента Дональда Трампа, но вот он уже стоял у микрофона, камеры снимали, и он яростно защищал администрацию. Столкнувшись с всемирным возмущением по поводу военных ударов Трампа по Кубе, Уолц…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-22T235149Z_922333448_HP1EMCM1UAA17_RTRMADP_3_USA-TRUMP-1-1024x720.jpg",
+   "ts": 1798833395000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Матч на Кубок Роуза отложен до субботы из-за штормов и наводнений в Южной Калифорнии",
    "s": "Матч Rose Bowl был впервые перенесен: организаторы перенесли игру с пятницы на субботу из-за сильного ливня, обрушившегося на Южную Калифорнию.",
@@ -407,32 +427,12 @@
    "sumDone": true
   },
   {
-   "t": "Суровое начало для палестинцев в Газе: в результате израильских ударов погибли по меньшей мере 14 человек",
-   "s": "По словам представителей органов здравоохранения, в результате израильских ударов в пятницу в секторе Газа погибло более десятка человек, в том числе семь членов одной семьи.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T111228Z_1321047388_RC2JJPA07Q6D_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x646.jpg",
-   "ts": 1798816031000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Записная книжка репортера: оглядываясь на год, который перевернул Кеннеди-центр",
    "s": "Год назад в Центре Кеннеди еще проходили некоторые представления. Год подходит к концу, а главное здание стоит темным, и дата его ремонта не предвидится.",
    "src": "NPR",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
    "ts": 1798814680000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп повышает пошлины на автомобили из Канады до 35% в рамках последней протекционистской меры",
-   "s": "В четверг президент Дональд Трамп повысил пошлины на автомобили, импортируемые из Канады, что стало очередным этапом торговой войны, которую Белый дом начал против близкого соседа и одного из крупнейших экспортных рынков Соединенных Штатов.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "ts": 1798813409000,
    "ru": true,
    "sumDone": true
   },
