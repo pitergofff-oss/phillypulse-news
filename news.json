@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-01T17:20:16.859Z",
+ "updated": "2027-01-01T19:44:50.896Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "12 ресторанов поборются за звание лучшего грибного супа в Кеннет-Скуэре",
+   "s": "Попробуйте грибные супы из 12 местных ресторанов и проголосуйте за понравившийся на первом конкурсе грибных супов в Кеннетт-Сквер 21 января.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/kennett-square-mushroom-soup-competition-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/farhad-ibrahimzade-n02DKJ1fiK0-unsplash.jpg",
+   "ts": 1798825813000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Проверка спортивного настроения в Филадельфии: будет ли год удачным?",
+   "s": "Сейчас 2027 год, и Филадельфия не похожа на город-чемпион.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/philly-sports-vibe-check-will-it-be-good-year-2027-phillies-eagles-flyers-sixers-news-analysis-predictions/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-05T010315Z_241944240_MT1USATODAY30512163_RTRMADP_3_NBA-PHILADELPHI.JPG",
+   "ts": 1798822423000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "В феврале в Филадельфии пройдет фестиваль саун с холодными ваннами, звуковыми ваннами и йогой",
    "s": "6 февраля в Филадельфийском центре Шуйлкилл пройдет фестиваль саун с холодными ваннами, звукотерапией, йогой и походами с гидом.",
@@ -153,32 +173,12 @@
    "sumDone": true
   },
   {
-   "t": "Схема состава «Филадельфия Иглз» на 2026 год",
-   "s": "Последний прогноз состава «Иглз» на следующий сезон.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philadelphia-eagles-2026-depth-chart-nfl/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/USATSI_27988738.jpg",
-   "ts": 1798756348000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Примечание редактора: в 2026 году WHYY News расширила свою деятельность по освещению новостей и взаимодействию с сообществом.",
    "s": "Будь то чемпионат мира по футболу, празднование 250-летия США или промежуточные выборы, команда WHYY News была на месте событий, чтобы рассказать о них местным сообществам и связать их с окружающим миром.",
    "src": "WHYY",
    "link": "https://whyy.org/articles/2026-newsroom-recap/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/09/WHYY-office-philadelphia-k-paynter-2025-09-24-1.jpg",
    "ts": 1798756236000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "«Иглз» поместили сейфти Маркуса Эппса в список травмированных и включили в основной состав из 53 человек ресивера Эммануэля Хендерсона",
-   "s": "В четверг «Филадельфия Иглз» объявили, что перевели сейфти Маркуса Эппса в список травмированных игроков. Его сезон окончен. Они также включили в основной состав из 53 человек ресивера Эммануэля Хендерсона. Давайте рассмотрим каждое из этих изменений в составе.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-place-s-marcus-epps-ir-sign-wr-emmanuel-henderson-53-man-roster/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-08-29T035008Z_1323682646_MT1USATODAY29686760_RTRMADP_3_NFL-SEATTLE-SE.JPG",
-   "ts": 1798756051000,
    "ru": true,
    "sumDone": true
   },
@@ -305,6 +305,68 @@
  ],
  "us": [
   {
+   "t": "Матч на Кубок Роуза отложен до субботы из-за штормов и наводнений в Южной Калифорнии",
+   "s": "Матч Rose Bowl был впервые перенесен: организаторы перенесли игру с пятницы на субботу из-за сильного ливня, обрушившегося на Южную Калифорнию.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
+   "img": "https://www.pbs.org/newshour/app/uploads/2027/01/2026-12-28T214451Z_827766387_MT1USATODAY30687645_RTRMADP_3_NCAA-FOOTBALL-ROSE-BOWL-TEXAS-AT-WAKE-FOREST.jpg",
+   "ts": 1798831229000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "Губернатор Висконсина сократил тюремный срок герою сериала «Создавая убийцу» Брендану Дейси",
+   "s": "Защитники годами требовали освободить Дэсси, но у него закончились возможности в судах после того, как Верховный суд США отказался рассмотреть его последнюю апелляцию.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26344731420418.jpg",
+   "ts": 1798830326000,
+   "ru": true,
+   "sumDone": true,
+   "imgTried": true
+  },
+  {
+   "t": "По данным пожарной службы Нью-Йорка, в результате взрыва небольшого грузовика на улице Нью-Йорка пострадали 8 человек",
+   "s": "По меньшей мере восемь человек получили ранения в результате взрыва, произошедшего в небольшом грузовике в Нью-Йорке. По словам властей, инцидент расследуется как несчастный случай.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg",
+   "ts": 1798829044000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Прочитайте, что спецслужбы сообщили Конгрессу о Кубе после ударов США",
+   "s": "Письмо от спецслужб, полученное PBS News, основано на усилиях администрации Трампа по оправданию удара, нанесенного в понедельник по Гаване, и содержит подробные сведения разведки, указывающие на то, что Куба наращивала производство беспилотников. Они не предоставили никаких доказательств того, что…",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-28T153149Z_965067672_RC22HPAKPG3N_RTRMADP_3_USA-TRUMP-1024x722.jpg",
+   "ts": 1798827516000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Новогодний шторм обрушился на Калифорнию, принеся с собой проливные дожди и метель в горах",
+   "s": "Еще один мощный зимний шторм обрушился на Калифорнию в первый день Нового года. Проливные дожди затопили улицы, вызвали оползни в южных районах и привели к выпадению такого количества снега во время метели в горах, что его измеряли уже не в дюймах, а в футах.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1024x683.jpg",
+   "ts": 1798824686000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Украина заявляет, что в результате российских атак погибли 6 человек, при этом обе стороны обмениваются обвинениями в нарушении режима прекращения огня",
+   "s": "По данным украинских военных, опубликованным в пятницу, в результате российских атак по всей Украине погибли шесть человек и 15 получили ранения, несмотря на заключенное при посредничестве США соглашение о прекращении огня на время новогодних праздников.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T182518Z_1832319351_RC2XIPAPG034_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+   "ts": 1798823755000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
    "t": "Несколько человек погибли и получили ранения в результате стрельбы во время празднования Нового года",
    "s": "В результате новогодней стрельбы, произошедшей в пятницу утром по всей стране, погибли и получили ранения несколько человек, в том числе 8-летний ребенок в Техасе и женщина в Нэшвилле. Они пострадали в результате случайных инцидентов или во время праздничных мероприятий, посвященных встрече 2027 года.",
    "src": "PBS NewsHour",
@@ -371,16 +433,6 @@
    "link": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
    "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
    "ts": 1798813409000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Куба сигнализирует о возможности диалога после ударов США, поскольку Гавана отмечает усиление военного присутствия",
-   "s": "Заместитель министра иностранных дел Кубы Карлос Фернандес де Коссио заявил в четверг, что «существует возможность структурированного, серьезного и ответственного диалога», спустя несколько дней после того, как президент США Дональд Трамп отдал приказ о нанесении ударов по острову.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1024x683.jpg",
-   "ts": 1798812355000,
    "ru": true,
    "sumDone": true
   },
@@ -459,56 +511,6 @@
    "sumDone": true
   },
   {
-   "t": "Трамп ссылается на антикоммунистический закон 1950-х годов после того, как удары США по Кубе вызвали критику",
-   "s": "В четверг президент Дональд Трамп поручил своей администрации выявить лиц или организации, чья поддержка кубинского правительства может повлечь за собой уголовное преследование в соответствии с редко используемым законом 1950-х годов, направленным против Коммунистической партии. По мнению экспертов по свободе слова, этот закон является…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg",
-   "ts": 1798768122000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В своем последнем новогоднем обращении Макрон заявил, что «история рассудит» его 10-летний срок на посту президента.",
-   "s": "В четверг президент Франции Эммануэль Макрон заявил, что «история рассудит» его 10-летний срок пребывания в должности и что служить Франции — «величайшая честь» в его жизни. Это было его последнее новогоднее обращение к нации в качестве президента.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T205352Z_10182898_RC2NZOAFFZJS_RTRMADP_3_FRANCE-NETHERLANDS-1024x683.jpg",
-   "ts": 1798767432000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Исследования показывают, что тренироваться под свой собственный плейлист — это отличный совет. Вот что работает лучше всего",
-   "s": "В тренажерных залах звучит рок-н-ролл, а на занятиях аэробикой — клубная музыка, выбранная инструктором, но исследования указывают на дополнительные психологические и физиологические эффекты, когда человек, выполняющий упражнения, сам составляет свой плейлист.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2018-06-11T100239Z_1680106077_RC153A6180E0_RTRMADP_3_USA-HEALTHCARE-EMPLOYERS-1024x683.jpg",
-   "ts": 1798764675000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Россия и Украина объявляют 48-часовое новогоднее прекращение огня и обмениваются еще сотнями пленных",
-   "s": "В феврале исполнится пять лет с начала войны, и нет никаких признаков того, что боевые действия прекратятся, несмотря на периодические компромиссы.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
-   "ts": 1798762927000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Куба освобождает оппозиционного активиста, задержанного после удара США, и помещает его под домашний арест",
-   "s": "Мануэль Куэста Моруа был одним из семи активистов и религиозных лидеров, которых, по словам представителей групп гражданского общества, задержали кубинские власти после удара США по кубинской военной базе в понедельник.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-11-23T165230Z_1410419989_RC29NX9XSXR3_RTRMADP_3_CUBA-ELECTIONS-1024x683.jpg",
-   "ts": 1798762319000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Федеральная комиссия по планированию одобрила планы Трампа по строительству поля для гольфа в Вашингтоне, округ Колумбия, но юридические препятствия остаются",
    "s": "Комиссия по планированию, благосклонно относящаяся к Трампу, одобрила его планы по строительству поля для гольфа в Вашингтоне, округ Колумбия, в ходе голосования в канун Нового года, завершившегося с результатом 7 голосов «за» и 4 «против». Однако спорный проект по-прежнему заблокирован федеральным судьей.",
    "src": "NPR",
@@ -517,17 +519,6 @@
    "ts": 1798758996000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Федеральная комиссия по планированию проведет голосование по проектам Трампа в Вашингтоне в канун Нового года",
-   "s": "Национальная комиссия по планированию столицы проводит необычное собрание в последний день года, чтобы проголосовать за некоторые строительные проекты президента Трампа в Вашингтоне.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-   "img": "",
-   "ts": 1798757575000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   }
  ]
 }
