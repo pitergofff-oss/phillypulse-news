@@ -1529,8 +1529,8 @@ function vidSheet(id){const v=((S.videos&&S.videos.items)||[]).find(x=>x.id===id
   return '<div class="vsheet"><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&playsinline=1" title="'+esc(v.title||'Видео')+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><h2 style="font-size:17px;margin:12px 0 6px">'+esc(v.title||'')+'</h2><div class="sheet-row"><a class="btn" href="https://www.youtube.com/watch?v='+encodeURIComponent(id)+'" target="_blank" rel="noopener">Открыть в YouTube ↗</a><a class="ghost" href="https://www.youtube.com/@PhillyPulse?sub_confirmation=1" target="_blank" rel="noopener">Подписаться на канал</a><button type="button" class="ghost" data-act="close">Закрыть</button></div></div>'}
 async function loadGuide(){
   if(!S.guide){try{const c=JSON.parse(lsGet('pp.guide')||'null');if(c&&c.items)S.guide=c}catch(_){}}
-  const u=guideUrl();if(!u||guideBusy||(S.guideTs&&Date.now()-S.guideTs<3600e3))return;guideBusy=true;
-  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/3600e3));if(r.ok){const j=await r.json();if(j&&j.items){S.guide=j;S.guideTs=Date.now();lsSet('pp.guide',JSON.stringify(j));if(S.view==='guide'){updGuide();updHead()}else if(S.view==='home')updHome()}}}catch(_){}
+  const u=guideUrl();if(!u||guideBusy||(S.guideTs&&Date.now()-S.guideTs<6e5))return;guideBusy=true;
+  try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/6e5),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.items){S.guide=j;S.guideTs=Date.now();lsSet('pp.guide',JSON.stringify(j));if(S.view==='guide'){updGuide();updHead()}else if(S.view==='home')updHome()}}}catch(_){}
   guideBusy=false;
 }
 function updGuide(){
