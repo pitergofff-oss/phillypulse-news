@@ -1,7 +1,37 @@
 {
- "updated": "2027-01-02T10:16:34.095Z",
+ "updated": "2027-01-02T13:35:40.963Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
+  {
+   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
+   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1798892589000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Наблюдение за «Иглз» в 2026 году: неделя 17",
+   "s": "Если бы сезон закончился сегодня (а он не закончится), «Иглз» получили бы право выбора в топ-5 на драфте НФЛ 2027 года. Что касается матчей в остальной части лиги, болельщикам «Иглз» следует сосредоточиться на том, какие результаты будут наилучшими для позиции на драфте. Идеальные победители…",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-17-cowboys-giants-jaguars-commanders-colts-chargers-titans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-09-14T193715Z_1136348914_MT1USATODAY29821028_RTRMADP_3_NFL-DALLAS-COW.JPG",
+   "ts": 1798892129000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Система здравоохранения Нью-Джерси «шатается» в связи с введением новых федеральных правил программы Medicaid",
+   "s": "В связи с введением федеральных правил Medicaid и повышением тарифов на рынке бесплатные клиники и больницы по всему Нью-Джерси готовятся к увеличению числа незастрахованных пациентов.",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/new-jersey-health-care-safety-net-medicaid-changes/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/cherry-hill-clini-jubril-oyeyemi-PKB-123226.jpg",
+   "ts": 1798887649000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Член Палаты представителей США Мэри Гей Скэнлон внесла законопроект о расширении преподавания основ гражданственности в государственных школах",
    "s": "Законопроект, предложенный членом Палаты представителей США Мэри Гей Скэнлон, предусматривает финансирование гражданского образования и обучения на основе общественно-полезной деятельности в государственных школах, где обучаются дети от детского сада до 12 класса.",
@@ -9,6 +39,26 @@
    "link": "https://whyy.org/articles/pennsylvania-public-schools-civics-education-bill/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/09/11-3-2025-k-paynter-1200x-congressional-reps-at-bebashi-food-bank-2-pek.jpeg",
    "ts": 1798884018000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Законопроект штата Нью-Джерси направлен на оказание помощи водителям с аутизмом при остановке транспортного средства сотрудниками полиции",
+   "s": "Законодатель, работающий полицейским, хочет сделать остановку транспортных средств более безопасной для водителей, у которых есть проблемы с общением или когнитивные нарушения, вызванные аутизмом, биполярным расстройством, синдромом Туретта или другими заболеваниями.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/nj-bill-drivers-autism-tourette-syndrome-traffic-stops/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/121526_Newark_018-2048x1365.jpg",
+   "ts": 1798884000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Оценка влияния администрации Трампа на здравоохранение в Америке",
+   "s": "Чтобы оценить влияние действий администрации Трампа на здоровье населения, KFF Health News проанализировало 19 изменений в сфере здравоохранения, общественного здоровья, окружающей среды и питания, а затем оценила их вероятные последствия на основе научных данных.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/trump-administration-health-policies-impact-rfk-vaccines-nutrition-drug-costs/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/010227_RFK_Trump_Health_Impacts.JPG",
+   "ts": 1798884000000,
    "ru": true,
    "sumDone": true
   },
@@ -29,16 +79,6 @@
    "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-highlights-buzzer-beaters-nba-lebron-james-tyrese-maxey-joel-embiid-jaylen-brown-vj-edgecombe/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-8310.jpg",
    "ts": 1798854926000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
-   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798842115000,
    "ru": true,
    "sumDone": true
   },
@@ -163,36 +203,6 @@
    "sumDone": true
   },
   {
-   "t": "Новогодние обещания филадельфийских спортивных команд на 2027 год",
-   "s": "«Флайерз» нужно найти звезду, «Иглз» — главного тренера, который сможет руководить нападением, а «Сиксерс» — сделать всё, чтобы Тайриз Мэкси оставался в отличной форме.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-sports-new-years-resolutions-2027-eagles-flyers-phillies-sixers/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-11-29T020251Z_1632799518_MT1USATODAY30469600_RTRMADP_3_NHL-NEW-YORK-I.JPG",
-   "ts": 1798797600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Шеф-повара Филадельфии делятся своими любимыми местами для любых поводов — от завтрака до романтического ужина",
-   "s": "Представляем подборку рекомендаций ресторанов из нашей серии «Выбор шеф-поваров» за 2026 год, в которой участвуют Ричард Смит из Ocho Supper Club, Эван Снайдер из Emmett's, Алекс Юн из Little Fish и Мелисса МакГрат из Field Day.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/chefs-pick-2026-roundup-recommendations/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Friday_Saturday_Sunday_vNuDOGo.jpg",
-   "ts": 1798797600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Новая выставка посвящена истории закрывшегося Университета искусств Филадельфии и включает коллекцию из 24 миллионов экспонатов",
-   "s": "Историческое общество Пенсильвании представит некоторые из 24 миллионов экспонатов, приобретенных после закрытия UArts, на новой выставке, посвященной истории ныне несуществующего учебного заведения.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/archives-uarts-closure-exhibit-history-university/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/3school_3brochurs.jpg",
-   "ts": 1798797600000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Разговоры об окружающей среде могут быть скучными. Это кабаре-шоу призвано изменить ситуацию.",
    "s": "Размышления об окружающей среде могут быть утомительными. Изменение климата, экстремальные погодные условия, загрязнение окружающей среды […] Публикация «Разговоры об окружающей среде могут быть неприятными. Это кабаре-шоу призвано изменить ситуацию» впервые было опубликовано на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -273,16 +283,6 @@
    "sumDone": true
   },
   {
-   "t": "Власти Нью-Джерси предостерегают от выбрасывания батареек в мусорные баки на улице",
-   "s": "По словам одного эксперта по утилизации отходов, возгорание литий-ионного аккумулятора в мусоровозе — это как вылить бутылку жидкости для зажигалок на угольный гриль и поджечь его.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/lithium-ion-batteries-new-jersey-officials-warn-against-tossing-batteries-disposal-fire/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/lithium-ion-batteries-2026-12-30.jpg",
-   "ts": 1798711227000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Памяти художников, лидеров и местных легенд Филадельфии, ушедших из жизни в 2026 году",
    "s": "В год, когда Филадельфия отметила многие события своей истории, город также […] Публикация «Памяти художников, лидеров и местных легенд Филадельфии, ушедших из жизни в 2026 году» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -305,12 +305,12 @@
  ],
  "us": [
   {
-   "t": "По данным Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США (FDA), пластыри с эстрогеном имеются в наличии. Женщины, которые их ищут, с этим не согласны",
-   "s": "Уже несколько месяцев женщины сталкиваются с трудностями при попытке получить по рецепту эстрогеновые пластыри для лечения симптомов менопаузы. Проблему усугубляют возросший спрос и ограниченное число производителей лекарств.",
+   "t": "Трамп проведет пресс-конференцию, посвященную новым атакам на Иран",
+   "s": "Президент Трамп заявил, что у него был «долг действовать» после того, как США и Израиль нанесли серию ударов, которые привели регион в состояние повышенной боевой готовности и вызвали критику со стороны нового руководства Демократической партии в Конгрессе.",
    "src": "NPR",
-   "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F0a%2F9cea39b44ea4be903d7a53b422a3%2Fgettyimages-2308437954.jpg",
-   "ts": 1798884000000,
+   "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
+   "ts": 1798895176000,
    "ru": true,
    "sumDone": true
   },
@@ -320,6 +320,16 @@
    "src": "NPR",
    "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2F7a%2F121b25b94e2aa0aefc223af726d1%2Fgettyimages-2308438077.jpg",
+   "ts": 1798884000000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "По данным Управления по санитарному надзору за качеством пищевых продуктов и медикаментов США (FDA), пластыри с эстрогеном имеются в наличии. Женщины, которые их ищут, с этим не согласны",
+   "s": "Уже несколько месяцев женщины сталкиваются с трудностями при попытке получить по рецепту эстрогеновые пластыри для лечения симптомов менопаузы. Проблему усугубляют возросший спрос и ограниченное число производителей лекарств.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F0a%2F9cea39b44ea4be903d7a53b422a3%2Fgettyimages-2308437954.jpg",
    "ts": 1798884000000,
    "ru": true,
    "sumDone": true
@@ -514,17 +524,6 @@
    "ts": 1798804249000,
    "ru": true,
    "sumDone": true
-  },
-  {
-   "t": "Комиссия по планированию продвигает проекты Трампа на марафонском заседании в канун Нового года",
-   "s": "Национальная комиссия по планированию столицы продвинула строительную программу Трампа, несмотря на многочасовое сопротивление общественности, всего за несколько дней до того, как демократы получили места в комиссии и большинство в Конгрессе.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-   "img": "",
-   "ts": 1798795060000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
   }
  ]
 }
