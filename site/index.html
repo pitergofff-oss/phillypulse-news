@@ -1619,7 +1619,7 @@ function updDir(){
 }
 function updDeals(){
   if(S.dmode!=='deals')return updDir();
-  const list=activeDeals().filter(d=>!d.unclaimed&&inHood(d.hood)&&(S.dcat==='all'||d.cat===S.dcat));
+  const list=activeDeals().filter(d=>!d.unclaimed&&(String(d.title||'').trim()||String(d.code||'').trim())&&inHood(d.hood)&&(S.dcat==='all'||d.cat===S.dcat));
   let html='<div class="svc">Скидки от местных бизнесов. Покажите промокод на кассе.</div>';
   html+=list.map(d=>{
     const code=String(d.code||'').trim(),tel=String(d.phone||'').replace(/[^0-9+]/g,''),saved=!!(S.profile.saved&&S.profile.saved[d.id]),open=!!S.revealed[d.id],hue=typeof d.hue==='number'?d.hue:hash(d.store)%360;
@@ -1751,7 +1751,7 @@ function updHome(){loadEvBot();
    if(G.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('compass','h2i')+'Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
   loadVideos();{const V=(S.videos&&S.videos.items||[]).slice(0,12);
    if(V.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('play','h2i')+'Видео о Филадельфии</h2><a class="hmore" href="https://www.youtube.com/@PhillyPulse" target="_blank" rel="noopener">Канал ›</a></div><div class="dscroll">'+V.map(vidTile).join('')+'</div></section>'}
-  {const dl=activeDealsSafe().filter(d=>d.title||d.code).slice(0,12);
+  {const dl=activeDealsSafe().filter(d=>String(d.title||'').trim()||String(d.code||'').trim()).slice(0,12);
    if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('tag','h2i')+'Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   h+=installCard('home')+tgCard();
   h+=dirHome();
