@@ -2673,7 +2673,7 @@ setTimeout(hashPost,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
 document.addEventListener('click',async e=>{
-  const nv=e.target.closest('[data-view]');if(nv){go(nv.dataset.view);return}
+  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='deals'){S.dq='';S.dact='';S.dgrp='';if(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk'))S.dmode='dir';const qi=$('#dir-q');if(qi)qi.value=''}go(nv.dataset.view);if(nv.dataset.view==='deals'){const sc=$('#scroll');if(sc)sc.scrollTop=0}return}
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
   if(a==='tg-x'){e.preventDefault();e.stopPropagation();try{localStorage.setItem('pp.tgx','1')}catch(err){}const c=b.closest('.tgc');if(c)c.remove();return}
