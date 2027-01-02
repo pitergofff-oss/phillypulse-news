@@ -308,6 +308,15 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     ["Penn's_Landing", 'Каток RiverRink Winterfest', 'winter,kids', 'Зимний городок на набережной Делавэра: каток, домики с обогревом, костры, еда. Катание на коньках платное (билет на каток и прокат коньков), бесплатно только погулять по городку.', "Penn's Landing, 101 S Columbus Blvd"],
     ['King_of_Prussia_(mall)', 'King of Prussia Mall', 'shop', 'Один из крупнейших торговых центров США.', 'King of Prussia'],
     ['Philadelphia_Mills', 'Franklin Mall (бывший Philadelphia Mills)', 'shop', 'Большой аутлет-молл с выгодными ценами — в Северо-Восточной Филадельфии, у Woodhaven Road. Многие до сих пор зовут его Franklin Mills.', 'Northeast Philadelphia'],
+    ['Willow_Grove_Park_Mall', 'Willow Grove Park Mall', 'shop,kids', 'Трёхэтажный молл на углу Easton Road и Moreland Road: Bloomingdale\'s, Macy\'s, Nordstrom Rack, Primark, больше 120 магазинов, карусель у входа, The Cheesecake Factory.', 'Willow Grove, Montgomery County'],
+    ['Oxford_Valley_Mall', 'Oxford Valley Mall', 'shop', 'Главный молл Bucks County рядом с Sesame Place: Macy\'s, JCPenney и около сотни магазинов, фуд-корт на втором этаже, батутный центр Jump Zone.', 'Langhorne, Bucks County'],
+    ['Philadelphia_Premium_Outlets', 'Philadelphia Premium Outlets', 'shop', 'Открытый аутлет-центр с фирменными магазинами по сниженным ценам — около часа от Северо-Востока.', 'Limerick, Montgomery County'],
+    ['Montgomery_Mall_(Pennsylvania)', 'Montgomery Mall', 'shop', 'Крытый молл на Route 309 с универмагами, магазинами и ресторанами.', 'North Wales, Montgomery County'],
+    ['Plymouth_Meeting_Mall', 'Plymouth Meeting Mall', 'shop', 'Молл с магазинами, ресторанами и развлечениями рядом с I-476.', 'Plymouth Meeting'],
+    ['Fashion_District_Philadelphia', 'Fashion District Philadelphia', 'shop', 'Молл в центре города над станцией метро: аутлеты, Primark, кино, рестораны и развлечения.', 'Center City, 1101 Market St'],
+    ['Liberty_Place', 'The Shops at Liberty Place', 'shop', 'Магазины и фуд-корт под стеклянным атриумом у небоскрёбов Liberty Place.', 'Center City, 16th & Chestnut'],
+    ['Cherry_Hill_Mall', 'Cherry Hill Mall', 'shop', 'Один из лучших моллов региона: Macy\'s, Nordstrom, Apple, Zara, lululemon, рестораны — за мостом, в Нью-Джерси.', 'Cherry Hill, NJ'],
+    ['Christiana_Mall', 'Christiana Mall (без налога)', 'shop', 'Крупнейший молл Делавэра: в Делавэре нет налога с продаж, поэтому сюда ездят за крупными покупками. Nordstrom, Macy\'s, Target, Cabela\'s — около 30 минут от Center City по I-95.', 'Newark, Delaware'],
   ];
   // Seasonal places are shown only in their season (MM-DD from–to, Philadelphia time)
   const SEASON = { Christmas_Village_in_Philadelphia: ['11-15', '12-27'], Dilworth_Park: ['11-10', '02-28'], "Penn's_Landing": ['11-27', '02-28'], Spruce_Street_Harbor_Park: ['05-15', '09-30'] };
@@ -325,7 +334,7 @@ ${items ? `<ul class="l">${items}</ul>` : '<p class="muted">На эти выхо
     'Fairmount_Park': 'https://myphillypark.org/', 'Wissahickon_Valley_Park': 'https://www.fow.org/', 'Pennypack_Park': 'https://www.visitphilly.com/outdoor-activities/philadelphia/pennypack-park/', 'Boathouse_Row': 'https://boathouserow.org/',
     'Longwood_Gardens': 'https://longwoodgardens.org/', 'Spruce_Street_Harbor_Park': 'https://www.delawareriverwaterfront.com/places/spruce-street-harbor-park', 'Reading_Terminal_Market': 'https://readingterminalmarket.org/',
     'Italian_Market': 'https://italianmarketphilly.org/', 'Christmas_Village_in_Philadelphia': 'https://www.philachristmas.com/', 'Dilworth_Park': 'https://centercityphila.org/parks/dilworth-park/winter/rothman-rink', "Penn's_Landing": 'https://www.delawareriverwaterfront.com/where-to-go/blue-cross-riverrink-winterfest',
-    'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': '' };
+    'King_of_Prussia_(mall)': 'https://www.simon.com/mall/king-of-prussia', 'Philadelphia_Mills': '', 'Willow_Grove_Park_Mall': 'https://www.willowgroveparkmall.com/', 'Oxford_Valley_Mall': 'https://www.simon.com/mall/oxford-valley-mall', 'Philadelphia_Premium_Outlets': 'https://www.premiumoutlets.com/outlet/philadelphia', 'Montgomery_Mall_(Pennsylvania)': '', 'Plymouth_Meeting_Mall': '', 'Fashion_District_Philadelphia': 'https://www.fashiondistrictphiladelphia.com/', 'Liberty_Place': '', 'Cherry_Hill_Mall': 'https://www.cherryhillmall.com/', 'Christiana_Mall': 'https://www.shopchristianamall.com/' };
   const TRUSTED = new Set(['Please_Touch_Museum', 'Wissahickon_Valley_Park', 'King_of_Prussia_(mall)']); // official sites that turn robots away but open fine for people
   const live = {};
   await Promise.all(Object.entries(SITEOF).filter(([, u]) => u).map(async ([k, u]) => {
