@@ -1,14 +1,64 @@
 {
- "updated": "2027-01-02T13:35:40.963Z",
+ "updated": "2027-01-02T18:42:29.204Z",
  "note": "Auto-translated headlines and short summaries; full articles at the original links.",
  "philly": [
   {
-   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
-   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "t": "Демократы из Филадельфии осуждают последние нападения США и Израиля на Иран, в то время как Трамп защищает возобновленное наступление",
+   "s": "В субботу Трамп заявил, что верховный лидер Ирана аятолла Моджтаба Хаменеи был убит в результате авиаудара «вместе с многочисленными генералами высшего ранга».",
+   "src": "WHYY",
+   "link": "https://whyy.org/articles/philadelphia-democrats-iran-bombings-trump-reaction/",
+   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2027/01/iran-bombings-01012027.jpg",
+   "ts": 1798914145000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Сыграйте в шахматы с чемпионом страны в Художественном музее Филадельфии в январе",
+   "s": "Сыграйте в шахматы с уроженкой Филадельфии и чемпионкой страны Дженнифер Шахаде в Филадельфийском художественном музее 15 января. Стоимость регистрации для взрослых составляет 10 $.",
    "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
-   "ts": 1798892589000,
+   "link": "https://www.phillyvoice.com/jennifer-shahade-chess-philadelphia-museum-of-art-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/chess_at_the_art_museum.png",
+   "ts": 1798912565000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "У «Флайерз» закончилось время",
+   "s": "В этом сезоне «Флайерз» слишком долго делали один шаг вперед и несколько шагов назад. Теперь, вероятно, уже слишком поздно что-то исправлять.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/flyers-ran-themselves-out-of-time-nhl-standings-sharks-kraken-blackhawks-michkov-zegras/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2027-01-01T200722Z_1460640094_MT1USATODAY30698404_RTRMADP_3_NHL-PHILADELPH.JPG",
+   "ts": 1798911965000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Узнайте историю первой самоуправляемой общины чернокожих к северу от линии Мейсона-Диксона на выставке в Камдене",
+   "s": "Этой зимой в Камдене пройдут экскурсии по выставке, посвященной истории Лоунсайда — первой самоуправляемой общины чернокожих к северу от линии Мейсона — Диксона.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/lawnside-black-history-mason-dixon-line-new-jersey/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/lawnside_home.png",
+   "ts": 1798908238000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "«Иглз» — «Форти Найнерс»: прогнозы экспертов, коэффициенты ставок и многое другое для матча 17-й недели с неравными соперниками",
+   "s": "«49-е» — сильная команда НФК. Ослабленные «Иглз» не справляются с ситуацией.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-picks-betting-odds-predictions-zach-ertz-brock-purdy/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-27T223431Z_1547176921_MT1USATODAY30668757_RTRMADP_3_NFL-SAN-FRANCI.JPG",
+   "ts": 1798901803000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Соперники «Нью-Ингленд Пэтриотс» в 2027 году (и почему они важны для «Иглз»)",
+   "s": "Чем хуже будут играть «Пэтриотс» в 2027 году, тем лучше будет их выбор в первом раунде для «Иглз».",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/new-england-patriots-2027-opponents-schedule-eagles-aj-brown/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-08-04T233011Z_1385471889_MT1USATODAY29514801_RTRMADP_3_NFL-NEW-ENGLAN.JPG",
+   "ts": 1798900641000,
    "ru": true,
    "sumDone": true
   },
@@ -18,7 +68,17 @@
    "src": "PhillyVoice",
    "link": "https://www.phillyvoice.com/eagles-tank-watch-2026-week-17-cowboys-giants-jaguars-commanders-colts-chargers-titans/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
    "img": "https://media.phillyvoice.com/media/original_images/2026-09-14T193715Z_1136348914_MT1USATODAY29821028_RTRMADP_3_NFL-DALLAS-COW.JPG",
-   "ts": 1798892129000,
+   "ts": 1798900365000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Отчет о травмах в матче «Иглз» — «Форти Найнерс» в 17-й неделе с анализом",
+   "s": "В среду, перед матчем 17-й недели против «Сан-Франциско Форти Найнерс», «Филадельфия Иглз» включили 17 игроков в свой первоначальный отчет о травмах.",
+   "src": "PhillyVoice",
+   "link": "https://www.phillyvoice.com/eagles-49ers-week-17-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "img": "https://media.phillyvoice.com/media/original_images/2026-12-06T202848Z_777972606_MT1USATODAY30546588_RTRMADP_3_NFL-PHILADELPHI.JPG",
+   "ts": 1798892589000,
    "ru": true,
    "sumDone": true
   },
@@ -113,46 +173,6 @@
    "sumDone": true
   },
   {
-   "t": "Проверка спортивного настроения в Филадельфии: будет ли год удачным?",
-   "s": "Сейчас 2027 год, и Филадельфия не похожа на город-чемпион.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-sports-vibe-check-will-it-be-good-year-2027-phillies-eagles-flyers-sixers-news-analysis-predictions/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2026-12-05T010315Z_241944240_MT1USATODAY30512163_RTRMADP_3_NBA-PHILADELPHI.JPG",
-   "ts": 1798822423000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "В феврале в Филадельфии пройдет фестиваль саун с холодными ваннами, звуковыми ваннами и йогой",
-   "s": "6 февраля в Филадельфийском центре Шуйлкилл пройдет фестиваль саун с холодными ваннами, звукотерапией, йогой и походами с гидом.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/fiorst-fest-philadelphia-sauna-festival-cold-plunge-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/clay-banks-sDqyw1c5xaM-unsplash.jpg",
-   "ts": 1798820694000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "События 2027 года, за которыми стоит понаблюдать: сеть Sheetz вторгается на территорию Wawa, а демократы захватывают Гаррисберг",
-   "s": "От вторжения Sheetz на территорию Wawa до захвата демократами Гаррисберга — вот пять самых громких новостей Филадельфии в 2026 году. Эти темы будут иметь большое значение в наступающем году, поэтому вот на что следует обратить внимание в каждой из них.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/philly-stories-2027-sheetz-trifecta-academy-natural-sciences-schools-horsch/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/IMG_8708.original.jpg",
-   "ts": 1798816309000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Пять перспективных игроков из колледжей, которые могут заинтересовать «Иглз» на драфте НФЛ 2027 года",
-   "s": "Каждый год в течение сезона студенческого футбола, пока вы смотрите игры, мы каждую неделю называем пять игроков, за которыми стоит понаблюдать, поскольку они могут быть интересны для «Филадельфия Иглз» на драфте НФЛ следующего года.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-leonard-moore-jordan-hall-david-stone-peyton-bowen-jackson-harris/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/2025-01-19T170426Z_1032784555_MT1USATODAY25225627_RTRMADP_3_NOTRE-DAME-COR.JPG",
-   "ts": 1798815374000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Наука о питании: что мы понимаем неправильно в диетах и питании",
    "s": "В этом повторном выпуске мы поговорим о том, что можно есть, а что нельзя, и как не сойти с ума, принимая решения. Мы узнаем, что два подростка поняли, отслеживая свое потребление сахара в течение недели, и что значит подавать здоровые и свежие школьные обеды…",
    "src": "WHYY",
@@ -189,16 +209,6 @@
    "link": "https://whyy.org/articles/philadelphia-yards-brewery-penn-state-artificial-intelligence-beer/",
    "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/yards-brewing-philadelphia-neal-goss-ES-123026.jpg",
    "ts": 1798799431000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Открытия и закрытия: кубинский коктейль-бар обретает вторую жизнь, а ресторан Aqimero в отеле Ritz-Carlton закрывается",
-   "s": "Коктейль-бар Asere с кубинскими мотивами готовит открытие весной в Гейборхуде. Коктейль-бар Iris и винный бар Barcelona также готовятся к открытию в новом году, а Love City Vintage и Aqimero закрываются.",
-   "src": "PhillyVoice",
-   "link": "https://www.phillyvoice.com/openings-closings-asere-love-city-vintage-iris-barcelona-wine-bar/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "img": "https://media.phillyvoice.com/media/original_images/Asere.png",
-   "ts": 1798797600000,
    "ru": true,
    "sumDone": true
   },
@@ -263,16 +273,6 @@
    "sumDone": true
   },
   {
-   "t": "Новогодняя ночь в Филадельфии с Kindred the Family Soul и праздничные мероприятия для всей семьи в рубрике «Чем заняться» на этой неделе",
-   "s": "31 декабря — 3 января: празднование Нового года в Филадельфии, Делавэре и Южном Джерси — одно из главных событий выходных.",
-   "src": "WHYY",
-   "link": "https://whyy.org/articles/things-to-do-new-years-weekend/",
-   "img": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/12/mummers-kelce-costume-bp-123025.jpg",
-   "ts": 1798714808000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Тубист отмечает 20-летие преодоления «стеклянных потолков» в Филадельфийском оркестре",
    "s": "9-летняя девочка отказалась стричь ногти. Если бы она это сделала, история могла бы […] Публикация «Тубистка отмечает 20-летие преодоления барьеров для духовых инструментов в Филадельфийском оркестре» впервые появилась на сайте Billy Penn at WHYY.",
    "src": "Billy Penn",
@@ -304,6 +304,76 @@
   }
  ],
  "us": [
+  {
+   "t": "Губернатор Деб Хааланд вступает в должность, уделяя особое внимание доступности цен после исторических выборов в Нью-Мексико",
+   "s": "В пятницу Деб Хааланд была приведена к присяге в качестве губернатора Нью-Мексико, войдя в историю как первая женщина-коренная американка, возглавившая штат США, и пообещав «вернуть деньги в карманы людей всеми возможными способами».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/gov-deb-haaland-takes-office-with-focus-on-affordability-after-historic-new-mexico-election",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27001749536515-1024x683.jpg",
+   "ts": 1798913371000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Джим Джордан готовится возглавить республиканское меньшинство в Палате представителей, которому нужен боец",
+   "s": "Принятие законопроектов никогда не было коньком конгрессмена от штата Огайо Джима Джордана. Зато он всегда выступал против приоритетов демократов и спорил с законодателями, которые их продвигают.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/jim-jordan-prepares-to-lead-a-republican-house-minority-thats-looking-for-a-fighter",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-11-10T212827Z_537214429_RC28LOA4EE4G_RTRMADP_3_USA-CONGRESS-REPUBLICANS-1024x683.jpg",
+   "ts": 1798912419000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Стюарт Бранд, соавтор «Каталога всей Земли» и технический провидец, скончался в возрасте 88 лет",
+   "s": "Брэнд помог сформировать движение хиппи и впоследствии вдохновил целые поколения технологов и мыслителей, включая Стива Джобса.",
+   "src": "NPR",
+   "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2146x3000+0+0/resize/2146x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F25%2F79%2F8c860d114037bdaa85c9573e20a7%2Fgettyimages-159731736.jpg",
+   "ts": 1798911743000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Новые штормы угрожают пострадавшей от наводнений Калифорнии, когда путешествующие на праздники люди возвращаются домой",
+   "s": "В Пасадене 138-й Парад роз и матч Rose Bowl должны были состояться в субботу, но из-за суровой погоды впервые в истории обе эти новогодние традиции пришлось отложить.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/nation/more-storms-threaten-flood-stricken-california-as-holiday-travelers-head-home",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP27002000797903-1024x683.jpg",
+   "ts": 1798909435000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп заявляет, что верховный лидер Ирана аятолла Моджтаба Хаменеи был убит в ходе нового раунда ударов",
+   "s": "В субботу Иран нанес ответные удары в районе Персидского залива после того, как США и Израиль атаковали Тегеран и его руководство, возобновив крупные операции после многомесячного затишья в продолжающейся уже 10 месяцев войне.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T160141Z_1915132926_RC27KPA1YXDF_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
+   "ts": 1798907550000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Фотографии: последствия ударов США и Израиля",
+   "s": "Израильские военные заявляют, что целью удара, нанесенного по родному городу Моджтабы Хаменеи, Машхаду, был сам иранский верховный лидер.",
+   "src": "NPR",
+   "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2Fbe%2Fc7303d914bd28f236868007cd7c5%2F2027-01-02t103027z-530046989-rc23kpab6k1l-rtrmadp-3-iran-crisis.JPG",
+   "ts": 1798902479000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "Трамп ссылается на угрозу применения химического оружия и аэрозольного фентанила, чтобы оправдать новые удары по Ирану",
+   "s": "В пятницу президент Дональд Трамп частично обосновал возобновление масштабных военных операций против Ирана, обвинив Тегеран в «ускоренной разработке химического оружия» и в том, что у него есть планы по применению «аэрозольного фентанила в крупных населенных пунктах».",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-30T030259Z_662537310_RC20IPARSFON_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x693.jpg",
+   "ts": 1798897162000,
+   "ru": true,
+   "sumDone": true
+  },
   {
    "t": "Трамп проведет пресс-конференцию, посвященную новым атакам на Иран",
    "s": "Президент Трамп заявил, что у него был «долг действовать» после того, как США и Израиль нанесли серию ударов, которые привели регион в состояние повышенной боевой готовности и вызвали критику со стороны нового руководства Демократической партии в Конгрессе.",
@@ -341,6 +411,16 @@
    "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F20%2F3b24f63d4e6aa1627e3fee0d1ac8%2Fdsc8786-copy.jpg",
    "ts": 1798861104000,
+   "ru": true,
+   "sumDone": true
+  },
+  {
+   "t": "ВИДЕО: Выступление Трампа после новых ударов США и Израиля по Ирану",
+   "s": "Удары ознаменовали собой возобновление масштабных операций после многомесячного затишья в продолжающемся уже 10 месяцев конфликте.",
+   "src": "PBS NewsHour",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-02T150436Z_1553689392_RC2EKPAOAXZ0_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
+   "ts": 1798856734000,
    "ru": true,
    "sumDone": true
   },
@@ -425,66 +505,6 @@
    "sumDone": true
   },
   {
-   "t": "Брукс и Кейпхарт об ударах США по Кубе и новых атаках на Иран",
-   "s": "Дэвид Брукс из The Atlantic и Джонатан Кейпхарт из MS NOW присоединяются к Уильяму Брэнгэму, чтобы обсудить политические события недели, в том числе новые удары США по Ирану, объяснение администрации Трампа ударов по Кубе и президентские амбиции…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/brooks-1024x576.jpg",
-   "ts": 1798846502000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Федеральная комиссия спешит одобрить проекты по преобразованию Вашингтона при Трампе",
-   "s": "Амбициозный план президента Трампа по перепланировке Вашингтона продвигается вперед после того, как федеральная комиссия по планированию проголосовала за несколько крупных строительных проектов на необычном заседании в канун Нового года. Комиссия поторопилась с голосованием в преддверии прихода к власти новых демократов…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/capital-1024x683.jpg",
-   "ts": 1798846212000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Солнечные панели для балконов — новый способ сократить коммунальные расходы",
-   "s": "В этом году новые законы в нескольких штатах упростят для жителей установку небольших солнечных панелей на их домах и, возможно, снизят их счета за электроэнергию. С 2020 года цены на электроэнергию для населения в США выросли на 30%. Поскольку многие стремятся сократить расходы…",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/show/balcony-solar-panels-offer-a-new-way-to-cut-utility-bills",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/sun-1024x576.jpg",
-   "ts": 1798845952000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Иранские государственные СМИ сообщают о взрывах в Тегеране и других городах на фоне обострения напряженности между США и Ираном",
-   "s": "Последние удары могут привести к возобновлению широкомасштабных боевых действий, что может еще больше поставить под угрозу стабильность в регионе.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1024x683.jpg",
-   "ts": 1798845361000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Великобритания принимает новаторский закон о создании поколения, свободного от курения",
-   "s": "Исторический закон запрещает продажу табака всем, кто родился после 31 декабря 2008 года. Это означает, что любому, кому в Новый год не исполнилось 18 лет, будет пожизненно запрещено покупать сигареты — даже после того, как ему исполнится 18 лет.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2020/01/RTX6XBWV-1024x715.jpg",
-   "ts": 1798839770000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Ньюсом включает Калифорнию в федеральную программу выбора школ, что вызывает разногласия среди демократов",
-   "s": "Налоговая льгота по федеральной стипендии будет введена в действие в Новый год. Она представляет собой финансируемую налогоплательщиками меру стимулирования семей к выбору частной школы или домашнего обучения в участвующих штатах.",
-   "src": "PBS NewsHour",
-   "link": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/deathrow-1024x683.jpg",
-   "ts": 1798839192000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
    "t": "Новогодний шторм обрушился на Калифорнию, принеся с собой проливные дожди и метель в горах",
    "s": "Ливневые дожди затопили улицы и вызвали оползни по всему югу Калифорнии. Между тем в горах выпало так много слепящего снега, что его толщину измеряли футами, а не дюймами.",
    "src": "NPR",
@@ -501,27 +521,6 @@
    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
    "ts": 1798814680000,
-   "ru": true,
-   "sumDone": true
-  },
-  {
-   "t": "Трамп рассматривает возможность новых нападений на Иран. И чего мир может ожидать в следующем году",
-   "s": "Растет неуверенность в том, что дипломатические переговоры помогут предотвратить очередную эскалацию напряженности между Ираном и США. Международные корреспонденты NPR высказывают свое мнение о том, на что следует обратить внимание в этом году.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-   "img": "",
-   "ts": 1798806199000,
-   "ru": true,
-   "sumDone": true,
-   "imgTried": true
-  },
-  {
-   "t": "Папа Римский призывает к миру и спасению в мире, где господствует «культ силы»",
-   "s": "Папа Римский Лев XIV открыл новый год в пятницу, призвав к миру и спасению мира, в котором господствует «культ силы» и жажда технического прогресса.",
-   "src": "NPR",
-   "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5107x3405+0+0/resize/5107x3405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
-   "ts": 1798804249000,
    "ru": true,
    "sumDone": true
   }

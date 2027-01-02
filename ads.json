@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T13:36:20.920Z",
- "jobsUpdated": "2027-01-01T19:45:45.780Z",
+ "updated": "2027-01-02T18:43:24.435Z",
+ "jobsUpdated": "2027-01-02T18:43:24.435Z",
  "jobs": [
   {
    "id": "mj-bells-apply",
@@ -163,6 +163,19 @@
    "note": "Вакансия с официального сайта вакансий NetCost Market (ADP). Проверяйте актуальность по ссылке."
   },
   {
+   "id": "jb--1414281977539109000",
+   "title": "Tax Manager - Office Lead (Principal in Charge)",
+   "company": "Toogeza",
+   "place": "Philadelphia, PA",
+   "hood": "cc",
+   "desc": "...Tax Manager – Office Lead (Principal in Charge)We are toogeza, a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking...",
+   "min": 100000,
+   "max": 200000,
+   "link": "https://jooble.org/jdp/-1414281977539109008",
+   "ts": 1798848000000,
+   "t": "Налоговый менеджер — руководитель офиса (ответственный руководитель)"
+  },
+  {
    "id": "jb--3543679146293573000",
    "title": "Bilingual School Psychologist (Evaluations Only)",
    "company": "Aspire Educational Services",
@@ -174,19 +187,6 @@
    "link": "https://jooble.org/jdp/-3543679146293573294",
    "ts": 1798502400000,
    "t": "Двуязычный школьный психолог (только оценки)"
-  },
-  {
-   "id": "jb--1414281977539109000",
-   "title": "Tax Manager - Office Lead (Principal in Charge)",
-   "company": "Toogeza",
-   "place": "Philadelphia, PA",
-   "hood": "cc",
-   "desc": "...Tax Manager – Office Lead (Principal in Charge)We are toogeza, a Ukrainian recruiting company focused on hiring talent and building teams for tech startups worldwide. People make a difference in the big game, and we may help find the right ones. Currently, we are looking...",
-   "min": 100000,
-   "max": 200000,
-   "link": "https://jooble.org/jdp/-1414281977539109008",
-   "ts": 1798488391357,
-   "t": "Налоговый менеджер — руководитель офиса (ответственный руководитель)"
   }
  ],
  "cands": [
