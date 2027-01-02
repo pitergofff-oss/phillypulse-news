@@ -457,7 +457,7 @@ h1,h2,h3,.name,.head .t b,.sender,.chname,.price,.card h2,.card h3{font-family:v
 .dirbar{display:flex;gap:8px;padding:8px 14px;background:var(--bg);border-bottom:1px solid var(--line);flex:none;flex-wrap:wrap}
 .dirbar select,.dirbar input{flex:1 1 220px;min-width:0;background:var(--hover);border:2px solid transparent;border-radius:12px;padding:9px 10px;color:var(--ink);font-size:14px;outline:none}
 .dirbar select:focus,.dirbar input:focus{border-color:var(--accent)}
-.actrow .ae{flex:none;font-size:24px;line-height:1}@media (min-width:760px){.actlist.catlist{display:grid;grid-template-columns:1fr 1fr}.dchips{flex-wrap:wrap;overflow-x:visible}}
+.actrow .ae{flex:none;font-size:24px;line-height:1;display:flex}.actrow .ae .it,.actrow .ae>span{margin:0}.actrow small.anew{color:#e8590c;font-weight:700}@media (min-width:760px){.actlist.catlist{display:grid;grid-template-columns:1fr 1fr}.dchips{flex-wrap:wrap;overflow-x:visible}}
 .acthd{font-family:var(--head);font-weight:800;font-size:17px;color:var(--ink);max-width:680px;width:100%;align-self:center;margin:12px 4px 4px}.acthd span{font-weight:500;font-size:14px;color:var(--mute,#888)}
 .actlist{display:flex;flex-direction:column;gap:8px;max-width:680px;width:100%;align-self:center;margin-top:6px}
 .actrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font:inherit;cursor:pointer;box-shadow:var(--shadow)}.actrow:active{transform:scale(.99)}.actrow .at{flex:1;display:flex;flex-direction:column;min-width:0}.actrow .at b{font-size:16px;font-weight:700}.actrow .at small{font-size:12.5px;color:var(--mute,#888);margin-top:2px}.actrow .an{flex:none;min-width:28px;text-align:center;font-weight:800;font-size:13px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:20px;padding:4px 9px}.actrow .ag{flex:none;font-size:22px;color:var(--mute,#999);line-height:1}
@@ -1412,7 +1412,8 @@ function updFeed(){
   const list=S.posts.filter(p=>inHood(p.hood)&&(S.cat==='all'||p.cat===S.cat)).slice();
   resolveNames(list.map(p=>p.author));
   let html=S.cat==='svc'?'<div class="svc realty-tip">🛠️ Мастер, ремонт, уборка, красота, репетитор, перевозки? Предложите услугу или спросите, кто может помочь: напишите внизу, что и где, цена и телефон.<button type="button" class="linkbtn" data-act="go-dir">Справочник бизнесов ›</button></div>':S.cat==='realty'?'<div class="svc realty-tip">🏡 Продаёте или покупаете дом, квартиру, участок? Напишите объявление внизу: что, где, цена и телефон.<button type="button" class="linkbtn" data-act="go-realtors">Риелторы, говорящие по‑русски ›</button></div>':'',prev=null;
-  if(S.cat==='all'&&list.length)html=feedBrowse(list)+html;
+  if(S.cat==='all'&&list.length){paint(feedBrowse(list));return}
+  if(S.cat!=='all')html='<div class="crumbs"><button type="button" data-act="feed-cat" data-v="all">‹ Все разделы</button><span class="sep">›</span><b>'+esc(CAT[S.cat]||'')+' ('+list.length+')</b></div>'+html;
   if(S.cat==='svc'&&list.length)html+=miniInline(0);
   list.forEach((p,i)=>{
     if(i>0&&i%5===0)html+=miniInline(i/5+(S.cat==='svc'?1:0));
@@ -1915,12 +1916,11 @@ function postTile(p,act){const t=String(p.text||'').replace(/^[^\wА-Яа-яЁё
   return tile({bg:CATBG[p.cat]||'linear-gradient(160deg,#7aa2ff,#3b5bdb)',img:postImg1(p),emo:CATIC[p.cat]?ic(CATIC[p.cat],'dti'):'📌',tag:((isNewPost(p)||Date.now()-(p.ts||0)<864e5)?'<span class="dt-tag new">новое</span>':''),title:t.slice(0,70),sub:nameOf(p)+' · '+listTime(p.ts),act:act||'pjump',id:p.id})}
 function feedBrowse(list){
   let h='<div class="dhero ads"><span class="dh-n">'+list.length+' '+plural(list.length,'объявление','объявления','объявлений')+'</span><h2>Объявления для своих</h2><p>Работа, услуги, отдам даром, домашняя еда, потерялось-нашлось. Разместить — бесплатно.</p></div>';
-  h+='<div class="fidea"><div class="fidea-h">Что можно разместить — бесплатно:</div><div class="fidea-s">'+[['free','Отдам даром'],['food','Домашняя выпечка'],['lost','Потерялось / нашлось'],['kids','Няня, кружки'],['ride','Подвезу'],['help','Помощь соседям'],['svc','Мои услуги'],['job','Работа'],['home','Сдам / сниму'],['sell','Продам']].map(x=>'<button type="button" class="fidea-b" data-act="qa-post" data-v="'+x[0]+'">'+icTile(CATIC[x[0]],CATCOL[x[0]])+x[1]+'</button>').join('')+'</div></div>';
+    const cats=CATS.map(c=>{const L=list.filter(p=>p.cat===c[0]);return [c,L.length,L.filter(isNewPost).length]}).filter(x=>x[1]);
+  h+='<div class="acthd">Разделы <span>· выберите, что ищете</span></div><div class="actlist catlist">'+cats.map(([c,n,nn])=>'<button type="button" class="actrow" data-act="feed-cat" data-v="'+c[0]+'"><span class="ae" aria-hidden="true">'+(CATIC[c[0]]?icTile(CATIC[c[0]],CATCOL[c[0]]):'📌')+'</span><span class="at"><b>'+esc(c[1])+'</b>'+(nn?'<small class="anew">'+nn+' '+plural(nn,'новое','новых','новых')+'</small>':'')+'</span><span class="an">'+n+'</span><span class="ag" aria-hidden="true">›</span></button>').join('')+'</div>';
   h+=row(ic('spark','h2i')+'Самые новые','',list.slice(0,10).map(p=>postTile(p)).join(''));
-  CATS.forEach(c=>{const L=list.filter(p=>p.cat===c[0]);if(!L.length)return;
-    const nn=L.filter(isNewPost).length;
-    h+=row((CATIC[c[0]]?ic(CATIC[c[0]],'h2i'):'')+esc(c[1])+(nn?' <span class="tc-new">'+nn+' '+plural(nn,'новое','новых','новых')+'</span>':''),'<button type="button" data-act="feed-cat" data-v="'+c[0]+'">Все '+L.length+' ›</button>',L.slice(0,12).map(p=>postTile(p)).join(''))});
-  return h+'<div class="dirhdr">Все объявления — сначала новые</div>';
+h+='<div class="fidea"><div class="fidea-h">Что можно разместить — бесплатно:</div><div class="fidea-s">'+[['free','Отдам даром'],['food','Домашняя выпечка'],['lost','Потерялось / нашлось'],['kids','Няня, кружки'],['ride','Подвезу'],['help','Помощь соседям'],['svc','Мои услуги'],['job','Работа'],['home','Сдам / сниму'],['sell','Продам']].map(x=>'<button type="button" class="fidea-b" data-act="qa-post" data-v="'+x[0]+'">'+icTile(CATIC[x[0]],CATCOL[x[0]])+x[1]+'</button>').join('')+'</div></div>';
+  return h;
 }
 function jumpTo(el){if(!el)return;el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.remove('hl-flash');void el.offsetWidth;el.classList.add('hl-flash')}
 const VENUES=[
@@ -2684,7 +2684,7 @@ setTimeout(hashPost,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
 document.addEventListener('click',async e=>{
-  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='deals'){S.dq='';S.dact='';S.dgrp='';if(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk'))S.dmode='dir';const qi=$('#dir-q');if(qi)qi.value=''}go(nv.dataset.view);if(nv.dataset.view==='deals'){const sc=$('#scroll');if(sc)sc.scrollTop=0}return}
+  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='feed'&&(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk')))S.cat='all';if(nv.dataset.view==='deals'){S.dq='';S.dact='';S.dgrp='';if(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk'))S.dmode='dir';const qi=$('#dir-q');if(qi)qi.value=''}go(nv.dataset.view);if(nv.dataset.view==='deals'){const sc=$('#scroll');if(sc)sc.scrollTop=0}return}
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
   if(a==='tg-x'){e.preventDefault();e.stopPropagation();try{localStorage.setItem('pp.tgx','1')}catch(err){}const c=b.closest('.tgc');if(c)c.remove();return}
@@ -2790,7 +2790,7 @@ document.addEventListener('click',async e=>{
   if(a==='brec'){if(!S.uid||!db){needLogin('Войдите, чтобы рекомендовать этот бизнес соседям.');return}if(b.dataset.busy)return;b.dataset.busy='1';const mine=Object.assign({},(S.recs||{})[S.uid]||{});if(mine[id])delete mine[id];else mine[id]=true;if(await write(()=>db.doc('bizRecs/'+S.uid).set({biz:mine}))&&mine[id])toast('Спасибо! Ваша рекомендация помогает соседям 👍');delete b.dataset.busy;return}
   if(a==='biz-promo'){S.bizOpen=true;go('me');setTimeout(()=>{const b=document.querySelector('.bpromo')||$('#b-name');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})},350);return}
   if(a==='evjump'){jumpTo(document.getElementById('ev-'+id));return}
-  if(a==='pjump'){const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')));return}
+  if(a==='pjump'){if(S.view==='feed'&&S.cat==='all'){const pp=(S.posts||[]).find(x=>x.id===id);if(pp&&pp.cat){S.cat=pp.cat;renderPane();setTimeout(()=>{const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')))},120);return}}const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')));return}
   if(a==='hev'){go('events');setTimeout(()=>jumpTo(document.getElementById('ev-'+id)),350);return}
   if(a==='hpost'){S.cat='all';go('feed');setTimeout(()=>{const b=document.querySelector('#list [data-act="like"][data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');jumpTo(b&&(b.closest('.m')||b.closest('.bub')))},400);return}
   if(a==='hguide'){go('guide');return}
