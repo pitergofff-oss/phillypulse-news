@@ -1497,7 +1497,7 @@ function recN(id){return (S.recN||{})[id]||0}
 function myRec(id){return !!(S.uid&&((S.recs||{})[S.uid]||{})[id])}
 function recBtn(d){const n=recN(d.id),m=myRec(d.id);return '<button type="button" class="recbtn'+(m?' on':'')+'" data-act="brec" data-id="'+esc(d.id)+'" aria-pressed="'+m+'">👍 '+(m?'Вы рекомендуете':'Рекомендую')+(n?' · '+n:'')+'</button>'}
 function dtileHtml(d,g,fresh){
-  const tag=fresh?'<span class="dt-tag new">новый</span>':(d.title||d.code?'<span class="dt-tag">скидка</span>':'');
+  const tag=fresh?'<span class="dt-tag new">новый</span>':(isDiscount(d)?'<span class="dt-tag">скидка</span>':'');
   const act=String(d.activity||'').replace(/\s*\([^)]*\)\s*$/,'');
   const ph=bizImg(d.id);
   return '<button type="button" class="dtile'+(ph?' has-ph':'')+'" style="background:'+g[3]+'" data-act="dopen" data-id="'+esc(d.id)+'" aria-label="'+esc(d.store)+'">'+(ph?'<img class="dt-ph" alt="" src="'+esc(ph)+'">':'')+'<span class="dt-ini">'+esc(initials(d.store))+'</span>'+tag+(ph?'':'<span class="dt-emo" aria-hidden="true">'+g[1]+'</span>')+'<span class="dt-pan"><b>'+esc(d.store)+'</b><span>'+(recN(d.id)?'👍 '+recN(d.id)+' · ':'')+esc(act)+(HOOD[d.hood]?' · '+esc(HOOD[d.hood]):'')+'</span></span></button>';
@@ -1619,7 +1619,7 @@ function updDir(){
 }
 function updDeals(){
   if(S.dmode!=='deals')return updDir();
-  const list=activeDeals().filter(d=>!d.unclaimed&&(String(d.title||'').trim()||String(d.code||'').trim())&&inHood(d.hood)&&(S.dcat==='all'||d.cat===S.dcat));
+  const list=activeDeals().filter(d=>!d.unclaimed&&isDiscount(d)&&inHood(d.hood)&&(S.dcat==='all'||d.cat===S.dcat));
   let html='<div class="svc">Скидки от местных бизнесов. Покажите промокод на кассе.</div>';
   html+=list.map(d=>{
     const code=String(d.code||'').trim(),tel=String(d.phone||'').replace(/[^0-9+]/g,''),saved=!!(S.profile.saved&&S.profile.saved[d.id]),open=!!S.revealed[d.id],hue=typeof d.hue==='number'?d.hue:hash(d.store)%360;
@@ -1751,7 +1751,7 @@ function updHome(){loadEvBot();
    if(G.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('compass','h2i')+'Куда пойти</h2><button type="button" class="hmore" data-view="guide">Весь гид ›</button></div><div class="dscroll">'+G.map(x=>tile({bg:'#334',img:x.img,emo:'📍',tag:x.tags.includes('free')?'<span class="dt-tag new">бесплатно</span>':'',title:x.name,sub:x.where,act:'hguide'})).join('')+'</div></section>'}
   loadVideos();{const V=(S.videos&&S.videos.items||[]).slice(0,12);
    if(V.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('play','h2i')+'Видео о Филадельфии</h2><a class="hmore" href="https://www.youtube.com/@PhillyPulse" target="_blank" rel="noopener">Канал ›</a></div><div class="dscroll">'+V.map(vidTile).join('')+'</div></section>'}
-  {const dl=activeDealsSafe().filter(d=>String(d.title||'').trim()||String(d.code||'').trim()).slice(0,12);
+  {const dl=activeDealsSafe().filter(isDiscount).slice(0,12);
    if(dl.length)h+='<section class="hsec"><div class="hhd"><h2>'+ic('tag','h2i')+'Скидки и купоны</h2><button type="button" class="hmore" data-view="deals">Все скидки ›</button></div><div class="dscroll">'+dl.map(d=>dtileHtml(d,DGRPS.find(g=>g[0]===dgrpOf(d))||DGRPS[0],false).replace('data-act="dopen"','data-act="hbiz"')).join('')+'</div></section>'}
   h+=installCard('home')+tgCard();
   h+=dirHome();
@@ -1982,6 +1982,8 @@ let PRICE_TOP=topPrice();
 const MAX_ADS=20;
 function fmtDate(ts){const t=new Date(ts);return t.getDate()+' '+MONTHS[t.getMonth()]+' '+t.getFullYear()}
 function isoDay(ts){return new Date(ts).toISOString().slice(0,10)}
+/* A real discount: the business (or the owner) gave a promo code, or the offer text names a discount. A slogan or a list of services is not a discount. d.discount true/false overrides. */
+function isDiscount(d){if(!d||d.unclaimed)return false;if(d.discount===true)return true;if(d.discount===false)return false;if(String(d.code||'').trim())return true;return /\d+\s*%|скидк|знижк|discount|\boff\b|купон|coupon|промокод|бесплатн|безкоштовн|\bfree\b|акци|подар|[−–-]\s*\$?\d|\$\s*\d+\s*(off|скид)/i.test(String(d.title||''))}
 function activeDeals(){const now=Date.now();return S.deals.filter(d=>typeof d.activeUntil!=='number'||d.activeUntil>now)}
 /* Заявка ждёт публикации: не в справочнике, вы её не снимали, это не «забрать страницу» */
 function waitPub(r){return !!r&&!r.claimOf&&!r.unpublishedAt&&!S.deals.some(d=>d.id===r.id)}
