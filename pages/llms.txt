@@ -28,6 +28,7 @@
 - [Окулист и оптика](https://phillypulse.app/biz/c/okulist-i-optika/): 17
 - [Ресторан](https://phillypulse.app/biz/c/restoran/): 16
 - [Церковь, религиозная община](https://phillypulse.app/biz/c/tserkov-religioznaya-obschina/): 14
+- [Переезды и грузоперевозки](https://phillypulse.app/biz/c/pereezdy-i-gruzoperevozki/): 9
 - [Кузовной ремонт и покраска](https://phillypulse.app/biz/c/kuzovnoy-remont-i-pokraska/): 7
 - [Гастроном, продуктовый магазин](https://phillypulse.app/biz/c/gastronom-produktovyy-magazin/): 7
 - [Нотариус](https://phillypulse.app/biz/c/notarius/): 6
