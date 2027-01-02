@@ -2031,5 +2031,70 @@
   "details": "Хранение вещей (склад-боксы) — удобно при переезде. Источник: «Русские жёлтые страницы» (ryp.us) — уточняйте перед визитом.",
   "cat": "other",
   "added": "2027-01-02T09:40:00Z"
+ },
+ {
+  "id": "sylvan-learning-roosevelt",
+  "store": "Sylvan Learning (Roosevelt Blvd)",
+  "activity": "Репетиторы (Tutoring)",
+  "grp": "kids",
+  "hood": "ne",
+  "address": "6537 E Roosevelt Blvd, Philadelphia, PA 19149",
+  "phone": "215-543-3940",
+  "site": "https://locations.sylvanlearning.com/us/philadelphia-pa",
+  "details": "Центр репетиторства для школьников в Northeast Philly: математика, чтение и письмо, индивидуальный план занятий после тестирования. Часы: пн и ср 9:30–18:30, вт и чт 9:30–19:30, сб 8:30–13:00.",
+  "cat": "other",
+  "added": "2027-01-02T09:55:00Z"
+ },
+ {
+  "id": "kumon-grant-ave",
+  "store": "Kumon — Grant Avenue",
+  "activity": "Репетиторы (Tutoring)",
+  "grp": "kids",
+  "hood": "ne",
+  "address": "2550 Grant Ave, Suite 310, Philadelphia, PA 19114",
+  "phone": "215-613-1002",
+  "site": "https://www.kumon.com/PHILADELPHIA-GRANT-AVENUE",
+  "details": "Центр Kumon в Northeast Philly: программы по математике и чтению для детей, регулярные занятия в центре и задания на дом.",
+  "cat": "other",
+  "added": "2027-01-02T09:55:00Z"
+ },
+ {
+  "id": "mathnasium-center-city",
+  "store": "Mathnasium of Center City",
+  "activity": "Репетиторы (Tutoring)",
+  "grp": "kids",
+  "hood": "cc",
+  "address": "322 N Broad St, Suite C-West, Philadelphia, PA 19102",
+  "phone": "",
+  "site": "https://www.mathnasium.com/math-centers/centercity",
+  "details": "Центр репетиторства только по математике для K–12: помощь с домашкой, подготовка к SAT, ACT, ISEE и другим тестам. Занятия вт–пт 15:00–19:00, сб 10:00–13:00.",
+  "cat": "other",
+  "added": "2027-01-02T09:55:00Z"
+ },
+ {
+  "id": "ukrainian-heritage-school",
+  "store": "Ukrainian Heritage School (украинская субботняя школа)",
+  "activity": "Курсы английского и языков (ESL)",
+  "grp": "kids",
+  "hood": "mont",
+  "address": "700 Cedar Rd, Jenkintown, PA 19046",
+  "phone": "610-527-6805",
+  "site": "",
+  "details": "Украинская субботняя школа при Украинском образовательном и культурном центре: украинский язык, литература, история, география и культура, от Pre-K до 12 класса, обучение на украинском. С 2022 года число учеников удвоилось. Телефон из старого справочника — уточняйте.",
+  "cat": "other",
+  "added": "2027-01-02T09:55:00Z"
+ },
+ {
+  "id": "school-of-rock-philadelphia",
+  "store": "School of Rock Philadelphia",
+  "activity": "Музыкальная школа",
+  "grp": "kids",
+  "hood": "cc",
+  "address": "421 N 7th St, Philadelphia, PA 19123",
+  "phone": "267-639-4007",
+  "site": "https://www.schoolofrock.com/locations/philadelphia",
+  "details": "Музыкальная школа для детей и взрослых: индивидуальные уроки (гитара, барабаны, клавишные, вокал, бас) плюс репетиции в группе и выступления. Пн–чт 15:30–21:00, пт 15:30–20:00, сб 10:30–16:00.",
+  "cat": "other",
+  "added": "2027-01-02T09:55:00Z"
  }
 ]
