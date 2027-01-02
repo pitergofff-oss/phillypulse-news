@@ -1535,10 +1535,14 @@ async function loadGuide(){
 }
 function updGuide(){
   loadGuide();
-  const G=S.guide,all=(G&&G.items)||[],t=S.gtag||'all',L=all.filter(x=>t==='all'||x.tags.includes(t));
+  const G=S.guide,all=(G&&G.items)||[],t=S.gtag||'all',L=all.filter(x=>t==='all'||t==='every'||x.tags.includes(t));
   const sky='<svg viewBox="0 0 560 160" aria-hidden="true"><path fill="#fff" d="M0 160V118h30v-20h18v20h22V84h26v34h20V60l14-14 14 14v58h18V92h30v26h16V40h10V20h8v20h10v78h22V70h34v48h20V100h24v18h18V54h12l6-14 6 14h12v64h26V88h28v30h24V76h30v42h22v42z"/></svg>';
   let h='<div class="dhero ghero">'+sky+'<span class="dh-n">'+(all.length||26)+' мест · с фото и картой</span><h2>Чем заняться в Филадельфии</h2><p>История, музеи, парки, места для детей и рынки — куда сходить с семьёй и гостями.</p></div>';
   if(!all.length){paint(h+'<p class="hint" style="text-align:center;padding:30px 0">Загружаем гид…</p>');return}
+  if(t==='all'){const rows=GTAGS.slice(1).map(g=>[g,all.filter(x=>x.tags.includes(g[0])).length]).filter(x=>x[1]);
+    h+='<div class="acthd">Что ищете <span>· выберите тему</span></div><div class="actlist catlist">'+rows.map(([g,n])=>{const m=g[1].match(/^(\S+)\s+(.*)$/);return '<button type="button" class="actrow" data-act="gtag" data-v="'+g[0]+'"><span class="ae" aria-hidden="true">'+(m?m[1]:'📍')+'</span><span class="at"><b>'+esc(m?m[2]:g[1])+'</b></span><span class="an">'+n+'</span><span class="ag" aria-hidden="true">›</span></button>'}).join('')+'<button type="button" class="actrow" data-act="gtag" data-v="every"><span class="ae" aria-hidden="true">📍</span><span class="at"><b>Все места</b></span><span class="an">'+all.length+'</span><span class="ag" aria-hidden="true">›</span></button></div>';
+    paint(h);return}
+  {const g=GTAGS.find(x=>x[0]===t);h+='<div class="crumbs"><button type="button" data-act="gtag" data-v="all">‹ Все темы</button><span class="sep">›</span><b>'+esc(g?g[1]:'Все места')+' ('+L.length+')</b></div>'}
   h+='<div class="ggrid2">'+L.map(x=>{
     const pic=okPic(x.img)?'<img src="'+esc(x.img)+'" alt="" loading="lazy">':'<span class="gc2-e">'+(GEMO[x.tags[0]]||'📍')+'</span>';
     return '<article class="gc2"><div class="gc2-ph">'+pic+(x.tags.includes('free')?'<span class="gc2-free">бесплатно</span>':'')+'</div><div class="gc2-b"><h3>'+esc(x.name)+'</h3><p>'+esc(x.txt)+'</p><div class="gc2-w">📍 '+esc(x.where)+'</div><div class="gc2-a">'+
@@ -2684,7 +2688,7 @@ setTimeout(hashPost,1500);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 
 document.addEventListener('click',async e=>{
-  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='feed'&&(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk')))S.cat='all';if(nv.dataset.view==='deals'){S.dq='';S.dact='';S.dgrp='';if(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk'))S.dmode='dir';const qi=$('#dir-q');if(qi)qi.value=''}go(nv.dataset.view);if(nv.dataset.view==='deals'){const sc=$('#scroll');if(sc)sc.scrollTop=0}return}
+  const nv=e.target.closest('[data-view]');if(nv){if(nv.dataset.view==='feed'&&(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk')))S.cat='all';if(nv.dataset.view==='guide'&&(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk')))S.gtag='all';if(nv.dataset.view==='deals'){S.dq='';S.dact='';S.dgrp='';if(nv.closest('#tabbar')||nv.closest('.sidebar')||nv.closest('.hqk'))S.dmode='dir';const qi=$('#dir-q');if(qi)qi.value=''}go(nv.dataset.view);if(nv.dataset.view==='deals'){const sc=$('#scroll');if(sc)sc.scrollTop=0}return}
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
   if(a==='tg-x'){e.preventDefault();e.stopPropagation();try{localStorage.setItem('pp.tgx','1')}catch(err){}const c=b.closest('.tgc');if(c)c.remove();return}
@@ -2810,7 +2814,7 @@ document.addEventListener('click',async e=>{
   if(a==='dopen'){const d=S.deals.find(x=>x.id===id);if(!d)return;S.dgrp='';S.dact='';S.dq=d.store||'';const q=$('#dir-q');if(q)q.value=S.dq;updDir();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='auth'){if(S.uid){if(window.ppSignOut)window.ppSignOut()}else{const n=document.querySelector('.nudge');if(n)n.remove();openSheet(loginSheet())}return}
   if(a==='login-g'){if(window.ppSignIn)window.ppSignIn();return}
-  if(a==='gtag'){S.gtag=v;renderPane();return}
+  if(a==='gtag'){S.gtag=v;renderPane();const sc=$('#scroll');if(sc)sc.scrollTop=0;return}
   if(a==='lang'){setLang(lsGet('pp.lang')==='uk'?'ru':'uk');return}
   if(a==='qa-go'){closeSheet&&closeSheet();go(v);return}
   if(a==='post-choose'){if(!S.uid){needLogin('Войдите, чтобы разместить объявление — это бесплатно.');return}openSheet(postChooser());return}
