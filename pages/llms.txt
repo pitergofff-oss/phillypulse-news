@@ -55,6 +55,7 @@
 - [Подолог](https://phillypulse.app/biz/c/podolog/): 2
 - [Хиропрактик](https://phillypulse.app/biz/c/khiropraktik/): 2
 - [Педиатр](https://phillypulse.app/biz/c/pediatr/): 2
+- [Шиномонтаж и шины](https://phillypulse.app/biz/c/shinomontazh-i-shiny/): 2
 - [Продажа автомобилей](https://phillypulse.app/biz/c/prodazha-avtomobiley/): 2
 - [Курсы английского и языков](https://phillypulse.app/biz/c/kursy-angliyskogo-i-yazykov/): 2
 - [Бухгалтер, налоги](https://phillypulse.app/biz/c/bukhgalter-nalogi/): 2
@@ -64,7 +65,6 @@
 - [Дизайн жилых и коммерческих интерьеров](https://phillypulse.app/biz/c/dizayn-zhilykh-i-kommercheskikh-intererov/): 1
 - [Уход на дому](https://phillypulse.app/biz/c/ukhod-na-domu/): 1
 - [Мясной магазин](https://phillypulse.app/biz/c/myasnoy-magazin/): 1
-- [Шиномонтаж и шины](https://phillypulse.app/biz/c/shinomontazh-i-shiny/): 1
 - [Полы и плитка](https://phillypulse.app/biz/c/poly-i-plitka/): 1
 - [Пекарня](https://phillypulse.app/biz/c/pekarnya/): 1
 - [Адвокат по банкротству](https://phillypulse.app/biz/c/advokat-po-bankrotstvu/): 1
