@@ -32,6 +32,7 @@
 - [Кузовной ремонт и покраска](https://phillypulse.app/biz/c/kuzovnoy-remont-i-pokraska/): 7
 - [Гастроном, продуктовый магазин](https://phillypulse.app/biz/c/gastronom-produktovyy-magazin/): 7
 - [Нотариус](https://phillypulse.app/biz/c/notarius/): 6
+- [Ремонт бытовой техники](https://phillypulse.app/biz/c/remont-bytovoy-tekhniki/): 5
 - [Семейный врач, терапевт](https://phillypulse.app/biz/c/semeynyy-vrach-terapevt/): 5
 - [Психолог, психотерапевт](https://phillypulse.app/biz/c/psikholog-psikhoterapevt/): 5
 - [Помощь иммигрантам](https://phillypulse.app/biz/c/pomosch-immigrantam/): 5
