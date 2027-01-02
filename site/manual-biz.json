@@ -2096,5 +2096,70 @@
   "details": "Музыкальная школа для детей и взрослых: индивидуальные уроки (гитара, барабаны, клавишные, вокал, бас) плюс репетиции в группе и выступления. Пн–чт 15:30–21:00, пт 15:30–20:00, сб 10:30–16:00.",
   "cat": "other",
   "added": "2027-01-02T09:55:00Z"
+ },
+ {
+  "id": "freezing-cold-appliance-repairs",
+  "store": "Freezing Cold Appliance Repairs",
+  "activity": "Ремонт бытовой техники (Appliance repair)",
+  "grp": "home",
+  "hood": "bucks",
+  "address": "Warminster, PA",
+  "phone": "267-939-1524",
+  "site": "https://repair-app.com/",
+  "details": "Говорят по-русски и по-украински. Ремонт холодильников и морозильников, стиральных и сушильных машин, посудомоек, духовок и плит, винных холодильников, а также торгового холодильного оборудования. Выезд по Bucks и Montgomery County, Филадельфии и South Jersey (Trenton, Burlington, Cherry Hill). Офис: пн–пт 8:00–19:00, сб–вс 9:00–19:00; мастера выезжают пн–пт 9:00–18:00.",
+  "cat": "other",
+  "added": "2027-01-02T10:05:00Z"
+ },
+ {
+  "id": "fix-it-master",
+  "store": "Fix It Master",
+  "activity": "Ремонт бытовой техники (Appliance repair)",
+  "grp": "home",
+  "hood": "ne",
+  "address": "14036 Faraday St, Philadelphia, PA 19116",
+  "phone": "445-300-7570",
+  "site": "https://master-fixit.com/",
+  "details": "Ремонт бытовой техники в тот же день: холодильники и морозильники, льдогенераторы, стиральные и сушильные машины, посудомойки, духовки и варочные панели. Мастер — Сергей (основатель). Работают каждый день 7:00–22:00, выезд по Northeast Philly, Bucks и Montgomery County.",
+  "cat": "other",
+  "added": "2027-01-02T10:05:00Z"
+ },
+ {
+  "id": "appliance-repair-philly",
+  "store": "Appliance Repair Philly",
+  "activity": "Ремонт бытовой техники (Appliance repair)",
+  "grp": "home",
+  "hood": "ne",
+  "address": "Philadelphia, PA (Northeast Philly и пригороды)",
+  "phone": "267-694-5706",
+  "site": "https://appliancerepairphilly.com/",
+  "details": "Независимый ремонт бытовой техники: стиральные и сушильные машины, холодильники, посудомойки, духовки и плиты. Диагностика $60 (засчитывается в ремонт), цену называют до начала работы. Выезд: Northeast Philly, Bensalem, Willow Grove, Abington, Huntingdon Valley, Southampton, Feasterville-Trevose. Каждый день 6:00–21:00.",
+  "cat": "other",
+  "added": "2027-01-02T10:05:00Z"
+ },
+ {
+  "id": "f-r-appliance-repair",
+  "store": "F & R Appliance Repair",
+  "activity": "Ремонт бытовой техники (Appliance repair)",
+  "grp": "home",
+  "hood": "cc",
+  "address": "2807 W Huntingdon St, Philadelphia, PA 19132",
+  "phone": "267-670-6564",
+  "site": "",
+  "details": "Ремонт крупной бытовой техники; по данным Yellow Pages говорят по-английски и по-русски, выезжают в Northeast Philadelphia и Somerton. Уточняйте по телефону.",
+  "cat": "other",
+  "added": "2027-01-02T10:05:00Z"
+ },
+ {
+  "id": "house-appliance-repairs",
+  "store": "House Appliance Repairs",
+  "activity": "Ремонт бытовой техники (Appliance repair)",
+  "grp": "home",
+  "hood": "mont",
+  "address": "201 King of Prussia Rd, Suite 650, Radnor, PA 19087",
+  "phone": "215-444-9988",
+  "site": "https://houseappliancerepairs.com/",
+  "details": "Местная компания по ремонту бытовой техники всех основных брендов. Выезд по Montgomery и Bucks County и Northeast Philadelphia. Лицензия и страховка.",
+  "cat": "other",
+  "added": "2027-01-02T10:05:00Z"
  }
 ]
